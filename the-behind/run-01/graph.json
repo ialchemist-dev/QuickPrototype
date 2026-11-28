@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-11-28T22:02:19+00:00",
-  "expansions_done": 269,
-  "raw_candidates_seen": 9819,
+  "updated_at": "2026-11-28T22:08:02+00:00",
+  "expansions_done": 270,
+  "raw_candidates_seen": 9827,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -40464,6 +40464,42 @@
     "name": "IFIP Working Group 2.1 on ALGOL (1960)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-11-28T22:02:14+00:00"
+   },
+   {
+    "parent_id": "wald-contributions-to-the-theory-of-statistical-estimation-a-1939",
+    "name": "Zur Theorie der Gesellschaftsspiele (von Neumann, 1928)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-28T22:07:58+00:00"
+   },
+   {
+    "parent_id": "wald-contributions-to-the-theory-of-statistical-estimation-a-1939",
+    "name": "Fisher, On the mathematical foundations of theoretical statistics (1922)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-28T22:07:58+00:00"
+   },
+   {
+    "parent_id": "wald-contributions-to-the-theory-of-statistical-estimation-a-1939",
+    "name": "Bayes, An Essay towards solving a Problem in the Doctrine of Chances (1763)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-28T22:07:58+00:00"
+   },
+   {
+    "parent_id": "wald-contributions-to-the-theory-of-statistical-estimation-a-1939",
+    "name": "Kolmogorov, Grundbegriffe der Wahrscheinlichkeitsrechnung (1933)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-28T22:07:58+00:00"
+   },
+   {
+    "parent_id": "wald-contributions-to-the-theory-of-statistical-estimation-a-1939",
+    "name": "Carnegie Corporation of New York (grant-in-aid, 1938-39)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-28T22:07:58+00:00"
+   },
+   {
+    "parent_id": "wald-contributions-to-the-theory-of-statistical-estimation-a-1939",
+    "name": "Von Mises, Wahrscheinlichkeit, Statistik und Wahrheit / the collective (1928)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-28T22:07:58+00:00"
    }
   ]
  },
@@ -51708,7 +51744,7 @@
    "prior_state": "The Neyman-Pearson testing theory and Fisherian estimation as separate, criterion-per-problem literatures.",
    "status": "provisional",
    "depth": 8,
-   "expanded": false,
+   "expanded": true,
    "priority": 5.0,
    "sources": [
     {
@@ -52419,6 +52455,64 @@
    },
    "merged_into": null,
    "created_at": "2026-11-28T22:02:14+00:00"
+  },
+  "neyman-pearson-on-the-problem-of-the-most-efficient-tests-of-1933": {
+   "id": "neyman-pearson-on-the-problem-of-the-most-efficient-tests-of-1933",
+   "name": "Neyman & Pearson, On the Problem of the Most Efficient Tests of Statistical Hypotheses (1933)",
+   "aliases": [],
+   "year": 1933,
+   "domain": "mathematical statistics",
+   "type": "paper",
+   "definition": "Neyman & Pearson's 1933 Phil. Trans. paper founding modern hypothesis testing: simple and composite hypotheses, critical regions, errors of the first and second kind, and the lemma giving the most powerful (most efficient) test - statistics reorganized as a theory of optimal decisions between hypotheses.",
+   "bottleneck": "Before 1933, a statistician choosing a test had Fisherian significance levels and craft judgment, but no theory of what makes one test BETTER than another: no error probabilities as design quantities, no optimality notion over tests, no lemma.",
+   "leap": "Neyman & Pearson (1933) founded the modern theory of testing: hypotheses as alternatives the data decide between, critical regions as the decision's shape, errors of the first and second kind as the costs, and the fundamental lemma exhibiting the most efficient (most powerful) test - statistics reorganized as a theory of optimal choice among hypotheses, the framework Wald's 1939 outline then generalized to all of estimation.",
+   "prior_state": "Fisher's significance testing (a p-value against a single null, no alternative, no power); Karl Pearson's goodness-of-fit practice; no optimality theory for tests.",
+   "status": "provisional",
+   "depth": 9,
+   "expanded": false,
+   "priority": 5.5,
+   "sources": [
+    {
+     "title": "Wald, 'Contributions to the Theory of Statistical Estimation and Testing Hypotheses', Ann. Math. Statist. 10(4), 299-326 (1939), read from the journal text",
+     "url": "https://archive.org/stream/sim_annals-of-mathematical-statistics_1939-12_10_4/sim_annals-of-mathematical-statistics_1939-12_10_4_djvu.txt"
+    }
+   ],
+   "verification": {
+    "outcome": "provisional",
+    "notes": "Admitted at exp-270 (Wald 1939 expansion), grade 5.5, NEW node - the node the statistics line has priced as a candidate since exp-254 without ever creating. Channel: the parent generalizes this paper's framework, states the kinship in its s.1 ('closely related to those of the Neyman-Pearson theory'), cites the Statistical Research Memoirs in footnote 3, and proves its s.5 bridge theorem over the NP object (a common best critical region is a system minimizing expected loss for some weight function and a priori distribution). Attacks run: (1) Mediation via Wald's own later work - direction-vetoed: the chain runs NP -> 1939 -> 1950, and exp-254's mediated pricing of NP at Wald 1950 (via this parent) presupposes this edge. (2) Subsumption - the parent generalizes NP, and a generalization consumes what it generalizes when the generalized objects remain the working parts (best critical regions are inputs to s.5's theorem, not scenery). (3) Q3 attack: Fisher's rival practice existed, but no rival framework stated the parent's problem - necessity partial on the record, one reason the outcome is provisional. No wart on grounding: the parent text was read in full this session and the 1933 paper's content is as its title and the Memoirs record state; the NP paper itself was priced through the consumer's text plus the standard record, not independently re-read cover to cover - recorded here for symmetry with the run's wart discipline.",
+    "at": "2026-11-28T22:08:02+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-11-28T22:07:58+00:00"
+  },
+  "neyman-outline-of-a-theory-of-statistical-estimation-based-o-1937": {
+   "id": "neyman-outline-of-a-theory-of-statistical-estimation-based-o-1937",
+   "name": "Neyman, Outline of a Theory of Statistical Estimation Based on the Classical Theory of Probability (1937)",
+   "aliases": [],
+   "year": 1937,
+   "domain": "mathematical statistics",
+   "type": "paper",
+   "definition": "Neyman's 1937 Phil. Trans. outline: confidence intervals defined by inverting families of acceptance regions, estimation recast inside the testing framework - the paper that made 'estimation' a chapter of the Neyman-Pearson theory rather than of Fisherian likelihood doctrine.",
+   "bottleneck": "Before 1937, estimation had no place inside the testing framework: point estimates were justified by Fisherian criteria (consistency, efficiency of likelihood) and intervals, where they existed, were ad hoc - there was no construction deriving an interval from the same acceptance-region machinery as a test.",
+   "leap": "Neyman's 1937 Outline inverted the testing machinery into estimation: a confidence interval is what a family of acceptance regions leaves uncovered - for each parameter value, the region of samples that would accept it; the observed sample's interval is the set of values it accepts. Estimation became a chapter of the Neyman-Pearson theory, stated in the same objects.",
+   "prior_state": "Fisherian estimation doctrine (likelihood criteria, fiducial arguments); intervals as isolated devices without a general construction.",
+   "status": "provisional",
+   "depth": 9,
+   "expanded": false,
+   "priority": 4.5,
+   "sources": [
+    {
+     "title": "Wald, 'Contributions to the Theory of Statistical Estimation and Testing Hypotheses', Ann. Math. Statist. 10(4), 299-326 (1939), read from the journal text",
+     "url": "https://archive.org/stream/sim_annals-of-mathematical-statistics_1939-12_10_4/sim_annals-of-mathematical-statistics_1939-12_10_4_djvu.txt"
+    }
+   ],
+   "verification": {
+    "outcome": "provisional",
+    "notes": "Admitted at exp-270 (Wald 1939 expansion), grade 4.5, NEW node. Channel: cited in the parent's footnote 2 (Phil. Trans. R. Soc. 236, pp.333-380) and instantiated in its s.1, where the general problem's three special cases are testing, point estimation and confidence intervals - the interval case being this paper's acceptance-region inversion, generalized. Attacks run: (1) Subsumption-runs-the-wrong-way (exp-252): answered by the exp-261 discrimination - subsumption priced by the PARENT's own text is documentary pricing; the parent follows the 1937 construction as one of its three legs, it does not absorb it silently. (2) Mediation via NP 1933: the 1937 paper is downstream of 1933, but its channel into the parent is independently documented (footnote 2 + the worked special case), and the two edges carry different content - 1933 the testing chassis, 1937 the estimation unification the parent's generality is built over; parallel documented channels are not mediation. (3) Q1 attack: the flip is the parent's unification more than 1937's construction - lands partially (Q1 partial on the record) and caps the grade below NP 1933's. Wart: priced through the parent's citation and construction plus the standard record; the 1937 paper was not independently read cover to cover this session.",
+    "at": "2026-11-28T22:08:02+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-11-28T22:07:58+00:00"
   }
  },
  "edges": [
@@ -104168,6 +104262,200 @@
     "counterfactual": "Remove ALGOL 60 and the parent has no object: the note is a proposal inside the ALGOL X process, and ALGOL X is defined as ALGOL 60's successor; the note's declarations are amendments to ALGOL 60's declaration system (which declares only simple quantities and arrays), written in its idiom (declarations, procedures with parameters, conditional expressions guarding the union extractions). The channel is the base-text relation (the exp-253 shape: the base text a paper amends clause by clause is consumed) - here the amendment is of the declaration system itself. The constructions the amendments ADD are not ALGOL 60's; they are scored at the 1961 Basis edge (5.5). What ALGOL 60 supplies is the language being amended, the declaration machinery being extended, and the process that commissioned the amendment.",
     "mediator": null,
     "evidence": "The parent text (a facility 'in ALGOL X' for defining new types; cartesian/union/overload framed as declarations alongside ALGOL's existing ones); the ALGOL X process record (WG 2.1's successor process for ALGOL 60)."
+   }
+  },
+  {
+   "predecessor_id": "neyman-pearson-on-the-problem-of-the-most-efficient-tests-of-1933",
+   "successor_id": "wald-contributions-to-the-theory-of-statistical-estimation-a-1939",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "NP flipped a genuine impossibility: before the lemma, 'the best test' was not a well-posed object; after it, optimality over critical regions is a theorem-backed notion. The parent's admissibility theory is unintelligible without that flip - its Definition 6 compares systems exactly the way 1933 taught the field to compare regions.",
+     "source": "Wald, 'Contributions to the Theory of Statistical Estimation and Testing Hypotheses', Ann. Math. Statist. 10(4), 299-326 (1939), read from the journal text (name census: Neyman 8, Pearson 6, Fisher 0, von Neumann 0, Bayes 0)",
+     "falsification": "Dies if an earlier optimality theory of tests with the two-error framework is produced."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "NP unblocked the parent's whole space: once a test is a region scored by error probabilities, a SYSTEM of regions for all hypotheses - estimation and intervals included - becomes posable, which is the parent's s.1 act. The parent's space is the NP space with the restriction to two hypotheses removed.",
+     "source": "Wald, 'Contributions to the Theory of Statistical Estimation and Testing Hypotheses', Ann. Math. Statist. 10(4), 299-326 (1939), read from the journal text (name census: Neyman 8, Pearson 6, Fisher 0, von Neumann 0, Bayes 0)",
+     "falsification": "Dies if the parent's general problem is shown posed from a different framework's terms."
+    },
+    "Q3": {
+     "verdict": "partial",
+     "evidence": "Fisher's school offered a rival practice, but no rival FRAMEWORK in which the parent's generalization could have been stated; necessity is argued from the parent's own vocabulary and citations - partial, because the counterfactual field cannot be exhausted.",
+     "source": "Wald, 'Contributions to the Theory of Statistical Estimation and Testing Hypotheses', Ann. Math. Statist. 10(4), 299-326 (1939), read from the journal text (name census: Neyman 8, Pearson 6, Fisher 0, von Neumann 0, Bayes 0)",
+     "falsification": "Dies if a document shows the parent's system concept derived from a non-NP source."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "No order-of-magnitude measurement collapse is the channel; the gain is theoretical compression (all of testing in one lemma) - partial.",
+     "source": "Wald, 'Contributions to the Theory of Statistical Estimation and Testing Hypotheses', Ann. Math. Statist. 10(4), 299-326 (1939), read from the journal text (name census: Neyman 8, Pearson 6, Fisher 0, von Neumann 0, Bayes 0)",
+     "falsification": "Dies if the compression claim is shown illusory."
+    },
+    "Q5": {
+     "verdict": "fail",
+     "evidence": "No measured quantity of NP's registers the parent's effect; the error probabilities are concepts here, not measurements.",
+     "source": "Wald, 'Contributions to the Theory of Statistical Estimation and Testing Hypotheses', Ann. Math. Statist. 10(4), 299-326 (1939), read from the journal text (name census: Neyman 8, Pearson 6, Fisher 0, von Neumann 0, Bayes 0)",
+     "falsification": "Dies if an NP measurement is shown carried as the parent's claim."
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "NP supplies the parent's explanatory model entire: hypotheses, acceptance/critical regions, error probabilities, efficiency as optimality. The parent teaches its generalization by first restating this model (s.1) and then relaxing its restrictions.",
+     "source": "Wald, 'Contributions to the Theory of Statistical Estimation and Testing Hypotheses', Ann. Math. Statist. 10(4), 299-326 (1939), read from the journal text (name census: Neyman 8, Pearson 6, Fisher 0, von Neumann 0, Bayes 0)",
+     "falsification": "Dies if the parent's model vocabulary is shown sourced elsewhere."
+    },
+    "Q7": {
+     "verdict": "pass",
+     "evidence": "The best critical region is precisely a composable object: s.5 composes it with the parent's weight functions and a priori distributions to characterize admissible systems - the parent builds its central theorem ON the NP object, not beside it.",
+     "source": "Wald, 'Contributions to the Theory of Statistical Estimation and Testing Hypotheses', Ann. Math. Statist. 10(4), 299-326 (1939), read from the journal text (name census: Neyman 8, Pearson 6, Fisher 0, von Neumann 0, Bayes 0)",
+     "falsification": "Dies if s.5's theorem is shown not to take best critical regions as an input."
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "The NP framework crossed from testing into estimation within the parent itself - the crossing is the parent's act, scored at both this edge and Neyman 1937's; partial here to avoid double-counting the unification.",
+     "source": "Wald, 'Contributions to the Theory of Statistical Estimation and Testing Hypotheses', Ann. Math. Statist. 10(4), 299-326 (1939), read from the journal text (name census: Neyman 8, Pearson 6, Fisher 0, von Neumann 0, Bayes 0)",
+     "falsification": "Dies if the parent's estimation theory is shown independent of the testing framework."
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "Working inside a finished framework let a 27-page paper found a field; an iteration-speed inheritance of the school's prior decade - partial.",
+     "source": "Wald, 'Contributions to the Theory of Statistical Estimation and Testing Hypotheses', Ann. Math. Statist. 10(4), 299-326 (1939), read from the journal text (name census: Neyman 8, Pearson 6, Fisher 0, von Neumann 0, Bayes 0)",
+     "falsification": "Dies if the paper's economy is shown unrelated to the framework's readiness."
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "NP displaced Fisherian significance practice as the field's organizing frame for testing - a real displacement, completed over the following decade rather than by 1939; partial.",
+     "source": "Wald, 'Contributions to the Theory of Statistical Estimation and Testing Hypotheses', Ann. Math. Statist. 10(4), 299-326 (1939), read from the journal text (name census: Neyman 8, Pearson 6, Fisher 0, von Neumann 0, Bayes 0)",
+     "falsification": "Dies if the displacement is shown not to have occurred."
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "This is the trunk link of the decision-theory line as the run has repeatedly priced it from the children's side: at exp-254 NP 1933 was rejected at Wald 1950 as mediated via THIS parent (3.0) - the chain NP -> Wald 1939 -> Wald 1950 is the line's own documented shape, and this edge is its missing first link.",
+     "source": "Wald, 'Contributions to the Theory of Statistical Estimation and Testing Hypotheses', Ann. Math. Statist. 10(4), 299-326 (1939), read from the journal text (name census: Neyman 8, Pearson 6, Fisher 0, von Neumann 0, Bayes 0)",
+     "falsification": "Dies if the line is shown to reach Wald 1950 by a different first link."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "Hypothesis testing in NP form never left statistics; as a 1939-edge claim about irreversibility, partial.",
+     "source": "Wald, 'Contributions to the Theory of Statistical Estimation and Testing Hypotheses', Ann. Math. Statist. 10(4), 299-326 (1939), read from the journal text (name census: Neyman 8, Pearson 6, Fisher 0, von Neumann 0, Bayes 0)",
+     "falsification": "Dies if the framework is shown abandoned by the line."
+    }
+   },
+   "score": 5.5,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-11-28T22:07:58+00:00",
+   "leap": {
+    "prior_state": "Fisher's significance testing (a p-value against a single null, no alternative, no power); Karl Pearson's goodness-of-fit practice; no optimality theory for tests.",
+    "jump": "Neyman & Pearson made the test an object of optimization - critical regions scored by two error probabilities, with a lemma giving the best one - founding the decision-theoretic view of statistics.",
+    "date": 1933
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove the Neyman-Pearson framework and the parent paper has neither its problem nor its machinery: its s.1 poses the general problem in NP terms (a system of hypotheses, an acceptance region for each) and says so ('methods and principles which are closely related to those of the Neyman-Pearson theory of testing hypotheses'); its footnote 3 cites the Neyman & Pearson Statistical Research Memoirs; and its s.5 proves the bridge theorem in both vocabularies at once - a common best critical region (the NP object, defined by the 1933 theory) IS a system minimizing expected loss for some weight function and a priori distribution (the parent's objects). The parent's generalization (weight function, risk, admissibility over ALL systems, not only tests) is built as an extension of this chassis, the way a generalization always consumes what it generalizes: the NP concepts are not the paper's scenery, they are its working parts, instantiated on nearly every page. Citation plus instantiation, the strong channel, with the parent's own s.5 theorem as the junction document.",
+    "mediator": null,
+    "evidence": "Parent s.1 (the general problem; the Neyman-Pearson sentence); footnote 3 (Statistical Research Memoirs vols. I and II); s.5 (admissible systems and best critical regions); name census (Neyman 8, Pearson 6 - the paper's only scholarly presences besides Neyman 1937)."
+   }
+  },
+  {
+   "predecessor_id": "neyman-outline-of-a-theory-of-statistical-estimation-based-o-1937",
+   "successor_id": "wald-contributions-to-the-theory-of-statistical-estimation-a-1939",
+   "verdicts": {
+    "Q1": {
+     "verdict": "partial",
+     "evidence": "The impossibility flipped is the absence of a general interval construction; the parent inherits the construction as a special case rather than as its headline - partial.",
+     "source": "Wald, 'Contributions to the Theory of Statistical Estimation and Testing Hypotheses', Ann. Math. Statist. 10(4), 299-326 (1939), read from the journal text (name census: Neyman 8, Pearson 6, Fisher 0, von Neumann 0, Bayes 0)",
+     "falsification": "Dies if intervals are shown constructible in the parent's terms without the 1937 inversion."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "Neyman 1937 unblocked the parent's unification: with estimation already inside the testing framework, the step to ONE system over all hypotheses - the parent's leap - becomes a generalization instead of a category jump. The parent's s.1 is that step, taken over exactly Neyman's three problem forms.",
+     "source": "Wald, 'Contributions to the Theory of Statistical Estimation and Testing Hypotheses', Ann. Math. Statist. 10(4), 299-326 (1939), read from the journal text (name census: Neyman 8, Pearson 6, Fisher 0, von Neumann 0, Bayes 0)",
+     "falsification": "Dies if the parent's three forms are shown drawn from a different taxonomy."
+    },
+    "Q3": {
+     "verdict": "partial",
+     "evidence": "Fisherian estimation was the live alternative and the parent declines it; necessity argued from the parent's citations and construction, partial.",
+     "source": "Wald, 'Contributions to the Theory of Statistical Estimation and Testing Hypotheses', Ann. Math. Statist. 10(4), 299-326 (1939), read from the journal text (name census: Neyman 8, Pearson 6, Fisher 0, von Neumann 0, Bayes 0)",
+     "falsification": "Dies if the parent's interval case is shown built on Fisherian criteria instead."
+    },
+    "Q4": {
+     "verdict": "fail",
+     "evidence": "No cost collapse is the channel.",
+     "source": "Wald, 'Contributions to the Theory of Statistical Estimation and Testing Hypotheses', Ann. Math. Statist. 10(4), 299-326 (1939), read from the journal text (name census: Neyman 8, Pearson 6, Fisher 0, von Neumann 0, Bayes 0)",
+     "falsification": "Dies if a 1937 cost result is the parent's premise."
+    },
+    "Q5": {
+     "verdict": "fail",
+     "evidence": "No measured quantity registers the effect.",
+     "source": "Wald, 'Contributions to the Theory of Statistical Estimation and Testing Hypotheses', Ann. Math. Statist. 10(4), 299-326 (1939), read from the journal text (name census: Neyman 8, Pearson 6, Fisher 0, von Neumann 0, Bayes 0)",
+     "falsification": "Dies if a metric is carried."
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "The acceptance-region inversion IS an explanatory model the parent adopts whole: its systems are families of regions indexed by hypotheses, the 1937 object with the index set widened.",
+     "source": "Wald, 'Contributions to the Theory of Statistical Estimation and Testing Hypotheses', Ann. Math. Statist. 10(4), 299-326 (1939), read from the journal text (name census: Neyman 8, Pearson 6, Fisher 0, von Neumann 0, Bayes 0)",
+     "falsification": "Dies if the parent's systems are shown not to be region families in Neyman's sense."
+    },
+    "Q7": {
+     "verdict": "partial",
+     "evidence": "The region family composes with the parent's weight/risk apparatus (any system, intervals included, gets a risk) - partial, since the composition is the parent's work, scored at the parent's other edges too.",
+     "source": "Wald, 'Contributions to the Theory of Statistical Estimation and Testing Hypotheses', Ann. Math. Statist. 10(4), 299-326 (1939), read from the journal text (name census: Neyman 8, Pearson 6, Fisher 0, von Neumann 0, Bayes 0)",
+     "falsification": "Dies if interval systems are shown excluded from the parent's risk definition."
+    },
+    "Q8": {
+     "verdict": "pass",
+     "evidence": "The crossing is this candidate's own act: in 1937 the acceptance-region machinery crossed from testing into estimation - a new domain for it - and the parent's unification is built standing on the crossed position. A completed domain crossing by the candidate itself, inherited whole by the parent - pass.",
+     "source": "Wald, 'Contributions to the Theory of Statistical Estimation and Testing Hypotheses', Ann. Math. Statist. 10(4), 299-326 (1939), read from the journal text (name census: Neyman 8, Pearson 6, Fisher 0, von Neumann 0, Bayes 0)",
+     "falsification": "Dies if the crossing is shown to postdate the parent."
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "Having the estimation case pre-built let the parent spend its pages on the general theory - partial.",
+     "source": "Wald, 'Contributions to the Theory of Statistical Estimation and Testing Hypotheses', Ann. Math. Statist. 10(4), 299-326 (1939), read from the journal text (name census: Neyman 8, Pearson 6, Fisher 0, von Neumann 0, Bayes 0)",
+     "falsification": "Dies if the parent is shown to re-derive the interval construction independently."
+    },
+    "Q10": {
+     "verdict": "fail",
+     "evidence": "Neyman 1937 displaced no incumbent on the parent's behalf; the fiducial dispute was settled by the field over decades.",
+     "source": "Wald, 'Contributions to the Theory of Statistical Estimation and Testing Hypotheses', Ann. Math. Statist. 10(4), 299-326 (1939), read from the journal text (name census: Neyman 8, Pearson 6, Fisher 0, von Neumann 0, Bayes 0)",
+     "falsification": "Dies if a displacement by 1937 is the parent's mechanism."
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The 1937 paper is a trunk link of the same line: NP testing (1933) -> estimation unified (1937) -> the general decision problem (the parent, 1939) -> Statistical Decision Functions (1950). The parent cites it in its second footnote; the line's shape is documentary.",
+     "source": "Wald, 'Contributions to the Theory of Statistical Estimation and Testing Hypotheses', Ann. Math. Statist. 10(4), 299-326 (1939), read from the journal text (name census: Neyman 8, Pearson 6, Fisher 0, von Neumann 0, Bayes 0)",
+     "falsification": "Dies if the line is shown to bypass 1937."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "Confidence intervals in Neyman's form are the permanent baseline of statistical practice; as a 1939-edge claim, partial.",
+     "source": "Wald, 'Contributions to the Theory of Statistical Estimation and Testing Hypotheses', Ann. Math. Statist. 10(4), 299-326 (1939), read from the journal text (name census: Neyman 8, Pearson 6, Fisher 0, von Neumann 0, Bayes 0)",
+     "falsification": "Dies if the form is shown abandoned."
+    }
+   },
+   "score": 4.5,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-11-28T22:07:58+00:00",
+   "leap": {
+    "prior_state": "Fisherian estimation doctrine (likelihood criteria, fiducial arguments); intervals as isolated devices without a general construction.",
+    "jump": "Neyman 1937 made the confidence interval a theorem of the testing framework - acceptance regions inverted - unifying estimation with testing in one object language.",
+    "date": 1937
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove Neyman 1937 and the parent's s.1 loses one of its three legs: the parent poses ONE general problem - choose, for each hypothesis, an acceptance region - and exhibits testing, point estimation and confidence intervals as its special cases; the interval case is not gestured at but worked in Neyman's construction (the parent's regions M_s over a system S of hypotheses ARE the 1937 device, generalized). The channel is documentary as well as structural: the paper is cited in the parent's footnote 2, one of only three footnotes the paper carries. The attack that the parent merely SUBSUMES the interval case (subsumption asserted by the child runs the wrong way, exp-252) was run and fails here: subsumption priced by the PARENT's own text is documentary pricing (exp-261) - the parent does not claim Neyman's result as its own; it builds its general system so that Neyman's construction is one of the things the system is FOR, and says which paper it is following. Citation plus instantiation.",
+    "mediator": null,
+    "evidence": "Parent footnote 2 (the 1937 Phil. Trans. paper cited by journal, volume and pages); parent s.1 (the three special cases posed over one acceptance-region system)."
    }
   }
  ],
@@ -443290,6 +443578,286 @@
      "note": "gray-zone band 0.80-0.92; adjudicate SAME / DIFFERENT / SUBTYPE"
     }
    ],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "wald-contributions-to-the-theory-of-statistical-estimation-a-1939": {
+   "raw_candidates": [
+    {
+     "name": "Neyman & Pearson, On the Problem of the Most Efficient Tests of Statistical Hypotheses (1933)",
+     "year": 1933,
+     "domain": "mathematical statistics",
+     "lens": "L2",
+     "causal_claim": "The parent generalizes this paper's machinery: its s.1 states its methods are 'closely related to those of the Neyman-Pearson theory of testing hypotheses', its footnote 3 cites the Neyman & Pearson Statistical Research Memoirs, and its s.5 proves the connecting theorem - a common best critical region (the NP object) is exactly a system minimizing expected loss for some weight function and a priori distribution (the parent's objects). The NP framework - hypotheses, critical regions, the two error probabilities, 'most efficient' as an optimality notion over regions - is the chassis the parent's general system is built on.",
+     "source_title": "Wald, 'Contributions to the Theory of Statistical Estimation and Testing Hypotheses', Ann. Math. Statist. 10(4), 299-326 (1939), read from the journal text",
+     "source_url": "https://archive.org/stream/sim_annals-of-mathematical-statistics_1939-12_10_4/sim_annals-of-mathematical-statistics_1939-12_10_4_djvu.txt",
+     "type": "paper",
+     "definition": "Neyman & Pearson's 1933 Phil. Trans. paper founding modern hypothesis testing: simple and composite hypotheses, critical regions, errors of the first and second kind, and the lemma giving the most powerful (most efficient) test - statistics reorganized as a theory of optimal decisions between hypotheses."
+    },
+    {
+     "name": "Neyman, Outline of a Theory of Statistical Estimation Based on the Classical Theory of Probability (1937)",
+     "year": 1937,
+     "domain": "mathematical statistics",
+     "lens": "L2",
+     "causal_claim": "Cited in the parent's footnote 2 and consumed in its s.1: the parent poses ONE general problem - a system of hypotheses with an acceptance region for each - of which testing, point estimation and confidence intervals are special cases, and the confidence-interval case is exactly Neyman's 1937 construction (a family of acceptance regions whose inversion gives the interval). The parent's unification is stated over Neyman's three problem forms, of which this paper supplies the estimation form.",
+     "source_title": "Wald, 'Contributions to the Theory of Statistical Estimation and Testing Hypotheses', Ann. Math. Statist. 10(4), 299-326 (1939), read from the journal text",
+     "source_url": "https://archive.org/stream/sim_annals-of-mathematical-statistics_1939-12_10_4/sim_annals-of-mathematical-statistics_1939-12_10_4_djvu.txt",
+     "type": "paper",
+     "definition": "Neyman's 1937 Phil. Trans. outline: confidence intervals defined by inverting families of acceptance regions, estimation recast inside the testing framework - the paper that made 'estimation' a chapter of the Neyman-Pearson theory rather than of Fisherian likelihood doctrine."
+    },
+    {
+     "name": "Zur Theorie der Gesellschaftsspiele (von Neumann, 1928)",
+     "year": 1928,
+     "domain": "mathematics",
+     "lens": "L5",
+     "causal_claim": "Filed so the gate can price the minimax kinship on the documents: the parent's s.6 'best system' is the admissible system whose maximum risk is minimum - the minimax form von Neumann's 1928 theorem founded for games. But the parent's text contains no trace of von Neumann (name census 0), and the historical record itself notes a 'difference of opinion as to the dependence of Wald's work on von Neumann's great paper of 1928' (MacTutor supplementary bibliography) - filed so the anticipation-without-a-documented-channel pricing, and its re-hearing condition, are on this edge's record.",
+     "source_title": "MacTutor biography of Abraham Wald (mathshistory.st-andrews.ac.uk), incl. supplementary bibliography",
+     "source_url": "https://mathshistory.st-andrews.ac.uk/Biographies/Wald/",
+     "type": "paper",
+     "definition": "Von Neumann's 1928 minimax theorem paper: every finite two-person zero-sum game has an optimal mixed strategy - the founding document of game theory and of minimax reasoning, eleven years before the parent's minimax-shaped Definition 7."
+    },
+    {
+     "name": "Fisher, On the mathematical foundations of theoretical statistics (1922)",
+     "year": 1922,
+     "domain": "mathematical statistics",
+     "lens": "L5",
+     "causal_claim": "Filed for the statistics line's standing hearing: the parent's ss.8-9 use maximum likelihood estimates - Fisher's procedure - without attribution (name census: Fisher 0), while the parent's framework (hypotheses, acceptance regions, risk) is the Neyman-Pearson chassis, not Fisher's likelihood/consistency/efficiency doctrine. Filed so the procedure-vs-framework pricing is made at this parent on its own text (the eleventh Fisher 1922 hearing in the statistics line).",
+     "source_title": "Wald, 'Contributions to the Theory of Statistical Estimation and Testing Hypotheses', Ann. Math. Statist. 10(4), 299-326 (1939), read from the journal text",
+     "source_url": "https://archive.org/stream/sim_annals-of-mathematical-statistics_1939-12_10_4/sim_annals-of-mathematical-statistics_1939-12_10_4_djvu.txt",
+     "type": "paper",
+     "definition": "Fisher's 1922 foundations paper: consistency, efficiency, sufficiency, and maximum likelihood as the general method of estimation - the framework the Neyman-Pearson school, and the parent inside it, reorganized statistics against."
+    },
+    {
+     "name": "Bayes, An Essay towards solving a Problem in the Doctrine of Chances (1763)",
+     "year": 1763,
+     "domain": "mathematics",
+     "lens": "L5",
+     "causal_claim": "Filed so the gate can price the parent's 'a priori distribution' on the record: the parent integrates its risk over an a priori distribution of theta (15 occurrences of 'a priori') - but the word Bayes never appears (census 0), and the a priori enters as a generating device for admissible systems (s.5: a best critical region is a system minimizing expected loss for SOME weight function and a priori distribution), not as a doctrine of inverse probability whose posterior is the answer. Filed for the device-vs-doctrine discrimination (cf. exp-254's 2.0 at Wald 1950).",
+     "source_title": "Wald, 'Contributions to the Theory of Statistical Estimation and Testing Hypotheses', Ann. Math. Statist. 10(4), 299-326 (1939), read from the journal text",
+     "source_url": "https://archive.org/stream/sim_annals-of-mathematical-statistics_1939-12_10_4/sim_annals-of-mathematical-statistics_1939-12_10_4_djvu.txt",
+     "type": "paper",
+     "definition": "Bayes's posthumous 1763 essay: the first statement of inverse probability - from observed frequencies to a probability distribution over the unknown chance - the founding document of the Bayesian doctrine."
+    },
+    {
+     "name": "Kolmogorov, Grundbegriffe der Wahrscheinlichkeitsrechnung (1933)",
+     "year": 1933,
+     "domain": "mathematics",
+     "lens": "L5",
+     "causal_claim": "Filed as the framework-presupposition candidate: the parent works throughout with probability distributions over sample and parameter spaces in the modern measure-theoretic manner Kolmogorov's 1933 axiomatization standardized - and cites nothing of it (name census 0; the paper's probability apparatus is used, not sourced). Filed so the framework discrimination is priced at this parent (the exp-192 criterion tested on the record).",
+     "source_title": "Wald, 'Contributions to the Theory of Statistical Estimation and Testing Hypotheses', Ann. Math. Statist. 10(4), 299-326 (1939), read from the journal text",
+     "source_url": "https://archive.org/stream/sim_annals-of-mathematical-statistics_1939-12_10_4/sim_annals-of-mathematical-statistics_1939-12_10_4_djvu.txt",
+     "type": "paper",
+     "definition": "Kolmogorov's 1933 monograph axiomatizing probability as measure theory: sample space, sigma-algebra, probability measure - the formal substrate every rigorous statistics paper after it, the parent included, silently stands on."
+    },
+    {
+     "name": "Carnegie Corporation of New York (grant-in-aid, 1938-39)",
+     "year": 1938,
+     "domain": "institutions",
+     "lens": "L13",
+     "causal_claim": "Filed as the formation candidate, on the parent's own footnote 1: 'Research under a grant-in-aid from the Carnegie Corporation of New York.' Priced inside this filing is the person-channel behind it: Harold Hotelling brought Wald to Columbia in 1938 and secured the Carnegie fellowship that funded this work (MacTutor biography) - filed so the funding/formation pricing, and its discrimination from a mechanism channel, are on the record.",
+     "source_title": "Wald, 'Contributions to the Theory of Statistical Estimation and Testing Hypotheses', Ann. Math. Statist. 10(4), 299-326 (1939), read from the journal text",
+     "source_url": "https://archive.org/stream/sim_annals-of-mathematical-statistics_1939-12_10_4/sim_annals-of-mathematical-statistics_1939-12_10_4_djvu.txt",
+     "type": "other",
+     "definition": "The Carnegie Corporation's grant-in-aid that funded Wald's first Columbia period - the fellowship, arranged through Hotelling, under which the parent paper was written by a refugee mathematician one year off the boat."
+    },
+    {
+     "name": "Von Mises, Wahrscheinlichkeit, Statistik und Wahrheit / the collective (1928)",
+     "year": 1928,
+     "domain": "mathematics",
+     "lens": "L20",
+     "causal_claim": "Filed as the author's-formation candidate: Wald's Vienna formation ran through Menger's colloquium and von Mises's frequency theory of probability - his 1937 paper proved the consistency of von Mises's collective concept. The question for the gate is whether that formation reaches THIS paper's content, whose probability is the abstract measure formalism and whose subject (estimation/testing) is a different genus from the foundations of the collective.",
+     "source_title": "MacTutor biography of Abraham Wald (mathshistory.st-andrews.ac.uk), incl. supplementary bibliography",
+     "source_url": "https://mathshistory.st-andrews.ac.uk/Biographies/Wald/",
+     "type": "other",
+     "definition": "Von Mises's frequency foundation of probability (1928): probability as the limiting frequency in an idealized random sequence (the collective) - the doctrine Wald was formed in and first published on, before emigrating into the Neyman-Pearson problem space."
+    }
+   ],
+   "resolution": {
+    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+    "distinct": [
+     {
+      "cand_id": "neyman-pearson-on-the-problem-of-the-most-efficient-tests-of-1933",
+      "candidate": {
+       "name": "Neyman & Pearson, On the Problem of the Most Efficient Tests of Statistical Hypotheses (1933)",
+       "year": 1933,
+       "domain": "mathematical statistics",
+       "lens": "L2",
+       "causal_claim": "The parent generalizes this paper's machinery: its s.1 states its methods are 'closely related to those of the Neyman-Pearson theory of testing hypotheses', its footnote 3 cites the Neyman & Pearson Statistical Research Memoirs, and its s.5 proves the connecting theorem - a common best critical region (the NP object) is exactly a system minimizing expected loss for some weight function and a priori distribution (the parent's objects). The NP framework - hypotheses, critical regions, the two error probabilities, 'most efficient' as an optimality notion over regions - is the chassis the parent's general system is built on.",
+       "source_title": "Wald, 'Contributions to the Theory of Statistical Estimation and Testing Hypotheses', Ann. Math. Statist. 10(4), 299-326 (1939), read from the journal text",
+       "source_url": "https://archive.org/stream/sim_annals-of-mathematical-statistics_1939-12_10_4/sim_annals-of-mathematical-statistics_1939-12_10_4_djvu.txt",
+       "type": "paper",
+       "definition": "Neyman & Pearson's 1933 Phil. Trans. paper founding modern hypothesis testing: simple and composite hypotheses, critical regions, errors of the first and second kind, and the lemma giving the most powerful (most efficient) test - statistics reorganized as a theory of optimal decisions between hypotheses."
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Neyman & Pearson, On the Problem of the Most Efficient Tests of Statistical Hypotheses (1933)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "neyman-outline-of-a-theory-of-statistical-estimation-based-o-1937",
+      "candidate": {
+       "name": "Neyman, Outline of a Theory of Statistical Estimation Based on the Classical Theory of Probability (1937)",
+       "year": 1937,
+       "domain": "mathematical statistics",
+       "lens": "L2",
+       "causal_claim": "Cited in the parent's footnote 2 and consumed in its s.1: the parent poses ONE general problem - a system of hypotheses with an acceptance region for each - of which testing, point estimation and confidence intervals are special cases, and the confidence-interval case is exactly Neyman's 1937 construction (a family of acceptance regions whose inversion gives the interval). The parent's unification is stated over Neyman's three problem forms, of which this paper supplies the estimation form.",
+       "source_title": "Wald, 'Contributions to the Theory of Statistical Estimation and Testing Hypotheses', Ann. Math. Statist. 10(4), 299-326 (1939), read from the journal text",
+       "source_url": "https://archive.org/stream/sim_annals-of-mathematical-statistics_1939-12_10_4/sim_annals-of-mathematical-statistics_1939-12_10_4_djvu.txt",
+       "type": "paper",
+       "definition": "Neyman's 1937 Phil. Trans. outline: confidence intervals defined by inverting families of acceptance regions, estimation recast inside the testing framework - the paper that made 'estimation' a chapter of the Neyman-Pearson theory rather than of Fisherian likelihood doctrine."
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "Neyman, Outline of a Theory of Statistical Estimation Based on the Classical Theory of Probability (1937)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "zur-theorie-der-gesellschaftsspiele-von-neumann-1928-1928",
+      "candidate": {
+       "name": "Zur Theorie der Gesellschaftsspiele (von Neumann, 1928)",
+       "year": 1928,
+       "domain": "mathematics",
+       "lens": "L5",
+       "causal_claim": "Filed so the gate can price the minimax kinship on the documents: the parent's s.6 'best system' is the admissible system whose maximum risk is minimum - the minimax form von Neumann's 1928 theorem founded for games. But the parent's text contains no trace of von Neumann (name census 0), and the historical record itself notes a 'difference of opinion as to the dependence of Wald's work on von Neumann's great paper of 1928' (MacTutor supplementary bibliography) - filed so the anticipation-without-a-documented-channel pricing, and its re-hearing condition, are on this edge's record.",
+       "source_title": "MacTutor biography of Abraham Wald (mathshistory.st-andrews.ac.uk), incl. supplementary bibliography",
+       "source_url": "https://mathshistory.st-andrews.ac.uk/Biographies/Wald/",
+       "type": "paper",
+       "definition": "Von Neumann's 1928 minimax theorem paper: every finite two-person zero-sum game has an optimal mixed strategy - the founding document of game theory and of minimax reasoning, eleven years before the parent's minimax-shaped Definition 7."
+      },
+      "members": [
+       2
+      ],
+      "member_names": [
+       "Zur Theorie der Gesellschaftsspiele (von Neumann, 1928)"
+      ],
+      "matched_node_id": "zur-theorie-der-gesellschaftsspiele-von-neumann-1928-1928",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "fisher-on-the-mathematical-foundations-of-theoretical-statis-1922",
+      "candidate": {
+       "name": "Fisher, On the mathematical foundations of theoretical statistics (1922)",
+       "year": 1922,
+       "domain": "mathematical statistics",
+       "lens": "L5",
+       "causal_claim": "Filed for the statistics line's standing hearing: the parent's ss.8-9 use maximum likelihood estimates - Fisher's procedure - without attribution (name census: Fisher 0), while the parent's framework (hypotheses, acceptance regions, risk) is the Neyman-Pearson chassis, not Fisher's likelihood/consistency/efficiency doctrine. Filed so the procedure-vs-framework pricing is made at this parent on its own text (the eleventh Fisher 1922 hearing in the statistics line).",
+       "source_title": "Wald, 'Contributions to the Theory of Statistical Estimation and Testing Hypotheses', Ann. Math. Statist. 10(4), 299-326 (1939), read from the journal text",
+       "source_url": "https://archive.org/stream/sim_annals-of-mathematical-statistics_1939-12_10_4/sim_annals-of-mathematical-statistics_1939-12_10_4_djvu.txt",
+       "type": "paper",
+       "definition": "Fisher's 1922 foundations paper: consistency, efficiency, sufficiency, and maximum likelihood as the general method of estimation - the framework the Neyman-Pearson school, and the parent inside it, reorganized statistics against."
+      },
+      "members": [
+       3
+      ],
+      "member_names": [
+       "Fisher, On the mathematical foundations of theoretical statistics (1922)"
+      ],
+      "matched_node_id": "fisher-on-the-mathematical-foundations-of-theoretical-statis-1922",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "bayes-an-essay-towards-solving-a-problem-in-the-doctrine-of-1763",
+      "candidate": {
+       "name": "Bayes, An Essay towards solving a Problem in the Doctrine of Chances (1763)",
+       "year": 1763,
+       "domain": "mathematics",
+       "lens": "L5",
+       "causal_claim": "Filed so the gate can price the parent's 'a priori distribution' on the record: the parent integrates its risk over an a priori distribution of theta (15 occurrences of 'a priori') - but the word Bayes never appears (census 0), and the a priori enters as a generating device for admissible systems (s.5: a best critical region is a system minimizing expected loss for SOME weight function and a priori distribution), not as a doctrine of inverse probability whose posterior is the answer. Filed for the device-vs-doctrine discrimination (cf. exp-254's 2.0 at Wald 1950).",
+       "source_title": "Wald, 'Contributions to the Theory of Statistical Estimation and Testing Hypotheses', Ann. Math. Statist. 10(4), 299-326 (1939), read from the journal text",
+       "source_url": "https://archive.org/stream/sim_annals-of-mathematical-statistics_1939-12_10_4/sim_annals-of-mathematical-statistics_1939-12_10_4_djvu.txt",
+       "type": "paper",
+       "definition": "Bayes's posthumous 1763 essay: the first statement of inverse probability - from observed frequencies to a probability distribution over the unknown chance - the founding document of the Bayesian doctrine."
+      },
+      "members": [
+       4
+      ],
+      "member_names": [
+       "Bayes, An Essay towards solving a Problem in the Doctrine of Chances (1763)"
+      ],
+      "matched_node_id": "bayes-an-essay-towards-solving-a-problem-in-the-doctrine-of-1763",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "kolmogorov-grundbegriffe-der-wahrscheinlichkeitsrechnung-193-1933",
+      "candidate": {
+       "name": "Kolmogorov, Grundbegriffe der Wahrscheinlichkeitsrechnung (1933)",
+       "year": 1933,
+       "domain": "mathematics",
+       "lens": "L5",
+       "causal_claim": "Filed as the framework-presupposition candidate: the parent works throughout with probability distributions over sample and parameter spaces in the modern measure-theoretic manner Kolmogorov's 1933 axiomatization standardized - and cites nothing of it (name census 0; the paper's probability apparatus is used, not sourced). Filed so the framework discrimination is priced at this parent (the exp-192 criterion tested on the record).",
+       "source_title": "Wald, 'Contributions to the Theory of Statistical Estimation and Testing Hypotheses', Ann. Math. Statist. 10(4), 299-326 (1939), read from the journal text",
+       "source_url": "https://archive.org/stream/sim_annals-of-mathematical-statistics_1939-12_10_4/sim_annals-of-mathematical-statistics_1939-12_10_4_djvu.txt",
+       "type": "paper",
+       "definition": "Kolmogorov's 1933 monograph axiomatizing probability as measure theory: sample space, sigma-algebra, probability measure - the formal substrate every rigorous statistics paper after it, the parent included, silently stands on."
+      },
+      "members": [
+       5
+      ],
+      "member_names": [
+       "Kolmogorov, Grundbegriffe der Wahrscheinlichkeitsrechnung (1933)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "carnegie-corporation-of-new-york-grant-in-aid-1938-39-1938",
+      "candidate": {
+       "name": "Carnegie Corporation of New York (grant-in-aid, 1938-39)",
+       "year": 1938,
+       "domain": "institutions",
+       "lens": "L13",
+       "causal_claim": "Filed as the formation candidate, on the parent's own footnote 1: 'Research under a grant-in-aid from the Carnegie Corporation of New York.' Priced inside this filing is the person-channel behind it: Harold Hotelling brought Wald to Columbia in 1938 and secured the Carnegie fellowship that funded this work (MacTutor biography) - filed so the funding/formation pricing, and its discrimination from a mechanism channel, are on the record.",
+       "source_title": "Wald, 'Contributions to the Theory of Statistical Estimation and Testing Hypotheses', Ann. Math. Statist. 10(4), 299-326 (1939), read from the journal text",
+       "source_url": "https://archive.org/stream/sim_annals-of-mathematical-statistics_1939-12_10_4/sim_annals-of-mathematical-statistics_1939-12_10_4_djvu.txt",
+       "type": "other",
+       "definition": "The Carnegie Corporation's grant-in-aid that funded Wald's first Columbia period - the fellowship, arranged through Hotelling, under which the parent paper was written by a refugee mathematician one year off the boat."
+      },
+      "members": [
+       6
+      ],
+      "member_names": [
+       "Carnegie Corporation of New York (grant-in-aid, 1938-39)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "von-mises-wahrscheinlichkeit-statistik-und-wahrheit-the-coll-1928",
+      "candidate": {
+       "name": "Von Mises, Wahrscheinlichkeit, Statistik und Wahrheit / the collective (1928)",
+       "year": 1928,
+       "domain": "mathematics",
+       "lens": "L20",
+       "causal_claim": "Filed as the author's-formation candidate: Wald's Vienna formation ran through Menger's colloquium and von Mises's frequency theory of probability - his 1937 paper proved the consistency of von Mises's collective concept. The question for the gate is whether that formation reaches THIS paper's content, whose probability is the abstract measure formalism and whose subject (estimation/testing) is a different genus from the foundations of the collective.",
+       "source_title": "MacTutor biography of Abraham Wald (mathshistory.st-andrews.ac.uk), incl. supplementary bibliography",
+       "source_url": "https://mathshistory.st-andrews.ac.uk/Biographies/Wald/",
+       "type": "other",
+       "definition": "Von Mises's frequency foundation of probability (1928): probability as the limiting frequency in an idealized random sequence (the collective) - the doctrine Wald was formed in and first published on, before emigrating into the Neyman-Pearson problem space."
+      },
+      "members": [
+       7
+      ],
+      "member_names": [
+       "Von Mises, Wahrscheinlichkeit, Statistik und Wahrheit / the collective (1928)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
    "judgments_applied": true,
    "stage": "evaluated"
   }

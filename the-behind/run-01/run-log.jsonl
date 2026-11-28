@@ -21127,3 +21127,91 @@
  "sync_commit": "4adeee92",
  "brief_correction": "FIX-UP DISCHARGED: exp-267's run-log record rode THIS expansion's checkpoint sync 4adeee92 (built on base 00bcad0d, exp-267's own checkpoint; the run-log blob 65d586fa it carries ends with exp-267's record) - the carriage owed in exp-267's brief_correction is discharged. This record (exp-268) is appended after checkpoint 4adeee92 and rides the next sync per house pattern; its carriage hash is owed discharge in exp-269's record (session 130). Checkpoint verification: qp-sync re-read the remote tree and matched all 3 blob SHAs; independently re-verified against local git hash-object (graph 5e50a7a5, run-log 65d586fa, index a9f12273 - all MATCH). Integrity: after BOTH of session 129's expansions' applies, ALL 403 pre-existing stored verification records (snapshot run-01/work/pre_hashes_s129.json) re-hashed byte-identical (0 changed), incl. this expansion's LINK target Unix (omitted from the verification file per the exp-238 lesson) and both of exp-267's LINK targets. TSV standing note unchanged: stored verification provisional and byte-identical (61e2b441604b, re-verified this session), status field still reads 'verified' from the exp-238 incident; owner decision pending; untouched. SESSION 129 CLOSE: 409 nodes / 526 edges, expansions_done 268, provisional 391 / verified 18, budget 409/2000; cumulative 9,809 candidates seen, 6,500 rejections recorded, 33 argued harvesting zeros, merges 116. Frontier head now: McCarthy, ALGOL X data types (1964) -> Wald (1939) -> Bliss, Lectures on the Calculus of Variations (1946) -> Bode & Shannon (1950) -> Cantor 1891 diagonal paper -> point-contact transistor (1947) -> Accent (1981) -> Joy (1975) -> 4.2BSD (1983). Carried items from this expansion: the 4.2BSD scope-reopening condition; Accent's re-hearing condition (a Mach design document deriving the port/VM design from a different named base); RIG stands as the session's most contestable negative with its discrimination stated on the record."
 }
+{
+ "expansion": 269,
+ "parent_id": "mccarthy-definition-of-new-data-types-in-algol-x-1964-1964",
+ "parent_name": "McCarthy, Definition of new data types in ALGOL X (1964)",
+ "session": 130,
+ "profile": "v4",
+ "grounding": "The parent's own text was obtained and READ IN FULL this session, discharging the exp-253 wart (the node had been admitted via Hoare's two citations + secondary literature, its own text not independently read): 'Definition of new data types in ALGOL X', ALGOL Bulletin No. 18 (October 1964), item AB18.3.12, pp.45-46, read visually from the Computer History Museum's page images (A18P45.GIF / A18P46.GIF; copies kept at run-01/work/grounding_s130/). The note advocates a facility in ALGOL X for defining new data types (complex numbers and other compound quantities by the user) and adds three declarations: 'cartesian' (new type a = t1 x ... x tk, with named projection functions b_i and a constructor c; worked example: complex numbers with a cmult procedure), 'union' (a = t1 | ... | tk, components forced disjoint by labelling, discriminant function d, injections b_i, extractions c_i to be used only under conditional guards; worked example: PDE grid points, ordinary vs special), and 'overload' (arithmetic operators over new types). Signed Stanford University. FIND-VERIFIED on the rendered pages (the exp-245 OCR discipline: the text is two legible typeset pages, read, not string-counted): the note contains ZERO citations or references - no predecessor is named in it, which is the expansion's central evidentiary fact. Second witness: Hillel Wayne, 'A Very Early History of Algebraic Data Types' (hillelwayne.com, fetched this session), quoting McCarthy's 1961 Basis paper s.2.6 verbatim: two ways of generating new data spaces - Cartesian product A x B and direct union A + B (union of two non-intersecting sets, elements subscripted with the set they come from); McCarthy later in that paper calls them 'the direct sum and Cartesian product'. Prior hearings searched before scouting (exp-216/254 pattern): the parent has no prior rejections (already_rejected empty, verified on disk); the exp-253 re-hearing conditions for COBOL/Lisp/Elliott-ALGOL attach to Hoare's Record Handling, a different parent, and do not bind this edge set - COBOL and Lisp were re-filed here on this parent's own documents as designed.",
+ "scout": {
+  "raw_filed": 10,
+  "distinct_after_resolve": 9,
+  "judge_pairs": 2,
+  "matched_existing": 3,
+  "dropped_year_bound": 1,
+  "note": "Document-grounded census of a two-page note with no citation apparatus: the lineage pool is genuinely thin and the shortfall is argued, not padded (the exps 241/245/252 pattern). 10 filings across L1 (x2)/L2 (x3)/L5/L7 (x2)/L13/L20, with argued dry/shortfall notes for all 23 lenses plus the two meta passes (run-01/work/dry_notes_mccarthy-definition-of-new-data-types-in-algol-x-1964-1964.json) - including the L3 DRY note recording that there is no citation cluster to census, and the L5 note dry-noting the set-theoretic cartesian product as generic mathematics (the exp-264 Riccati shape), reaching the parent, if at all, inside the filed 1961 formulation. One deliberate same-year filing (Hoare, 'Case expressions', AB18.3.7 - the same issue's discriminated-union companion piece) dropped by resolve's year bound, on the record per the exp-258/268 pattern. Resolve run in the FOREGROUND with MiniLM (no TF-IDF fallback); stage save verified on disk and the distinct list read back before verdicts work: 9 distinct. Two judge pairs, both candidate-vs-existing-node, both judged SAME with reasons logged (ALGOL 60 -> algol-60-1960 at 0.8306; Lisp -> lisp-1960 at 0.7839, the below-band similarity notwithstanding - same artefact, same CACM 1960 paper in the node's stored definition); matched_node_id verified on disk after apply-judgments for both, plus CPL auto-matched (cpl-barron-et-al-1963-1963) - 3 LINK hearings total. Hand gate check before the single apply reproduced the intended outcome exactly (2 survivors, 7 rejections, 2 mediated) with no pre-apply correction. Pre-apply hash snapshot of all 406 stored verification records kept at run-01/work/pre_hashes_s130.json; after the apply and the verification apply, ALL 406 re-verified byte-identical (TSV 61e2b441604b among them). ALGOL 60, a LINK survivor carrying a substantive stored verification record, was OMITTED from the verification file per the exp-238 lesson and priced on its edge verdicts only; its record re-verified byte-identical in the full check."
+ },
+ "admissions": [
+  {
+   "name": "McCarthy, A Basis for a Mathematical Theory of Computation (1961)",
+   "score": 5.5,
+   "kind": "NEW",
+   "note": "Author-carriage + ancestor-modified (the exps 260/263/265/267 shape): s.2.6 of the 1961 paper defines exactly two ways of generating new data spaces from existing ones - the Cartesian product A x B and the direct union A + B, the union of two non-intersecting sets whose elements are subscripted with the set they come from. The 1964 note restates both as language declarations, modifying each: the product gains named projections and a constructor; the union's subscript-that-remembers becomes labelling-forced disjointness, a discriminant function and guarded extractions. The genus changes (mathematical theory of computation -> programming-language declaration system), which is what separates this from the own-version refusals (exps 259/266), where the candidate was the parent's substance in an earlier binding. Verification outcome provisional, with the wart recorded in the verification entry: the 1961 paper was priced through Wayne's history quoting s.2.6 verbatim plus the parent text read in full; the Basis paper was not independently read cover to cover. Re-hearing condition recorded: a reading of the Basis paper showing s.2.6's constructions absent or materially different reopens the edge. Lisp's direct hearing now belongs to this node's own expansion (see rejections)."
+  },
+  {
+   "name": "ALGOL 60 (1960)",
+   "score": 5.0,
+   "kind": "LINK",
+   "note": "The base-text relation (the exp-253 shape, where this same node scored 6.5 at Record Handling for Hoare's clause-by-clause amendment practice): the parent is a contribution to the ALGOL X process, ALGOL X is ALGOL 60's designated successor, and the note's three declarations are amendments to ALGOL 60's declaration system - which declares only simple quantities and arrays - written in its idiom throughout. What ALGOL 60 does NOT supply is the constructions added; those are scored at the 1961 Basis edge (5.5), which is why this edge prices below exp-253's: Hoare's parent consumed ALGOL 60's record-class-shaped worked object, McCarthy's consumes the declaration frame and the succession process. Edge-scoped variance on the record, neither outcome leaks into the other. Priced on edge verdicts only; OMITTED from the verification file (exp-238 lesson); stored verification record re-verified byte-identical after apply."
+  }
+ ],
+ "most_contestable_negative": {
+  "name": "Lisp (1960)",
+  "score": 2.0,
+  "mediated_via": "McCarthy, A Basis for a Mathematical Theory of Computation (1961)",
+  "note": "Same author, same years, real kinship - and the documents refuse the direct edge: the note contains no Lisp mechanism (no cons, no S-expression, no universal data form; its typed declarations are the opposite design choice from Lisp's one-form-fits-all), its idiom is ALGOL's, and the lineage record (Wayne's history) routes the product/union constructions through the 1961 mathematical formulation, in which the author's data thinking was written down as constructions. Whatever Lisp embodies of that thinking reaches the parent, if at all, through 1961. The mediation is named, so Lisp's direct hearing belongs to the Basis node's own expansion, where the S-expression's relation to the data-space constructions can be priced on that paper's text."
+ },
+ "other_rejections": [
+  {
+   "name": "ALGOL 58 (1958)",
+   "score": 2.0,
+   "mediated_via": "ALGOL 60 (1960)",
+   "note": "Q11 passes (it is genuinely the ALGOL trunk's root) and the edge still fails: everything the 1958 preliminary design contributed arrived through ALGOL 60, which superseded it as the canonical form six years before the parent; the note amends the Revised Report's language and its X process, not the 1958 text. Trunk membership is not a channel when a named successor carries everything."
+  },
+  {
+   "name": "COBOL record structure (1960)",
+   "score": 1.5,
+   "note": "The independent multiple: COBOL's data division had declared, hierarchical, named compound data in production business use before the ALGOL line addressed user-defined types - and no document connects the two design conversations (separate committees, separate problem statements; the note cites nothing; its cartesian type has projections and a constructor, not level numbers, and COBOL has no union analogue beyond the unchecked REDEFINES overlay). Practice embodied in another community without a document channel fails; the priority is recorded as ripeness evidence. Re-hearing condition carried from exp-253's register: a document showing the ALGOL X discussions taking COBOL's data division as a model reopens this edge."
+  },
+  {
+   "name": "IFIP Working Group 2.1 on ALGOL (1960)",
+   "score": 1.5,
+   "note": "Formation at the institutional maximum: the WG owns ALGOL, ran the Bulletin community and conducted the ALGOL X process the note contributes to - remove it and the note loses its venue and commission, but nothing of its content, whose constructions predate the process's engagement (1961) and are the author's. A venue the design was disclosed into is not a transforming mediator; carrier-institution partial directness fails closed, expressly not mediated (exps 256-268 pattern)."
+  },
+  {
+   "name": "FORTRAN EQUIVALENCE statement (1957)",
+   "score": 1.0,
+   "note": "The defined-against incumbent, filed deliberately so the relation is priced on the record: the parent's union is what EQUIVALENCE is not (labelled disjointness, a discriminant, guarded extraction vs untagged unchecked overlay). The correction relation (exp-253) was tested and fails - the child extracts and builds on nothing of the incumbent's worked object; it replaces the practice with its opposite discipline, whose constructions come from 1961. A prior state jumped FROM is not an ancestor."
+  },
+  {
+   "name": "CPL (Barron et al., 1963)",
+   "score": 1.0,
+   "kind": "LINK",
+   "note": "Parallel multiple: the era's other ambitious ALGOL-descended design, in a parallel community, with no junction to the note on any document searched (the note cites nothing; CPL's own data facilities were among its least settled parts). Contemporaneity is ripeness evidence, not a channel. Directness partial on community overlap, fail-closed, expressly not mediated."
+  },
+  {
+   "name": "Church, simple theory of types (1940)",
+   "score": 1.0,
+   "note": "Anticipation without a junction: Church founded types as a formal discipline, but the parent's types are generated data spaces (set product, tagged set union), with no hierarchy, no function-space discipline and no Church term anywhere in the record. The mediation attack via the Basis paper was run and fails on the documents - nothing shows the 1961 data spaces derived from the simple theory of types. Importance without a channel is not ancestry."
+  },
+  {
+   "name": "Hoare, Case expressions (ALGOL Bulletin No. 18, 1964)",
+   "score": null,
+   "note": "Deliberately filed and dropped by resolve's year bound (same year as the parent), on the record per the exp-258/268 pattern: AB18.3.7, the same issue's discriminated-union companion piece (selection on a discriminant - the consumption side of the parent's union). Simultaneity inside one design conversation is not ancestry; the item is the parent's sibling, and its author's record-class proposal of the following year is the parent's child-side context (exp-253)."
+  }
+ ],
+ "totals_after": {
+  "nodes": 410,
+  "edges": 528,
+  "expansions_done": 269,
+  "candidates_seen_cumulative": 9819,
+  "rejections_recorded_cumulative": 6507,
+  "harvesting_zeros_argued_cumulative": 33,
+  "provisional": 392,
+  "verified": 18,
+  "budget": "410/2000"
+ },
+ "sync_commit": "babdd921",
+ "brief_correction": "FIX-UP DISCHARGED: exp-268's run-log record rode THIS expansion's checkpoint sync babdd921 (run-log blob d9f844ff contains it; qp-sync's base-commit output confirms babdd921 descends from exp-268's checkpoint 4adeee92, and the worker independently re-verified all three remote blob SHAs against local git hash-object after the sync - graph 37241d21, run-log d9f844ff, index f494c32f, all MATCH). This record (exp-269) is appended after checkpoint babdd921 and rides the next sync per house pattern; its carriage is owed discharge in exp-270's record. Session-130 half-close state: 410 nodes / 528 edges, expansions_done 269, provisional 392 / verified 18; frontier head now Accent (1981) -> Basis 1961 (NEW this expansion) -> Wald (1939), the session's second parent, next -> Bliss, Lectures on the Calculus of Variations (1946) -> Bode & Shannon (1950). Carried items from this expansion: Lisp's direct hearing assigned to the Basis node's own expansion (mediation named at this parent); the Basis wart (priced through verbatim quotation, not an independent cover-to-cover reading) and its re-hearing condition; the COBOL-at-ALGOL-X re-hearing condition carried in the register. TSV standing note unchanged: stored verification provisional and byte-identical (61e2b441604b, re-verified in the full 406-record hash check after this expansion's applies), status field still reads 'verified' from the exp-238 incident; owner decision pending; untouched."
+}
