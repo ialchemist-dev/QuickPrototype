@@ -20830,3 +20830,126 @@
  "sync_commit": "c5990849",
  "brief_correction": "RECOVERY CLOSE-OUT + FIX-UP DISCHARGED. (1) RECOVERY: session 128's first worker applied this expansion end to end (scout, resolve, 8 judgments, verdicts, apply, apply-verification) and completed the render + checkpoint - remote head c5990849, 'exp-265 JaM (1978) checkpoint', all three blob SHAs independently re-verified by the recovery worker against local git hash-object (graph f8ae6ca8, run-log c511e1d7, index 3917f697) - but ended WITHOUT a final report and without appending this record. The recovery worker audited all four layers (graph 404/521/265; stage store: JaM stage=evaluated, no Kelley stage stored; work/: complete JaM builder set; remote: checkpoint present and matching), confirmed both survivors' stored verification non-null on disk (Design System provisional, Bezier provisional, leap/prior_state/bottleneck non-empty on both), and appends this record from the verdicts/verification files on disk, per the sessions 106/109/125 precedent. Nothing was re-applied. (2) FIX-UP DISCHARGED: exp-264's run-log record, appended after its checkpoint c8d02f0a, rode THIS expansion's checkpoint sync c5990849 (the remote run-log blob c511e1d7 contains it as the log's tail and matches local byte-for-byte) - the carriage owed in exp-264's brief_correction is discharged. (3) This record (exp-265) is appended after checkpoint c5990849 and rides the next sync per house pattern; its carriage hash is owed discharge in exp-266's record. Session-128 state at this record: 404 nodes / 521 edges, expansions_done 265, provisional 386 / verified 18; frontier head now Design System (1976) -> Kelley (1960) -> Mach (1985) -> McCarthy ALGOL X (1964) -> Wald (1939) -> Bode & Shannon (1950). Carried items from this expansion: the Bezier scope-reopening condition (above); Joy's and the Design System licence questions belong to the Design System's own expansion (the new frontier head); Press's direct hearing is discharged here as the incumbent - the Interpress route stays behind exp-263's document-keyed re-hearing condition. TSV standing note unchanged: stored verification provisional and byte-identical (61e2b441604b, in the first worker's pre_hashes_s128.json snapshot), status field still reads 'verified' from the exp-238 incident; owner decision pending; untouched."
 }
+{
+ "expansion": 266,
+ "parent_id": "kelley-gradient-theory-of-optimal-flight-paths-1960-1960",
+ "parent_name": "Kelley, Gradient Theory of Optimal Flight Paths (1960)",
+ "session": 128,
+ "profile": "v4",
+ "grounding": "Kelley 1960 ('Gradient Theory of Optimal Flight Paths', ARS Journal 30(10), 947-954, Oct. 1960) read IN FULL this session (gwern mirror PDF, clean typeset): abstract, introduction, problem formulation, the influence-function/adjoint development (Eqs. 3-11), the descent-parameter construction (Eqs. 13-30), the numerical example, the acknowledgments (the computation phase on the IBM 704), and the complete 29-item reference list read item by item (refs 1-29 all identified; two-column OCR interleaving in the extraction was resolved against the numbering). Every load-bearing quote in the verdicts was verified against the text: 'The scheme employed is due to Bliss, as reported by Goodman and Lance (22)'; 'The main idea of the present treatment stems from material presented by Prof. R. Courant in a 1941 address to the American Mathematical Society (19)'; 'An application of the gradient method to fixed end-point variational problems has been given by Stein (20). Our extension of the gradient idea to the case which includes differential equations as subsidiary conditions is heuristic in character'; 'The notion of descent along the gradient direction was originally introduced by Hadamard in connection with mathematical existence proofs (14)'; 'Following Courant (19), we now introduce a parameter a as a second independent variable'. The Pontryagin and Bellman/DP absence claims rest on that complete legible list plus the text's own exhaustive source statements (the exps 252/254/264 standard), not on string counts. Prior hearings searched before scouting (exp-216/254 pattern): the node was admitted at exp-162 (Bryson & Ho expansion, 5.0, provisional, with a downgrade challenge recorded on that edge); Bliss 1946 and Hestenes RM-102 (1949) were rejected there as mediated via Kelley and their direct hearings were assigned here - Bliss's is discharged as an admission, RM-102's as a mediated rejection via RM-100 (see scout note). One discrepancy recorded, not resolved: the adopted scout builder quoted the parent's ref 8 (the author's Sc.D. thesis) under the title 'On the Gradient Method for Optimal Flight Paths Problems'; the parent's own list gives 'An Investigation by Variational Methods of Flight Paths for Optimum Performance' (Guggenheim School of Aeronautics, NYU, May 1958; published in part, J. Aero/Space Sci., Dec. 1959). The artefact's identity is unaffected; the thesis evaluation and this record use the parent's title.",
+ "scout": {
+  "raw_filed": 17,
+  "distinct_after_resolve": 17,
+  "judge_pairs": 1,
+  "matched_existing": 1,
+  "dropped_year_bound": 0,
+  "note": "Document-grounded census: the parent's own 29-item reference list IS the census of its lineage (adopted scout builder: run-01/work/build_scout_kelley.py - 16 filings across L1 (x2)/L2 (x4)/L3/L4/L5 (x2)/L6 (x2)/L7/L9, with 13 of the 29 references priced collectively in the L3 tail note per the exp-254 pattern, and argued dry/shortfall notes for all 23 lenses plus the two meta passes). RECOVERY AMENDMENT, on the record: the adopted scout priced the exp-162 RM-102 hearing in its M1 meta note but filed only RM-100 (the memorandum actually in the parent's bibliography); the recovery worker added RM-102 as a 17th filing (run-01/work/candidates_kelley_supplementary_rm102.json) so its assigned direct hearing is discharged by a verdict, not by a note - it was rejected as mediated via RM-100, the only Hestenes channel the parent's record contains. Resolve in the foreground with MiniLM (no TF-IDF fallback); stage save verified on disk (stage=resolved, 17 distinct) and the distinct list read back before verdicts work. One judge pair: RM-100 vs RM-102, judged DIFFERENT (distinct memoranda - different numbers, years, titles, contents; the parent cites RM-100 only). Dynamic Programming auto-matched its existing node (LINK hearing). No year-bound drops (the same-year tail item, London 1960 ref 29, was priced in the L3 note rather than filed). Hand gate check before the single apply reproduced the intended outcome exactly (2 survivors, 15 rejections, 3 mediated); no pre-apply correction was needed. Pre-apply hash snapshot of all 401 stored verification records kept at run-01/work/pre_hashes_s128_recovery.json; after both applies, ALL 401 re-verified byte-identical (TSV 61e2b441604b and DP 260ecede0ec5 among them)."
+ },
+ "admissions": [
+  {
+   "name": "Bliss, Lectures on the Calculus of Variations (1946)",
+   "score": 5.0,
+   "kind": "NEW",
+   "note": "The parent's gradient machinery, consumed from its named source: the influence functions whose general computation the parent sets aside (Eq. 4) are obtained instead through the adjoint system (Eq. 7) and the Green's-theorem identity (Eq. 9), and the text states the provenance outright - 'The scheme employed is due to Bliss, as reported by Goodman and Lance (22)' - with the Lectures themselves in the list (ref 25). Citation plus instantiation, the strong channel. The mediation attack via Goodman & Lance fails on the parent's own sentence: G&L are named as REPORTERS, and a report is a conduit, not a transformation (the exp-261 Jourdain discrimination); G&L were rejected at this same expansion as mediated via Bliss. This discharges the direct hearing assigned at exp-162 (where Bliss was rejected as mediated via Kelley). Verification outcome provisional: the Q1 attack partially lands (the Green's-function route existed in principle; the flip is computability in usable form, which is the parent's own framing), and the multiples record (a second carrier in G&L; the 1930 antecedent in the author's own line, whose hearing now belongs to the Lectures' own expansion) caps necessity at partial, as scored."
+  },
+  {
+   "name": "Courant, Variational Methods address (Bull. AMS, 1943)",
+   "score": 4.5,
+   "kind": "NEW",
+   "note": "SCOPED admission (the exp-261/264 scoped shape, fourth use): admitted on the DESCENT-CONSTRUCTION channel only. Consumption is the parent's own twice-made statement - the introduction's 'The main idea of the present treatment stems from material presented by Prof. R. Courant in a 1941 address to the American Mathematical Society (19)' and the descent section's instantiation, 'Following Courant (19), we now introduce a parameter a as a second independent variable', after which the parent builds its gradient (Eq. 30) inside exactly that construction. The address's wider programme (equilibrium and vibration problems, existence theory) is expressly NOT consumed, and Courant & Hilbert (ref 23) is priced in the scout's L3 tail note. The institutional channel (the author's Sc.D. at Courant's NYU institute) is recorded but is not the carrier - the document channel is independently stated in the text, so the person-carriage refusal (exps 251/253) does not govern. Verification outcome provisional with the standing wart: the 1943 address was priced through the consumer's characterization plus the published record, not independently read. SCOPE-REOPENING CONDITION (recorded on the edge and in the verification entry): a reading of the address showing the descent-parameter construction absent from it reopens this edge."
+  }
+ ],
+ "most_contestable_negative": {
+  "name": "Stein, gradient method for fixed-endpoint variational problems (1953)",
+  "score": 3.0,
+  "note": "The closest anticipation, priced by the parent itself: 'An application of the gradient method to fixed end-point variational problems has been given by Stein (20). Our extension of the gradient idea to the case which includes differential equations as subsidiary conditions is heuristic in character.' Same method, narrower problem class - the parent's leap is precisely the class Stein does not cover, and its gradient for that class comes from Bliss's scheme, its construction from Courant. Whether Kelley read Stein before forming the extension is genuinely unresolvable on the record: directness partial, fail-closed. The anticipation discrimination (exps 248/250/251/255): an anticipation the parent names and bounds is the prior state in person, not a channel."
+ },
+ "other_rejections": [
+  {
+   "name": "Kelley, Sc.D. thesis, New York University (1958)",
+   "score": 2.5,
+   "note": "Own-version discipline in its deepest form (the exp-259 Papian shape): the channel is total - the parent is the thesis's work in journal form (the parent's own ref 8) - and that is why the gate refuses it. A node cannot be its own ancestor; the 1960 paper's leap, as this run prices it, is the theory's public journal statement, and the thesis is that same substance in an earlier binding. Q6 passes (the thesis contains the model entire) with its falsification note recorded: if the thesis is shown to lack the gradient theory (its published part treats zoom-climb techniques), the edge would need re-pricing as a partial-form predecessor rather than an own-version identity. Title discrepancy recorded in the grounding note."
+  },
+  {
+   "name": "Hestenes, RAND RM-100 variational theory memorandum (1950)",
+   "score": 2.0,
+   "note": "The tradition channel: RM-100 heads the reference list inside the survey cluster '(1 through 9)' of indirect-method works, and no junction connects a specific RM-100 mechanism to the parent's construction - the parent's text names exactly two sources (Bliss for the scheme, Courant for the idea) and both are priced on their own edges. A citation cluster that cannot discriminate its carriers is not a channel (exp-244). Whether the RAND framing shaped the parent's problem formulation beyond the cluster citation is unresolvable on the record: directness partial, fail-closed, expressly not mediated."
+  },
+  {
+   "name": "Breakwell, neighbouring-extremals papers (1957/1959)",
+   "score": 2.0,
+   "note": "Parallel development in the same years and problem class (ref 5): neighbouring-extremals and second-variation theory, cited once in the survey cluster, with no mechanism of the parent's gradient scheme sourced to it. Contemporaneous adjacency is ripeness evidence, not ancestry."
+  },
+  {
+   "name": "Pontryagin maximum principle (1956)",
+   "score": 2.0,
+   "note": "Simultaneity without a channel: FIND-VERIFIED ABSENT from the parent's complete legible 29-item reference list, in a text that names its sources exhaustively. Q1 and Q6 pass for the artefact in its own field - the gate refuses the edge on directness and Q3, as designed (the exp-264 Stratonovich shape). No transmission document is on the record; a document showing transmission to Kelley before the paper's composition would reopen it."
+  },
+  {
+   "name": "Curry, gradient method paper (1944)",
+   "score": 2.0,
+   "note": "Citation-cluster kinship vs consumption: Curry (ref 15) is cited inside the cluster of the method's recent practical applications ('multivariable minimum problems of ordinary calculus (15)'), but the gradient the parent computes is a FUNCTIONAL gradient obtained from Bliss's influence functions, which Curry's finite-dimensional statement does not supply. Directness partial, fail-closed."
+  },
+  {
+   "name": "Goodman & Lance, influence-function paper (1956)",
+   "score": 1.5,
+   "mediated_via": "Bliss, Lectures on the Calculus of Variations (1946)",
+   "note": "The conduit hearing, discharged with the admission it feeds: the parent names G&L as the scheme's REPORTERS ('as reported by Goodman and Lance'), and a report is not a transformation (exp-261). What is the reporters' own - numerical integration of two-point boundary value problems - belongs to the indirect paradigm the parent circumvents and is not consumed."
+  },
+  {
+   "name": "Hestenes, Numerical methods of obtaining solutions of fixed endpoint problems in the calculus of variations (RAND RM-102, 1949)",
+   "score": 1.5,
+   "mediated_via": "Hestenes, RAND RM-100 variational theory memorandum (1950)",
+   "note": "The recovery's supplementary filing, discharging the exp-162 assignment by verdict: FIND-VERIFIED ABSENT from the parent's complete reference list - the Hestenes memorandum the parent cites is RM-100 (ref 1), itself refused here as a tradition channel. At Bryson & Ho (exp-162) RM-102 was rejected as mediated via Kelley; at Kelley itself it does not arrive directly at all."
+  },
+  {
+   "name": "Miele, General Variational Theory of the Flight Paths of Rocket-Powered Aircraft (1958)",
+   "score": 1.5,
+   "note": "Defined-against without extraction: the indirect theory's fullest form for the parent's exact problem class (refs 4, 7), and the parent's introduction indicts that whole approach ('almost exclusively the classical indirect method... circumvention of the two-point boundary value difficulty'). The correction relation was tested and NOT met - the parent's adjoint equations are 'precisely those governing the Lagrange multiplier functions of the indirect theory' but evaluated along NONMINIMAL paths, which is Bliss's scheme put to a use the indirect theory does not make; nothing of Miele's worked object is extracted."
+  },
+  {
+   "name": "Dynamic Programming (Bellman, 1957)",
+   "score": 1.5,
+   "note": "LINK hearing (matched the existing node): the rival frame, FIND-VERIFIED ABSENT from the parent's complete reference list, its functional equations nowhere used in the parent's derivation. Framework adjacency is not a channel (the exp-264 DP shape). Priced on the edge's verdicts only; stored verification omitted from the verification file and hash-checked byte-identical before/after apply (260ecede0ec5)."
+  },
+  {
+   "name": "Hadamard, descent notion (1908)",
+   "score": 1.5,
+   "mediated_via": "Courant, Variational Methods address (Bull. AMS, 1943)",
+   "note": "A notion's origin, named as an origin by the child itself ('originally introduced by Hadamard in connection with mathematical existence proofs') - the prior state the lineage jumped from (the exp-264 Wiener shape, one level down). What the parent consumes is the notion AS CONSTRUCTION, and that transformation is Courant's: the parent instantiates the descent 'following Courant (19)', so Hadamard reaches it only through the admitted candidate."
+  },
+  {
+   "name": "Leitmann, variational-methods papers (1959)",
+   "score": 1.5,
+   "note": "Parallel multiple (refs 9, 10 - the 1961 survey in press at the parent's writing): the neighbouring line's contemporary development of the same attack, cited in the survey cluster, no mechanism sourced to it. A multiple is verification evidence for ripeness, not ancestry."
+  },
+  {
+   "name": "Okhotsimskii & Eneev, variational flight paper (1957)",
+   "score": 1.5,
+   "note": "The Soviet parallel (ref 6): the same problem class attacked simultaneously across the era's divide, cited once, no mechanism sourced to it. Simultaneity is ripeness evidence (exp-264)."
+  },
+  {
+   "name": "Hestenes & Stiefel, conjugate gradients (1952)",
+   "score": 1.0,
+   "note": "Cited (ref 16) as one of the gradient method's recent applications - 'solution of systems of algebraic equations (16, 17)' - and not consumed: the parent's iteration is steepest descent on the control, expressly not conjugate directions on a quadratic. A citation registering an application cluster is not consumption of the cited mechanism."
+  },
+  {
+   "name": "IBM 704 (1954)",
+   "score": 1.0,
+   "note": "Proximate platform (the exp-258 shape): the acknowledgments record the demonstration computation's phase on the IBM 704, but the method is stated machine-independently and any contemporary scientific computer would have served. Directness partial, fail-closed, expressly not mediated."
+  }
+ ],
+ "totals_after": {
+  "nodes": 406,
+  "edges": 523,
+  "expansions_done": 266,
+  "candidates_seen_cumulative": 9788,
+  "rejections_recorded_cumulative": 6484,
+  "harvesting_zeros_argued_cumulative": 33,
+  "provisional": 388,
+  "verified": 18,
+  "budget": "406/2000"
+ },
+ "sync_commit": "32f9ebf2",
+ "brief_correction": "RECOVERY COMPLETION + FIX-UP DISCHARGED. (1) This expansion was executed by the session-128 recovery worker: the orphaned worker had written only the scout builder (build_scout_kelley.py) and had NOT run it; the stray verification_s76_kelley1960.json in work/ was audited and identified as the legitimate SESSION-76 verification record of this node's own admission at exp-162 (Kelley into Bryson & Ho, 5.0, provisional, downgrade challenge on that edge) - a historical artefact of the node's admission, NOT part of this expansion, and it was neither trusted nor applied here. No Kelley stage was stored in the pipeline. The recovery adopted the scout builder after audit (it is sound: document-grounded census of the parent's complete reference list, prior hearings searched), ran it, added the RM-102 supplementary filing (see scout note), and executed resolve/judgments/verdicts/apply/verification/render/checkpoint end to end. Kelley 1960 was read in full by the recovery worker (see grounding). (2) FIX-UP DISCHARGED: exp-265's run-log record rode THIS expansion's checkpoint sync 32f9ebf2 (run-log blob b039c17d contains it; qp-sync's base-commit output confirms 32f9ebf2 descends from exp-265's checkpoint c5990849, and the recovery worker independently re-verified all three remote blob SHAs against local git hash-object after the sync - graph 93b31719, run-log b039c17d, index 45bb95b1, all MATCH). (3) This record (exp-266) is appended after checkpoint 32f9ebf2 and rides the next sync per house pattern; its carriage hash is owed discharge in exp-267's record and is reported to the owner in the session-128 completion report. Session-128 close state: 406 nodes / 523 edges, expansions_done 266, provisional 388 / verified 18; frontier head now Design System (1976) -> Mach (1985) -> McCarthy, ALGOL X data types (1964) -> Wald (1939) -> Bliss, Lectures on the Calculus of Variations (1946) -> Bode & Shannon (1950) -> Cantor 1891 diagonal paper -> point-contact transistor (1947). Carried items from this expansion: the Courant scope-reopening condition (a reading of the 1943 address showing the descent construction absent); Bliss 1930's direct hearing now belongs to the Bliss Lectures' own expansion; the Pontryagin transmission condition (a pre-composition transmission document reopens it); Stein's anticipation stands as priced by the parent itself. TSV standing note unchanged: stored verification provisional and byte-identical (61e2b441604b, re-verified in the full 401-record hash check after this session's applies), status field still reads 'verified' from the exp-238 incident; owner decision pending; untouched."
+}
