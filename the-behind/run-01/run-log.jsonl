@@ -18818,3 +18818,83 @@
  },
  "sync_commit": "rides the sync that carries this record; fixed up by the next expansion's record"
 }
+{
+ "ts": "2026-11-28T16:18:58Z",
+ "event": "expansion",
+ "session": 113,
+ "expansion": 236,
+ "parent": "the-alternate-reality-kit-smith-1986",
+ "parent_name": "The Alternate Reality Kit (Smith, 1986)",
+ "parent_year": 1986,
+ "parent_depth": 5,
+ "date": "2026-11-28",
+ "brief_correction": "No stored pipeline stage existed for this parent at session start, so the expansion ran fresh with a document-grounded census. FIX-UP DISCHARGED: exp-235's sync_commit is 3d1c48b9 - with a verification wart recorded honestly: qp-sync's internal post-sync VERIFY reported failure for graph.json and run-log.jsonl immediately after creating that commit, and the sync was then verified INDEPENDENTLY before being taken as the commit of record: remote HEAD 3d1c48b92463816c94ac402e84e8e39e3ea547b9 was fetched via the git refs/commits/trees endpoints and its blob SHAs matched local git hash-object exactly (graph 984ab8c0, run-log bf876513, index fd76f631). Conclusion: the verify failure was a stale-tree read on GitHub's side immediately after the ref update; the commit itself landed correctly on base 5dfd9a25 (which independently confirms exp-234's discharged sync_commit). Orientation verified the graph at 368 nodes / 478 edges, expansions_done 235 before this expansion.",
+ "grounding": "Grounding scope stated honestly: the VL '86 paper's own full text was NOT obtained this pass. Grounding rests on (a) the artefact's second paper - 'Experiences with the Alternate Reality Kit: An Example of the Tension Between Literalism and Magic' (CHI+GI '87, pp. 61-67; reprinted IEEE CG&A 7(9), Sept. 1987, DOI 10.1109/MCG.1987.277078) - whose REFERENCE LIST was resolved via OpenAlex: 10 works resolved (one view of the work header suggested 12 referenced works; the 2 unresolved items are an honest gap in this record - no absence claim in the verdicts depends on them, since every absence claim is scoped to the resolved list); (b) the system facts from Boshernitsan & Downes, 'Visual Programming Languages: A Survey' (UCB/CSD-04-1368, sec. 6.1): implemented in Smalltalk-80 at Xerox PARC, 2D animated environment, physical objects with mass/velocity, physical laws reified as switchable 'interactor' objects, worlds inside an encompassing 'metareality', design tension literalism vs magic; (c) the makers' retrospectives: Ungar & Smith (Live 2013) - 'Smith was inspired to build [ARK] after moving to the Smalltalk group from a computer and video game company, Atari'; 'When Smith wrote ARK, he had to disguise the abstract nature of Smalltalk classes in order to present a concrete, physical manifestation of programs'; Smith & Ungar, 'Programming as an Experience: The Inspiration for Self' (ECOOP '95; PDF obtained from bibliography.selflanguage.org and text-extracted - ARK barely discussed, one reference entry, no ThingLab mention); the Self papers (OOPSLA '87 / LISP 1991): ARK 'is a direct manipulation simulation environment based on prototypes and active objects, and it has given us much insight into the world of prototypes. Alan Borning's experience with prototype-based environments, especially ThingLab, made him a wonderful sounding board when we were struggling to grasp the implications of prototypes' - the sounding-board channel documented at SELF's design, not into ARK; the HOPL Self paper: Self design 'Inspired by Smith's Alternate Reality Kit [Smi87] and their years of working with Smalltalk [GR83]'; (d) Borning & O'Shea, Deltatalk (ECOOP '87; PDF, constraints.cs.washington.edu): five large systems 'implemented primarily at Xerox PARC' in Smalltalk-80 - ThingLab, Babar, Rehearsal World, ARK, and the Smalltalk-80 environment itself. The resolved reference list: Gentner (1980); Goldberg & Robson (1983) Smalltalk-80; Price & Cordova (1983); Gittins (1986); Bewley, Roberts & Schroit (1983, Xerox Star human-factors testing); Halasz & Moran (1982); Carroll & Thomas (1982); Norman (1983); Borning (1981, ThingLab TOPLAS); Carroll & Mack (1985). Absent from the resolved list: Sketchpad, Logo, Simula, Act-1, Lieberman 1986, Borning 1986, Kay/Dynabook. Fetch warts: Semantic Scholar API returned HTTP 429 during grounding; one OpenAlex batch call 429'd and the references were then fetched one at a time successfully.",
+ "scout": {
+  "raw_filings": 20,
+  "matched_existing": 8,
+  "judge_queue": 0,
+  "distinct": 17,
+  "dropped_year_bound": [
+   "Classes Versus Prototypes in Object-Oriented Languages (Borning), 1986",
+   "Using Prototypical Objects to Implement Shared Behavior (Lieberman), 1986",
+   "Icon-based human-computer interaction (Gittins), 1986"
+  ],
+  "note": "Document-grounded census: 20 filings with argued dry/shortfall notes for all 23 lenses in run-01/work/dry_notes_the-alternate-reality-kit-smith-1986.json. The census is anchored to the parent's own resolved reference list (10 of the filings are its items or their artefacts) plus the lineage the graph and the retrospectives propose. The three 1986 filings were dropped by resolve's year bound (parent's own year) - logged, never re-dated; their disposition is on this record (Borning 1986 and Lieberman 1986 are the codifications through which ThingLab and the MIT prototype line were mediated at Self and elsewhere; ARK precedes both and cites neither). Resolve ran on MiniLM (no fallback) in the FOREGROUND, the graph save was verified on disk (stage: resolved) before verdicts work, 8 filings matched existing nodes by identity, and no judge pairs were queued. Argued non-filings recorded in the dry notes: Pygmalion (1975 - survey-level ancestry only, no ARK document); Rehearsal World (PARC sibling - Deltatalk co-location is formation, not a channel); Exemplars (1986 - same year, no ARK document hook); and the L20 creator-lineage fact kept as a note, not a filing: Smith's Atari formation is carried in the person (the von-Neumann-1925 shape, exp-235) - no Atari artefact is named in any ARK document. Count check: 17 evaluations == 17 distinct; a hand gate check (the pipeline's own score.py logic, replicated before applying) reproduced exactly one survivor before the single apply-verdicts. No pre-apply corrections were needed."
+ },
+ "admissions": [
+  {
+   "name": "Smalltalk-80 (Goldberg & Robson)",
+   "score": 6.5,
+   "kind": "LINK to existing node smalltalk-80-goldberg-robson-1983 - the expansion's sole admission; no new node created",
+   "basis": "Citation + instantiation + direct consumption, the strong channel: ARK's reference list carries the Goldberg & Robson (1983) text; the VPL survey and Deltatalk both record ARK as implemented in Smalltalk-80 at PARC; and the maker's retrospective grounds the artefact's defining design move in this specific system - 'he had to disguise the abstract nature of Smalltalk classes in order to present a concrete, physical manifestation of programs'. The prototype world is Smalltalk's class world re-presented: the SPECIFIC enabling step passes (the section 6.2 programmability-layer shape), where the generic machine beneath it (Alto) fails at one remove. Verifier attacks run on the edge and documented in its verdicts: mediation via Smalltalk-76 (fails - ARK cites and uses the 80 system; 76 is 80's ancestor, and the channel from 76 runs inside the artefact consumed); mediation via the Alto (fails - ARK consumes the machine only as the environment presents it; the design-relevant mechanisms are the object system's); multiples (other live environments existed - Lisp machines with Flavors - which caps Q3 at partial and does not touch directness, since the artefact as built is this system's). DEVIATION PRECEDENT APPLIED (exps 210-232): the LINK target already carries a substantive verification record from its own admission, so no verification file was applied and its record was NOT overwritten - verified on disk after apply that Smalltalk-80's stored verification remains non-null and unchanged; the hearing is documented on the edge's verdicts and here. Edge-scoped: this hearing prices the substrate relation for ARK only."
+  }
+ ],
+ "notable_rejections": [
+  {
+   "name": "ThingLab (Borning, 1979)",
+   "score": 2.0,
+   "kind": "rejected - fail-closed partial directness; THE EXPANSION'S MOST CONTESTABLE NEGATIVE; re-hearing condition recorded",
+   "basis": "ThingLab's fourth hearing in the run and its closest. For admission: ARK's own paper cites Borning's ThingLab paper (TOPLAS 1981) - the citation here runs to ThingLab itself, unlike the Self hearing (mediated via Borning's 1986 codification), the Lieberman-1986 hearing (mediated via Borning 1986), and the Act-1 hearing (rejected); same laboratory, same substrate, same problem (users constructing simulations in Smalltalk); ARK is plausibly the lab's considered second answer to ThingLab's question, and the parent's stored prior_state names ThingLab as the pre-ARK pole. Against: no obtained document shows a mechanism crossing - ThingLab's heart is constraint satisfaction and ARK contains no constraint machinery (its physics is object behaviour, manipulated by hand); the one documented terminus of the ThingLab channel in the makers' own words is Self's design table (Borning as 'a wonderful sounding board when we were struggling to grasp the implications of prototypes' - Ungar & Smith on Self, 1986-87), which is ARK's child, not ARK. Consumed-vs-compared discrimination: the citation proves awareness; the mechanism audit finds nothing consumed - the shared elements (prototype parts, Smalltalk, simulation-building) are the problem's shape, which the same laboratory supplies as milieu. Partial directness fails the gate closed. RE-HEARING CONDITION: a Smith document (the VL '86 full text, or the ECOOP '95 retrospective read in full) stating that ARK's design took ThingLab's prototype-parts mechanism - as opposed to answering the same problem - reopens this edge."
+  },
+  {
+   "name": "Sketchpad",
+   "score": 2.5,
+   "kind": "rejected, mediated_via: Smalltalk-80 (Goldberg & Robson)",
+   "basis": "The founder of direct manipulation, absent from ARK's resolved reference list; the idiom reached ARK as the Smalltalk-80 environment's own interface, twenty years downstream. Q11 passes (trunk of the whole interactive line) - which is precisely why the mediation is recorded rather than the edge drawn; Sketchpad's ancestry claims belong to the substrate's own expansion, where the graph already carries it."
+  },
+  {
+   "name": "Dynabook (Kay)",
+   "score": 2.0,
+   "kind": "rejected, mediated_via: Smalltalk-80 (Goldberg & Robson) - formation with the operative carrier named",
+   "basis": "Kay's vision organised the programme that produced the substrate ARK consumed, and Q3 is partial (without the programme there is no PARC Smalltalk group for Smith to join). But ARK cites no Dynabook text, and a vision is formation; its operative artefact in ARK's construction is the Smalltalk-80 system, admitted at this same expansion. The mediation is recorded with the carrier named rather than left as bare formation."
+  },
+  {
+   "name": "Simula 67",
+   "score": 1.5,
+   "kind": "rejected, mediated_via: Smalltalk-80 (Goldberg & Robson) - defined-against at one remove; correction relation tested and failed",
+   "basis": "Absent from ARK's references. The maker's retrospective names the operative incumbent: 'the abstract nature of Smalltalk classes' - Smalltalk's, not Simula's. ARK transforms Smalltalk's classes into concrete objects; it extracts no Simula object, so the correction relation (which saved Bayes at Fisher and Pearson at Mixture Models) does not apply - the defined-against base here is two removes from the design's actual interlocutor."
+  },
+  {
+   "name": "The Structure of Analogical Models in Science (Gentner, 1980)",
+   "score": 1.5,
+   "kind": "rejected at the directness gate - a warrant cited is not a mechanism consumed (Q6 passes; the gate, not the score, does the rejecting)",
+   "basis": "Cited in ARK's paper, and Q6 passes honestly: structure-mapping IS the theory ARK's central claim leans on (a physical world can stand for a computational one because relations carry over). But no structure-mapping machinery, terminology, or result is inside ARK's design or code; the citation licenses the design bet. Remove the paper and the artefact is built identically - the counterfactual prong fails, and the admission-shaped score is exactly the case the directness gate exists to catch."
+  },
+  {
+   "name": "Analogy Considered Harmful (Halasz & Moran, 1982)",
+   "score": 1.0,
+   "kind": "rejected - a diagnosis answered is not a mechanism consumed (the Hochreiter condition)",
+   "basis": "Cited in ARK's paper, and the CHI+GI '87 paper's subtitle - 'the Tension Between Literalism and Magic' - is a worked reply to this critique: the design's content is argued AGAINST the diagnosis, not derived from it. The dialectical variant of cited-and-declined (Bernoulli at exp-235): presence verified, routing is rebuttal. The critique's genuine place - the debate ARK's experience paper contributes to - is preserved on this rejection (Q6/Q11 partial)."
+  }
+ ],
+ "other_rejections_summary": "Smalltalk-76 (1976), 1.0, mediated_via Smalltalk-80 (own-version discipline - the ancestor is heard at the version the child consumed, and ARK cites the 1983 text). Alto (1973), 1.0, mediated_via Smalltalk-80 (the generic machine at one remove fails the specific-enabling-step test the software layer passes - the anti-PDP-7 discrimination; contrast PDP-6 at exp-224, where the machine's architecture was inside the child's design). Xerox Star (8010) workstation (1981), 1.5, fail-closed partial directness (the citation runs to the sibling system's human-factors testing literature, Bewley et al. 1983 - evidence of shared milieu, not of consumption of the sibling; the idiom's carrier into ARK is the Smalltalk environment, which is not the Star's descendant, so no mediator is named). Logo (1967), 1.0 (shared constructionist framing without a junction; absent from the references; the maker's documented formation is Atari games and the Smalltalk group). Act 1 (Lieberman, 1981), 1.0 (absent from the references; the parent's stored prior_state names it as the AI-internals pole of the pre-ARK state - the prior state is not the ancestor; PARC had its own prototype carrier in the same building). Metaphor and the Cognitive Representation of Computing Systems (Carroll & Thomas, 1982), 1.0, and Design Principles for Human-Computer Interfaces (Norman, 1983), 1.0 (climate citations of the paper's metaphor stratum - cited, of the paper's intellectual moment, mechanism-free in relation to the artefact; Norman's is the requirement-served discrimination in evaluative form: a standard a design satisfies is not a mechanism it consumes). Metaphor, Computing Systems, and Active Learning (Carroll & Mack, 1985), 1.5 (problem-side framing - articulating the need ARK answers is not supplying its mechanism). Use of Mouse Buttons (Price & Cordova, 1983), 0.5, fail-closed partial (cited PARC report; a component of the environment's interaction furniture - components of a leap are not leaps, and the channel runs inside the substrate). Steamer (Hollan, Hutchins & Weitzman, 1984), 1.0 (a genuine parallel - inspectable simulation for learning, Navy/Perceptronics vs PARC, different substrate - with no citation and no junction; a multiple is verification evidence for the parent's moment, not ancestry).",
+ "totals_after": {
+  "nodes": 368,
+  "edges": 479,
+  "expansions_done": 236,
+  "provisional": 351,
+  "verified": 17
+ },
+ "sync_commit": "rides the sync that carries this record; fixed up by the next expansion's record"
+}
