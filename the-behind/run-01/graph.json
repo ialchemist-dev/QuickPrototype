@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-11-28T19:14:17+00:00",
-  "expansions_done": 252,
-  "raw_candidates_seen": 9587,
+  "updated_at": "2026-11-28T19:26:30+00:00",
+  "expansions_done": 253,
+  "raw_candidates_seen": 9598,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -39267,6 +39267,36 @@
     "name": "Snedecor, Statistical Methods (5th edition, 1956)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-11-28T19:14:17+00:00"
+   },
+   {
+    "parent_id": "record-handling-hoare-1965",
+    "name": "COBOL",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-28T19:26:06+00:00"
+   },
+   {
+    "parent_id": "record-handling-hoare-1965",
+    "name": "Lisp",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-28T19:26:06+00:00"
+   },
+   {
+    "parent_id": "record-handling-hoare-1965",
+    "name": "CPL (Barron et al., 1963)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-28T19:26:06+00:00"
+   },
+   {
+    "parent_id": "record-handling-hoare-1965",
+    "name": "IFIP WG 2.1 and the ALGOL X programme (1962)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-28T19:26:06+00:00"
+   },
+   {
+    "parent_id": "record-handling-hoare-1965",
+    "name": "Elliott ALGOL (Hoare, 1961-1963)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-28T19:26:06+00:00"
    }
   ]
  },
@@ -41767,6 +41797,10 @@
     {
      "title": "Barron, Buxton, Hartley, Nixon & Strachey, 'The main features of CPL', Computer Journal 6(2), 1963, sec.1; Richards, 'How BCPL evolved from CPL' (2011), sec.3",
      "url": "https://www.cl.cam.ac.uk/~mr10/cpl2bcpl.pdf"
+    },
+    {
+     "title": "Hoare, Record Handling, ALGOL Bulletin 21.3.6 (Nov 1965) / WG 2.1 Working Paper (Oct 1965), full text read this session",
+     "url": "http://archive.computerhistory.org/resources/text/algol/ACM_Algol_bulletin/1061032/p39-hoare.pdf"
     }
    ],
    "verification": {
@@ -43604,7 +43638,7 @@
    "prior_state": "ALGOL 60's scalars and arrays; application-specific record layouts in assembly and FORTRAN.",
    "status": "provisional",
    "depth": 7,
-   "expanded": false,
+   "expanded": true,
    "priority": 5.0,
    "sources": [
     {
@@ -50420,6 +50454,64 @@
    },
    "merged_into": null,
    "created_at": "2026-11-28T18:51:36+00:00"
+  },
+  "mccarthy-definition-of-new-data-types-in-algol-x-1964-1964": {
+   "id": "mccarthy-definition-of-new-data-types-in-algol-x-1964-1964",
+   "name": "McCarthy, Definition of new data types in ALGOL X (1964)",
+   "aliases": [],
+   "year": 1964,
+   "domain": "programming languages",
+   "type": "theory",
+   "definition": "McCarthy's ALGOL X proposal to introduce new types of quantity into the language by cartesian (product) construction, with class union declarations for ambiguous references.",
+   "bottleneck": "Before McCarthy's ALGOL X proposal, a language's types were a fixed menu (integer, real, Boolean, array): a programmer could not declare a new kind of quantity built from old ones, because no cartesian or union construction existed in the language.",
+   "leap": "McCarthy's 'Definition of new data types in ALGOL X' (1964) proposed adding two type constructions to ALGOL's successor - cartesian (product) types and class union declarations - so new types of quantity could be defined in the language itself.",
+   "prior_state": "ALGOL 60's fixed scalar types and arrays; structured values simulated by parallel arrays and conventions.",
+   "status": "provisional",
+   "depth": 8,
+   "expanded": false,
+   "priority": 5.0,
+   "sources": [
+    {
+     "title": "Hoare, Record Handling, ALGOL Bulletin 21.3.6 (Nov 1965) / WG 2.1 Working Paper (Oct 1965), full text read this session",
+     "url": "http://archive.computerhistory.org/resources/text/algol/ACM_Algol_bulletin/1061032/p39-hoare.pdf"
+    }
+   ],
+   "verification": {
+    "outcome": "provisional",
+    "notes": "Session 122 (exp-253) adversarial verification. Q1 attack: the flip claimed is modest (Q1 partial) - the proposal made 'new types of quantity' a posable programme inside the ALGOL process; no pre-1964 cartesian/union type construction for ALGOL was found, so the attack lands only at what is priced. Multiples test (Q3): Landin's 'Next 700' (1966) is later and differently framed; no second independent co-proposer of cartesian+union for ALGOL X identified - Hoare's derivation section names McCarthy alone. Date/direction: 1964 per the secondary literature; direction confirmed by the parent (Oct 1965) declaring itself 'part of the cartesian suggestion' (Sec.5.4) and the union 'taken' (Sec.7.5). Mediation attack: no transforming document sits between the suggestion and its part-realization - WG 2.1 is the venue (formation), Hoare's Elliott practice is biography; the junction is direct statement in the parent's text. Attack fails. WART (caps at provisional): McCarthy's 1964 document was not read cover-to-cover this session; the node's content is grounded through the parent's two explicit citations plus secondary quotation of its cartesian/union content.",
+    "at": "2026-11-28T19:26:30+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-11-28T19:26:06+00:00"
+  },
+  "aed-0-ross-1964-1964": {
+   "id": "aed-0-ross-1964-1964",
+   "name": "AED-0 (Ross, 1964)",
+   "aliases": [],
+   "year": 1964,
+   "domain": "programming languages",
+   "type": "method",
+   "definition": "D. T. Ross's ALGOL-based AED-0 system language at MIT, whose records are 'beads' and whose reference-interconnected record groups are 'plexes' - the reference structure of data placed entirely under the programmer's control.",
+   "bottleneck": "Before AED-0, the structure of interrelated data inside a program was fixed by the language or the machine: the programmer could not freely define records and wire their references into arbitrary networks, because data structure was not under complete programmer control.",
+   "leap": "Ross's AED-0 (MIT AED Project, by 1964) built its data world from 'beads' - records of named components - interconnected into 'plexes' by references the programmer places entirely under his own control.",
+   "prior_state": "Fixed-format records and language-imposed list structures; symbol manipulation by ad hoc machine-code techniques.",
+   "status": "provisional",
+   "depth": 8,
+   "expanded": false,
+   "priority": 3.5,
+   "sources": [
+    {
+     "title": "Ross & Ward, Investigations in Computer-Aided Design for Numerically Controlled Production, MIT ESL-FR-351 (1968), AED project record 1959-1967; Ross, A generalized technique for symbol manipulation and numerical calculation, CACM 4(3), 1961",
+     "url": "https://dragonsweb.org/ftp/mirrors/bitsavers/pdf/mit/aed/ESL-FR-351_ROSS_WARD_Investigations_in_Computer-Aided_Design_for_Numerically_Controlled_Production_196805.pdf"
+    }
+   ],
+   "verification": {
+    "outcome": "provisional",
+    "notes": "Session 122 (exp-253) adversarial verification. Q1 attack: dynamic structures existed earlier in list-processing practice (IPL/FLPL); the flip claimed is narrower - complete programmer control of the reference structure, formulated as beads/plexes - and is priced partial accordingly. Multiples test (Q3): IPL/FLPL are prior multiples of dynamic structure generally, but the specific idea the parent takes over ('a most important contribution of AED-0') is Ross's formulation, named in the parent's text; no rival carrier named. Date/direction: the 1964 year is circa - it rests on the AED project's documented span (MIT ESL record, 1959-1967) and on Hoare's October 1965 citation, which proves the beads/plex vocabulary existed and had reached him by then; Ross's fullest published account (ESL-FR-351) is 1968, after the parent. Direction confirmed by 'taken over in this proposal' (Sec.5.5). Mediation attack: the CAD Project / N-component element (1960) was tried as M - but the parent cites AED-0 the system, and the taken-over object is its data philosophy, not the element structure; the project is the institutional carrier (formation), not a transforming mediator. Attack fails. Provisional on the dating wart and on the channel resting on the parent's citation plus the project record rather than a pre-1965 Ross text read independently.",
+    "at": "2026-11-28T19:26:30+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-11-28T19:26:06+00:00"
   }
  },
  "edges": [
@@ -99162,6 +99254,297 @@
     "counterfactual": "Remove Mendel's paper and the 1909 book does not exist in any form: no scheme to state, no Part II to append, no method whose applications the Preface says the book recounts. The rediscoverers' papers without Mendel's text behind them are three more hybridist reports.",
     "mediator": null,
     "evidence": "Directness attacked at verification via two named would-be mediators - de Vries 1900 and the 1901 RHS translation - and answered there: de Vries heralded the paper (his Berichte note names it; Bateson 'immediately hunted out the Transactions' and read the original); the translation is the same text in English dress, cited by the book under the German original (bibliography 195). A herald and a rendering are not transforming intermediates (exp-222 venue discrimination; the mediation chain is carried by its cited final link, and the book's cited link is Mendel's paper)."
+   }
+  },
+  {
+   "predecessor_id": "algol-60-1960",
+   "successor_id": "record-handling-hoare-1965",
+   "verdicts": {
+    "Q1": {
+     "verdict": "partial",
+     "evidence": "ALGOL 60 flipped nothing for data structuring itself - its poverty there is the parent's prior state. What it supplied is the machinery the flip is built from: the record class declaration is made 'in exactly the same way as a variable is declared in a block head' (Sec.2.2).",
+     "source": "Hoare, Record Handling, ALGOL Bulletin 21.3.6 (Nov 1965), full text read this session",
+     "falsification": ""
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "The proposal is generative only because the base is: every device in it (declarations, types, blocks, procedures) is ALGOL 60's, and Sec.10 specifies the whole facility as amendments to the Revised Report - the extension inherits the language's entire space of programs.",
+     "source": "Hoare, Record Handling, ALGOL Bulletin 21.3.6 (Nov 1965), full text read this session",
+     "falsification": "This pass dies if the paper is shown to be base-independent - its Sec.10 is a clause-by-clause delta to the Report, so it stands."
+    },
+    "Q3": {
+     "verdict": "partial",
+     "evidence": "Another ALGOL-family base (CPL existed) could in principle have carried a record proposal; as it happened the vehicle was ALGOL 60 itself, its WG 2.1 working paper, and its Report's text.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q4": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "The Report's discipline - a language as a formally amendable text - is the explanatory frame that makes a proposal like this one stateable at all; Hoare's Sec.10 formality section is written in it.",
+     "source": "Hoare, Record Handling, ALGOL Bulletin 21.3.6 (Nov 1965), full text read this session",
+     "falsification": "Dies if the formalities are shown to be decorative - they carry the syntax and semantics of references and record designators, so it stands."
+    },
+    "Q7": {
+     "verdict": "pass",
+     "evidence": "The Report is the standard interface of the field: implementers and committees build on it without re-deriving it - this paper is one such building.",
+     "source": "Hoare, Record Handling, ALGOL Bulletin 21.3.6 (Nov 1965), full text read this session",
+     "falsification": "Dies if the paper's amendments are shown to address a different base text."
+    },
+    "Q8": {
+     "verdict": "pass",
+     "evidence": "ALGOL's reach across every computing field by 1965 is the reason an extension of it, rather than of a special-purpose language, could claim the applications of Sec.4 (data processing, simulation, information retrieval, design automation, compilers).",
+     "source": "Hoare, Record Handling, ALGOL Bulletin 21.3.6 (Nov 1965), full text read this session",
+     "falsification": "Dies if those applications are shown to be addressed to another community than ALGOL's."
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "The working-paper-to-Bulletin cycle was the era's fast iteration loop for language design, and this paper travelled it in a month (October paper, November Bulletin).",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "pass",
+     "evidence": "ALGOL 60 was the incumbent default algorithmic language - the paper assumes it as the base 'here assumed to be an extension of ALGOL 60' without arguing the choice (Sec.1).",
+     "source": "Hoare, Record Handling, ALGOL Bulletin 21.3.6 (Nov 1965), full text read this session",
+     "falsification": "Dies if a 1965 survey showed another base language as the committee's default."
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "Trunk: the graph already carries ALGOL 60 admitted at CPL, Simula I and Simula 67 (all 6.5) on this same ancestor-modified relation; this edge is the fourth instance, not an anomaly.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q12": {
+     "verdict": "pass",
+     "evidence": "The block/declaration baseline was never reverted; every successor language in this lineage keeps it.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 6.5,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-11-28T19:26:06+00:00",
+   "leap": {
+    "prior_state": "ALGOL 60 offered scalars and arrays only; structured data in a general-purpose language was ad-hoc - arrays and pointer conventions with no declared kind of object, no fields fixed by a class declaration, and no reference qualified by the class it may point to. Business languages had named-field records, but static and file-bound, with no dynamic creation and no programmer-built networks of relationships; list-processing languages had dynamic linked structures, but with fixed layouts and no programmer-chosen field names.",
+    "jump": "Hoare's WG 2.1 working paper (October 1965; ALGOL Bulletin 21.3.6) proposes record classes for an ALGOL 60 extension: declare a kind of object once, create and destroy its records dynamically, declare its fields - including references qualified by the class they may point to - inside the class declaration, and reach every field by name, so arbitrarily complex networks of objects become representable in a general-purpose language.",
+    "date": 1965
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove ALGOL 60 and the October 1965 paper has nothing to be: it is written as an extension of ALGOL 60 (Sec.1), its class declarations reuse the block head's declaration machinery (Sec.2.2), and its Sec.10 is a clause-by-clause amendment of the Revised Report. The leap is a modification of this base, not a free-standing design.",
+    "mediator": null,
+    "evidence": "Ancestor-modified channel, documented in the artefact itself (Secs.1, 2.2, 10). The mediation attack finds no M: nothing sits between the Report and its own amendment paper. The target's stored verification record is not re-opened by this hearing (exp-238 lesson) - the edge's verdicts carry the argument."
+   }
+  },
+  {
+   "predecessor_id": "mccarthy-definition-of-new-data-types-in-algol-x-1964-1964",
+   "successor_id": "record-handling-hoare-1965",
+   "verdicts": {
+    "Q1": {
+     "verdict": "partial",
+     "evidence": "McCarthy's proposal alone implemented nothing; what it flipped is the question - it made 'new types of quantity' a posable, buildable programme inside the ALGOL process, in the form (cartesian construction + class unions) this parent realizes in part.",
+     "source": "Wayne, A Very Early History of Algebraic Data Types (hillelwayne.com): 'In 1964 McCarthy published Definition of new data types in ALGOL X'",
+     "falsification": ""
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "The cartesian-plus-union construction unblocked the whole space of declared data structures in ALGOL's successor line: the parent's record classes are its first worked form, and its Sec.7.5 unions are McCarthy's device outright. The space opened is exactly the parent's space.",
+     "source": "Hoare, Record Handling, ALGOL Bulletin 21.3.6 (Nov 1965), full text read this session",
+     "falsification": "This pass dies if Hoare's Sec.5.4 declaration ('part of the cartesian suggestion') is shown to be courtesy rather than description - Sec.7.5's 'from which the idea has been taken' corroborates it as description."
+    },
+    "Q3": {
+     "verdict": "partial",
+     "evidence": "Hoare had parallel paths to records (AED-0's practice, business-language records); the types framing - records as a means of introducing new types of quantity - is McCarthy's stated programme and the parent declares itself part of it, so the path taken runs through the suggestion even if others existed.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q4": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "Cartesian product and union ARE the explanatory algebra of data types - the model by which every later type system (ALGOL 68 modes, Pascal records/variants, ML datatypes) designs deliberately.",
+     "source": "Wayne, A Very Early History of Algebraic Data Types (hillelwayne.com): 'In 1964 McCarthy published Definition of new data types in ALGOL X'",
+     "falsification": "Dies if the 1964 document is shown to lack the cartesian/union construction - the secondary literature quotes both, and Hoare's Sec.5.4/7.5 presuppose them."
+    },
+    "Q7": {
+     "verdict": "pass",
+     "evidence": "Type constructors are composability itself: a declared type can be used without knowing its construction - the interface property the parent's class-qualified references exploit.",
+     "source": "Hoare, Record Handling, ALGOL Bulletin 21.3.6 (Nov 1965), full text read this session",
+     "falsification": "Dies if the proposal's types are shown to be non-compositional - the union declaration's whole function is composition over classes."
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "The construction's reach (type theory, functional languages) is mostly downstream of this edge; within the parent's moment its reach is the ALGOL X process itself.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "Not an incumbent displaced - a proposal adopted: its displacement is of the fixed-menu assumption inside one committee's thinking.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "Trunk of the data-types lineage: Hoare's own later 'Notes on Data Structuring' adopts McCarthy's cartesian/union vocabulary outright, and the line runs through ALGOL 68 and Pascal to modern algebraic data types.",
+     "source": "Wayne, A Very Early History of Algebraic Data Types (hillelwayne.com): 'In 1964 McCarthy published Definition of new data types in ALGOL X'",
+     "falsification": "Dies if the later Hoare vocabulary is shown to descend from another source - his 1970 notes use McCarthy's terms for McCarthy's constructions."
+    },
+    "Q12": {
+     "verdict": "pass",
+     "evidence": "Once types could be constructed, no language design reverted to the fixed menu.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 5.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-11-28T19:26:06+00:00",
+   "leap": {
+    "prior_state": "ALGOL 60 offered scalars and arrays only; structured data in a general-purpose language was ad-hoc - arrays and pointer conventions with no declared kind of object, no fields fixed by a class declaration, and no reference qualified by the class it may point to. Business languages had named-field records, but static and file-bound, with no dynamic creation and no programmer-built networks of relationships; list-processing languages had dynamic linked structures, but with fixed layouts and no programmer-chosen field names.",
+    "jump": "Hoare's WG 2.1 working paper (October 1965; ALGOL Bulletin 21.3.6) proposes record classes for an ALGOL 60 extension: declare a kind of object once, create and destroy its records dynamically, declare its fields - including references qualified by the class they may point to - inside the class declaration, and reach every field by name, so arbitrarily complex networks of objects become representable in a general-purpose language.",
+    "date": 1965
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove McCarthy's 1964 suggestion and the paper loses its stated programme: Sec.5.4 declares the proposal 'part of the cartesian suggestion made by Prof. J. McCarthy as a means of introducing new types of quantity into a language', and Sec.7.5's union of classes - the mechanism letting one reference range over several record classes - is 'McCarthy's proposed class union declaration from which the idea has been taken'. The new-types framing and the union device are both his, in the paper's own words.",
+    "mediator": null,
+    "evidence": "Named-person, named-document channel inside the same WG 2.1 ALGOL X process; no intermediary is nameable between the suggestion and its part-realization. Wart recorded for verification: McCarthy's 1964 document was not read cover-to-cover this session - it is grounded through the parent's two explicit citations plus the secondary literature's quotation of its cartesian/union content."
+   }
+  },
+  {
+   "predecessor_id": "aed-0-ross-1964-1964",
+   "successor_id": "record-handling-hoare-1965",
+   "verdicts": {
+    "Q1": {
+     "verdict": "partial",
+     "evidence": "AED-0 flipped programmer-controlled data structure inside the MIT CAD project - a real flip, in one project's practice, not yet in a general language.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "The idea taken over - the reference structure of data placed entirely under the programmer's control - is precisely what unblocks the parent's claimed space: 'arbitrarily complex networks of relationships' between objects (Sec.1). Hoare's Sec.5.5 calls it 'a most important contribution of AED-0, and is taken over in this proposal'.",
+     "source": "Hoare, Record Handling, ALGOL Bulletin 21.3.6 (Nov 1965), full text read this session",
+     "falsification": "This pass dies if the taken-over idea is shown to be decorative in the design - the whole of Sec.2.3 (references as relationships) is built on it."
+    },
+    "Q3": {
+     "verdict": "partial",
+     "evidence": "McCarthy's types programme was a parallel path into part of the design; for the reference-structure idea specifically, the paper names AED-0 as its source and no rival carrier.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "Within its project, AED-0 collapsed the cost of building problem-oriented systems on structured data (the AED final report's claim for the approach).",
+     "source": "Ross & Ward, Investigations in Computer-Aided Design, MIT ESL-FR-351 (1968), AED project record 1959-1967",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "partial",
+     "evidence": "Beads and plexes are an explanatory model of structured data - Hoare states the correspondence with his records term by term (Sec.5.5).",
+     "source": "Hoare, Record Handling, ALGOL Bulletin 21.3.6 (Nov 1965), full text read this session",
+     "falsification": ""
+    },
+    "Q7": {
+     "verdict": "partial",
+     "evidence": "The plex was a buildable abstraction inside AED; it offered no interface a committee language could adopt unchanged - Hoare had to rebuild it with known reference positions.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "AED's reach beyond CAD into general systems work is documented in the project record; its reach into this paper is the single named idea.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "AED's free-form structures shortened its own project's modelling loop.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "partial",
+     "evidence": "A trunk of the CAD/data-structure lineage (Ross's second appearance in this graph, after the N-component element at Sketchpad); a side branch of the language-design main line.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "Programmer-controlled reference structure was never reverted once taken over; its typed, implementation-known form is this paper's amendment of it.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 3.5,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-11-28T19:26:06+00:00",
+   "leap": {
+    "prior_state": "ALGOL 60 offered scalars and arrays only; structured data in a general-purpose language was ad-hoc - arrays and pointer conventions with no declared kind of object, no fields fixed by a class declaration, and no reference qualified by the class it may point to. Business languages had named-field records, but static and file-bound, with no dynamic creation and no programmer-built networks of relationships; list-processing languages had dynamic linked structures, but with fixed layouts and no programmer-chosen field names.",
+    "jump": "Hoare's WG 2.1 working paper (October 1965; ALGOL Bulletin 21.3.6) proposes record classes for an ALGOL 60 extension: declare a kind of object once, create and destroy its records dynamically, declare its fields - including references qualified by the class they may point to - inside the class declaration, and reach every field by name, so arbitrarily complex networks of objects become representable in a general-purpose language.",
+    "date": 1965
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove AED-0 and the reference half of the design loses its declared source: Sec.5.5 states that programmer control of the data's reference structure 'is a most important contribution of AED-0, and is taken over in this proposal', with the correspondence stated term by term (records = beads, reference groups = plexes). Hoare's addition - an implementation that knows where every reference is, buying compile-time type checking and garbage collection - is a correction built ON the taken-over object, not an intermediary between it and the paper.",
+    "mediator": null,
+    "evidence": "Correction relation (exp-244 shape): the incumbent's worked object is extracted and rebuilt with its flaw removed. Dating wart for the verification record: the 1964 year rests on the AED project's documented span (1959-67) and on Hoare's October 1965 citation, which proves the beads/plex vocabulary existed and had reached him by then; Ross's fullest published account (ESL-FR-351) is 1968, after the parent."
    }
   }
  ],
@@ -428603,6 +428986,362 @@
        "source_url": "https://archive.org/download/sim_biometrics_1958-06_14_2/sim_biometrics_1958-06_14_2_djvu.txt"
       },
       "reason": "dated on/after parent year 1958"
+     }
+    ],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "record-handling-hoare-1965": {
+   "raw_candidates": [
+    {
+     "name": "ALGOL 60",
+     "year": 1960,
+     "domain": "programming languages",
+     "lens": "L2",
+     "type": "method",
+     "definition": "The Revised Report's algorithmic language: block structure, declarations, types and recursive procedures - the base text Hoare's proposal amends clause by clause.",
+     "causal_claim": "Record Handling directly enabled by ALGOL 60: the proposal is specified as an extension of ALGOL 60 (Sec.1) and its Sec.10 is a set of amendments to the Revised Report; the record class declaration is built 'in exactly the same way as a variable is declared in a block head'.",
+     "source_title": "Hoare, Record Handling, ALGOL Bulletin 21.3.6 (Nov 1965) / WG 2.1 Working Paper (Oct 1965), full text read this session",
+     "source_url": "http://archive.computerhistory.org/resources/text/algol/ACM_Algol_bulletin/1061032/p39-hoare.pdf"
+    },
+    {
+     "name": "COBOL",
+     "year": 1960,
+     "domain": "programming languages",
+     "lens": "L6",
+     "type": "method",
+     "definition": "The business data-processing language whose Data Division described files as records of named, levelled fields - the incumbent carrier of the named-field record in 1965.",
+     "causal_claim": "Record Handling directly enabled by COBOL: Sec.5.1 states the concept of a record of named fields 'is taken from the common practice of Business Oriented Languages', the practice of which COBOL was the dominant 1965 carrier.",
+     "source_title": "Hoare, Record Handling, ALGOL Bulletin 21.3.6 (Nov 1965) / WG 2.1 Working Paper (Oct 1965), full text read this session",
+     "source_url": "http://archive.computerhistory.org/resources/text/algol/ACM_Algol_bulletin/1061032/p39-hoare.pdf"
+    },
+    {
+     "name": "Lisp",
+     "year": 1960,
+     "domain": "programming languages",
+     "lens": "L19",
+     "type": "method",
+     "definition": "McCarthy's list-processing language: dynamically allocated cons structures, programmer-built networks of words pointing to words, and garbage collection.",
+     "causal_claim": "Record Handling directly enabled by Lisp: Sec.5.2 derives the record from the list-processing word-with-references, and Sec.6.5 states the automatic-deletion idea 'is taken from J. McCarthy's LISP garbage collection'.",
+     "source_title": "Hoare, Record Handling, ALGOL Bulletin 21.3.6 (Nov 1965) / WG 2.1 Working Paper (Oct 1965), full text read this session",
+     "source_url": "http://archive.computerhistory.org/resources/text/algol/ACM_Algol_bulletin/1061032/p39-hoare.pdf"
+    },
+    {
+     "name": "McCarthy, Definition of new data types in ALGOL X (1964)",
+     "year": 1964,
+     "domain": "programming languages",
+     "lens": "L4",
+     "type": "theory",
+     "definition": "McCarthy's ALGOL X proposal to introduce new types of quantity into the language by cartesian (product) construction, with class union declarations for ambiguous references.",
+     "causal_claim": "Record Handling directly enabled by McCarthy's proposal: Sec.5.4 states 'The current proposal represents part of the cartesian suggestion made by Prof. J. McCarthy', and Sec.7.5's ambiguous references fulfil the function of 'McCarthy's proposed class union declaration from which the idea has been taken'.",
+     "source_title": "Hoare, Record Handling, ALGOL Bulletin 21.3.6 (Nov 1965) / WG 2.1 Working Paper (Oct 1965), full text read this session",
+     "source_url": "http://archive.computerhistory.org/resources/text/algol/ACM_Algol_bulletin/1061032/p39-hoare.pdf"
+    },
+    {
+     "name": "AED-0 (Ross, 1964)",
+     "year": 1964,
+     "domain": "programming languages",
+     "lens": "L1",
+     "type": "method",
+     "definition": "D. T. Ross's ALGOL-based AED-0 system language at MIT, whose records are 'beads' and whose reference-interconnected record groups are 'plexes' - the reference structure of data placed entirely under the programmer's control.",
+     "causal_claim": "Record Handling directly enabled by AED-0: Sec.5.5 states that programmer control of the data's reference structure 'is a most important contribution of AED-0, and is taken over in this proposal', with Hoare's records corresponding to its beads and plexes.",
+     "source_title": "Ross & Ward, Investigations in Computer-Aided Design for Numerically Controlled Production, MIT ESL-FR-351 (1968), AED project record 1959-1967; Ross, A generalized technique for symbol manipulation and numerical calculation, CACM 4(3), 1961",
+     "source_url": "https://dragonsweb.org/ftp/mirrors/bitsavers/pdf/mit/aed/ESL-FR-351_ROSS_WARD_Investigations_in_Computer-Aided_Design_for_Numerically_Controlled_Production_196805.pdf"
+    },
+    {
+     "name": "CPL (Barron et al., 1963)",
+     "year": 1963,
+     "domain": "programming languages",
+     "lens": "L19",
+     "type": "method",
+     "definition": "The Cambridge/London Combined Programming Language, an ALGOL-family language whose reference concept served its parameter mechanism.",
+     "causal_claim": "Record Handling directly enabled by CPL: Sec.5.3 states the proposal's reference concept 'is similar to the ideas of reference which have appeared in languages such as CPL and EULER' - while assigning those languages a different motive (an analogue of the FORTRAN parameter mechanism).",
+     "source_title": "Hoare, Record Handling, ALGOL Bulletin 21.3.6 (Nov 1965) / WG 2.1 Working Paper (Oct 1965), full text read this session",
+     "source_url": "http://archive.computerhistory.org/resources/text/algol/ACM_Algol_bulletin/1061032/p39-hoare.pdf"
+    },
+    {
+     "name": "EULER (Wirth & Weber, 1965)",
+     "year": 1965,
+     "domain": "programming languages",
+     "lens": "L2",
+     "type": "method",
+     "definition": "Wirth & Weber's generalization of ALGOL (Stanford CS-TR-65-20, April 1965), with its own reference concept and a generalized array structure.",
+     "causal_claim": "Record Handling directly enabled by EULER: named with CPL at Sec.5.3 for the reference concept, its array treatment compared at Sec.7.3, and its array generalization judged inadequate at Sec.9. Filed at its true year, 1965 - the parent's own year; expected to fall to resolve's year bound on the record.",
+     "source_title": "Hoare, Record Handling, ALGOL Bulletin 21.3.6 (Nov 1965) / WG 2.1 Working Paper (Oct 1965), full text read this session",
+     "source_url": "http://archive.computerhistory.org/resources/text/algol/ACM_Algol_bulletin/1061032/p39-hoare.pdf"
+    },
+    {
+     "name": "Proposal on Trees (ALGOL Committee, Princeton, 1965)",
+     "year": 1965,
+     "domain": "programming languages",
+     "lens": "L6",
+     "type": "theory",
+     "definition": "The rival data-structuring scheme presented and discussed at the Princeton meeting of the ALGOL Committee (WG 2.1, May 1965), elaborating EULER's generalized array into tree structures addressed by numeric indices.",
+     "causal_claim": "Record Handling defined against the Princeton tree scheme: Sec.5.6 lists the proposal's five advantages over it (meaningful identifiers over numeric indices chief among them) and Sec.9 judges it 'somehow inadequate'. Filed at 1965; expected to fall to the year bound on the record.",
+     "source_title": "Hoare, Record Handling, ALGOL Bulletin 21.3.6 (Nov 1965) / WG 2.1 Working Paper (Oct 1965), full text read this session",
+     "source_url": "http://archive.computerhistory.org/resources/text/algol/ACM_Algol_bulletin/1061032/p39-hoare.pdf"
+    },
+    {
+     "name": "Simula I",
+     "year": 1965,
+     "domain": "programming languages",
+     "lens": "L3",
+     "type": "other",
+     "definition": "Dahl & Nygaard's ALGOL-based simulation language (Norwegian Computing Centre), whose activity/entity records were being built in parallel with Hoare's proposal.",
+     "causal_claim": "Record Handling and Simula I are the 1965 parallel pair: the parent's Sec.4.2 addresses simulation directly yet names no Simula anywhere in its text - filed so the parallel is priced on the record. The Simula I node is dated 1965, the parent's own year; expected to fall to the year bound.",
+     "source_title": "Hoare, Record Handling, ALGOL Bulletin 21.3.6 (Nov 1965) / WG 2.1 Working Paper (Oct 1965), full text read this session",
+     "source_url": "http://archive.computerhistory.org/resources/text/algol/ACM_Algol_bulletin/1061032/p39-hoare.pdf"
+    },
+    {
+     "name": "IFIP WG 2.1 and the ALGOL X programme (1962)",
+     "year": 1962,
+     "domain": "programming languages",
+     "lens": "L21",
+     "type": "institution",
+     "definition": "IFIP Working Group 2.1, custodian of ALGOL from 1962, whose ALGOL X successor programme commissioned and convened the proposals - the parent is itself a WG 2.1 Working Paper (October 1965).",
+     "causal_claim": "Record Handling directly enabled by WG 2.1: the group posed the successor-language problem, convened the Princeton discussion the paper answers, and is the document's own vehicle and audience.",
+     "source_title": "Hoare, Record Handling, ALGOL Bulletin 21.3.6 (Nov 1965) / WG 2.1 Working Paper (Oct 1965), full text read this session",
+     "source_url": "http://archive.computerhistory.org/resources/text/algol/ACM_Algol_bulletin/1061032/p39-hoare.pdf"
+    },
+    {
+     "name": "Elliott ALGOL (Hoare, 1961-1963)",
+     "year": 1963,
+     "domain": "programming languages",
+     "lens": "L20",
+     "type": "method",
+     "definition": "Hoare's own ALGOL 60 compiler for the Elliott 503 at Elliott Brothers, Borehamwood - the compiler-writing practice (symbol tables of variables, blocks, procedures) his Sec.4.5 application describes.",
+     "causal_claim": "Record Handling directly enabled by Hoare's Elliott ALGOL work: the creator lineage - the proposal's compiler-writing application (records holding 'the salient characteristics of variables, arrays, blocks, procedures, labels') is the author's own trade since 1961.",
+     "source_title": "Hoare, Record Handling, ALGOL Bulletin 21.3.6 (Nov 1965) / WG 2.1 Working Paper (Oct 1965), full text read this session",
+     "source_url": "http://archive.computerhistory.org/resources/text/algol/ACM_Algol_bulletin/1061032/p39-hoare.pdf"
+    }
+   ],
+   "resolution": {
+    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+    "distinct": [
+     {
+      "cand_id": "algol-60-1960",
+      "candidate": {
+       "name": "ALGOL 60",
+       "year": 1960,
+       "domain": "programming languages",
+       "lens": "L2",
+       "type": "method",
+       "definition": "The Revised Report's algorithmic language: block structure, declarations, types and recursive procedures - the base text Hoare's proposal amends clause by clause.",
+       "causal_claim": "Record Handling directly enabled by ALGOL 60: the proposal is specified as an extension of ALGOL 60 (Sec.1) and its Sec.10 is a set of amendments to the Revised Report; the record class declaration is built 'in exactly the same way as a variable is declared in a block head'.",
+       "source_title": "Hoare, Record Handling, ALGOL Bulletin 21.3.6 (Nov 1965) / WG 2.1 Working Paper (Oct 1965), full text read this session",
+       "source_url": "http://archive.computerhistory.org/resources/text/algol/ACM_Algol_bulletin/1061032/p39-hoare.pdf"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "ALGOL 60"
+      ],
+      "matched_node_id": "algol-60-1960",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "cobol-1960",
+      "candidate": {
+       "name": "COBOL",
+       "year": 1960,
+       "domain": "programming languages",
+       "lens": "L6",
+       "type": "method",
+       "definition": "The business data-processing language whose Data Division described files as records of named, levelled fields - the incumbent carrier of the named-field record in 1965.",
+       "causal_claim": "Record Handling directly enabled by COBOL: Sec.5.1 states the concept of a record of named fields 'is taken from the common practice of Business Oriented Languages', the practice of which COBOL was the dominant 1965 carrier.",
+       "source_title": "Hoare, Record Handling, ALGOL Bulletin 21.3.6 (Nov 1965) / WG 2.1 Working Paper (Oct 1965), full text read this session",
+       "source_url": "http://archive.computerhistory.org/resources/text/algol/ACM_Algol_bulletin/1061032/p39-hoare.pdf"
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "COBOL"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "lisp-1960",
+      "candidate": {
+       "name": "Lisp",
+       "year": 1960,
+       "domain": "programming languages",
+       "lens": "L19",
+       "type": "method",
+       "definition": "McCarthy's list-processing language: dynamically allocated cons structures, programmer-built networks of words pointing to words, and garbage collection.",
+       "causal_claim": "Record Handling directly enabled by Lisp: Sec.5.2 derives the record from the list-processing word-with-references, and Sec.6.5 states the automatic-deletion idea 'is taken from J. McCarthy's LISP garbage collection'.",
+       "source_title": "Hoare, Record Handling, ALGOL Bulletin 21.3.6 (Nov 1965) / WG 2.1 Working Paper (Oct 1965), full text read this session",
+       "source_url": "http://archive.computerhistory.org/resources/text/algol/ACM_Algol_bulletin/1061032/p39-hoare.pdf"
+      },
+      "members": [
+       2
+      ],
+      "member_names": [
+       "Lisp"
+      ],
+      "matched_node_id": "lisp-1960",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "mccarthy-definition-of-new-data-types-in-algol-x-1964-1964",
+      "candidate": {
+       "name": "McCarthy, Definition of new data types in ALGOL X (1964)",
+       "year": 1964,
+       "domain": "programming languages",
+       "lens": "L4",
+       "type": "theory",
+       "definition": "McCarthy's ALGOL X proposal to introduce new types of quantity into the language by cartesian (product) construction, with class union declarations for ambiguous references.",
+       "causal_claim": "Record Handling directly enabled by McCarthy's proposal: Sec.5.4 states 'The current proposal represents part of the cartesian suggestion made by Prof. J. McCarthy', and Sec.7.5's ambiguous references fulfil the function of 'McCarthy's proposed class union declaration from which the idea has been taken'.",
+       "source_title": "Hoare, Record Handling, ALGOL Bulletin 21.3.6 (Nov 1965) / WG 2.1 Working Paper (Oct 1965), full text read this session",
+       "source_url": "http://archive.computerhistory.org/resources/text/algol/ACM_Algol_bulletin/1061032/p39-hoare.pdf"
+      },
+      "members": [
+       3
+      ],
+      "member_names": [
+       "McCarthy, Definition of new data types in ALGOL X (1964)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "aed-0-ross-1964-1964",
+      "candidate": {
+       "name": "AED-0 (Ross, 1964)",
+       "year": 1964,
+       "domain": "programming languages",
+       "lens": "L1",
+       "type": "method",
+       "definition": "D. T. Ross's ALGOL-based AED-0 system language at MIT, whose records are 'beads' and whose reference-interconnected record groups are 'plexes' - the reference structure of data placed entirely under the programmer's control.",
+       "causal_claim": "Record Handling directly enabled by AED-0: Sec.5.5 states that programmer control of the data's reference structure 'is a most important contribution of AED-0, and is taken over in this proposal', with Hoare's records corresponding to its beads and plexes.",
+       "source_title": "Ross & Ward, Investigations in Computer-Aided Design for Numerically Controlled Production, MIT ESL-FR-351 (1968), AED project record 1959-1967; Ross, A generalized technique for symbol manipulation and numerical calculation, CACM 4(3), 1961",
+       "source_url": "https://dragonsweb.org/ftp/mirrors/bitsavers/pdf/mit/aed/ESL-FR-351_ROSS_WARD_Investigations_in_Computer-Aided_Design_for_Numerically_Controlled_Production_196805.pdf"
+      },
+      "members": [
+       4
+      ],
+      "member_names": [
+       "AED-0 (Ross, 1964)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "cpl-barron-et-al-1963-1963",
+      "candidate": {
+       "name": "CPL (Barron et al., 1963)",
+       "year": 1963,
+       "domain": "programming languages",
+       "lens": "L19",
+       "type": "method",
+       "definition": "The Cambridge/London Combined Programming Language, an ALGOL-family language whose reference concept served its parameter mechanism.",
+       "causal_claim": "Record Handling directly enabled by CPL: Sec.5.3 states the proposal's reference concept 'is similar to the ideas of reference which have appeared in languages such as CPL and EULER' - while assigning those languages a different motive (an analogue of the FORTRAN parameter mechanism).",
+       "source_title": "Hoare, Record Handling, ALGOL Bulletin 21.3.6 (Nov 1965) / WG 2.1 Working Paper (Oct 1965), full text read this session",
+       "source_url": "http://archive.computerhistory.org/resources/text/algol/ACM_Algol_bulletin/1061032/p39-hoare.pdf"
+      },
+      "members": [
+       5
+      ],
+      "member_names": [
+       "CPL (Barron et al., 1963)"
+      ],
+      "matched_node_id": "cpl-barron-et-al-1963-1963",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "ifip-wg-2-1-and-the-algol-x-programme-1962-1962",
+      "candidate": {
+       "name": "IFIP WG 2.1 and the ALGOL X programme (1962)",
+       "year": 1962,
+       "domain": "programming languages",
+       "lens": "L21",
+       "type": "institution",
+       "definition": "IFIP Working Group 2.1, custodian of ALGOL from 1962, whose ALGOL X successor programme commissioned and convened the proposals - the parent is itself a WG 2.1 Working Paper (October 1965).",
+       "causal_claim": "Record Handling directly enabled by WG 2.1: the group posed the successor-language problem, convened the Princeton discussion the paper answers, and is the document's own vehicle and audience.",
+       "source_title": "Hoare, Record Handling, ALGOL Bulletin 21.3.6 (Nov 1965) / WG 2.1 Working Paper (Oct 1965), full text read this session",
+       "source_url": "http://archive.computerhistory.org/resources/text/algol/ACM_Algol_bulletin/1061032/p39-hoare.pdf"
+      },
+      "members": [
+       9
+      ],
+      "member_names": [
+       "IFIP WG 2.1 and the ALGOL X programme (1962)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "elliott-algol-hoare-1961-1963-1963",
+      "candidate": {
+       "name": "Elliott ALGOL (Hoare, 1961-1963)",
+       "year": 1963,
+       "domain": "programming languages",
+       "lens": "L20",
+       "type": "method",
+       "definition": "Hoare's own ALGOL 60 compiler for the Elliott 503 at Elliott Brothers, Borehamwood - the compiler-writing practice (symbol tables of variables, blocks, procedures) his Sec.4.5 application describes.",
+       "causal_claim": "Record Handling directly enabled by Hoare's Elliott ALGOL work: the creator lineage - the proposal's compiler-writing application (records holding 'the salient characteristics of variables, arrays, blocks, procedures, labels') is the author's own trade since 1961.",
+       "source_title": "Hoare, Record Handling, ALGOL Bulletin 21.3.6 (Nov 1965) / WG 2.1 Working Paper (Oct 1965), full text read this session",
+       "source_url": "http://archive.computerhistory.org/resources/text/algol/ACM_Algol_bulletin/1061032/p39-hoare.pdf"
+      },
+      "members": [
+       10
+      ],
+      "member_names": [
+       "Elliott ALGOL (Hoare, 1961-1963)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [
+     {
+      "candidate": {
+       "name": "EULER (Wirth & Weber, 1965)",
+       "year": 1965,
+       "domain": "programming languages",
+       "lens": "L2",
+       "type": "method",
+       "definition": "Wirth & Weber's generalization of ALGOL (Stanford CS-TR-65-20, April 1965), with its own reference concept and a generalized array structure.",
+       "causal_claim": "Record Handling directly enabled by EULER: named with CPL at Sec.5.3 for the reference concept, its array treatment compared at Sec.7.3, and its array generalization judged inadequate at Sec.9. Filed at its true year, 1965 - the parent's own year; expected to fall to resolve's year bound on the record.",
+       "source_title": "Hoare, Record Handling, ALGOL Bulletin 21.3.6 (Nov 1965) / WG 2.1 Working Paper (Oct 1965), full text read this session",
+       "source_url": "http://archive.computerhistory.org/resources/text/algol/ACM_Algol_bulletin/1061032/p39-hoare.pdf"
+      },
+      "reason": "dated on/after parent year 1965"
+     },
+     {
+      "candidate": {
+       "name": "Proposal on Trees (ALGOL Committee, Princeton, 1965)",
+       "year": 1965,
+       "domain": "programming languages",
+       "lens": "L6",
+       "type": "theory",
+       "definition": "The rival data-structuring scheme presented and discussed at the Princeton meeting of the ALGOL Committee (WG 2.1, May 1965), elaborating EULER's generalized array into tree structures addressed by numeric indices.",
+       "causal_claim": "Record Handling defined against the Princeton tree scheme: Sec.5.6 lists the proposal's five advantages over it (meaningful identifiers over numeric indices chief among them) and Sec.9 judges it 'somehow inadequate'. Filed at 1965; expected to fall to the year bound on the record.",
+       "source_title": "Hoare, Record Handling, ALGOL Bulletin 21.3.6 (Nov 1965) / WG 2.1 Working Paper (Oct 1965), full text read this session",
+       "source_url": "http://archive.computerhistory.org/resources/text/algol/ACM_Algol_bulletin/1061032/p39-hoare.pdf"
+      },
+      "reason": "dated on/after parent year 1965"
+     },
+     {
+      "candidate": {
+       "name": "Simula I",
+       "year": 1965,
+       "domain": "programming languages",
+       "lens": "L3",
+       "type": "other",
+       "definition": "Dahl & Nygaard's ALGOL-based simulation language (Norwegian Computing Centre), whose activity/entity records were being built in parallel with Hoare's proposal.",
+       "causal_claim": "Record Handling and Simula I are the 1965 parallel pair: the parent's Sec.4.2 addresses simulation directly yet names no Simula anywhere in its text - filed so the parallel is priced on the record. The Simula I node is dated 1965, the parent's own year; expected to fall to the year bound.",
+       "source_title": "Hoare, Record Handling, ALGOL Bulletin 21.3.6 (Nov 1965) / WG 2.1 Working Paper (Oct 1965), full text read this session",
+       "source_url": "http://archive.computerhistory.org/resources/text/algol/ACM_Algol_bulletin/1061032/p39-hoare.pdf"
+      },
+      "reason": "dated on/after parent year 1965"
      }
     ],
     "prefiltered": []
