@@ -19816,3 +19816,71 @@
  "sync_commit": "f0b98f10",
  "carried": "Session 123 continues with exp-256 (TX-2 computer, 1957). LINK-target verification records for Rao 1945 / Fisher 1922 / Fisher 1925 / Wald 1950 / Bhattacharyya 1943 and the TSV standing note all hash-verified byte-identical before AND after apply-verdicts and apply-verification (exp-238 lesson held; all five LINK targets omitted from the verification file). Rehearing conditions opened: Wald-at-Chentsov (geometry chapters shown to define invariance over Wald decision problems specifically); Csiszar-at-Chentsov (keyed to the 1972 book's bibliography surfacing). The 1964 connection note's Koszul flank is recorded in its verification notes as an open flank, not a finding."
 }
+
+{
+ "ts": "2026-11-28T13:05:00-07:00",
+ "event": "expansion_applied",
+ "session": 123,
+ "expansion": "256",
+ "parent": "tx-2-computer-mit-lincoln-laboratory-1957-1957",
+ "parent_name": "TX-2 computer (MIT Lincoln Laboratory, 1957)",
+ "parent_year": 1957,
+ "parent_depth": 7,
+ "date": "2026-11-28",
+ "brief_correction": "Two corrections, both caught before apply. (1) DOCUMENTS GOVERN over the brief's fact-index: the story that a TX-1 was designed and scaled back is FALSE on the primary Lincoln record - McKenzie (RLE-TR-627) states 'There was no TX-1'; the projected machine was always TX-2 and TX-0 was conceived as its half-scale testbed. TX-1 was dry-noted as a corrected non-item (L23), never filed. (2) The hand gate check caught a tally error in the verdicts builder's EXPECTATION table (Whirlwind expected 2.0, verdicts as written score 2.5 - Q6/Q7 partial, Q11 pass, Q12 partial): the expectation was corrected pre-apply, no verdict changed in substance - the standing clean pattern of exps 249/251/252/253/254. Also discharged here: exp-255's record named its checkpoint sync f0b98f10; this expansion's sync (e6891543) carries that record, per the house chain.",
+ "grounding": "Primary Lincoln record: McKenzie, TX-0 Computer History (MIT RLE-TR-627, June 1999; archive.org full text + dragonsweb.org mirror) - TX-0's design group (Papian group leader; Wesley Clark logical design; Ken Olsen circuits; Best & Mitchell memory), its two chartered purposes (test transistor circuitry as logic elements in a high-speed 5 MHz computer; test the 65,536-word core memory), operational April 1956, about 3,600 Philco L-5122 surface-barrier transistors, TX-2 construction begun on TX-0's success, and the spring-1958 physical transfer of the large memory from TX-0 to TX-2. Lincoln Laboratory archives inventory (Collection 31: TX-0/TX-2 reports, contract AF19(122)-458, Group 63) and Lincoln's 'Looking Back: The TX-2 Computer' (design published Feb 1957, report 6M-4713; commissioned June 1958; 36-bit; about 22,000 transistors; 64 index registers). Buxton's CHI 2005 Lincoln panel record: both TX-0 and TX-2 carried point-plotting display and light pen. Whirlwind/core-memory/MTC/SBT facts from Computer History Museum and patent records (Forrester filed 1951, granted 1956; MTC 1953; Whirlwind operational 20 Apr 1951, core installed 1953; Philco SBT 1953, first high-frequency junction transistor). Prior hearings searched before scouting: no existing nodes for any TX-2 candidate (all 10 filings new); 'Transistor' and 'Stored-program architecture' carry rejections at OTHER parents on the generic-fundamental ground - heard fresh here on the same discrimination, not treated as barred. WART: TX-2's own Feb 1957 paper (6M-4713) was not read cover-to-cover; grounding rests on the laboratory's own retrospective record - stated in TX-0's verification notes.",
+ "scout": "Document-grounded census, 10 filed + 23 dry notes (all 23 lenses accounted: filings at L1/L2/L10/L13/L20, argued dry notes elsewhere, incl. the L16 stored-program dry note and the L23 TX-1 correction). MiniLM embedder loaded normally (no TF-IDF fallback). Resolve run in the FOREGROUND and the save verified on disk: 10 raw, 0 dropped, 0 prefiltered, 10 distinct, 0 matched existing, 0 judge pairs. Hand gate check reproduced all 10 expected outcomes before the single apply (after the expectation-tally correction recorded above).",
+ "admissions": [
+  {
+   "name": "TX-0 computer (MIT Lincoln Laboratory, 1956)",
+   "score": 6.0,
+   "kind": "NEW",
+   "note": "The ancestor-modified archetype, judged by exp-247's own standard (the specific enabling step, not generic infrastructure): same logical designer (Wesley Clark), same group, direct scale-up (18 to 36 bits), both of TX-2's risky preconditions proven by TX-0's chartered tests, and the 65K-word memory physically transferred from TX-0 into TX-2 in spring 1958. Directness pass, Q1/Q2 pass, Q3 partial (Manchester 1953 / TRADIC 1954 multiples qualify necessity - they are not the channel). At exp-247 TX-0 was correctly 'a predecessor, not a channel' AT SKETCHPAD; at TX-2 itself it is the channel - the two pricings are consistent, each scoped to its parent."
+  }
+ ],
+ "notable_rejections": [
+  {
+   "name": "Whirlwind I computer (MIT, 1951)",
+   "score": 2.5,
+   "discrimination": "MEDIATED via TX-0: the real-time trunk reaches TX-2 through the TX-0 programme (team, technology proof, physical memory). Q11 passes (trunk centrality is not the gate's question; mediation is). Direct hearing assigned to TX-0's own expansion, now on the frontier."
+  },
+  {
+   "name": "Magnetic-core memory (Forrester, 1951)",
+   "score": 2.0,
+   "discrimination": "MEDIATED via TX-0: TX-2's store is not core memory in general but the specific 65,536-word unit TX-0 was chartered to check out and which was transferred into TX-2 in 1958. The technology's hearing belongs at TX-0/Whirlwind level."
+  },
+  {
+   "name": "Memory Test Computer (MIT, 1953)",
+   "score": 1.5,
+   "discrimination": "MEDIATED via TX-0 (chain MTC -> Whirlwind 1953 -> TX-0 1956 -> TX-2 1958); the final link carries the chain at this parent (exp-254 rule)."
+  },
+  {
+   "name": "Surface-barrier transistor (Philco, 1953)",
+   "score": 1.5,
+   "discrimination": "MEDIATED via TX-0: the L-5122 was specified under Lincoln subcontract FOR TX-0's circuit programme, proven there at 5 MHz; TX-2's logic continues that programme. The device's hearing belongs at TX-0's expansion."
+  },
+  {
+   "name": "Light gun (Whirlwind/SAGE display input device, c. 1951)",
+   "score": 1.5,
+   "discrimination": "MEDIATED via TX-0: TX-0 already carried display + light pen (Buxton panel record). The same discipline one level down as exp-247, where the pen at Sketchpad was mediated via TX-2."
+  },
+  {
+   "name": "MIT Lincoln Laboratory (founded 1951)",
+   "score": 1.5,
+   "discrimination": "Directness partial, fail-closed - NOT mediated (the lab directly employed the TX-2 group too): a carrier institution whose contribution runs through its artefacts (exps 247/253 formation pattern); no mechanism of the laboratory distinct from its machines is consumed by TX-2's design."
+  }
+ ],
+ "other_rejections_summary": "3 further rejections, all plain: Transistor (Bardeen, Brattain & Shockley, 1947) 1.0 - generic fundamental of the era (SS6.2); the specific carrier (SBT via TX-0) filed separately. SAGE / AN/FSQ-7 (c. 1956) 1.0 - the demand arena that created Lincoln's programme, but TX-2 is a deliberate departure from the SAGE machine line and consumes no SAGE mechanism (a requirement served is not a mechanism consumed). Williams-Kilburn tube (1947) 1.0 - prior state in person: the storage incumbent displaced upstream (MTC/Whirlwind/TX-0), never used or reacted against by TX-2. Total: 1 admission (NEW), 9 rejections (5 mediated via TX-0), 0 harvesting zeros this expansion.",
+ "totals_after": "393 nodes / 510 edges; expansions_done 256; provisional 375 / verified 18; budget 393/2000; cumulative 9,647 candidates seen, 6,359 rejections recorded, 31 argued harvesting zeros; merges 113.",
+ "frontier_next": [
+  "TX-0 computer (MIT Lincoln Laboratory, 1956)",
+  "4.3BSD Unix (1986)",
+  "Cantor, Beitraege (1895)",
+  "Display PostScript (1987)",
+  "Kalman filter (1960)",
+  "Chentsov, Category of mathematical statistics (1965)",
+  "Chentsov, Doklady note defining an affine flat connection (1964)"
+ ],
+ "sync_commit": "e6891543",
+ "carried": "SESSION 123 COMPLETE - session 124 NOT started (per brief). New rediscovery paths opened by exp-256's mediated rejections: Whirlwind, core memory, MTC, surface-barrier transistor, and the light gun all have their direct hearings assigned to TX-0's expansion, which now heads the frontier. Rehearing conditions carried from exp-255: Wald-at-Chentsov; Csiszar-at-Chentsov (keyed to the 1972 book's bibliography); the 1964-note Koszul flank. TSV standing note re-verified byte-identical (61e2b441604b) after every apply of this session - untouched, owner's accept-vs-repair decision still pending. All five exp-255 LINK targets' verification records likewise hash-identical across both applies (exp-238 lesson held throughout)."
+}
