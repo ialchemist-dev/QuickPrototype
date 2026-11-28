@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-11-28T20:38:54+00:00",
-  "expansions_done": 261,
-  "raw_candidates_seen": 9712,
+  "updated_at": "2026-11-28T20:51:10+00:00",
+  "expansions_done": 262,
+  "raw_candidates_seen": 9724,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -39898,6 +39898,76 @@
     "name": "Kronecker's finitist programme at Berlin (1880s)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-11-28T20:38:34+00:00"
+   },
+   {
+    "parent_id": "display-postscript-adobe-next-1987-1987",
+    "name": "Interpress (Xerox PARC, 1982)",
+    "reason": "mediated_via: PostScript (Adobe, 1984)",
+    "at": "2026-11-28T20:50:54+00:00",
+    "mediated_via": "PostScript (Adobe, 1984)"
+   },
+   {
+    "parent_id": "display-postscript-adobe-next-1987-1987",
+    "name": "JaM (Gaffney, Newell & Warnock, Xerox PARC, 1978)",
+    "reason": "mediated_via: Interpress (Xerox PARC, 1982)",
+    "at": "2026-11-28T20:50:54+00:00",
+    "mediated_via": "Interpress (Xerox PARC, 1982)"
+   },
+   {
+    "parent_id": "display-postscript-adobe-next-1987-1987",
+    "name": "Press format (Sproull & Newman, Xerox PARC, 1976)",
+    "reason": "mediated_via: Interpress (Xerox PARC, 1982)",
+    "at": "2026-11-28T20:50:54+00:00",
+    "mediated_via": "Interpress (Xerox PARC, 1982)"
+   },
+   {
+    "parent_id": "display-postscript-adobe-next-1987-1987",
+    "name": "NeWS (Gosling & Rosenthal, Sun Microsystems, 1986)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-28T20:50:54+00:00"
+   },
+   {
+    "parent_id": "display-postscript-adobe-next-1987-1987",
+    "name": "X Window System (Scheifler & Gettys, MIT, 1984)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-28T20:50:54+00:00"
+   },
+   {
+    "parent_id": "display-postscript-adobe-next-1987-1987",
+    "name": "QuickDraw (Atkinson, Apple, 1984)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-28T20:50:54+00:00"
+   },
+   {
+    "parent_id": "display-postscript-adobe-next-1987-1987",
+    "name": "Forth (Moore, 1970)",
+    "reason": "mediated_via: PostScript (Adobe, 1984)",
+    "at": "2026-11-28T20:50:54+00:00",
+    "mediated_via": "PostScript (Adobe, 1984)"
+   },
+   {
+    "parent_id": "display-postscript-adobe-next-1987-1987",
+    "name": "Alto (Xerox PARC, 1973)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-28T20:50:54+00:00"
+   },
+   {
+    "parent_id": "display-postscript-adobe-next-1987-1987",
+    "name": "NeXT's window-system requirement (NeXT, 1985)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-28T20:50:54+00:00"
+   },
+   {
+    "parent_id": "display-postscript-adobe-next-1987-1987",
+    "name": "Adobe Systems (Warnock & Geschke, 1982)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-28T20:50:54+00:00"
+   },
+   {
+    "parent_id": "display-postscript-adobe-next-1987-1987",
+    "name": "Apple LaserWriter (Apple, 1985)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-28T20:50:54+00:00"
    }
   ]
  },
@@ -49561,7 +49631,7 @@
    "prior_state": "Device-level display drawing (QuickDraw, Xlib) unrelated to the printer's language.",
    "status": "provisional",
    "depth": 8,
-   "expanded": false,
+   "expanded": true,
    "priority": 5.0,
    "sources": [
     {
@@ -51528,6 +51598,35 @@
    },
    "merged_into": null,
    "created_at": "2026-11-28T20:38:34+00:00"
+  },
+  "postscript-adobe-1984-1984": {
+   "id": "postscript-adobe-1984-1984",
+   "name": "PostScript (Adobe, 1984)",
+   "aliases": [],
+   "year": 1984,
+   "domain": "graphics systems",
+   "type": "technology",
+   "definition": "Adobe's page description language (Warnock, Geschke, Brotz, Taft, Paxton, 1982-84): a stack-based, Turing-complete programming language with a single device-independent imaging model - paths, strokes, fills, clipping, coordinate transforms, and a font machinery - interpreted identically by every licensed printer; the de facto standard of electronic publishing from 1984.",
+   "bottleneck": "Before PostScript, every output device was driven in its own device-level command stream, so a page's appearance had to be re-implemented device by device, because no device-independent imaging language existed.",
+   "leap": "PostScript (Adobe, 1984) made the page a program: a stack-based, Turing-complete language carrying one device-independent imaging model - paths, strokes, fills, clipping paths, coordinate transformations, and a resolution-independent font machinery - interpreted identically by every licensed device, and within three years the de facto standard of electronic publishing.",
+   "prior_state": "Device-specific printer command streams; PARC's Interpress powerful but locked inside Xerox; screen graphics and print graphics separate crafts with separate code.",
+   "status": "provisional",
+   "depth": 9,
+   "expanded": false,
+   "priority": 6.5,
+   "sources": [
+    {
+     "title": "Display PostScript (Wikipedia): 'a 2D graphics engine system that uses the PostScript imaging model and language'; Warnock, 'The Origins of PostScript', IEEE Annals of the History of Computing (2018); run-01 exp-204 rejection record (PostScript mediated via Display PostScript)",
+     "url": "https://en.wikipedia.org/wiki/Display_PostScript"
+    }
+   ],
+   "verification": {
+    "outcome": "provisional",
+    "notes": "ADMITTED at exp-262 (Display PostScript expansion), score 6.5 - the strongest admission of session 126. Channel: wholesale consumption. The parent is defined by its own record as 'Adobe's extension of the PostScript imaging model to interactive displays'; the DPS design record (reference documentation summarized in the Display PostScript article) states the system 'uses the PostScript imaging model and language', and every DPS addition (multiple execution contexts, incremental display without showpage, interaction/hit detection, encoded integer names, bitmap font caching, halftone phase, pswrap) is an addition TO this candidate's language, dictionaries and font machinery. Attack 1 (mediation via Interpress): the imaging model was designed at PARC as Interpress, so is the true consumed artefact Interpress? Answered on the record: DPS implements the PostScript language - its published semantics, dictionaries and font machinery - not the Interpress specification, which was never a licensed product; Interpress's channel into the parent runs through PostScript and was rejected at this same parent as mediated via PostScript. The mediation chain is carried by its cited final link (standing precedent). Attack 2 (multiple caps necessity): NeWS (Sun, 1986) put a PostScript interpreter in a window system a year earlier - priced honestly as Q3 partial: what was substitutable was the vendor of the display extension, not the base, since NeWS itself is built on this candidate; the parent's own exp-204 verification already carries NeWS as its Q3 cap, consistently. Attack 3 (identity/scope): is the admitted object the language or the imaging model? Both are one artefact here (the Red Book specifies them together), and DPS consumes both. Prior record discharged: at exp-204 PostScript was rejected at NeXTSTEP as mediated_via Display PostScript - this expansion is its assigned direct hearing, at the mediator's own expansion, and it is admitted. Grounding scope (honest): the PostScript Language Reference Manual itself was not read cover-to-cover in this session; the pricing rests on Warnock's 2018 retrospective history (read), the reference record's design/history accounts, the CHM history, BYTE's contemporaneous November 1988 account, and the graph's own exp-204 records. Fresh admission, marked provisional per RUNBOOK section 6.",
+    "at": "2026-11-28T20:51:10+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-11-28T20:50:54+00:00"
   }
  },
  "edges": [
@@ -102114,6 +102213,103 @@
     "mediator": null,
     "evidence": "Mediation attack considered and answered on the record: the 1885 Prinzipien manuscript sits between 1883 and 1895 in time, but the ordinal channel does not run through it - the manuscript itself restates the Grundlagen's Anzahl, and it is the author's own unpublished draft, heard separately at this parent and rejected as the parent's own earlier form. No third-party milestone mediates. The cardinal half of the parent does not descend from the Grundlagen and is not claimed for this edge; the edge is priced on the ordinal channel, which is load-bearing for Part II entire."
    }
+  },
+  {
+   "predecessor_id": "postscript-adobe-1984-1984",
+   "successor_id": "display-postscript-adobe-next-1987-1987",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "Before PostScript there was no way at all to describe a page once and image it on arbitrary devices - the capability the parent exists to carry to the screen. The parent's own definition states the dependence: DPS 'uses the PostScript imaging model and language' to generate on-screen graphics.",
+     "source": "Display PostScript (Wikipedia), Design and History sections",
+     "falsification": "Dies if a pre-1984 device-independent imaging language in shipped products is produced; Interpress was never shipped outside Xerox and is heard separately at this parent."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked a whole space: desktop publishing entire, and - the parent's case - every later system built on the model (Display PostScript, then PDF's imaging model, then Quartz). One model, many surfaces.",
+     "source": "PostScript (Wikipedia), History; Warnock, 'The Origins of PostScript', IEEE Annals (2018)",
+     "falsification": "Dies if the model's descendants are shown to be independent re-inventions; the record (PDF as PostScript's descendant, Quartz implementing the PDF imaging model) is a documented descent."
+    },
+    "Q3": {
+     "verdict": "partial",
+     "evidence": "Necessity is strong but honestly capped: NeWS (1986) proves a PostScript display system could be built by another team - but NeWS itself is built on PostScript, so for the imaging model and language there was no substitute in 1987; what was substitutable was the vendor of the display extension. Partial, priced as at the parent's own exp-204 verification.",
+     "source": "Display PostScript (Wikipedia), Design and History sections",
+     "falsification": ""
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "It collapsed the cost of targeting a new output device from a re-implementation to a licence, but no clean order-of-magnitude figure is in the record; partial.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "fail",
+     "evidence": "It made nothing unobservable measurable; imaging fidelity is not measurement.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "The imaging model - stencil/paint with paths, clipping and transforms - is the explanatory model by which page and screen appearance are deliberately designed; BYTE's contemporaneous account prices the parent exactly as 'write the display portions of their applications just once' under this model.",
+     "source": "BYTE, November 1988, NeXT review, Display PostScript section",
+     "falsification": "Dies if the model is shown to be Interpress's unchanged - the model is indeed largely Interpress's, which is why Interpress is heard at this parent; but the artefact the parent consumes is PostScript's shipped form of it, dictionaries, fonts and all."
+    },
+    "Q7": {
+     "verdict": "pass",
+     "evidence": "PostScript is the canonical composability artefact of its decade: a published language specification (the Red Book) that printers, applications and later systems build on without understanding interpreter internals.",
+     "source": "PostScript (Wikipedia), History; Warnock, 'The Origins of PostScript', IEEE Annals (2018)",
+     "falsification": "Dies if the specification had stayed proprietary and unlicensed; Adobe's licensing programme is the documented opposite."
+    },
+    "Q8": {
+     "verdict": "pass",
+     "evidence": "Its reach ran far beyond printing: display systems (the parent), document formats (PDF), and the imaging models of later window systems (Quartz 2D implements the PDF/PostScript model).",
+     "source": "Display PostScript (Wikipedia), Design and History sections",
+     "falsification": "Dies if those systems are shown to derive from a different model; the c2/reference record states Quartz implements the PDF imaging model, PDF being PostScript without the programming language."
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "Iteration over output devices became fast (one program, many devices), but the interactive feedback loop is the parent's own addition, not PostScript's; partial.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "pass",
+     "evidence": "By 1987 PostScript had displaced device-specific command streams as the default path for quality printing - Warnock: 'from 1984 to 1987, the use of PostScript by printer manufacturers grew to the point that it became the de facto standard'.",
+     "source": "Warnock (2018)",
+     "falsification": "Dies if printer makers are shown to have kept proprietary streams as the default past 1987; the licensing record says otherwise."
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "A trunk node by any reading: the parent is unintelligible except as its extension, and the model's line runs Press -> Interpress -> PostScript -> DPS -> PDF.",
+     "source": "PostScript (Wikipedia), History; Warnock, 'The Origins of PostScript', IEEE Annals (2018)",
+     "falsification": "Dies if the parent is shown to implement a different language that merely shares the name; its reference documentation is the PostScript language plus stated extensions."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "The baseline reset was permanent for print; for the display side it was later itself displaced (by bitmap window servers and Quartz), so irreversibility is priced partial across the model's whole career.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 6.5,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-11-28T20:50:54+00:00",
+   "leap": {
+    "prior_state": "Device-level display drawing (QuickDraw, Xlib) unrelated to the printer's language: what a program drew for the screen had to be drawn again, differently, for print, and WYSIWYG was an approximation; every window system had its own immediate-mode graphics model and none offered a device-independent imaging model shared with print.",
+    "jump": "Display PostScript (1987), developed by Adobe with NeXT's collaboration, extended the PostScript imaging model to the interactive display: multiple execution contexts (one per window, independently or shared), incremental display as instructions arrive instead of at showpage, interaction support including hit detection, encoded integer names for speed, bitmap font caching for low-resolution screens, halftone phase for scrolling, and the pswrap tool binding PostScript procedures to C - one interpreted imaging language for screen and printer, first licensed by NeXT in September 1987 as the drawing engine of NeXTSTEP's window system.",
+    "date": 1987
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove PostScript and there is no Display PostScript to extend: the parent is defined, by its own record, as the extension of this artefact's imaging model and language to a new surface; every one of its additions (contexts, incremental display, pswrap) is an addition TO this language.",
+    "mediator": null,
+    "evidence": "Mediation attack via Interpress considered and answered: DPS implements the PostScript language - its dictionaries, font machinery, and published semantics - not the Interpress specification, which was never a licensed product and differs in exactly the machinery DPS inherits. Interpress's channel into the parent runs through PostScript, which is why Interpress is rejected at this parent as mediated via PostScript. The exp-204 record assigned this hearing here: PostScript was rejected at NeXTSTEP as 'mediated_via: Display PostScript', i.e. the graph already prices DPS as the proximate carrier of PostScript into everything downstream."
+   }
   }
  ],
  "merge_log": [
@@ -103472,6 +103668,18 @@
     "cosine": 0.8972
    },
    "reason": "Same artifact under a fuller name: the candidate 'Brown Corpus (Kucera & Francis, 1964)' and the existing node 'Brown Corpus' are both the Brown University Standard Corpus of Present-Day American English (Francis & Kucera, 1964) - one million words of 1961 prose keyed by hand; the candidate's definition and the node's definition describe the same sampling frame and the same artifact."
+  },
+  {
+   "at": "2026-11-28T20:43:01+00:00",
+   "from_id": "cand:Alto (Xerox PARC, 1973)",
+   "into_id": "alto-1973",
+   "signals": [
+    "judge"
+   ],
+   "scores": {
+    "cosine": 0.742
+   },
+   "reason": "Same artefact: the Xerox Alto workstation of 1973 (PARC, Thacker et al.) - identical year, type (device), and referent; the candidate's fuller name is a name variant of the node's 'Alto'."
   }
  ],
  "expansions": {
@@ -436215,6 +436423,720 @@
     "prefiltered": []
    },
    "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "display-postscript-adobe-next-1987-1987": {
+   "raw_candidates": [
+    {
+     "name": "PostScript (Adobe, 1984)",
+     "year": 1984,
+     "domain": "graphics systems",
+     "lens": "L1",
+     "type": "technology",
+     "definition": "Adobe's page description language (Warnock, Geschke, Brotz, Taft, Paxton, 1982-84): a stack-based, Turing-complete programming language with a single device-independent imaging model - paths, strokes, fills, clipping, coordinate transforms, and a font machinery - interpreted identically by every licensed printer; the de facto standard of electronic publishing from 1984.",
+     "causal_claim": "Display PostScript directly extends PostScript: the parent's own definition is 'Adobe's extension of the PostScript imaging model to interactive displays' - the language, the imaging model, the dictionaries and the font machinery are consumed wholesale, and the parent's entire contribution is the set of display additions (multiple contexts, incremental display, interaction support, encoded names, bitmap font caching, pswrap) built on that consumed base. At NeXTSTEP's expansion (exp-204) PostScript was rejected as mediated via Display PostScript; this is its assigned direct hearing, at the mediator's own expansion.",
+     "source_title": "Display PostScript (Wikipedia): 'a 2D graphics engine system that uses the PostScript imaging model and language'; Warnock, 'The Origins of PostScript', IEEE Annals of the History of Computing (2018); run-01 exp-204 rejection record (PostScript mediated via Display PostScript)",
+     "source_url": "https://en.wikipedia.org/wiki/Display_PostScript"
+    },
+    {
+     "name": "Interpress (Xerox PARC, 1982)",
+     "year": 1982,
+     "domain": "graphics systems",
+     "lens": "L2",
+     "type": "technology",
+     "definition": "Xerox PARC's page description language (Warnock & Sproull, developed 1980-82, published 1985): a device-independent imaging language for the Star system's laser printers, designed inside Xerox as the successor to the Press format - the direct ancestor of PostScript, which Warnock and Geschke rebuilt in simpler, marketable form at Adobe after Xerox declined to commercialize it.",
+     "causal_claim": "Filed as the ancestor one level up: whatever of Interpress lives in Display PostScript arrives as PostScript - the shipped language whose semantics, dictionaries and font machinery DPS extends is Adobe's 1984 artefact, not PARC's internal one (Interpress was never a licensed product and DPS implements the PostScript language reference, not the Interpress specification). Mediated via PostScript.",
+     "source_title": "Warnock, 'The Origins of PostScript' (2018): the 11-year sequence E&S -> JaM -> Interpress -> PostScript; PostScript (Wikipedia): 'created a simpler language, similar to Interpress, called PostScript'",
+     "source_url": "https://en.wikipedia.org/wiki/PostScript"
+    },
+    {
+     "name": "JaM (Gaffney, Newell & Warnock, Xerox PARC, 1978)",
+     "year": 1978,
+     "domain": "graphics systems",
+     "lens": "L2",
+     "type": "technology",
+     "definition": "'John and Martin' - the interactive graphics language written at Xerox PARC in 1978 by John Gaffney and Martin Newell (with Warnock's line of work from Evans & Sutherland), used for VLSI design and the investigation of type and graphics printing; the research vehicle that evolved into Interpress.",
+     "causal_claim": "Filed as the deepest PARC ancestor in the documented line: JaM 'later evolved and expanded into the Interpress language' (the reference record's words), and Interpress reaches this parent only through PostScript. Mediated via Interpress (and thereby via PostScript); the chain is carried by its proximate link.",
+     "source_title": "PostScript (Wikipedia), History: 'In 1978, John Gaffney and Martin Newell then at Xerox PARC wrote JaM... This work later evolved and expanded into the Interpress language'; Warnock (2018)",
+     "source_url": "https://en.wikipedia.org/wiki/PostScript"
+    },
+    {
+     "name": "Press format (Sproull & Newman, Xerox PARC, 1976)",
+     "year": 1976,
+     "domain": "graphics systems",
+     "lens": "L2",
+     "type": "technology",
+     "definition": "PARC's first laser-printer page format (Bob Sproull & William Newman, 1975-76): a data format - not a language - for describing page images, used in the Xerox Star line; its inflexibility is what the Interpress effort was mounted to succeed.",
+     "causal_claim": "Filed as the line's origin: Press is the artefact Interpress was created to replace, and it reaches Display PostScript only through Interpress and PostScript in succession. A data format the lineage twice transformed is an ancestor at two removes, not a consumed mechanism. Mediated via Interpress.",
+     "source_title": "PostScript (Wikipedia), History: 'researchers at Xerox PARC had developed the first laser printer... Bob Sproull and William Newman developed the Press format... But Press, a data format rather than a language, lacked flexibility, and PARC mounted the Interpress effort to create a successor'",
+     "source_url": "https://en.wikipedia.org/wiki/PostScript"
+    },
+    {
+     "name": "NeWS (Gosling & Rosenthal, Sun Microsystems, 1986)",
+     "year": 1986,
+     "domain": "graphics systems",
+     "lens": "L6",
+     "type": "technology",
+     "definition": "Sun's Network extensible Window System (James Gosling & David Rosenthal, announced 1986): a window system built around a PostScript interpreter, with PostScript extended for windows, events and lightweight processes - the first system to put a PostScript imaging model at the center of an interactive display, a year before Display PostScript's release.",
+     "causal_claim": "Filed as the parallel multiple and the parent's standing Q3 cap (already priced in the parent's own verification at exp-204: 'Sun's NeWS had put a PostScript interpreter at the center of a window system in 1986, a year before this artifact'). But NeWS is Sun's independent implementation on the same base: the contemporaneous record shows Sun and Adobe developing in parallel and deliberately avoiding each other's intellectual property; Display PostScript descends from Adobe's own PostScript display work ('Early versions of PostScript display systems were developed at Adobe Systems'), not from NeWS code, documents or design. A multiple that proves ripeness is verification evidence, not ancestry.",
+     "source_title": "Display PostScript (Wikipedia), History and Design; wiki.c2.com, Display Postscript: 'Sun and Adobe worked quite hard to avoid stepping on each other's intellectual-property toes during that period'; run-01 exp-204 verification record for the parent node",
+     "source_url": "https://en.wikipedia.org/wiki/Display_PostScript"
+    },
+    {
+     "name": "X Window System (Scheifler & Gettys, MIT, 1984)",
+     "year": 1984,
+     "domain": "graphics systems",
+     "lens": "L6",
+     "type": "technology",
+     "definition": "The network-transparent window system from MIT Project Athena (1984; X11 in 1987): device-level drawing primitives (Xlib) exposed over a protocol - the incumbent display architecture of the Unix workstation world into which Display PostScript was released, and its standing competitor.",
+     "causal_claim": "Filed as the incumbent defined-against: the parent's stored prior_state names the X model ('Device-level display drawing (QuickDraw, Xlib) unrelated to the printer's language') as exactly what it replaced. Display PostScript extracts no X mechanism - its answer to X is a different imaging model altogether, later bolted onto X as an extension by others. Defined-against without extraction; the correction relation tested and not met.",
+     "source_title": "Display PostScript node record (run-01 graph.json), prior_state; X Window System reference record",
+     "source_url": "https://en.wikipedia.org/wiki/Display_PostScript"
+    },
+    {
+     "name": "QuickDraw (Atkinson, Apple, 1984)",
+     "year": 1984,
+     "domain": "graphics systems",
+     "lens": "L6",
+     "type": "technology",
+     "definition": "Bill Atkinson's graphics library for the Macintosh (1984): immediate-mode, device-level drawing (regions, patterns, BitBlt) in ROM - the canonical screen-only imaging model of the parent's moment, named in the parent's stored prior_state.",
+     "causal_claim": "Filed as the prior state in person: the parent's own record names QuickDraw as the device-level display drawing its leap superseded ('what a program drew for display had to be drawn again, differently, for print'). The state a parent jumped FROM is not its ancestor (exps 248/250/251/255/259). No QuickDraw mechanism is consumed by Display PostScript.",
+     "source_title": "Display PostScript node record (run-01 graph.json), prior_state and bottleneck",
+     "source_url": "https://en.wikipedia.org/wiki/Display_PostScript"
+    },
+    {
+     "name": "Forth (Moore, 1970)",
+     "year": 1970,
+     "domain": "programming languages",
+     "lens": "L19",
+     "type": "technology",
+     "definition": "Charles Moore's stack-based programming language (from 1968-70): postfix notation, a dictionary of words, threaded execution - the model PostScript's language design visibly follows ('based on a stack machine similar to the Forth programming language').",
+     "causal_claim": "Filed as the cross-field import at one remove: whatever Forth contributed to Display PostScript - the stack machine, the dictionary - arrived inside PostScript, whose language DPS adopts unchanged. The import's hearing belongs to PostScript's own expansion. Mediated via PostScript.",
+     "source_title": "Display PostScript (Wikipedia), Design: 'the underlying model of PS was based on a stack machine similar to the Forth programming language'; PostScript (Wikipedia), Influenced by: Mesa, Interpress, Lisp, FORTH",
+     "source_url": "https://en.wikipedia.org/wiki/Display_PostScript"
+    },
+    {
+     "name": "Alto (Xerox PARC, 1973)",
+     "year": 1973,
+     "domain": "computing machinery",
+     "lens": "L9",
+     "type": "device",
+     "definition": "Xerox PARC's bitmapped-display workstation (1973): the machine that established the interactive bitmap display, the mouse-and-windows interaction style, and the research culture in which Warnock worked from 1978 - an existing node in this graph.",
+     "causal_claim": "Filed as a LINK hearing: the Alto formed the world the parent's makers came from, but Display PostScript consumes no Alto mechanism - it is software that ran on NeXT and Sun hardware, and by 1987 the bitmapped display was the generic substrate of every workstation, not a specific enabling step supplied by a 1973 machine. Formation/arena, priced on this edge's verdicts only.",
+     "source_title": "Alto node record (run-01 graph.json); Warnock (2018) on joining PARC in 1978",
+     "source_url": "https://en.wikipedia.org/wiki/PostScript"
+    },
+    {
+     "name": "NeXT's window-system requirement (NeXT, 1985)",
+     "year": 1985,
+     "domain": "graphics systems",
+     "lens": "L21",
+     "type": "institution",
+     "definition": "NeXT's founding requirement (1985-87) for a window system whose drawing would be its new machine's face: the demand that took Adobe's in-house PostScript display work into collaboration and produced 'the official DPS system' - NeXT became the first licensee in September 1987 and built NeXTSTEP's windowing engine on it.",
+     "causal_claim": "Filed as the institutional demand: it posed the deadline and the first customer, but the parent's own record already prices NeXT inside the parent itself (the node is 'Adobe & NeXT, 1987', 'developed with NeXT's collaboration'), and Adobe's display work predates the collaboration ('Early versions of PostScript display systems were developed at Adobe Systems'). A commissioning customer whose name is on the artefact is formation in its strongest form, still formation - and here it is also the parent's own substance, priced in its record (exps 253/256/258/259 discipline).",
+     "source_title": "Display PostScript (Wikipedia), History; Display PostScript node record (run-01 graph.json)",
+     "source_url": "https://en.wikipedia.org/wiki/Display_PostScript"
+    },
+    {
+     "name": "Adobe Systems (Warnock & Geschke, 1982)",
+     "year": 1982,
+     "domain": "graphics systems",
+     "lens": "L21",
+     "type": "institution",
+     "definition": "The company Warnock and Geschke founded in December 1982 after Xerox declined to commercialize Interpress: the house that built PostScript, then Display PostScript, and licensed both - the parent's own maker.",
+     "causal_claim": "Filed as the carrier institution: the parent's own house, acting through the artefacts filed separately at L1/L2. An institution that acts through its named products is priced on those products' edges; as an institution it is the parent's formation, not a mechanism it consumed (exps 256/257/258/260 discipline - carrier institution, partial directness fail-closed, expressly not mediated).",
+     "source_title": "Computer History Museum, 'PostScript: A Digital Printing Press' (Adobe founded December 1982); Warnock (2018)",
+     "source_url": "https://computerhistory.org/blog/postscript-a-digital-printing-press/"
+    },
+    {
+     "name": "Apple LaserWriter (Apple, 1985)",
+     "year": 1985,
+     "domain": "computing machinery",
+     "lens": "L22",
+     "type": "device",
+     "definition": "The first PostScript laser printer (January 1985): the machine whose installed base, with the Macintosh and PageMaker, created desktop publishing - the market fact that by 1987 made 'one imaging model for screen and printer' a proposition with paying customers on both sides.",
+     "causal_claim": "Filed as the timeliness condition: it ripened the parent's market, but Display PostScript consumes no LaserWriter mechanism - it is software whose printer-side partners were the whole PostScript printer ecosystem, not this machine. A cost/availability condition that times a leap is background the gate prices, not an enabler artefact (the L22 lens's stated expectation).",
+     "source_title": "IEEE Spectrum, ''PostScript' prints anything: a case history' (May 1988): the LaserWriter introduced January 1985; CHM, PostScript history",
+     "source_url": "https://spectrum.ieee.org/adobe-postscript/to-probe-further"
+    }
+   ],
+   "resolution": {
+    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+    "distinct": [
+     {
+      "cand_id": "postscript-adobe-1984-1984",
+      "candidate": {
+       "name": "PostScript (Adobe, 1984)",
+       "year": 1984,
+       "domain": "graphics systems",
+       "lens": "L1",
+       "type": "technology",
+       "definition": "Adobe's page description language (Warnock, Geschke, Brotz, Taft, Paxton, 1982-84): a stack-based, Turing-complete programming language with a single device-independent imaging model - paths, strokes, fills, clipping, coordinate transforms, and a font machinery - interpreted identically by every licensed printer; the de facto standard of electronic publishing from 1984.",
+       "causal_claim": "Display PostScript directly extends PostScript: the parent's own definition is 'Adobe's extension of the PostScript imaging model to interactive displays' - the language, the imaging model, the dictionaries and the font machinery are consumed wholesale, and the parent's entire contribution is the set of display additions (multiple contexts, incremental display, interaction support, encoded names, bitmap font caching, pswrap) built on that consumed base. At NeXTSTEP's expansion (exp-204) PostScript was rejected as mediated via Display PostScript; this is its assigned direct hearing, at the mediator's own expansion.",
+       "source_title": "Display PostScript (Wikipedia): 'a 2D graphics engine system that uses the PostScript imaging model and language'; Warnock, 'The Origins of PostScript', IEEE Annals of the History of Computing (2018); run-01 exp-204 rejection record (PostScript mediated via Display PostScript)",
+       "source_url": "https://en.wikipedia.org/wiki/Display_PostScript"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "PostScript (Adobe, 1984)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "interpress-xerox-parc-1982-1982",
+      "candidate": {
+       "name": "Interpress (Xerox PARC, 1982)",
+       "year": 1982,
+       "domain": "graphics systems",
+       "lens": "L2",
+       "type": "technology",
+       "definition": "Xerox PARC's page description language (Warnock & Sproull, developed 1980-82, published 1985): a device-independent imaging language for the Star system's laser printers, designed inside Xerox as the successor to the Press format - the direct ancestor of PostScript, which Warnock and Geschke rebuilt in simpler, marketable form at Adobe after Xerox declined to commercialize it.",
+       "causal_claim": "Filed as the ancestor one level up: whatever of Interpress lives in Display PostScript arrives as PostScript - the shipped language whose semantics, dictionaries and font machinery DPS extends is Adobe's 1984 artefact, not PARC's internal one (Interpress was never a licensed product and DPS implements the PostScript language reference, not the Interpress specification). Mediated via PostScript.",
+       "source_title": "Warnock, 'The Origins of PostScript' (2018): the 11-year sequence E&S -> JaM -> Interpress -> PostScript; PostScript (Wikipedia): 'created a simpler language, similar to Interpress, called PostScript'",
+       "source_url": "https://en.wikipedia.org/wiki/PostScript"
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "Interpress (Xerox PARC, 1982)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "jam-gaffney-newell-warnock-xerox-parc-1978-1978",
+      "candidate": {
+       "name": "JaM (Gaffney, Newell & Warnock, Xerox PARC, 1978)",
+       "year": 1978,
+       "domain": "graphics systems",
+       "lens": "L2",
+       "type": "technology",
+       "definition": "'John and Martin' - the interactive graphics language written at Xerox PARC in 1978 by John Gaffney and Martin Newell (with Warnock's line of work from Evans & Sutherland), used for VLSI design and the investigation of type and graphics printing; the research vehicle that evolved into Interpress.",
+       "causal_claim": "Filed as the deepest PARC ancestor in the documented line: JaM 'later evolved and expanded into the Interpress language' (the reference record's words), and Interpress reaches this parent only through PostScript. Mediated via Interpress (and thereby via PostScript); the chain is carried by its proximate link.",
+       "source_title": "PostScript (Wikipedia), History: 'In 1978, John Gaffney and Martin Newell then at Xerox PARC wrote JaM... This work later evolved and expanded into the Interpress language'; Warnock (2018)",
+       "source_url": "https://en.wikipedia.org/wiki/PostScript"
+      },
+      "members": [
+       2
+      ],
+      "member_names": [
+       "JaM (Gaffney, Newell & Warnock, Xerox PARC, 1978)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "press-format-sproull-newman-xerox-parc-1976-1976",
+      "candidate": {
+       "name": "Press format (Sproull & Newman, Xerox PARC, 1976)",
+       "year": 1976,
+       "domain": "graphics systems",
+       "lens": "L2",
+       "type": "technology",
+       "definition": "PARC's first laser-printer page format (Bob Sproull & William Newman, 1975-76): a data format - not a language - for describing page images, used in the Xerox Star line; its inflexibility is what the Interpress effort was mounted to succeed.",
+       "causal_claim": "Filed as the line's origin: Press is the artefact Interpress was created to replace, and it reaches Display PostScript only through Interpress and PostScript in succession. A data format the lineage twice transformed is an ancestor at two removes, not a consumed mechanism. Mediated via Interpress.",
+       "source_title": "PostScript (Wikipedia), History: 'researchers at Xerox PARC had developed the first laser printer... Bob Sproull and William Newman developed the Press format... But Press, a data format rather than a language, lacked flexibility, and PARC mounted the Interpress effort to create a successor'",
+       "source_url": "https://en.wikipedia.org/wiki/PostScript"
+      },
+      "members": [
+       3
+      ],
+      "member_names": [
+       "Press format (Sproull & Newman, Xerox PARC, 1976)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "news-gosling-rosenthal-sun-microsystems-1986-1986",
+      "candidate": {
+       "name": "NeWS (Gosling & Rosenthal, Sun Microsystems, 1986)",
+       "year": 1986,
+       "domain": "graphics systems",
+       "lens": "L6",
+       "type": "technology",
+       "definition": "Sun's Network extensible Window System (James Gosling & David Rosenthal, announced 1986): a window system built around a PostScript interpreter, with PostScript extended for windows, events and lightweight processes - the first system to put a PostScript imaging model at the center of an interactive display, a year before Display PostScript's release.",
+       "causal_claim": "Filed as the parallel multiple and the parent's standing Q3 cap (already priced in the parent's own verification at exp-204: 'Sun's NeWS had put a PostScript interpreter at the center of a window system in 1986, a year before this artifact'). But NeWS is Sun's independent implementation on the same base: the contemporaneous record shows Sun and Adobe developing in parallel and deliberately avoiding each other's intellectual property; Display PostScript descends from Adobe's own PostScript display work ('Early versions of PostScript display systems were developed at Adobe Systems'), not from NeWS code, documents or design. A multiple that proves ripeness is verification evidence, not ancestry.",
+       "source_title": "Display PostScript (Wikipedia), History and Design; wiki.c2.com, Display Postscript: 'Sun and Adobe worked quite hard to avoid stepping on each other's intellectual-property toes during that period'; run-01 exp-204 verification record for the parent node",
+       "source_url": "https://en.wikipedia.org/wiki/Display_PostScript"
+      },
+      "members": [
+       4
+      ],
+      "member_names": [
+       "NeWS (Gosling & Rosenthal, Sun Microsystems, 1986)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "x-window-system-scheifler-gettys-mit-1984-1984",
+      "candidate": {
+       "name": "X Window System (Scheifler & Gettys, MIT, 1984)",
+       "year": 1984,
+       "domain": "graphics systems",
+       "lens": "L6",
+       "type": "technology",
+       "definition": "The network-transparent window system from MIT Project Athena (1984; X11 in 1987): device-level drawing primitives (Xlib) exposed over a protocol - the incumbent display architecture of the Unix workstation world into which Display PostScript was released, and its standing competitor.",
+       "causal_claim": "Filed as the incumbent defined-against: the parent's stored prior_state names the X model ('Device-level display drawing (QuickDraw, Xlib) unrelated to the printer's language') as exactly what it replaced. Display PostScript extracts no X mechanism - its answer to X is a different imaging model altogether, later bolted onto X as an extension by others. Defined-against without extraction; the correction relation tested and not met.",
+       "source_title": "Display PostScript node record (run-01 graph.json), prior_state; X Window System reference record",
+       "source_url": "https://en.wikipedia.org/wiki/Display_PostScript"
+      },
+      "members": [
+       5
+      ],
+      "member_names": [
+       "X Window System (Scheifler & Gettys, MIT, 1984)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "quickdraw-atkinson-apple-1984-1984",
+      "candidate": {
+       "name": "QuickDraw (Atkinson, Apple, 1984)",
+       "year": 1984,
+       "domain": "graphics systems",
+       "lens": "L6",
+       "type": "technology",
+       "definition": "Bill Atkinson's graphics library for the Macintosh (1984): immediate-mode, device-level drawing (regions, patterns, BitBlt) in ROM - the canonical screen-only imaging model of the parent's moment, named in the parent's stored prior_state.",
+       "causal_claim": "Filed as the prior state in person: the parent's own record names QuickDraw as the device-level display drawing its leap superseded ('what a program drew for display had to be drawn again, differently, for print'). The state a parent jumped FROM is not its ancestor (exps 248/250/251/255/259). No QuickDraw mechanism is consumed by Display PostScript.",
+       "source_title": "Display PostScript node record (run-01 graph.json), prior_state and bottleneck",
+       "source_url": "https://en.wikipedia.org/wiki/Display_PostScript"
+      },
+      "members": [
+       6
+      ],
+      "member_names": [
+       "QuickDraw (Atkinson, Apple, 1984)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "forth-moore-1970-1970",
+      "candidate": {
+       "name": "Forth (Moore, 1970)",
+       "year": 1970,
+       "domain": "programming languages",
+       "lens": "L19",
+       "type": "technology",
+       "definition": "Charles Moore's stack-based programming language (from 1968-70): postfix notation, a dictionary of words, threaded execution - the model PostScript's language design visibly follows ('based on a stack machine similar to the Forth programming language').",
+       "causal_claim": "Filed as the cross-field import at one remove: whatever Forth contributed to Display PostScript - the stack machine, the dictionary - arrived inside PostScript, whose language DPS adopts unchanged. The import's hearing belongs to PostScript's own expansion. Mediated via PostScript.",
+       "source_title": "Display PostScript (Wikipedia), Design: 'the underlying model of PS was based on a stack machine similar to the Forth programming language'; PostScript (Wikipedia), Influenced by: Mesa, Interpress, Lisp, FORTH",
+       "source_url": "https://en.wikipedia.org/wiki/Display_PostScript"
+      },
+      "members": [
+       7
+      ],
+      "member_names": [
+       "Forth (Moore, 1970)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "alto-xerox-parc-1973-1973",
+      "candidate": {
+       "name": "Alto (Xerox PARC, 1973)",
+       "year": 1973,
+       "domain": "computing machinery",
+       "lens": "L9",
+       "type": "device",
+       "definition": "Xerox PARC's bitmapped-display workstation (1973): the machine that established the interactive bitmap display, the mouse-and-windows interaction style, and the research culture in which Warnock worked from 1978 - an existing node in this graph.",
+       "causal_claim": "Filed as a LINK hearing: the Alto formed the world the parent's makers came from, but Display PostScript consumes no Alto mechanism - it is software that ran on NeXT and Sun hardware, and by 1987 the bitmapped display was the generic substrate of every workstation, not a specific enabling step supplied by a 1973 machine. Formation/arena, priced on this edge's verdicts only.",
+       "source_title": "Alto node record (run-01 graph.json); Warnock (2018) on joining PARC in 1978",
+       "source_url": "https://en.wikipedia.org/wiki/PostScript"
+      },
+      "members": [
+       8
+      ],
+      "member_names": [
+       "Alto (Xerox PARC, 1973)"
+      ],
+      "matched_node_id": "alto-1973",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "next-s-window-system-requirement-next-1985-1985",
+      "candidate": {
+       "name": "NeXT's window-system requirement (NeXT, 1985)",
+       "year": 1985,
+       "domain": "graphics systems",
+       "lens": "L21",
+       "type": "institution",
+       "definition": "NeXT's founding requirement (1985-87) for a window system whose drawing would be its new machine's face: the demand that took Adobe's in-house PostScript display work into collaboration and produced 'the official DPS system' - NeXT became the first licensee in September 1987 and built NeXTSTEP's windowing engine on it.",
+       "causal_claim": "Filed as the institutional demand: it posed the deadline and the first customer, but the parent's own record already prices NeXT inside the parent itself (the node is 'Adobe & NeXT, 1987', 'developed with NeXT's collaboration'), and Adobe's display work predates the collaboration ('Early versions of PostScript display systems were developed at Adobe Systems'). A commissioning customer whose name is on the artefact is formation in its strongest form, still formation - and here it is also the parent's own substance, priced in its record (exps 253/256/258/259 discipline).",
+       "source_title": "Display PostScript (Wikipedia), History; Display PostScript node record (run-01 graph.json)",
+       "source_url": "https://en.wikipedia.org/wiki/Display_PostScript"
+      },
+      "members": [
+       9
+      ],
+      "member_names": [
+       "NeXT's window-system requirement (NeXT, 1985)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "adobe-systems-warnock-geschke-1982-1982",
+      "candidate": {
+       "name": "Adobe Systems (Warnock & Geschke, 1982)",
+       "year": 1982,
+       "domain": "graphics systems",
+       "lens": "L21",
+       "type": "institution",
+       "definition": "The company Warnock and Geschke founded in December 1982 after Xerox declined to commercialize Interpress: the house that built PostScript, then Display PostScript, and licensed both - the parent's own maker.",
+       "causal_claim": "Filed as the carrier institution: the parent's own house, acting through the artefacts filed separately at L1/L2. An institution that acts through its named products is priced on those products' edges; as an institution it is the parent's formation, not a mechanism it consumed (exps 256/257/258/260 discipline - carrier institution, partial directness fail-closed, expressly not mediated).",
+       "source_title": "Computer History Museum, 'PostScript: A Digital Printing Press' (Adobe founded December 1982); Warnock (2018)",
+       "source_url": "https://computerhistory.org/blog/postscript-a-digital-printing-press/"
+      },
+      "members": [
+       10
+      ],
+      "member_names": [
+       "Adobe Systems (Warnock & Geschke, 1982)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "apple-laserwriter-apple-1985-1985",
+      "candidate": {
+       "name": "Apple LaserWriter (Apple, 1985)",
+       "year": 1985,
+       "domain": "computing machinery",
+       "lens": "L22",
+       "type": "device",
+       "definition": "The first PostScript laser printer (January 1985): the machine whose installed base, with the Macintosh and PageMaker, created desktop publishing - the market fact that by 1987 made 'one imaging model for screen and printer' a proposition with paying customers on both sides.",
+       "causal_claim": "Filed as the timeliness condition: it ripened the parent's market, but Display PostScript consumes no LaserWriter mechanism - it is software whose printer-side partners were the whole PostScript printer ecosystem, not this machine. A cost/availability condition that times a leap is background the gate prices, not an enabler artefact (the L22 lens's stated expectation).",
+       "source_title": "IEEE Spectrum, ''PostScript' prints anything: a case history' (May 1988): the LaserWriter introduced January 1985; CHM, PostScript history",
+       "source_url": "https://spectrum.ieee.org/adobe-postscript/to-probe-further"
+      },
+      "members": [
+       11
+      ],
+      "member_names": [
+       "Apple LaserWriter (Apple, 1985)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [
+     {
+      "pair_id": "cand-node:1:xerox-parc-1970",
+      "kind": "cand-node",
+      "a": {
+       "cand_index": 1,
+       "card": {
+        "name": "Interpress (Xerox PARC, 1982)",
+        "aliases": [],
+        "year": 1982,
+        "domain": "graphics systems",
+        "type": "technology",
+        "definition": "Xerox PARC's page description language (Warnock & Sproull, developed 1980-82, published 1985): a device-independent imaging language for the Star system's laser printers, designed inside Xerox as the successor to the Press format - the direct ancestor of PostScript, which Warnock and Geschke rebuilt in simpler, marketable form at Adobe after Xerox declined to commercialize it.",
+        "wikidata": null
+       }
+      },
+      "b": {
+       "node_id": "xerox-parc-1970",
+       "card": {
+        "name": "Xerox PARC",
+        "aliases": [],
+        "year": 1970,
+        "domain": "programming languages",
+        "type": "other",
+        "definition": "Xerox Palo Alto Research Center (founded 1970): the laboratory that created Smalltalk, employed the parent's co-designer Randall Smith, hosted the Alternate Reality Kit, and was where Smith and Ungar began designing Self in 1986.",
+        "wikidata": null
+       }
+      },
+      "similarity": 0.4272,
+      "note": "gray-zone band 0.80-0.92; adjudicate SAME / DIFFERENT / SUBTYPE"
+     },
+     {
+      "pair_id": "cand-node:2:xerox-parc-1970",
+      "kind": "cand-node",
+      "a": {
+       "cand_index": 2,
+       "card": {
+        "name": "JaM (Gaffney, Newell & Warnock, Xerox PARC, 1978)",
+        "aliases": [],
+        "year": 1978,
+        "domain": "graphics systems",
+        "type": "technology",
+        "definition": "'John and Martin' - the interactive graphics language written at Xerox PARC in 1978 by John Gaffney and Martin Newell (with Warnock's line of work from Evans & Sutherland), used for VLSI design and the investigation of type and graphics printing; the research vehicle that evolved into Interpress.",
+        "wikidata": null
+       }
+      },
+      "b": {
+       "node_id": "xerox-parc-1970",
+       "card": {
+        "name": "Xerox PARC",
+        "aliases": [],
+        "year": 1970,
+        "domain": "programming languages",
+        "type": "other",
+        "definition": "Xerox Palo Alto Research Center (founded 1970): the laboratory that created Smalltalk, employed the parent's co-designer Randall Smith, hosted the Alternate Reality Kit, and was where Smith and Ungar began designing Self in 1986.",
+        "wikidata": null
+       }
+      },
+      "similarity": 0.4111,
+      "note": "gray-zone band 0.80-0.92; adjudicate SAME / DIFFERENT / SUBTYPE"
+     },
+     {
+      "pair_id": "cand-node:3:xerox-parc-1970",
+      "kind": "cand-node",
+      "a": {
+       "cand_index": 3,
+       "card": {
+        "name": "Press format (Sproull & Newman, Xerox PARC, 1976)",
+        "aliases": [],
+        "year": 1976,
+        "domain": "graphics systems",
+        "type": "technology",
+        "definition": "PARC's first laser-printer page format (Bob Sproull & William Newman, 1975-76): a data format - not a language - for describing page images, used in the Xerox Star line; its inflexibility is what the Interpress effort was mounted to succeed.",
+        "wikidata": null
+       }
+      },
+      "b": {
+       "node_id": "xerox-parc-1970",
+       "card": {
+        "name": "Xerox PARC",
+        "aliases": [],
+        "year": 1970,
+        "domain": "programming languages",
+        "type": "other",
+        "definition": "Xerox Palo Alto Research Center (founded 1970): the laboratory that created Smalltalk, employed the parent's co-designer Randall Smith, hosted the Alternate Reality Kit, and was where Smith and Ungar began designing Self in 1986.",
+        "wikidata": null
+       }
+      },
+      "similarity": 0.2997,
+      "note": "gray-zone band 0.80-0.92; adjudicate SAME / DIFFERENT / SUBTYPE"
+     },
+     {
+      "pair_id": "cand-node:8:xerox-parc-1970",
+      "kind": "cand-node",
+      "a": {
+       "cand_index": 8,
+       "card": {
+        "name": "Alto (Xerox PARC, 1973)",
+        "aliases": [],
+        "year": 1973,
+        "domain": "computing machinery",
+        "type": "device",
+        "definition": "Xerox PARC's bitmapped-display workstation (1973): the machine that established the interactive bitmap display, the mouse-and-windows interaction style, and the research culture in which Warnock worked from 1978 - an existing node in this graph.",
+        "wikidata": null
+       }
+      },
+      "b": {
+       "node_id": "xerox-parc-1970",
+       "card": {
+        "name": "Xerox PARC",
+        "aliases": [],
+        "year": 1970,
+        "domain": "programming languages",
+        "type": "other",
+        "definition": "Xerox Palo Alto Research Center (founded 1970): the laboratory that created Smalltalk, employed the parent's co-designer Randall Smith, hosted the Alternate Reality Kit, and was where Smith and Ungar began designing Self in 1986.",
+        "wikidata": null
+       }
+      },
+      "similarity": 0.5819,
+      "note": "gray-zone band 0.80-0.92; adjudicate SAME / DIFFERENT / SUBTYPE"
+     },
+     {
+      "pair_id": "cand-node:8:alto-1973",
+      "kind": "cand-node",
+      "a": {
+       "cand_index": 8,
+       "card": {
+        "name": "Alto (Xerox PARC, 1973)",
+        "aliases": [],
+        "year": 1973,
+        "domain": "computing machinery",
+        "type": "device",
+        "definition": "Xerox PARC's bitmapped-display workstation (1973): the machine that established the interactive bitmap display, the mouse-and-windows interaction style, and the research culture in which Warnock worked from 1978 - an existing node in this graph.",
+        "wikidata": null
+       }
+      },
+      "b": {
+       "node_id": "alto-1973",
+       "card": {
+        "name": "Alto",
+        "aliases": [],
+        "year": 1973,
+        "domain": "computing hardware",
+        "type": "device",
+        "definition": "The Xerox Alto (Xerox PARC, 1973; designed principally by Chuck Thacker with Butler Lampson): a personal workstation with a 606x808 portrait bitmapped display, a three-button mouse, Ethernet and a microprogrammable processor - about 2,000 built, never sold; the development machine of Smalltalk and the 'interim Dynabook'.",
+        "wikidata": null
+       }
+      },
+      "similarity": 0.742,
+      "note": "gray-zone band 0.80-0.92; adjudicate SAME / DIFFERENT / SUBTYPE"
+     }
+    ],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [
+    {
+     "pair_id": "cand-node:1:xerox-parc-1970",
+     "kind": "cand-node",
+     "a": {
+      "cand_index": 1,
+      "card": {
+       "name": "Interpress (Xerox PARC, 1982)",
+       "aliases": [],
+       "year": 1982,
+       "domain": "graphics systems",
+       "type": "technology",
+       "definition": "Xerox PARC's page description language (Warnock & Sproull, developed 1980-82, published 1985): a device-independent imaging language for the Star system's laser printers, designed inside Xerox as the successor to the Press format - the direct ancestor of PostScript, which Warnock and Geschke rebuilt in simpler, marketable form at Adobe after Xerox declined to commercialize it.",
+       "wikidata": null
+      }
+     },
+     "b": {
+      "node_id": "xerox-parc-1970",
+      "card": {
+       "name": "Xerox PARC",
+       "aliases": [],
+       "year": 1970,
+       "domain": "programming languages",
+       "type": "other",
+       "definition": "Xerox Palo Alto Research Center (founded 1970): the laboratory that created Smalltalk, employed the parent's co-designer Randall Smith, hosted the Alternate Reality Kit, and was where Smith and Ungar began designing Self in 1986.",
+       "wikidata": null
+      }
+     },
+     "similarity": 0.4272,
+     "note": "gray-zone band 0.80-0.92; adjudicate SAME / DIFFERENT / SUBTYPE"
+    },
+    {
+     "pair_id": "cand-node:2:xerox-parc-1970",
+     "kind": "cand-node",
+     "a": {
+      "cand_index": 2,
+      "card": {
+       "name": "JaM (Gaffney, Newell & Warnock, Xerox PARC, 1978)",
+       "aliases": [],
+       "year": 1978,
+       "domain": "graphics systems",
+       "type": "technology",
+       "definition": "'John and Martin' - the interactive graphics language written at Xerox PARC in 1978 by John Gaffney and Martin Newell (with Warnock's line of work from Evans & Sutherland), used for VLSI design and the investigation of type and graphics printing; the research vehicle that evolved into Interpress.",
+       "wikidata": null
+      }
+     },
+     "b": {
+      "node_id": "xerox-parc-1970",
+      "card": {
+       "name": "Xerox PARC",
+       "aliases": [],
+       "year": 1970,
+       "domain": "programming languages",
+       "type": "other",
+       "definition": "Xerox Palo Alto Research Center (founded 1970): the laboratory that created Smalltalk, employed the parent's co-designer Randall Smith, hosted the Alternate Reality Kit, and was where Smith and Ungar began designing Self in 1986.",
+       "wikidata": null
+      }
+     },
+     "similarity": 0.4111,
+     "note": "gray-zone band 0.80-0.92; adjudicate SAME / DIFFERENT / SUBTYPE"
+    },
+    {
+     "pair_id": "cand-node:3:xerox-parc-1970",
+     "kind": "cand-node",
+     "a": {
+      "cand_index": 3,
+      "card": {
+       "name": "Press format (Sproull & Newman, Xerox PARC, 1976)",
+       "aliases": [],
+       "year": 1976,
+       "domain": "graphics systems",
+       "type": "technology",
+       "definition": "PARC's first laser-printer page format (Bob Sproull & William Newman, 1975-76): a data format - not a language - for describing page images, used in the Xerox Star line; its inflexibility is what the Interpress effort was mounted to succeed.",
+       "wikidata": null
+      }
+     },
+     "b": {
+      "node_id": "xerox-parc-1970",
+      "card": {
+       "name": "Xerox PARC",
+       "aliases": [],
+       "year": 1970,
+       "domain": "programming languages",
+       "type": "other",
+       "definition": "Xerox Palo Alto Research Center (founded 1970): the laboratory that created Smalltalk, employed the parent's co-designer Randall Smith, hosted the Alternate Reality Kit, and was where Smith and Ungar began designing Self in 1986.",
+       "wikidata": null
+      }
+     },
+     "similarity": 0.2997,
+     "note": "gray-zone band 0.80-0.92; adjudicate SAME / DIFFERENT / SUBTYPE"
+    },
+    {
+     "pair_id": "cand-node:8:xerox-parc-1970",
+     "kind": "cand-node",
+     "a": {
+      "cand_index": 8,
+      "card": {
+       "name": "Alto (Xerox PARC, 1973)",
+       "aliases": [],
+       "year": 1973,
+       "domain": "computing machinery",
+       "type": "device",
+       "definition": "Xerox PARC's bitmapped-display workstation (1973): the machine that established the interactive bitmap display, the mouse-and-windows interaction style, and the research culture in which Warnock worked from 1978 - an existing node in this graph.",
+       "wikidata": null
+      }
+     },
+     "b": {
+      "node_id": "xerox-parc-1970",
+      "card": {
+       "name": "Xerox PARC",
+       "aliases": [],
+       "year": 1970,
+       "domain": "programming languages",
+       "type": "other",
+       "definition": "Xerox Palo Alto Research Center (founded 1970): the laboratory that created Smalltalk, employed the parent's co-designer Randall Smith, hosted the Alternate Reality Kit, and was where Smith and Ungar began designing Self in 1986.",
+       "wikidata": null
+      }
+     },
+     "similarity": 0.5819,
+     "note": "gray-zone band 0.80-0.92; adjudicate SAME / DIFFERENT / SUBTYPE"
+    },
+    {
+     "pair_id": "cand-node:8:alto-1973",
+     "kind": "cand-node",
+     "a": {
+      "cand_index": 8,
+      "card": {
+       "name": "Alto (Xerox PARC, 1973)",
+       "aliases": [],
+       "year": 1973,
+       "domain": "computing machinery",
+       "type": "device",
+       "definition": "Xerox PARC's bitmapped-display workstation (1973): the machine that established the interactive bitmap display, the mouse-and-windows interaction style, and the research culture in which Warnock worked from 1978 - an existing node in this graph.",
+       "wikidata": null
+      }
+     },
+     "b": {
+      "node_id": "alto-1973",
+      "card": {
+       "name": "Alto",
+       "aliases": [],
+       "year": 1973,
+       "domain": "computing hardware",
+       "type": "device",
+       "definition": "The Xerox Alto (Xerox PARC, 1973; designed principally by Chuck Thacker with Butler Lampson): a personal workstation with a 606x808 portrait bitmapped display, a three-button mouse, Ethernet and a microprogrammable processor - about 2,000 built, never sold; the development machine of Smalltalk and the 'interim Dynabook'.",
+       "wikidata": null
+      }
+     },
+     "similarity": 0.742,
+     "note": "gray-zone band 0.80-0.92; adjudicate SAME / DIFFERENT / SUBTYPE"
+    }
+   ],
    "judgments_applied": true,
    "stage": "evaluated"
   }
