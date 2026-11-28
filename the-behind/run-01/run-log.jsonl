@@ -20609,3 +20609,117 @@
  "sync_commit": "6e5c9718",
  "brief_correction": "FIX-UP DISCHARGED: exp-262's run-log record rode sync 924ed45e (per its own brief_correction, owed discharge here); qp-sync's base-commit output at this expansion's checkpoint confirms 924ed45e as the parent commit of 6e5c9718, so exp-262's record is on the remote in that commit - discharged. This record (exp-263) is appended after checkpoint 6e5c9718 and rides the next sync per house pattern; its carriage hash is owed discharge in exp-264's record. PRE-APPLY HASH SNAPSHOT kept under run-01/work/pre_hashes_s127.json (not /tmp, per the exp-262 process note): all LINK targets of both session-127 expansions plus the TSV node, hashed as sha256(json.dumps(verification, sort_keys=True))[:12]. TSV standing note unchanged: stored verification provisional and byte-identical (61e2b441604b, re-verified after this expansion's apply), status field still reads 'verified' from the exp-238 incident; owner decision pending; untouched this session."
 }
+{
+ "expansion": 264,
+ "parent_id": "kalman-filter-kalman-1960-1960",
+ "parent_name": "Kalman filter (Kalman, 1960)",
+ "session": 127,
+ "profile": "v4",
+ "grounding": "Kalman's 1960 paper ('A New Approach to Linear Filtering and Prediction Problems', Trans. ASME J. Basic Eng. 82:35-45) was read this session in full text - abstract, the nine numbered results/highlights, the introduction with its lineage discussion and five numbered limitations, the optimal-estimates (projection) section, the models section, and the complete 25-item reference list (Fermat's Library annotated edition; cross-checked against the CMU-hosted PDF copy surfaced in search). The two absence claims that carry pricings - that neither 'Fisher' nor 'Kolmogorov' occurs in the text or reference list - were made by find over the full extracted text of a cleanly typeset (non-scanned) edition, the exps 252/254 pattern, and are stated as absence from a complete legible record. Lineage colour rests on Kailath's two histories (1968 innovations paper, introduction; 1974 'A View of Three Decades'), Crisan's JRSS A historical account (2014), and the least-squares-to-particle-filtering survey (arXiv:1705.04141). The Bode & Shannon 1950 paper itself was not independently read; that reliance is recorded as a wart in the admission's verification record and the outcome is provisional.",
+ "scout": {
+  "raw_filed": 16,
+  "distinct_after_resolve": 16,
+  "judge_pairs": 0,
+  "matched_existing": 2,
+  "dropped_year_bound": 0,
+  "note": "Document-grounded census of a well-documented, single-problem lineage: 16 candidates across L1 (x5)/L2/L3/L4/L5/L13/L19/L21, argued dry or shortfall notes for all 23 lenses (builder: run-01/work/build_scout_kalman.py). Resolve in the foreground with MiniLM (no TF-IDF fallback); stage save verified on disk (stage=resolved) and the distinct list read back before verdicts work: Dynamic Programming and Fisher 1922 auto-matched their existing nodes, judge queue empty. The parent's bibliography tail (Darlington [7], Shinbrot [11], Blum [12], Pugachev [13], Solodovnikov [14], and the standard texts [5-6]) is priced in the L13 lens note and the Laning & Battin filing rather than filed name by name, per the exp-254 pattern - the parent's own sentence delivers their collective verdict ('In all these works, the objective is to obtain the specification of a linear dynamic system (Wiener filter)'). The author's own state-transition regulator papers [18, 23, 24] were considered and not filed (L20 note): the duality is internal to the parent and partly same-year (1960) - the parent's own substance in the exp-259 Papian shape. Hand gate check passed first time: all 16 tallies matched their Q-verdict sums and exactly one candidate (Bode & Shannon) survives the gate; no pre-apply correction was needed at this expansion."
+ },
+ "admissions": [
+  {
+   "name": "Bode & Shannon, simplified derivation of linear least-squares smoothing and prediction theory (1950)",
+   "score": 5.0,
+   "kind": "NEW",
+   "note": "SCOPED admission, the exp-261 shape's second use: admitted on the REPRESENTATION channel only. The consumption is the parent's own twice-made statement - the abstract ('re-examined using the Bode-Shannon representation of random processes and the state transition method') and highlight (6) ('Following, in particular, Bode and Shannon [3], arbitrary random signals are represented... as the output of a linear dynamic system excited by... white noise. The approach taken here differs from the conventional one only in the way in which linear dynamic systems are described.') - citation [3] plus instantiation in the models section, the strong channel. The scope split is express: their simplified DERIVATION of the stationary Wiener solution is not consumed (the parent replaces the derivation wholesale with orthogonal projection and the covariance recursion), and the split is recorded in both the edge verdicts and the verification record so the pass cannot silently widen. Q3 honestly partial: Zadeh & Ragazzini's concurrent independent simplification is the standing multiple, and the admission rests on the parent's own selection ('in particular') - the parent's-pricing-governs rule. Verification outcome provisional with the wart recorded: the 1950 paper was priced through the consumer's characterisation of it plus agreeing surveys, not independently read."
+  }
+ ],
+ "most_contestable_negative": {
+  "name": "Wiener, Extrapolation, Interpolation and Smoothing of Stationary Time Series (1949)",
+  "score": 3.0,
+  "note": "The problem-poser's edge, argued at full length in the directness record: Wiener posed the problem (reference [1], 'pioneering work'), the parent's stored prior_state IS Wiener's method, and the parent consumes none of his machinery - not the Wiener-Hopf equation, not spectral factorization - deriving instead from the state representation and orthogonal projection, with an introduction that is a five-count indictment of the Wiener method's limits, 'sidestepped' rather than extended. A problem posed is not a mechanism consumed (exps 235/246); the incumbent a leap jumps FROM is its prior state (exps 248/250/255). Directness partial, fail-closed. Standing re-hearing condition recorded in the edge: if the run's discipline ever admits pure problem-posers, this edge is reheard first - it is the strongest such case in the run so far."
+ },
+ "other_rejections": [
+  {
+   "name": "Method of least squares (Gauss, 1809)",
+   "score": 2.5,
+   "note": "Framework discrimination in the exp-252 procedure-vs-framework form, with the exp-192 exception tested on the record and not met: the parent's estimates are least-squares in content (the surveys' 'efficient computational device to solve the least squares problem' accepted as description), but its object is a PROCEDURE - a recursion over a moving state with process noise - that the 1809 artefact (a fitting rule for static data) does not contain; the exception's admitted shape is a parent whose object is a framework's own solution set, which this is not. The parent never cites Gauss; its optimality is conditional expectation under a loss (Theorem 1)."
+  },
+  {
+   "name": "Zadeh & Ragazzini, An Extension of Wiener's Theory of Prediction (1950)",
+   "score": 2.5,
+   "note": "Two refused shapes in one filing: on the representation channel, the parallel multiple of the admitted Bode & Shannon - the parent records their concurrent independence and then follows Bode & Shannon 'in particular' (a multiple is verification evidence, not a second ancestor); on their distinctive result, the finite-memory Wiener filter, a solution inside the impulse-response formulation the parent abandons."
+  },
+  {
+   "name": "Fisher, On the mathematical foundations of theoretical statistics (1922)",
+   "score": 2.0,
+   "note": "LINK hearing (matched the existing node): the framework discrimination's TENTH pricing in the statistics line. The name Fisher does not occur in the parent's text or complete reference list (find-verified this session); the parent's optimality is loss-based conditional expectation with a projection derivation, not likelihood, and its Gaussian corollary runs on the normal law, not Fisher's frame. The exp-192 exception was tested and is not met, as recorded in the edge. Priced on the edge's verdicts only; stored verification omitted from the verification file and hash-checked byte-identical before/after apply (da0d827f030e)."
+  },
+  {
+   "name": "Swerling, first-order error propagation in a stagewise smoothing procedure (1959)",
+   "score": 2.0,
+   "note": "The expansion's strongest anticipation: Kailath prices the recursive turn as 'due to Swerling and especially Kalman and Bucy', but Swerling's is a special-case orbit-determination scheme (no general state-space form, no Riccati covariance equation, no duality), uncited by the parent, developed independently at RAND. Re-hearing condition recorded in the edge: a document showing transmission to Kalman before the manuscript's receipt (24 February 1959) reopens it."
+  },
+  {
+   "name": "Dynamic Programming (Bellman, 1957)",
+   "score": 1.5,
+   "note": "LINK hearing (matched the existing node): framework adjacency between rival state-based control frames. The parent's duality (highlight (8)) is with 'the noise-free optimal regulator problem, which has been solved previously by the author, using the state-transition method [18, 23, 24]' - the author's own LQ line, whose mathematics is the Riccati equation, not Bellman's functional equations, which the filter derivation nowhere uses. Priced on the edge's verdicts only; stored verification omitted and hash-checked byte-identical (260ecede0ec5)."
+  },
+  {
+   "name": "Kolmogorov, interpolation and extrapolation of stationary random sequences (1941)",
+   "score": 1.5,
+   "note": "The incumbent's independent multiple, absent at the parent: the name occurs nowhere in the parent's text or complete reference list (find-verified), his Hilbert-space prediction geometry is the other founding line's, and the parent's representation is Bode & Shannon's engineering one, not the Wold/Kolmogorov one. Importance without a channel is not ancestry."
+  },
+  {
+   "name": "Booton, An Optimization Theory for Time-Varying Systems (1952)",
+   "score": 1.5,
+   "note": "Cited [4] as the Wiener programme's own attack on the nonstationarity limitation - inside the Wiener-Hopf formulation the parent leaves (highlight (7): with the state description the difficulty 'completely disappears'). Extending the replaced formulation is the incumbent's research programme, not the leap's ancestry."
+  },
+  {
+   "name": "Stratonovich, conditional Markov processes and optimal nonlinear filtering (1959)",
+   "score": 1.5,
+   "note": "Parallel multiple at the highest level: his filtering theory 'took place at the same time as the work of Bucy and Kalman' (Crisan), independently, and his equations contain the parent's result as a special case - the strongest ripeness evidence in the census, and a multiple is not an ancestor; subsumption by a near-contemporary runs the wrong way in any case (exp-252)."
+  },
+  {
+   "name": "Plackett, Some theorems in least squares (1950)",
+   "score": 1.5,
+   "note": "Anticipation of the recursive FORM in the static case: closed-form updating of a fixed model's fit, with no dynamics, no state and no process noise; uncited by the parent, whose recursion is derived from projection. The leap is recursion over a moving state, which the 1950 theorems do not contain."
+  },
+  {
+   "name": "Thiele, Theory of Observations (1880)",
+   "score": 1.0,
+   "note": "The deepest anticipation: a genuinely recursive estimator in print in 1880, forgotten by the engineering line and recovered by historians (Kailath), not by the parent. Documented non-transmission by absence across a complete legible record."
+  },
+  {
+   "name": "Wold decomposition (Wold, 1938)",
+   "score": 1.0,
+   "note": "The OTHER representation: the parent's leap is representation-driven, which is why this discrimination is the census's cleanest - the representation consumed is named in the abstract, and it is Bode & Shannon's (process as a dynamic system's output), not Wold's (process as a moving average of its own innovations), which belongs to the uncited Kolmogorov line."
+  },
+  {
+   "name": "Riccati equation (Riccati, 1724)",
+   "score": 1.0,
+   "note": "Generic mathematics: the parent DERIVES that its covariance obeys a Riccati equation and takes over no Riccati result, method or citation - the equation is the shape the answer turns out to have, identified by hindsight classification, not an enabling artefact consumed in the derivation."
+  },
+  {
+   "name": "Laning & Battin, Random Processes in Automatic Control (1956)",
+   "score": 1.0,
+   "note": "Codification discrimination (exp-244): the standard-text layer of the Wiener programme (the parent's references [5-6] are 'standard texts' of this kind), expounding Wiener faithfully without rebuilding him; the parent's derivation runs from the primary papers [1-4]. Battin's own recursive work is Apollo-era, post-parent, and not this artefact."
+  },
+  {
+   "name": "Research Institute for Advanced Studies (RIAS, Baltimore, 1955)",
+   "score": 1.0,
+   "note": "Carrier institution: the parent's own house (the affiliation on the paper); the support the paper records is a funder's (AFOSR Contract AF 49(638)-382, priced inside this note). Formation, directness partial fail-closed, expressly not mediated."
+  }
+ ],
+ "totals_after": {
+  "nodes": 402,
+  "edges": 519,
+  "expansions_done": 264,
+  "candidates_seen_cumulative": 9756,
+  "rejections_recorded_cumulative": 6457,
+  "harvesting_zeros_argued_cumulative": 33,
+  "provisional": 384,
+  "verified": 18,
+  "budget": "402/2000"
+ },
+ "sync_commit": "c8d02f0a",
+ "brief_correction": "FIX-UP DISCHARGED: exp-263's run-log record rode sync c8d02f0a (this expansion's checkpoint, whose manifest run-log blob 0be86772 contains it; qp-sync's base-commit output confirms c8d02f0a descends from exp-263's checkpoint 6e5c9718) - discharged. This record (exp-264) is appended after checkpoint c8d02f0a and rides the next sync per house pattern; its carriage hash is owed discharge in exp-265's record (session 128, not started - this session stops at exp-264 per the brief). Session-127 close state: 402 nodes / 519 edges, expansions_done 264, provisional 384 / verified 18; frontier head now JaM (1978) -> Kelley (1960) -> Mach (1985) -> McCarthy ALGOL X (1964) -> Wald (1939) -> Cantor 1891 diagonal paper. Carried conditions added this session: Wiener-at-Kalman problem-poser re-hearing (first in line if problem-posers are ever admitted); Swerling-at-Kalman transmission condition (pre-24-Feb-1959 document); Bode & Shannon scope-reopening condition (a reading showing the parent's derivation following their simplified route); Design System and Bezier direct hearings now belong to JaM's own expansion (the new frontier head); Press's direct hearing now runs through a future Interpress re-hearing (Interpress rejected at exp-263 with its own document-keyed condition). TSV standing note unchanged: stored verification provisional and byte-identical (61e2b441604b, re-verified after BOTH session-127 applies), status field still reads 'verified' from the exp-238 incident; owner decision pending; untouched."
+}
