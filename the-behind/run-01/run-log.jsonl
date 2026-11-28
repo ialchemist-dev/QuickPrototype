@@ -21293,3 +21293,131 @@
  "sync_commit": "a18e27f4",
  "brief_correction": "FIX-UP DISCHARGED: exp-269's run-log record rode THIS expansion's checkpoint sync a18e27f4 (run-log blob 83c10d91 contains it; qp-sync's base-commit output confirms a18e27f4 descends from exp-269's checkpoint babdd921, and the worker independently re-verified all three remote blob SHAs against local git hash-object after the sync - graph 429296ea, run-log 83c10d91, index 827f57e1, all MATCH). This record (exp-270) is appended after checkpoint a18e27f4 and rides the next sync per house pattern; its carriage is owed discharge in exp-271's record. SESSION 130 CLOSE: 412 nodes / 530 edges, expansions_done 270, provisional 394 / verified 18, cumulative 9,827 candidates seen, 6,513 rejections recorded, 33 argued harvesting zeros, merges 118. Frontier head now Accent (1981) -> McCarthy, Basis (1961) -> Neyman & Pearson (1933) -> Bliss, Lectures on the Calculus of Variations (1946) -> Bode & Shannon (1950) -> Cantor, 1891 diagonal paper -> point-contact transistor (1947) -> Joy (1975) -> 4.2BSD Unix (1983). Carried items from this expansion: the von Neumann 1928 re-hearing condition (a pre-submission knowledge document reopens the edge); Fisher 1922's statistics-line count now stands at ELEVEN rejections; the two new Neyman nodes carry cover-to-cover warts in their verification entries. Both of session 130's grounding warts are DISCHARGED (the McCarthy note and the Wald paper were each obtained and read in full this session; copies at run-01/work/grounding_s130/). TSV standing note unchanged: stored verification provisional and byte-identical (61e2b441604b, re-verified in the full 407-record hash check after this expansion's applies), status field still reads 'verified' from the exp-238 incident; owner decision pending; untouched."
 }
+{
+ "expansion": 271,
+ "parent_id": "accent-rashid-robertson-cmu-1981-1981",
+ "parent_name": "Accent (Rashid & Robertson, CMU, 1981)",
+ "session": 131,
+ "profile": "v4",
+ "grounding": "The parent's own text was obtained and READ IN FULL this session: Rashid & Robertson, 'Accent: A Communication Oriented Network Operating System Kernel', CMU-CS-81-123 (30 April 1981, the SOSP 1981 paper's technical report; copies at run-01/work/grounding_s131/accent_tr81.pdf/.txt). Its complete 9-item reference list was eyeballed (absence claims rest on it plus the body, exps 252/254/264/266/268 pattern): [1] Ball et al., RIG system overview 1976; [2] Ball et al., Perspectives on message-based distributed computing 1979; [3] TENEX 1972; [4] Lampson (ed.), Distributed Systems 1981 (Watson's requirements chapter); [5] Ethernet 1976; [6] Prime IDR3060 manual 1978; [7] Rashid, Accent TR May 1981 (the parent's own earlier form); [8] Pilot SOSP 1979; [9] Ritchie & Thompson, UNIX BSTJ 1978. Second witness read in full: Rashid, 'From RIG to Accent to Mach: The Evolution of a Network Operating System' (1986) - s.2.1 the RIG design (ports as global <process.port> identifiers, forgeable; 2K copy ceiling; simple memory mapping), s.2.2 'Problems with RIG' (identifier growth across networks; chunked-transfer state), s.2.3 ('CMU's Spice distributed personal workstation project provided an opportunity to effectively redo a RIG-like system taking into account that system's limitations. The result was Accent'), s.3 the Accent design (ports defined to be capabilities, kernel-internal local names - a C-list system; copy-on-write message transfer; shadow objects). Name censuses over BOTH complete texts (find-verified; the texts are clean typeset/OCR and the censuses agree with the eyeballed reference list): RIG 4 in the TR body + refs [1][2]; Aleph 0/0; DEMOS 0/0; Thoth 0/0; Amoeba 0/0; Chorus 0/0; Medusa 0/0; StarOS 0/0; Multics 0/0; Dijkstra 0/0; Dennis 0/0; Hewitt 0/0; Hydra named once in the TR body (flow-control alternatives); RC 4000 named once in the same sentence; TENEX only in the reference list of the extracted TR text. Parent-body findings priced in the verdicts: TR s.2 'These kernel functions are similar to those provided by the RIG operating system, and satisfy the requirements for a distributed operating system kernel suggested by Watson [4]'; TR s.3.1.3 'Experience with RIG, however, has shown that the exact flow control policy is much less important...'; TR s.3.1.1 the port capability explained as 'a local name for a system object, much in the way a UNIX file descriptor is a local name'; TR s.5 the Pilot contrast ('should be contrasted with the approach being taken by others... The XEROX Pilot operating system, for example, provides a single (currently 24 bit) address space'); TR s.6 status (the Accent IPC facility in use as a communication facility for VAX/UNIX since March 1980; the PERQ full kernel in final stages); TR s.7 'The decision to build a communications based system on the notion of protected ports and port capabilities was based on considerable past experience with message based operating systems both at CMU and the University of Rochester.' Scope stated honestly: the SOSP proceedings version was not independently re-read; the TR is the paper's own CMU form and the wart is recorded in RIG's verification entry. Prior hearings searched before scouting (exp-216/254 pattern): exp-268's record assigned the RIG and Aleph direct hearings to this expansion expressly; both are discharged below by verdicts.",
+ "scout": {
+  "raw_filed": 20,
+  "distinct_after_resolve": 18,
+  "judge_pairs": 1,
+  "matched_existing": 2,
+  "dropped_year_bound": 2,
+  "note": "Document-grounded census of a parent whose explicit lineage is a 9-item reference list plus one retrospective: 20 filings across L1 (x3)/L2 (x4)/L4/L6 (x9)/L9 (x2)/L19/L21, with argued dry/shortfall notes for all 23 lenses plus the two meta passes (run-01/work/dry_notes_accent-rashid-robertson-cmu-1981-1981.json) - including the L5 dry note (the load-bearing diagnosis of RIG's limits is Rashid's 1986 retrospective, after the parent, so it is evidence inside RIG's evaluation, not a candidate), the L2 note pricing the parent's own May 1981 TR (ref [7]) as its own earlier form under own-version discipline (a node cannot be its own ancestor), the L9 note pricing the VAX 11/780 inside PERQ's evaluation (a context-switching comparison example, not a host), and the L13 note recording Matchmaker (1985) as the child's artefact under a direction veto. Resolve run in the FOREGROUND with MiniLM (sentence-transformers, no TF-IDF fallback); the resolve process backgrounded on time once but its stage save and counts were verified on disk before verdicts work (stage 'resolved', 18 distinct read back from show-distinct): 2 matched existing (Unix, Actor model - both LINK candidates), 1 judge pair (Pilot candidate vs the Xerox PARC institution node - DIFFERENT, artefact vs maker institution, type/role clash), 2 deliberate same-year filings dropped by the year bound on the record (Amoeba 1981, the closest European multiple; Lampson ed. 1981, ref [4], carrying Watson's requirements chapter - the requirements channel priced in the record as served-not-consumed in any case, exps 258/263). Hand gate check before the single apply reproduced the intended outcome exactly (1 survivor, 17 rejections, 2 mediated); no pre-apply correction was needed. Pre-apply hash snapshot of all 409 stored verification records kept at run-01/work/pre_hashes_s131.json; after the applies, ALL 409 re-verified byte-identical (TSV 61e2b441604b among them). No LINK survivor arose, so no verification omission was required; the single survivor is a NEW node and received a verification entry, read back non-null on disk with stored leap/prior_state/bottleneck non-empty."
+ },
+ "admissions": [
+  {
+   "name": "RIG, Rochester's Intelligent Gateway (Ball, Feldman, Low, Rashid & Rovner, 1976)",
+   "score": 5.5,
+   "kind": "NEW",
+   "note": "Ancestor-modified + author-carriage, the strongest documented channel short of incorporation: the parent is the redo of this artefact against its own documented defect list. Citation (refs [1][2] of the parent's complete list) + instantiation (the parent's kernel-function set is 'similar to those provided by the RIG operating system'; its IPC 'is defined in terms of abstractions which, as in RIG, are called ports and messages') + the author's causal statement (Rashid 1986 s.2.3). The genus change defeats the own-version attack: network access machine on Eclipse minicomputers (no paged VM, 2K copy transfers, global forgeable port names) versus workstation kernel (capability ports as kernel-internal local names, copy-on-write transfer of messages up to 2^32 bytes, process-directed paging). Verification outcome provisional: the multiples attack lands on Q3 (DEMOS/Thoth/Medusa/Amoeba heard at this same parent), so the node may never be verified on necessity grounds; mediation attacks via Aleph, via RC 4000 and via Hydra all run in the verification entry and fail on the documents."
+  }
+ ],
+ "most_contestable_negative": {
+  "name": "Hydra, the kernel of a multiprocessor operating system (Wulf et al., CMU, 1974)",
+  "score": 2.0,
+  "kind": "NEW-candidate",
+  "note": "The only candidate besides RIG that the parent paper names in its body - named to set its mechanism aside ('limiting the total number of messages which may be outstanding from a given process (as in Brinch Hansen's RC4000 system or CMU's Hydra)' - Accent adopted neither system's limit), and the home institution's capability tradition, which the parent's closing section itself prices as 'considerable past experience with message based operating systems both at CMU and the University of Rochester'. Experience in the room is not a consumed mechanism (practice-transfer discrimination, exps 234/238/257): no Hydra object, capability format or flow-control rule is identified in Accent's design, whose protection form is the RIG redo's answer to RIG's forgeable global names. Directness recorded partial and failed closed, expressly not mediated - the honest shape for a tradition channel with a named presence. PERQ (2.0, proximate platform) ties the score; Hydra is the more contestable because its channel, unlike the PERQ's, is conceptual rather than physical."
+ },
+ "other_rejections": [
+  {
+   "name": "Aleph kernel (University of Rochester, 1975)",
+   "score": 1.5,
+   "note": "MEDIATED VIA RIG - the exp-268 assigned hearing DISCHARGED by verdict. The standard secondary account (Wikipedia/Alchetron) derives Accent from Aleph as its follow-on, but the primary record names the RIG system at every point (Aleph: find-verified 0 mentions in both the parent paper and Rashid 1986), and Aleph is documented as the kernel developed as part of the RIG project - a component of the mediator, not a parallel artefact. Everything Aleph embodied reached Accent through the RIG system's published design, operating record and co-designer. Dating discrepancy recorded, not resolved (exp-266 pattern): exp-268's record dated Aleph 1979; the project record dates the kernel from 1975 within RIG (1979 is the year Rashid left Rochester for CMU)."
+  },
+  {
+   "name": "RC 4000 nucleus (Brinch Hansen, 1969)",
+   "score": 1.5,
+   "note": "MEDIATED VIA RIG: Rashid 1986 prices the channel himself - RIG's message architecture was intended 'much like Brinch-Hansen's RC4000' - and the parent paper names RC 4000 only inside the flow-control comparison sentence. The root of the message-kernel family reaches this parent through its cited final link; its direct hearing belongs to RIG's own expansion."
+  },
+  {
+   "name": "PERQ workstation (Three Rivers Computer Corporation, 1980)",
+   "score": 2.0,
+   "note": "Proximate platform - the platform question dry-noted at exp-268, heard live at this parent and discharged by verdict. The contacts are real (the named initial host; writable microcode the kernel supports; a context-switch scheme 'similar' to the PRIME/PERQ approach adopted) but the design is not PERQ-bound on the documents: the Accent IPC facility ran on VAX/UNIX from March 1980, a year before the PERQ kernel port, and the paper argues its address-space decision across PERQ, PRIME 750 and VAX 11/780 examples. The leap is a design argued from RIG's record; the machine is its first full host. Partial directness, fails closed (exps 248/258/262/266/268)."
+  },
+  {
+   "name": "SPICE, Scientific Personal Integrated Computing Environment (CMU, 1979)",
+   "score": 1.5,
+   "kind": "institution-candidate",
+   "note": "Formation/commissioning at its documented strongest: the parent's first sentence defines Accent as built 'to support the distributed personal computing project, Spice, and the development of a fault-tolerant distributed sensor network (DSN)' - the DSN commission and the DARPA sponsorship (ARPA Order No. 3597) are priced inside this single filing, not double-counted. Rashid's own word for what SPICE supplied is 'opportunity'. No construction or mechanism in the kernel is the programme's (exps 253/256/258/267). Partial directness, fails closed, expressly not mediated."
+  },
+  {
+   "name": "TENEX (Bobrow, Burchfiel, Murphy & Tomlinson, BBN, 1972)",
+   "score": 1.5,
+   "note": "Bibliography-only citation: ref [3] of the complete list, with the name occurring only in the reference list of the extracted full TR text (the SOSP body citation, if any, not independently read - scope on the record). The copy-on-write attack was run: Accent's COW message transfer is presented as its own optimization, motivated by RIG's copy costs, not derived from TENEX's page map. A bibliography-only citation is not consumption (Tesauro exp-216, Wiener exp-231); partial directness fails closed."
+  },
+  {
+   "name": "Pilot operating system (Redell et al., Xerox PARC, 1979)",
+   "score": 1.5,
+   "note": "Defined-against incumbent (ref [8], contrasted by name in the body): Accent's multiple-address-space decision is stated against Pilot's single address space. The correction relation was tested and is not met - Accent extracts nothing of Pilot's worked object; it rejects the central choice for stated hardware reasons. A position argued against is not a path through (exps 252/253/263)."
+  },
+  {
+   "name": "Unix (Thompson & Ritchie, 1969)",
+   "score": 1.5,
+   "kind": "LINK",
+   "note": "The compared incumbent (ref [9]): the parent's prior state is the Unix IPC assortment, its evaluation benchmark is UNIX-comparable performance, and its one textual borrowing is an analogy ('much in the way a UNIX file descriptor is a local name') - a simile is comparison, not consumption (exp-250); benchmarking is comparison (exp-234). Priced on edge verdicts only."
+  },
+  {
+   "name": "Dennis & Van Horn, Programming Semantics for Multiprogrammed Computations (1966)",
+   "score": 1.5,
+   "note": "The capability concept's anticipation hearing: Accent's ports ARE capabilities, but the documented derivation of their specific form (kernel-internal local names replacing RIG's global forgeable identifiers) runs through the RIG redo, and the 1966 paper is at 0 mentions in both texts. Morris (1973) priced inside this hearing as the same anticipation family. Anticipation without a junction stays unlinked."
+  },
+  {
+   "name": "Ethernet (Metcalfe & Boggs, 1976)",
+   "score": 1.0,
+   "note": "Consumed plant, refused as mechanism (ref [5]): the parent states it makes 'no specific assumptions about the technology or topology of the underlying communication network' - the proximate-platform rule applied to the network layer. Partial directness, fails closed."
+  },
+  {
+   "name": "Actor model (Hewitt, Bishop & Steiger, 1973)",
+   "score": 1.0,
+   "kind": "LINK",
+   "note": "Cross-field anticipation: find-verified 0 mentions in both texts; the kernel line's messages descend from RC 4000-style OS practice via RIG, a chain that never passes through the AI formalism. Priced on edge verdicts only."
+  },
+  {
+   "name": "StarOS (Jones et al., CMU, 1979)",
+   "score": 1.0,
+   "note": "Tradition channel: StarOS itself is at 0 mentions in both texts; the Jones (1978) object-capability citation inside Rashid 1986's Accent design section prices the CMU capability literature as ambient, and a tradition channel that cannot discriminate its carrier (Hydra vs StarOS vs the literature) fails directness (exps 244/266/268). Partial, fails closed."
+  },
+  {
+   "name": "DEMOS (Baskett, Howard & Montague, Los Alamos, 1977)",
+   "score": 1.0,
+   "note": "Parallel multiple, 0 mentions in both texts: ripeness evidence for the verifier's multiples attack on RIG, not ancestry (exps 247-270)."
+  },
+  {
+   "name": "Thoth (Cheriton et al., University of Waterloo, 1979)",
+   "score": 1.0,
+   "note": "Parallel multiple, 0 mentions in both texts; its portability programme answers a different question with the same mechanism family."
+  },
+  {
+   "name": "Medusa (Ousterhout et al., CMU, 1980)",
+   "score": 1.0,
+   "note": "Sibling multiple at the same institution, 0 mentions in both texts; its hardware premise (Cm* shared-memory multiprocessor) is the opposite of the parent's (network of independent workstations). Institutional proximity is not a document channel."
+  },
+  {
+   "name": "THE multiprogramming system (Dijkstra, 1968)",
+   "score": 1.0,
+   "note": "Kernel-tradition channel, 0 mentions in both texts; the parent's structuring principle (communication as the single abstraction) is argued from RIG, not from layering."
+  },
+  {
+   "name": "Multics (Corbat\u00f3, Vyssotsky et al., MIT / GE / Bell Laboratories, 1965)",
+   "score": 1.0,
+   "note": "Deep tradition, 0 mentions in both texts; whatever it transmitted arrives through the era's paged-system literature priced at TENEX's hearing. Importance without a channel is not ancestry."
+  }
+ ],
+ "totals_after": {
+  "nodes": 413,
+  "edges": 531,
+  "expansions_done": 271,
+  "candidates_seen_cumulative": 9847,
+  "rejections_recorded_cumulative": 6530,
+  "harvesting_zeros_argued_cumulative": 33,
+  "provisional": 395,
+  "verified": 18,
+  "budget": "413/2000"
+ },
+ "sync_commit": "50a6e674",
+ "brief_correction": "FIX-UP DISCHARGED: exp-270's run-log record rode THIS expansion's checkpoint sync 50a6e674 (run-log blob 82c9d19b contains it; qp-sync's base-commit output confirms 50a6e674 descends from exp-270's checkpoint a18e27f4, and the worker independently re-verified all three remote blob SHAs against local git hash-object after the sync - graph 86b1df9c, run-log 82c9d19b, index 6ff54d48, all MATCH). This record (exp-271) is appended after checkpoint 50a6e674 and rides the next sync per house pattern; its carriage is owed discharge in exp-272's record. Carried items from this expansion: the two exp-268 assigned hearings (RIG, Aleph) are DISCHARGED by verdicts (RIG admitted; Aleph mediated via RIG); the exp-268 PERQ dry note is DISCHARGED by a verdict at this parent (proximate platform, 2.0); RC 4000's direct hearing now belongs to RIG's own expansion; the Aleph dating discrepancy (1975 vs exp-268's 1979) is recorded in Aleph's rejection record, not resolved. TSV standing note unchanged: stored verification provisional and byte-identical (61e2b441604b, re-verified in the full 409-record hash check after this expansion's applies), status field still reads 'verified' from the exp-238 incident; owner decision pending; untouched."
+}
