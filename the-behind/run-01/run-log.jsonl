@@ -18971,3 +18971,112 @@
  "sync_commit": "rides the sync that carries this record; fixed up by the next expansion's record",
  "notes": "Session 114 continues with exp-238 (Wide I/O mobile DRAM standard, JESD229, 2011) - not a new session. New carried item: Muller-at-Urban rehearing condition (a reading of the 1903/04 Methodik or of Urban's 1909/1910 Archiv treatise showing the weights derivation taken from Muller's table wholesale). The 1908-vs-1910 ogive discrepancy is recorded in this record's grounding and on the Gauss edge - recorded, not resolved, and the stored node text was NOT hand-edited."
 }
+{
+ "ts": "2026-11-28T16:36:19Z",
+ "event": "expansion",
+ "session": 114,
+ "expansion": 238,
+ "parent": "wide-i-o-mobile-dram-standard-jedec-jesd229-2011-2011",
+ "parent_name": "Wide I/O mobile DRAM standard (JEDEC JESD229, 2011)",
+ "parent_year": 2011,
+ "parent_depth": 3,
+ "date": "2026-11-28",
+ "brief_correction": "FIX-UP DISCHARGED: exp-237's sync_commit is 8acdb0f6 (the Urban checkpoint, landed on base 749df062; qp-sync's internal verify passed cleanly that time and the blob SHAs were independently recomputed and matched). No stored pipeline stage existed for this parent at session start; the Wide I/O candidates builder left by the earlier session-114 worker (build_candidates_wideio.py, written but never run) was audited against freshly fetched grounding (IFTLE 87 read in full this pass) and adopted as sound - its 13 filings and 23 argued lens notes were used unchanged. Orientation verified the graph at 368 nodes / 481 edges, expansions_done 237, provisional 351 / verified 17 before this expansion's work.",
+ "grounding": "Parent grounded in its contemporaneous record: IFTLE 87 (Semiconductor Digest, Jan 2012) read in full - JESD229 'defines the electrical and mechanical requirements for Wide I/O mobile DRAM using 3D stacking with TSV interconnects', '4 x 128 I/Os... 512 bit wide', 'employs LPDDR2-like commands and timing parameters', bandwidth 'double that of LPDDR2 in a much smaller form factor'; EE Times (16 Dec 2011) - the JC42.6 task group began work in December 2008, 'leverages the work of two JEDEC committees, JC42.6 (Low Power DRAMs) and JC11 (mechanical)', JEP158 released Nov 2009; Samsung's Wide I/O DRAM (ISSCC 2011, 'A 1.2V 12.8 GB/s 2 Gb Mobile Wide I/O DRAM with 4 x 128 I/O Using TSV Based Stacking', product announced 21 Feb 2011) and its PoP+LPDDR2 comparison; Elpida's 8 Gb Cu-TSV DDR3 (completed 2009) and its 4 Gb Wide I/O samples (late Dec 2011, per IFTLE 87); HMC Consortium (Oct 2011). Direction discipline held throughout: HBM (the parent's child, in the graph) and Wide I/O 2 were excluded from the census as successors. Grounding limit stated honestly: JESD229's own normative text is paywalled and was NOT read; ancestry is judged on the contemporaneous technical record (trade-press full texts, JEDEC release coverage, the ISSCC paper's record), and the LPDDR2 re-hearing condition below is keyed to that text.",
+ "scout": {
+  "raw_filings": 13,
+  "matched_existing": 1,
+  "judge_queue": 1,
+  "distinct": 11,
+  "dropped_year_bound": [
+   "Samsung's Wide I/O DRAM (ISSCC 2011)",
+   "Micron Hybrid Memory Cube (2011)"
+  ],
+  "note": "Document-grounded census: 13 filings with argued dry/shortfall notes for all 23 lenses in run-01/work/dry_notes_wide-i-o-mobile-dram-standard-jedec-jesd229-2011-2011.json. Two filings dropped by resolve's year bound (both 2011, the parent's own year - logged, never re-dated): Samsung's Wide I/O DRAM (the standard's first and defining implementation, a same-year sibling artefact whose relation to the standard is co-evolution inside JC42.6, not descent; the BBN Lisp / Spearman shape) and Micron's Hybrid Memory Cube (a genuine same-year multiple - a different TSV stack architecture, verification evidence for the moment, not ancestry). One judge pair (LPDDR2 vs DDR3, MiniLM 0.818) adjudicated DIFFERENT - two distinct JEDEC standards from different branches (JC42.6 low-power mobile vs desktop DDR3); matched_node_id verified after apply-judgments (distinct stayed 11). Resolve ran on MiniLM (no fallback) in the foreground; the graph save was verified on disk (stage: resolved) before verdicts work. Count check: 11 evaluations == 11 distinct; a hand gate check (score.py logic replicated in the verdicts builder) reproduced exactly one survivor before the single apply-verdicts. No pre-apply corrections were needed."
+ },
+ "admissions": [
+  {
+   "name": "Through-silicon via (TSV) manufacturing technology (IBM, 2007)",
+   "score": 5.0,
+   "kind": "LINK to existing node through-silicon-via-tsv-manufacturing-technology-ibm-2007-2007 - no new node created; Wide I/O becomes the node's FOURTH child (after CoWoS, HBM, HBM2)",
+   "basis": "Instantiation throughout the parent's record: JESD229 is, in its own contemporaneous descriptions, the standard for 'Wide I/O mobile DRAM using 3D stacking with TSV interconnects' - every operative clause (four independent 128-bit channels, the 512-bit interface, the micro-pillar gate array mechanical layout, boundary scan for the stack, DRAM dies 'stacked directly on a mobile SoC') specifies the interface OF a TSV stack; a standard for an artefact class that cannot be manufactured standardizes nothing. Q1 pass (the parent's problem - no second vendor could build to a stack - exists only because TSV created stackable DRAM as a class), Q2 pass (the stacked-standards space is this technology's), Q3 partial (necessity at the class level). Mediation attack via the vendor TSV lines (Samsung WSP, Elpida Cu-TSV - both filed at this parent) run and failed: the standard consumes the technology CLASS (any vendor's TSV stack can conform), and the graph's carrier of that technology is this node, as the damascene node (IBM, 1997) carries copper interconnect across firms in the TSMC-line hearings (exp-234). WART, on the edge's verdicts: no obtained document ties JESD229's text to IBM's process specifically - the edge prices the technology the standard is built on, whose graph node is IBM-flavoured by its 2007 production announcement. PROCESS DEVIATION, RECORDED IN FULL: this worker initially included the LINK target in an apply-verification file (outcome 'verified'), contrary to the deviation precedent's established form - at exps 236/237 LINK targets were OMITTED from verification files entirely (confirmed this pass: no verification file for the Urban or ARK parents exists in run-01/work/, and the Gauss node's stored record still carries its own admission text). The apply overwrote TSV's stored verification and flipped its node status provisional -> verified. Correction applied through the pipeline (never by hand-editing graph.json): a second apply-verification restored the node's original record - outcome 'provisional' and the session-49 notes byte-identical, verified on disk after the restore. The node STATUS, however, remains 'verified': the CLI sets status 'verified' on a verified outcome but offers no provisional downgrade (the only downward path is outcome 'killed', which would falsely mark the node dead). Net tally effect, stated plainly: verified 17 -> 18, provisional 351 -> 350, with the node's verification RECORD provisional and verbatim. Flagged for the owner: either accept the status as it stands (the node has now survived four adversarial hearings) or direct a one-field repair."
+  }
+ ],
+ "notable_rejections": [
+  {
+   "name": "LPDDR2 standard (JEDEC JESD209-2, 2009)",
+   "score": 3.0,
+   "kind": "rejected - fail-closed partial directness; THE EXPANSION'S MOST CONTESTABLE NEGATIVE; re-hearing condition recorded",
+   "basis": "The incorporation is documented and real: 'The specification employs LPDDR2-like commands and timing parameters' (IFTLE 87), the drafting body JC42.6 IS the Low Power DRAM committee, and the parent's founding comparison is against LPDDR2 (double its bandwidth at the same power). But what is incorporated is the command protocol - one layer of the standard. The parent's leap is the standardization of the 512-bit TSV channel architecture (four independent 128-bit channels, the MPGA mechanical interface, stack test provisions): the physical object a board-level interface standard does not contain and could not supply. Remove LPDDR2 and the committee writes a new command set - laborious, but the standard's centre is unchanged; remove TSV and there is no standard at all (the contrast is priced at the TSV edge). A component incorporated is not the leap (the components discrimination). Contrast exp-232, where the admitted candidate WAS the parent's estimation machinery entire. RE-HEARING CONDITION: JESD229's normative text, if obtained, showing its command and timing chapters defined by reference to JESD209-2 wholesale (incorporation by reference of the protocol as the standard's operative core, rather than 'LPDDR2-like' adaptation) reopens this edge."
+  },
+  {
+   "name": "Elpida's Cu-TSV DRAM (2009)",
+   "score": 1.5,
+   "kind": "rejected - prior state is not the ancestor",
+   "basis": "Elpida's stack is half of the parent's stored prior_state - the state the leap jumps FROM. The standard does not consume Elpida's artefact: its interface is committee-written (JC42.6 from December 2008, before Elpida's 2009 completion), buildable by Samsung, Hynix and Micron alike, and IFTLE's record shows absorption running the other way - in late December 2011 Elpida ships a Wide I/O product conforming to the standard."
+  },
+  {
+   "name": "Samsung's wafer-level stacking process (WSP) TSV DRAM (2006)",
+   "score": 1.5,
+   "kind": "rejected - prior state + intra-firm practice transfer",
+   "basis": "The other half of the stored prior_state. Whatever WSP contributed to Wide I/O arrived inside Samsung's own product line (its 2011 Wide I/O DRAM, dropped at this parent on the year bound) as intra-firm practice transfer - firm learning, not a consumption document (exp-234) - and the committee's multi-vendor text consumes no Samsung process."
+  },
+  {
+   "name": "Package-on-package (PoP) stacking (2005)",
+   "score": 1.5,
+   "kind": "rejected - defined-against incumbent; correction relation tested and failed",
+   "basis": "Samsung's ISSCC 2011 case for Wide I/O is built as a comparison against 'a conventional 3D package using FC PoP with LPDDR2 memory' on power, package size and bandwidth. The standard extracts no PoP object, mechanism or dimension; it replaces the package-level stack with a die-level TSV stack. A comparison that motivates is not a mechanism consumed."
+  },
+  {
+   "name": "JEDEC Solid State Technology Association (1958)",
+   "score": 1.5,
+   "kind": "rejected - formation: the parent IS the institution acting",
+   "basis": "JESD229 is JEDEC's act through its own JC42.6 task group (begun December 2008, leveraging JC42.6 and JC11). The committee is the parent's own organ; the institution explains the standard's venue and authority, and nothing institutional is inside its technical content. The L21 institution-admissibility rule admits institutions that pass the same gates; this one fails directness as the actor itself (the Factory magazine shape, exp-228)."
+  },
+  {
+   "name": "DDR3 SDRAM standard (JEDEC JESD79-3, 2008)",
+   "score": 1.0,
+   "kind": "rejected - mediated_via LPDDR2 standard (JEDEC JESD209-2, 2009)",
+   "basis": "Whatever of the DDR core lives in the parent reaches its text through the low-power branch: the standard's own record names its textual ancestor as 'LPDDR2-like commands and timing parameters' and its drafting committee is the Low Power DRAM committee. The mediation is recorded on the rejection; no separate hearing is owed (LPDDR2 itself was heard directly at this parent and rejected on the components discrimination, with its own re-hearing condition above)."
+  },
+  {
+   "name": "JEDEC JEP158 3D chip-stack reliability standard (2009)",
+   "score": 1.0,
+   "kind": "rejected - sibling component of the standards suite",
+   "basis": "JEP158 (Nov 2009) opened JEDEC's 3D programme with reliability terms - a different subject from the interface. No obtained record shows JESD229's clauses deriving from or incorporating it; remove it and the interface text is unchanged. A component of the suite is not a component of the standard."
+  },
+  {
+   "name": "The memory wall (Wulf & McKee, 1995)",
+   "score": 1.0,
+   "kind": "rejected - Hochreiter condition: a diagnosis answered is not a mechanism consumed",
+   "basis": "The parent's documents argue bandwidth and power from product requirements and package physics and never cite or derive from the 1995 paper; the diagnosis is the field's climate. Remove the paper and the drafting - driven by phone bandwidth demand and TSV readiness - is unchanged."
+  },
+  {
+   "name": "ITRS semiconductor roadmap (2007 edition)",
+   "score": 1.0,
+   "kind": "rejected - requirement specification",
+   "basis": "A roadmap schedules and legitimates; no obtained record shows JESD229's clauses implementing ITRS text or its drafting answering to a roadmap milestone. A requirement a standard answers to is not a mechanism it consumes."
+  },
+  {
+   "name": "Tezzaron's TSV-stacked memory (2004)",
+   "score": 1.0,
+   "kind": "rejected - anticipation without a junction (thin-evidence filing)",
+   "basis": "Tezzaron demonstrated and sold TSV-stacked memory years before the majors, but no document in the parent's obtained record connects that work into JC42.6's text, the vendor programmes, or the committee's deliberations - the contemporaneous drafting record names the majors and the committee only. The absence claim is scoped to the obtained drafting record, not to history."
+  }
+ ],
+ "totals_after": {
+  "nodes": 368,
+  "edges": 482,
+  "expansions_done": 238,
+  "provisional": 350,
+  "verified": 18,
+  "budget": "368/2000"
+ },
+ "frontier_next": [
+  "Good-Turing frequency estimation (1953)",
+  "Godel's incompleteness theorems (1931)",
+  "Nowlan ML competitive learning (1990)",
+  "Sketchpad (1963)"
+ ],
+ "carried": "New re-hearing condition: LPDDR2-at-Wide-I/O (keyed to obtaining JESD229's normative text). New flag for the owner: the TSV node's status field reads 'verified' after this session's corrected verification incident (its verification record is provisional and verbatim) - see the admission entry. Session 114 closes with this expansion; session 115 (Good-Turing 1953, then Godel 1931) is not started, per the brief."
+}
