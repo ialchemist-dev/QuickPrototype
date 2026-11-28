@@ -18230,3 +18230,109 @@
  "sync_commit": "rides the sync that carries this record; fixed up by the next expansion's record",
  "notes": "SESSION 110 CLOSES with this checkpoint. Both frontier-head expansions were completed end to end under full v4 discipline: exp-229 (Orchard & Woodbury 1972) admitted Ceppellini et al. (1955) at 4.5, discharging the carried exp-227 hearing as an admission; exp-230 (Samuel 1959) admitted Shannon (1950) at 6.0, a node the graph had never contained. The deferred-hearing ledger gains one entry from this session: Strachey (1952) at Samuel, on the recorded re-hearing condition (a Samuel document stating he adopted Strachey's design or code). Yates (1933) remains expected at Tocher's level if that node is ever admitted and expanded (noted at exp-229). No carried hearings were otherwise disturbed, and session 111 was not started, per the brief."
 }
+{
+ "ts": "2026-11-28T15:30:12Z",
+ "event": "expansion",
+ "session": 111,
+ "expansion": 231,
+ "parent": "programming-a-computer-for-playing-chess-shannon-1950-1950",
+ "parent_name": "Programming a computer for playing chess (Shannon, 1950)",
+ "parent_year": 1950,
+ "parent_depth": 6,
+ "date": "2026-11-28",
+ "brief_correction": "No stored pipeline stage existed for this parent at session start (expansion stage absent; verified directly), so the expansion ran fresh per RUNBOOK section 5. FIX-UP DISCHARGED: exp-230's sync_commit is 8af088d0 (the sync that carried exp-230's record; exp-229's 17cd7e80 was discharged in exp-230's record). The brief's one grounding debt is discharged: exp-230 characterised Shannon's paper from Samuel's attribution plus the bibliographic record; this pass read the paper IN FULL (see grounding), and the admission below rests on the paper's own text.",
+ "grounding": "The parent paper read in full this pass (Philosophical Magazine, Ser.7, Vol.41, No.314, March 1950, pp. 256-275; plain-text transcription, all eight sections, the appendix on the evaluation function, the footnotes, and the complete reference list). Documentary facts the verdicts rest on: (1) section 2 derives the won/drawn/lost trichotomy with the inline citation '(von Neumann and Morgenstern, 1944)' and takes the pure/mixed strategy vocabulary expressly from 'the theory of games'; the reference list cites the book at p. 125. (2) Section 2's branching-factor graph (fig. 1) is built on De Groot (1946, a)'s measured average of legal moves, and section 6's type B design is argued from De Groot (1946, b)'s protocol experiment (16 variations, 44 positions, quoted numbers). (3) Section 1 surveys the machine prehistory: the Maelzel Automaton (Poe's essay discussed; Harkness & Battell, Chess Review 1947, referred to) and Torres y Quevedo's 1914 endgame machine via Vigneron (1914), cited. (4) Footnote [3] cites the Condon, Tawney & Derr patent (U.S. 2,215,544) for the constructed Nim machine. (5) Section 6 quotes Fine (1942) at length; footnote [4] cites Chernev (1937) for game-length trivia; Alekhine's 'My Best Games of Chess 1924-1937' is named inline for 15-20-move variations. FIND-VERIFIED ABSENCES from text and reference list alike: Zermelo (1913), von Neumann's 1928 paper, Borel, Bouton (1901), Babbage, Turing, the EDVAC report, ENIAC, and all three of Shannon's own prior works (1937 thesis, 1948 communication theory, 1949 secrecy systems) - none is cited anywhere. FIND-VERIFIED PRESENCE WITHOUT CITATION: 'Wiener' occurs exactly once in the paper, in the reference list ('Wiener, N., 1948, Cybernetics, John Wiley.') - bibliography-only. The paper's section 5 assumes a stored-program machine (memory of numbered boxes, arithmetic organ, conditional orders) without naming any computer document. Minor discrepancy recorded, not resolved (exp-210 pattern): Shannon's footnote dates the Nimatron's exhibition to 'the 1938 New York World's Fair'; the patent (granted 1940) is the document of record and the candidate was filed at the 1939 exhibition year.",
+ "scout": {
+  "raw_filings": 22,
+  "matched_existing": 0,
+  "judge_queue": 1,
+  "judgments_applied": 1,
+  "distinct": 22,
+  "dropped_year_bound": [],
+  "note": "Document census over the parent paper's own record: 22 filings across 10 lenses, the remaining lenses and both meta passes dry or shortfall with notes in run-01/work/dry_notes_programming-a-computer-for-playing-chess-shannon-1950-1950.json. The one judge pair (the 1944 monograph vs the 1928 paper, MiniLM cosine 0.8144) was judged DIFFERENT - distinct artefacts 16 years apart, the book a separate book-length construction, not a reissue of the paper - and matched_node_id verified null for both after apply-judgments. Resolve ran on MiniLM (sentence-transformers/all-MiniLM-L6-v2), no TF-IDF fallback; it changed no outcome. Count check: 22 evaluations == 22 distinct candidates from show-distinct; a hand gate check (replicated logic, exp-226 pattern) reproduced the single survivor before the single apply-verdicts. Considered and not filed, with reasons in the dry notes: the position dictionary and perfect-play construction (the author's own foils, L6 note); the Manchester/Ferranti machines (same uncited class as EDVAC/ENIAC, no distinguishing channel, L9 note); the IRE Convention (the parent's own occasion, L16 note); Poe's Maelzel essay (filed inside the Turk candidate's evidence, L23 note)."
+ },
+ "admissions": [
+  {
+   "node": "theory-of-games-and-economic-behavior-von-neumann-morgenster-1944",
+   "name": "Theory of Games and Economic Behavior (von Neumann & Morgenstern, 1944)",
+   "link": "NEW",
+   "grade": 6.5,
+   "basis": "NEW node (depth 7, provisional). The strongest channel in the run's repertoire: citation + instantiation. The parent's section 2 derives its trichotomy on this book's authority by name, takes its strategy vocabulary from the theory of games, and its section 4 move-choice procedure (formula (1)) IS the book's minimax rule applied to the static evaluation at the search frontier - the design's core mechanism and its correctness notion both come from the book. Q1 pass, Q2 pass, Q3 partial (the priority stratum: Zermelo 1913 had the chess trichotomy, Borel had posed the minimax question - priced into the edge and the verification record, capping the node at provisional). The verifier's mediation attack via von Neumann's 1928 paper fails on the documents: the book is not a pointer to the paper - it re-proves minimax in general form and itself contains the chess analysis Shannon cites at p. 125; the consumed artefact is the book. Wart recorded on the verification record: the book was characterised from the parent's citations plus the standard bibliographic record, not re-read cover-to-cover this pass."
+  }
+ ],
+ "notable_rejections": [
+  {
+   "name": "Het Denken van den Schaker (De Groot, 1946)",
+   "score": 3.5,
+   "kind": "fail-closed partial directness (the expansion's most contestable negative)",
+   "basis": "The strongest rejection of this expansion, argued at length because the consumption is real at two named points: De Groot's measured ~30 legal moves per position is the empirical branching factor behind fig. 1 and the 10^120 estimate, and his 1946b protocol study (16 variations, 44 positions) is the evidence section 6 designs the type B strategy against. It still fails: the gate (Q1 fail - the branching factor is countable from the rules and the design depends on no exact value; Q2 fail) and directness partial, which fails closed - remove De Groot and the design stands unchanged on its own constructions, with Fine's quoted testimony covering the same qualitative ground. A measurement that registered the problem's scale, genuinely used, is verification-grade evidence, not an enabler of the leap (the multiples pattern). RE-HEARING CONDITION, recorded: a Shannon document showing a design step (a term of f, a search parameter, the type B stopping rule) fixed by De Groot's specific numbers rather than illustrated by them reopens this edge."
+  },
+  {
+   "name": "First Draft of a Report on the EDVAC (von Neumann, 1945)",
+   "score": 6.5,
+   "kind": "fail-closed partial directness (presupposed architecture; the run's highest-scored rejection profile)",
+   "basis": "Scored honestly high on the Q questions (Q2/Q7/Q8/Q10/Q11/Q12 pass - it is the composability layer of the era) and rejected on the two tests that govern ancestry: Q3 fail (a half-dozen equivalent machine projects of 1945-49; the parent names none) and directness partial failing closed - section 5 presupposes the machine CLASS ('one of the numerical computers now being constructed') and cites no computer document. The PDP-6 at exp-224 passed on designer participation plus a first-program channel; neither exists here. Framework presupposition / generic substrate in its strongest form."
+  },
+  {
+   "name": "El Ajedrecista (Torres y Quevedo, 1914)",
+   "score": 1.5,
+   "kind": "fail-closed directness (recognition without consumption) - THE ASSIGNED HEARING, discharged",
+   "basis": "Assigned at exp-230, where it appeared only as a Q1 scope note on the Samuel edge; judged here on Shannon's own documents and rejected as an argued negative. Shannon honours it in section 1 ('a more honest attempt... quite advanced for that period', via Vigneron 1914) precisely as a predecessor in honesty, then designs the opposite kind of artefact: the device is a special-purpose relay automaton executing explicit rules for one endgame (king and rook vs king), and the parent's leap is generality itself - a program for a general-purpose computer. Nothing of the device's mechanism is taken into the design. Recognition is not consumption."
+  },
+  {
+   "name": "Zur Theorie der Gesellschaftsspiele (von Neumann, 1928) / Zermelo's theorem on chess (1913) / Borel's notes on the theory of games (1921)",
+   "score": "6.0 / 2.0 / 2.0",
+   "kind": "mediated_via Theory of Games and Economic Behavior (1944)",
+   "basis": "The game-theory priority chain, all three find-verified absent from the parent's text and references, all three reaching the parent - if at all - through the 1944 monograph the parent actually cites. Their hearings now belong to the book's own expansion (it heads the frontier). Zermelo's genuine priority for the chess trichotomy is additionally priced into the book's edge as its Q3 partial."
+  },
+  {
+   "name": "Turochamp (Turing & Champernowne, 1948)",
+   "score": 1.5,
+   "kind": "rejected (no document channel; genuine multiple)",
+   "basis": "A near-simultaneous independent design of the same architecture, unpublished until 1953; find-verified absent from the parent (received 8 November 1949). Shannon and Turing's personal acquaintance (1943) is biography, not a document channel - documents govern. Recorded as the multiples-test exhibit for the parent node: its existence is evidence of the parent's ripeness, not of its ancestry."
+  },
+  {
+   "name": "The Theory of Numbers (Hardy & Wright, 1938) / Bouton's analysis of Nim (1901)",
+   "score": "1.0 / 1.0",
+   "kind": "fail-closed partial directness (textbook channel for a component fact) / mediated_via Hardy & Wright",
+   "basis": "Section 2 exhibits Nim's exact evaluation (cited to Hardy & Wright, p. 116) as the model of what an exact f(P) makes possible. What crosses from the textbook is a standard mathematical fact inside an illustration - a component, not the design's mechanism (components discrimination; the wielded-reference pattern of Abramowitz & Stegun at exp-221; the codification discrimination - the parent quotes the rule, it does not rebuild it). Bouton, the rule's originator, is one level deeper still, mediated via the textbook Shannon used."
+  },
+  {
+   "name": "Cybernetics (Wiener, 1948)",
+   "score": 2.0,
+   "kind": "rejected (bibliography-only presence)",
+   "basis": "Find-verified: 'Wiener' occurs exactly once in the paper, in the reference list; no inline citation exists and no feedback mechanism of the book enters the design. A bibliography-only citation is not consumption (Tesauro at exp-216)."
+  },
+  {
+   "name": "Shannon's own prior works (1937 thesis; 1948 communication theory; 1949 secrecy systems)",
+   "score": "3.0 / 1.5 / 0.0",
+   "kind": "rejected (author-carriage without consumption)",
+   "basis": "All three find-verified absent from the paper. The chess design consumes no switching algebra, no information measure, no secrecy construction; what the papers share is an author and a taste for counting possibilities. Carriage scored on its merits (Kahan's HP work at exp-223) and rejected: no carried knowledge crosses as a mechanism."
+  }
+ ],
+ "verification": {
+  "file": "run-01/work/verification_programming-a-computer-for-playing-chess-shannon-1950-1950.json",
+  "outcomes": {
+   "theory-of-games-and-economic-behavior-von-neumann-morgenster-1944": "provisional"
+  },
+  "mediation_actions": [],
+  "attack_notes": "The sole survivor is provisional; stored verification confirmed non-null on disk after apply-verification (the exp-206 wart not repeated), and the created node's stored leap, prior_state, bottleneck and definition were spot-checked non-empty. Four attacks recorded on the node's verification record: Q1 attacked via Zermelo's 1913 priority (lands on necessity only - priced into Q3 partial, caps at provisional); multiples (Borel, Zermelo - a genuine priority stratum); date/direction clean (1944 < 1950; citation-documented direction); mediation attack via the 1928 paper fails (the book re-proves the theorem and contains the cited chess analysis - it is the consumed artefact, not a pointer). Wart on the record: the candidate book was characterised from the parent's citations plus the bibliographic record, not re-read cover-to-cover this pass."
+ },
+ "totals_after": {
+  "nodes": 367,
+  "edges": 475,
+  "budget": "367/2000",
+  "expansions_done": 231,
+  "provisional": 350,
+  "verified": 17
+ },
+ "frontier_head_after": [
+  "theory-of-games-and-economic-behavior-von-neumann-morgenster-1944",
+  "structuring-probabilistic-dependences-in-stochastic-language-1994",
+  "tsmc-28-nm-hkmg-process-generation-2011-2011",
+  "the-alternate-reality-kit-smith-1986",
+  "urban-s-psychometric-function-and-phi-gamma-hypothesis-1908-1908"
+ ],
+ "sync_commit": "rides the sync that carries this record; fixed up by the next expansion's record",
+ "notes": "Session 111 continues: expansion 232 (Ney, Essen & Kneser 1994) follows this checkpoint in the same session. The deferred-hearing ledger after this expansion: the game-theory chain (von Neumann 1928, Zermelo 1913, Borel 1921) is now assigned to the Theory of Games (1944) node's own expansion, which heads the frontier; Bouton's hearing belongs to the Hardy & Wright textbook's level if that node is ever admitted and expanded; De Groot at Shannon carries the recorded re-hearing condition above. The exp-230 El Ajedrecista scope note is closed - the hearing was held here and discharged as an argued rejection."
+}
