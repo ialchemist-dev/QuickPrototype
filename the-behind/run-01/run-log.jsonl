@@ -21538,3 +21538,140 @@
  },
  "checkpoint_verification": "qp-sync reported all 3 synced paths present with matching blob SHAs at commit 2ed9d6c1; independently re-verified by local git hash-object on all three files (graph 37d87cb9, run-log 7fe03e76, index 0da8025c) - all MATCH."
 }
+{
+ "expansion": 274,
+ "session": 132,
+ "parent": "RIG (Ball, Feldman, Low, Rashid & Rovner, 1976)",
+ "parent_id": "rig-rochester-s-intelligent-gateway-ball-feldman-low-rashid-1976",
+ "date": "2026-11-28",
+ "grounding": "Parent text obtained and read in full: Ball, Feldman, Low, Rashid & Rovner, 'RIG, Rochester's Intelligent Gateway: System Overview', University of Rochester CS TR5 (April 1976) (also IEEE Trans. Software Eng. SE-2(4):321-328), from the Rochester repository scan (38 pp; OCR text layer messy - spaced/garbled characters - but legible; load-bearing passages eyeballed in the rendered text). Copies at run-01/work/grounding_s132/rig_overview_tr5.pdf/.txt. The complete 8-item reference list was eyeballed in full: Bobrow & Raphael 1974; Curry 1975 (BCPL Reference Manual, Xerox PARC); Metcalfe & Boggs (Ethernet, CACM forthcoming, cited as (Metcalfe75)); Schank & Abelson 1975; Sproull & Thomas 1974; Swinehart 1974; Walden 1972; Wilhelm 1975. Name censuses over the full text: Aleph 31, message 58, port 36, ARPANET 7, Ethernet 5, Eclipse 8, Alto 1 (only inside the Curry75 reference address), TENEX 1; RC 4000 0, Brinch Hansen 0, Hydra 0, Multics 0, Dennis 0, capability 0, Dijkstra 0, nucleus 0. Second witness: Rashid, 'From RIG to Accent to Mach' (1986), Section 2.1-2.3 (on disk from session 131) - its RIG section contains the RC 4000 simile and the port-design record (global forgeable <process.port> identifiers, 2K copy ceiling). One OCR-layer discrepancy recorded, not resolved: the body text's BCPL citation reads '(Curry72)' against the reference list's Curry 1975 manual.",
+ "scout": "18 filed / 18 distinct / 3 matched existing (Alto, BCPL, Xerox PARC - all LINK) / 0 judge pairs / 0 year-bound drops. MiniLM embedder loaded (no TF-IDF fallback this expansion). Resolve run in the foreground; the resolved stage and the 18 distinct verified on disk before verdicts. Dry/shortfall notes for all lenses below floor at run-01/work/dry_notes_rig-rochester-s-intelligent-gateway-ball-feldman-low-rashid-1976.json (L1/L6/L20/L21 shortfalls argued from the document; L3/L4/L5/L7/L8/L10/L11/L12/L14/L15/L17/L18/L22/L23 argued dry). Multics deliberately NOT filed (census 0 in parent and retrospective, no documented relation to price). Two process notes: (1) the first verdicts builder emitted the wrong schema (plain-string verdicts); apply-verdicts rejected it before any save, and the file was re-emitted in the CLI's per-question object schema (the exp-273 builder's format) with per-question evidence, letters unchanged - a mechanical/schema correction pre-apply, logged here; two argument-count slips in the hand-check script were likewise caught and fixed before any apply. The CLI-faithful hand gate check (including score.py's pass-without-evidence downgrade rule) then reproduced the intended outcome exactly (2 admissions, 16 rejections, 0 mediated) before the single apply.",
+ "admissions": [
+  {
+   "name": "Walden, A system for interprocess communication in a resource sharing computer network (1972)",
+   "score": 4.5,
+   "kind": "NEW",
+   "note": "Citation + instantiation: the parent's Section 3(a) states its foreground IPC 'is effected by a message queueing and distribution system similar to that described in (Walden72)' - the only mechanism-level citation in the paper, for the facility the whole system is structured around. The 'similar to' hedge qualifies identity, not provenance. Mediation attacks via ARPANET (arena of the description, not a transformer), via RC 4000 (absent), and via Aleph (the consumer, not an intermediary) all fail on the documents. Wart in its verification entry: Walden's paper was priced through the parent's citation and the standard bibliographic record, not independently read cover-to-cover. Provisional."
+  },
+  {
+   "name": "Ethernet (Metcalfe & Boggs, 1975)",
+   "score": 4.0,
+   "kind": "NEW",
+   "note": "SCOPED ADMISSION (sixth scoped admission of the run) - scoped to the internal-network / distributed-computing channel: Section 5 states the four PALOs and the Eclipse 'are linked by a three megahertz connection called the Ethernet (Metcalfe75)' and that 'The Ethernet connection is fast enough to support distributed computing as well as more standard network operations', with location-transparent remote compilation as the worked example. The gateway channel is expressly refused at this edge (the message discipline is link-agnostic in the documents); scope-reopening condition recorded in the verification entry. Dated 1975 by the parent's own citation form (CACM forthcoming); no re-dating. Provisional."
+  }
+ ],
+ "rejections": [
+  {
+   "name": "Aleph kernel (University of Rochester, 1975)",
+   "score": 2.5,
+   "note": "MOST CONTESTABLE NEGATIVE. Own-substance: the parent's text presents Aleph as its own work in formation ('we are developing an operating system... we are calling Aleph... Aleph will form the framework for Rochester's Intelligent Gateway') - a node cannot be its own ancestor (Papian shape, exp-259). The contrary incorporation reading is stated on the record (own name, own design section (TR5 Section 3), independent documentary identity; a reader pricing named-kernel incorporation as at exp-257 would admit it). Directness partial, fail-closed, expressly NOT mediated. DIVERGENCE CHECK DISCHARGED: RIG's own documents place Aleph INSIDE RIG, confirming rather than disturbing exp-271's component-of-the-mediator finding from the Accent side; the two pricings agree from opposite sides."
+  },
+  {
+   "name": "RC 4000 multiprogramming system and its nucleus (Brinch Hansen, 1970)",
+   "score": 2.0,
+   "note": "THE ASSIGNED DIRECT HEARING (exp-271) DISCHARGED BY VERDICT. Find-verified ABSENT from the parent's full text (census 0) and its complete 8-item reference list, and absent from Rashid 1986's RIG section as a citation - the lineage's only documentary trace is Rashid's retrospective simile: RIG's message architecture was intended 'much like Brinch-Hansen's RC4000' as a means to modular decomposition. A simile of intent is comparison, not consumption (exps 250/271). The parent's citation apparatus sources its IPC facility to Walden 1972 instead. Directness fail (no channel at all - expressly not a mediation finding: there is nothing to mediate). The concept-family resemblance is what Q6/Q7/Q11 price."
+  },
+  {
+   "name": "Data General Eclipse minicomputer (1974)",
+   "score": 2.0,
+   "note": "Proximate platform (exp-271 PERQ shape): the parent names its machine and ran on five such minicomputers without paged virtual memory, a real constraint the kernel's simple memory mapping answers; but the leap is the message-structured design, stated independently of the machine. Rochester's own PALO display machines priced inside. Partial, fail-closed, not mediated."
+  },
+  {
+   "name": "BCPL (Richards, 1967)",
+   "score": 1.5,
+   "kind": "LINK",
+   "note": "Wielded implementation language: the kernel section's memory pools hold 'system tables, and BCPL (Curry72) stack' and the PARC BCPL manual (Curry 1975) is cited. Carriage, not the mechanism contributed; substitutable. Partial, fail-closed. Edge verdicts only; stored verification omitted from the verification file per the exp-238 rule (not a survivor in any case) - and the checkpoint-diff integrity check below covers its record."
+  },
+  {
+   "name": "Swinehart, Copilot (1974)",
+   "score": 1.5,
+   "note": "Feature-level body citation: the foreground's multi-program viewing facility is credited '(Swinehart73)'. The parent's central mechanism is sourced to Walden, not Copilot; Copilot's architecture is a parallel multiple. Partial, fail-closed."
+  },
+  {
+   "name": "ARPANET (1969)",
+   "score": 1.5,
+   "note": "The accessed network is the arena, not the ancestor (the crawl's-object discrimination in gateway form): RIG exists to give uniform access TO the ARPANET via a dedicated foreground process; implementing a host interface to reach a network is the gateway's job, not consumption of the network as a mechanism. Walden's paper is the mechanism channel from the same milieu."
+  },
+  {
+   "name": "THE multiprogramming system (Dijkstra, 1968)",
+   "score": 1.0,
+   "note": "Tradition/anticipation: find-verified absent from the parent and from the retrospective's RIG section (Dijkstra 0/0)."
+  },
+  {
+   "name": "Dennis & Van Horn, Programming semantics for multiprogrammed computations (1966)",
+   "score": 1.0,
+   "note": "Anticipation with a documented design divergence: RIG's ports are global forgeable names (Rashid 1986 Section 2.1) - the opposite protection design from the capability model this paper founded. Absent from the parent (Dennis 0, capability 0)."
+  },
+  {
+   "name": "Hydra (Wulf et al., CMU, 1974)",
+   "score": 1.0,
+   "note": "Absent from the parent's text and reference list. Grade variance against exp-271 (2.0) is scoped: at Accent the child NAMED Hydra to set its scheme aside and that act was priced; at RIG there is no act to price - Rashid 1986 mentions Hydra only in the Accent/Mach capability discussion."
+  },
+  {
+   "name": "TENEX (Bolt Beranek and Newman, 1972)",
+   "score": 1.0,
+   "note": "Comparison presence: the single mention '(e.g. Tenex Telnet)' attaches to a 'similar mechanisms' sentence - a simile is comparison (exp-271 shape). The parent's Section 2 argues against the whole GPTSS class TENEX exemplifies; a position argued against is not a path through."
+  },
+  {
+   "name": "Alto (1973)",
+   "score": 1.0,
+   "kind": "LINK",
+   "note": "In the parent's text the Alto's only presence is the Xerox Palo Alto address inside the Curry75 citation. The Alto-client community belongs to the lineage record (the child's stored leap, from the retrospective literature), not to TR5's documented 1976 configuration (its own PALO machines and campus hosts). Arena named by later record, absent as a channel at this parent."
+  },
+  {
+   "name": "Sproull & Thomas, A network graphics protocol (1974)",
+   "score": 1.0,
+   "note": "Experiment substrate: 'Using the PALO as a terminal we can experiment with the ARPA network graphics protocol (Sproull74)' - a wielded protocol for one terminal function, downstream of the system's structure. Partial, fail-closed."
+  },
+  {
+   "name": "Bobrow & Raphael, New programming languages for AI research (1974)",
+   "score": 1.0,
+   "note": "Bibliography/aspiration: the reference list's AI tail behind Section 6's intelligence programme, of which the paper concedes only a small part is implemented. Priced with the Schank & Abelson hearing."
+  },
+  {
+   "name": "Schank & Abelson, Scripts, plans and knowledge (1975)",
+   "score": 1.0,
+   "note": "Bibliography-only at this parent, priced with the Bobrow & Raphael hearing as the reference list's AI tail."
+  },
+  {
+   "name": "Xerox PARC (1970)",
+   "score": 1.0,
+   "kind": "LINK",
+   "note": "Carriage/formation: PARC's two artefacts into this parent (Ethernet, the BCPL manual) carry their own hearings; institutions act through the specific artefacts they carried. Partial, fail-closed."
+  },
+  {
+   "name": "Wilhelm, Computer Engineering Research Facility, University of Rochester (1975)",
+   "score": 1.0,
+   "note": "Home-institution formation: the one formation artefact the parent itself cites; the department and funders priced inside. Partial, fail-closed."
+  }
+ ],
+ "mediated_rejections": [],
+ "integrity": "HASH-SNAPSHOT INCIDENT, RESOLVED AS A CHECKER ARTIFACT (exp-272 family): the pre-apply snapshot at run-01/work/pre_hashes_s132_exp274.json (412 records, taken by the session's earlier worker) produced near-total 'mismatches' on re-hash under the canonical encoding - while the TSV record matched exactly (61e2b441604b). Resolved by direct comparison against the checkpointed ground truth: the graph at exp-273's checkpoint commit 2ed9d6c1 (blob 37d87cb9, fetched from the remote) was diffed field-by-field against the post-apply graph - ALL 412 pre-existing verification records are IDENTICAL, and the only node with any field change is RIG itself (its expanded flag). The snapshot's hashes were evidently computed over a differently-shaped extraction; the direct checkpoint diff is the stronger check and it passes completely. Standing lesson reinforced: a hash snapshot must record its exact extraction and encoding; when a re-hash alarms, diff against the checkpointed graph before concluding harm. Separately: both survivors' stored verification records read back non-null with non-empty notes (Walden 1,619 chars; Ethernet 1,950 chars), and both created nodes' leap/prior_state/bottleneck are non-empty. No LINK target was a survivor at this expansion, so no omission question arose; the three LINK candidates were rejections, priced on their edge verdicts.",
+ "checkpoint": "0165aa7a (blobs: graph 7dc30015, run-log 4ed8337b, index 35f66168; qp-sync self-verified and independently re-verified via local git hash-object). FIX-UP DISCHARGED: exp-273's run-log record, appended after checkpoint 2ed9d6c1, rode THIS sync (0165aa7a) - its carriage is discharged by this naming. This exp-274 record is appended after 0165aa7a and rides the next sync; its carriage is owed discharge in exp-275's record.",
+ "totals_after": {
+  "nodes": 417,
+  "edges": 535,
+  "expansions_done": 274,
+  "provisional": 399,
+  "verified": 18,
+  "cumulative_candidates_seen": 9898,
+  "cumulative_rejections": 6576,
+  "argued_harvesting_zeros": 33,
+  "merges": 118,
+  "budget": "417/2000"
+ },
+ "frontier_head_after": [
+  "Bliss, Lectures on the Calculus of Variations (1946)",
+  "Bode & Shannon (1950)",
+  "Cantor, 1891 diagonal paper",
+  "McCarthy, Recursive Functions of Symbolic Expressions (1960)",
+  "point-contact transistor (1947)",
+  "Bezier curves (1962)",
+  "TMG (1965)",
+  "GPM (1965)",
+  "Joy (1975)",
+  "4.2BSD Unix (1983)",
+  "Neyman & Pearson (1928)"
+ ],
+ "carried": "Ethernet's scope-reopening condition and Walden's cover-to-cover wart are recorded in their verification entries. RC 4000's hearing is CLOSED on the documents at both Accent (exp-271, mediated via RIG) and RIG itself (exp-274, no channel) - do not re-hear. The TSV status-field standing note is untouched (its record verified byte-identical in the checkpoint diff)."
+}
