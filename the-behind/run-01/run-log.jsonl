@@ -20396,3 +20396,97 @@
  "sync_commit": "4477cd9c",
  "brief_correction": "FIX-UP DISCHARGED: exp-260's record sync_commit = ca307da0 (named in the session-126 brief) is recorded here and was confirmed directly - ca307da0 was qp-sync's base commit at this expansion's checkpoint, i.e. the sync that carried exp-260's run-log record. This expansion's graph/index checkpoint is 4477cd9c (blob SHAs verified by qp-sync's recursive-tree check AND independently by local git hash-object recomputation: graph 9e765310, run-log bfb39388, index 77136d63 - all matching). This record rides the next sync; its hash is reported to the owner in the session-126 report for discharge in exp-263's record, per house pattern. TSV NODE: hash-checked before and after every apply in this expansion - stored verification byte-identical (sha256 61e2b441604b), status 'verified' with stored outcome 'provisional', untouched, as instructed; the same check confirmed the Galileo LINK target's stored verification byte-identical before/after (it was priced on its edge's verdicts only and omitted from the verification file, per the exp-238 lesson). Verification file used the top-level key 'verifications' (the exp-257 format lesson); both survivors' stored verification confirmed non-null on disk after apply-verification."
 }
+{
+ "expansion": 262,
+ "parent_id": "display-postscript-adobe-next-1987-1987",
+ "parent_name": "Display PostScript (Adobe & NeXT, 1987)",
+ "session": 126,
+ "profile": "v4",
+ "grounding": "Adobe's Display PostScript System Reference Manual was NOT read cover-to-cover in this session (disclosed scope limit, carried into the pricings): the DPS additions list (multiple execution contexts, incremental display without showpage, interaction support / hit detection, encoded integer names, bitmap font caching, halftone phase, pswrap) rests on the reference record (Wikipedia 'Display PostScript', drawn from Adobe's documentation) plus BYTE's contemporaneous November 1988 NeXT review (read), Warnock's 'The Origins of PostScript' (IEEE Annals 2018, read), the CHM PostScript history, the parent's stored record, and exp-204's rejection records (at NeXTSTEP's expansion PostScript was rejected as mediated_via Display PostScript - this expansion is its assigned direct hearing). The lineage chain Press -> JaM -> Interpress -> PostScript is attested by Warnock's own history and the reference record in agreement.",
+ "scout": {
+  "raw_filed": 12,
+  "distinct_after_resolve": 12,
+  "judge_pairs": 5,
+  "matched_existing": 1,
+  "dropped_year_bound": 0,
+  "note": "Document-grounded census of a thin, well-documented pool: the lineage surveys agree on a single chain with one parallel branch, so the scout filed 12 candidates across L1/L2/L6/L9/L19/L21/L22 and argued dry or shortfall notes for all 23 lenses (builder: run-01/work/candidates_display-postscript-adobe-next-1987-1987.json + dry_notes file). Judge queue: 5 pairs, all name-containment artifacts - Interpress, JaM, Press and the Alto candidate each paired against the Xerox PARC institution node (all DIFFERENT, artefact vs institution), plus the Alto candidate vs the Alto node (SAME, matched_node_id alto-1973 verified after apply-judgments). Resolve run in the foreground with MiniLM; stage save verified on disk (stage=resolved, 12 distinct) before verdicts work, per protocol. PostScript's other documented influences (Mesa, Lisp) dry-noted at L19: their hearings belong to PostScript's own expansion, exactly as Forth's does."
+ },
+ "admissions": [
+  {
+   "name": "PostScript (Adobe, 1984)",
+   "score": 6.5,
+   "kind": "NEW",
+   "note": "Wholesale consumption: the parent is defined by its own record as the extension of this artefact's imaging model and language, and every DPS addition is an addition TO this language, its dictionaries and font machinery. Mediation attack via Interpress answered on the record (DPS implements the shipped PostScript language, not the never-licensed Interpress specification; Interpress rejected at this same parent as mediated via PostScript). Q3 honestly partial: NeWS proves the display extension was substitutable as to vendor, but NeWS itself is built on this candidate, so the base had no substitute in 1987 - consistent with the parent's own exp-204 verification, which already carries NeWS as its Q3 cap. Discharges the exp-204 mediated hearing: PostScript's direct hearing was assigned here and it is admitted."
+  }
+ ],
+ "most_contestable_negative": {
+  "name": "NeWS (Gosling & Rosenthal, Sun Microsystems, 1986)",
+  "score": 2.0,
+  "note": "The parallel multiple on the same consumed base: a PostScript interpreter at the center of a window system a year before the parent, already priced in the parent's own verification since exp-204. Rejected as a multiple, not a predecessor: the contemporaneous record shows Sun and Adobe developing in parallel and deliberately avoiding each other's intellectual property (documented non-transmission), Adobe's own display work predates the NeXT collaboration, and no NeWS artefact, document or design element is identified anywhere in the DPS record. A multiple that proves ripeness is verification evidence, not ancestry. X Window System scored 2.5 as the incumbent defined-against (the parent's stored prior_state names Xlib as what it replaced; no X mechanism extracted, correction relation tested and not met) - a higher score but a less contestable discrimination."
+ },
+ "other_rejections": [
+  {
+   "name": "Interpress (Xerox PARC, 1982)",
+   "score": 3.5,
+   "note": "Mediated via PostScript: the imaging model was designed here, but DPS implements the shipped PostScript language ('a simpler language, similar to Interpress'), not the Interpress specification; the chain is carried by its cited final link. Its direct hearing belongs to PostScript's own expansion."
+  },
+  {
+   "name": "JaM (Gaffney, Newell & Warnock, Xerox PARC, 1978)",
+   "score": 1.5,
+   "note": "Mediated via Interpress: the research vehicle that 'later evolved and expanded into the Interpress language' - two named milestones stand between it and the parent."
+  },
+  {
+   "name": "Press format (Sproull & Newman, Xerox PARC, 1976)",
+   "score": 1.0,
+   "note": "Mediated via Interpress: a data format whose inflexibility is what Interpress was mounted to succeed; a predecessor whose role is to be succeeded is mediated by its successor."
+  },
+  {
+   "name": "X Window System (Scheifler & Gettys, MIT, 1984)",
+   "score": 2.5,
+   "note": "Defined-against incumbent: named in the parent's stored prior_state as the device-level drawing model replaced; nothing of X is extracted or built on (correction relation tested, not met). Consistent with its exp-204 rejection at NeXTSTEP, independently re-derived here."
+  },
+  {
+   "name": "QuickDraw (Atkinson, Apple, 1984)",
+   "score": 1.0,
+   "note": "The prior state in person: named in the parent's stored prior_state; the state a parent jumped FROM is not its ancestor."
+  },
+  {
+   "name": "Forth (Moore, 1970)",
+   "score": 1.0,
+   "note": "Mediated via PostScript: the parent's own description names the stack machine as a property 'of PS', not of DPS directly; its direct hearing belongs to PostScript's expansion, with Mesa and Lisp."
+  },
+  {
+   "name": "Alto (Xerox PARC, 1973)",
+   "score": 1.5,
+   "note": "LINK hearing (matched alto-1973): arena/formation - the bitmapped display was generic workstation substrate by 1987 and DPS consumes no Alto mechanism; Warnock's channel into this lineage is the JaM/Interpress work, not the Alto. Priced on the edge's verdicts only; the node's stored verification was OMITTED from the verification file and hash-checked byte-identical before/after apply (sha256 prefix d16c2499f47b, exp-238 discipline)."
+  },
+  {
+   "name": "NeXT's window-system requirement (NeXT, 1985)",
+   "score": 0.5,
+   "note": "Formation/occasion, directness partial fail-closed, expressly not mediated: the commissioning customer - and additionally the parent's own substance, since the parent's stored record already prices NeXT inside the parent itself ('Adobe & NeXT, 1987'); Adobe's display versions predate the collaboration."
+  },
+  {
+   "name": "Adobe Systems (Warnock & Geschke, 1982)",
+   "score": 1.0,
+   "note": "Carrier institution, directness partial fail-closed, expressly not mediated: the parent's own house, acting through the artefacts filed at L1/L2 and priced on their edges. Also rejected at exp-204 for NeXTSTEP - edge-scoped consistency."
+  },
+  {
+   "name": "Apple LaserWriter (Apple, 1985)",
+   "score": 1.0,
+   "note": "Timeliness/arena (the L22 shape): it created the desktop-publishing market that ripened the parent's proposition, but DPS consumes no LaserWriter mechanism - its printer-side partners were the whole licensed PostScript ecosystem."
+  }
+ ],
+ "totals_after": {
+  "nodes": 400,
+  "edges": 517,
+  "expansions_done": 262,
+  "candidates_seen_cumulative": 9724,
+  "rejections_recorded_cumulative": 6427,
+  "harvesting_zeros_argued_cumulative": 33,
+  "provisional": 382,
+  "verified": 18,
+  "budget": "400/2000"
+ },
+ "sync_commit": "5aaf136e",
+ "brief_correction": "EXP-261 RECORD CARRIAGE: exp-261's run-log record was appended after its checkpoint sync 4477cd9c and rode THIS expansion's checkpoint sync 5aaf136e (run-log blob 8d8b1765, verified by qp-sync's tree check and independently by local git hash-object: graph 22b7c431, run-log 8d8b1765, index f291c579 - all matching). This record (exp-262) is appended after 5aaf136e and rides the next sync per house pattern; its carriage hash is owed discharge in exp-263's record. PROCESS NOTE: the pre-apply hash snapshot file /tmp/pre_hashes_exp262.json recorded in the session handoff was not present on disk at this point in the session (compaction boundary); the TSV and Alto verification hashes were instead compared against the expected values carried in the session record itself (TSV 61e2b441604b, Alto d16c2499f47b) and matched byte-identically after both applies - the check was performed and passed, only its pre-image source differed. TSV standing note unchanged: stored verification provisional and byte-identical (61e2b441604b), status field still reads 'verified' from the exp-238 incident; owner decision pending; untouched this session."
+}
