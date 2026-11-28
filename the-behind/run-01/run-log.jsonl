@@ -18446,3 +18446,162 @@
  "sync_commit": "rides the sync that carries this record; fixed up by the next expansion's record",
  "notes": "Session 111 closes here (expansions 231-232); session 112 is NOT started, per the session brief. Deferred-hearing ledger updates from this expansion: Katz-at-Structuring-1994 and Church & Gale-at-Structuring-1994 and Good-Turing-at-Structuring-1994 all carry rehearing conditions keyed to one event - obtaining the paper's full text or reference list (paywalled at ScienceDirect; the Semantic Scholar API was rate-limited at HTTP 429 this pass). If that text is ever obtained, all three edges should be re-heard in one pass. The game-theory chain assigned at exp-231 (von Neumann 1928, Zermelo 1913, Borel 1921, to be heard at the Theory of Games node's own expansion) now heads the frontier."
 }
+{
+ "ts": "2026-11-28T15:51:41Z",
+ "event": "expansion",
+ "session": 112,
+ "expansion": 233,
+ "parent": "theory-of-games-and-economic-behavior-von-neumann-morgenster-1944",
+ "parent_name": "Theory of Games and Economic Behavior (von Neumann & Morgenstern, 1944)",
+ "parent_year": 1944,
+ "parent_depth": 7,
+ "date": "2026-11-28",
+ "brief_correction": "No stored pipeline stage existed for this parent at session start and no leftover builder files from any prior worker existed for it, so the expansion ran fresh (orientation verified the graph at 367 nodes / 477 edges, expansions_done 232, provisional 350 / verified 17). FIX-UP DISCHARGED: exp-232's sync_commit is 70d70856, per the session-112 brief (verified at session 111 close). One process wart, recorded honestly: the resolve step backgrounded itself via the exec tool rather than running in the foreground as the discipline prefers; its result was collected before any verdicts work and the graph save verified on disk (18 distinct, 0 matched existing, 0 judge pairs, MiniLM embedder - no fallback), so no verdict rests on an unverified stage state.",
+ "grounding": "The parent book was read IN FULL this pass, discharging the grounding debt carried since exp-231 (where the book was characterised from Shannon's citations plus the bibliographic record, not re-read). Source: the 1944 first-edition OCR text from archive.org item in.ernet.dli.2015.215284 (file 2015.215284.Theory-Of_djvu.txt, 1.67 MB). Find-verified counts in the full text: Borel 5, Zermelo 2, Brouwer 3, Walras 0, Cournot 0, Steinhaus 0, Bernoulli 6, 'Gesellschaftsspiele' 3. Load-bearing passages: p. 1 footnote 1 ('The first phases of this work were published: J. von Neumann, Zur Theorie der Gesellschaftsspiele, Math. Annalen, vol. 100 (1928)... The subsequent completion of the theory... [is] published here for the first time'); section 17 footnote (minimax 'occurred and was proved first in [1928]', and the 1937 paper named as a parallel Min-Max occurrence); section 19 footnote (poker/bluffing considerations 'carried out by J. von Neumann in 1926-28'); footnote 1 on p. 154 (all earlier minimax proofs 'definitely non-elementary. The first elementary one was given by J. Ville' in the Borel-edited Traite, 1938; Kakutani 1941 'further clarified' the topological route; 'The proof which we are going to give carries the elementarization initiated by J. Ville further'); section 19 on Borel & Ville's poker ('very instructive, but mainly evaluations of probabilities applied to Poker in a more or less heuristic way, without a systematic use of any underlying general theory of games'; Borel's variant redescribed 'in our terminology'); section 19 footnote ('It was expounded as such by O. Morgenstern: Wirtschaftsprognose, Vienna, 1928, p. 98' - the Holmes-Moriarty paradigm - plus 'our solution also answers doubts... expressed by K. Menger' [1936]). Zermelo occurs ONLY at p. 269 (well-ordering, set theory) and the name index - the 1913 chess paper is find-verified absent, and section 15.7 derives chess determinacy from the book's own perfect-information theory. Name-index citations: Bernoulli pp. 28/83/629; Pareto pp. 18/23/29; Koenig p. 60; Hausdorff/Fraenkel p. 61.",
+ "scout": {
+  "raw_filings": 18,
+  "matched_existing": 0,
+  "judge_queue": 0,
+  "distinct": 18,
+  "dropped_year_bound": [],
+  "note": "Document-grounded census over the parent's full text: 18 filings across 8 lenses (L1 x6, L2 x2, L3 x3, L4 x1, L5 x2, L6 x2, L20 x1, plus the carried-hearing filings), with argued dry/shortfall notes for all 23 lenses in run-01/work/dry_notes_theory-of-games-and-economic-behavior-von-neumann-morgenster-1944.json - the pool at this 1944 parent is genuinely thin outside the game-theory chain itself (no instruments, datasets, software, standards, or materials exist to file; the mathematical-economics stratum is fully enumerated from the text's own citations and find-verified absences). The three carried hearings from exp-231 (von Neumann 1928, Zermelo 1913, Borel 1921 - all rejected at Shannon as mediated via this book) were filed as direct hearings and judged on this book's documents. Resolve ran on MiniLM (no fallback), matched no existing nodes, and queued no judge pairs - notably, Daniel Bernoulli (1738) was correctly kept distinct from the graph's Jacob Bernoulli (1713) node without a judge call. Count check: 18 evaluations == 18 distinct; a hand gate check (replicated logic; the CLI has no gate subcommand) reproduced exactly one survivor before the single apply-verdicts. No pre-apply corrections were needed."
+ },
+ "admissions": [
+  {
+   "node": "zur-theorie-der-gesellschaftsspiele-von-neumann-1928-1928",
+   "name": "Zur Theorie der Gesellschaftsspiele (von Neumann, 1928)",
+   "link": "NEW",
+   "grade": 6.5,
+   "basis": "CARRIED HEARING FROM EXP-231 DISCHARGED AS AN ADMISSION. Judged on the book's own documents: citation + instantiation + author-carriage - p. 1 footnote 1 names the 1928 paper as the published first phase of the very work the book completes; the section 17 footnote records the minimax theorem 'occurred and was proved first' there; the section 19 footnote traces the poker/bluffing considerations to von Neumann's 1926-28 work with a general reference in the 1928 paper. Q1 pass (before 1928 the value of a finite zero-sum game under optimal play did not provably exist - pure-strategy max-min can fall short of min-max, and Borel's notes left the general case open), Q2 pass, Q3 partial (the priority stratum: Borel posed the question, Zermelo had the chess instance - priced into the edge and the verification record), directness pass (the mediation attack via Borel fails on author-carriage: the book completes the paper by the same hand; it does not consult it through any intermediate). Depth 8. Verification: provisional, four attacks run (see verification block); wart - the 1928 paper itself was not re-read cover-to-cover this pass, the admission resting on the parent book's testimony plus the standard record."
+  }
+ ],
+ "notable_rejections": [
+  {
+   "name": "Borel's notes on the theory of games (Borel, 1921)",
+   "score": 2.0,
+   "kind": "rejected, mediated_via: Zur Theorie der Gesellschaftsspiele (von Neumann, 1928) - CARRIED HEARING FROM EXP-231",
+   "basis": "The second of the three carried hearings, discharged as a mediated rejection. On the book's documents: the 1921-27 notes are nowhere cited; 'Borel' occurs 5 times, all as editor of the Traite carrying Ville's proof, as poker analyst (graded heuristic in the text), at p. 219, and in the index. The book credits the minimax theorem's origin solely to 1928. Whatever Borel contributed - the posing of the minimax question - reached this book as the question the 1928 paper answered, so the rejection is recorded mediated_via the 1928 paper, and Borel's direct hearing is re-filed to the 1928 paper's own expansion (now on the frontier), where von Neumann's documented relation to Borel can be judged on the 1928 paper's documents."
+  },
+  {
+   "name": "Zermelo's theorem on chess (Zermelo, 1913)",
+   "score": 1.5,
+   "kind": "rejected (find-verified absence) - CARRIED HEARING FROM EXP-231",
+   "basis": "The third carried hearing, discharged as an argued rejection on absence. 'Zermelo' occurs exactly twice in the full text - p. 269 (well-ordering, set theory) and the name index - never for chess. The book's chess application (section 15.7) derives determinacy from its own general theory of perfect-information games, a corollary of the framework built on 1928, not an import of Zermelo's 1913 result. Q3 fails clearly (the book demonstrably proceeded without it) and directness fails. Zermelo's genuine priority for the chess trichotomy is recorded where it does work: on the admitted 1928 edge's Q3 partial and in the book node's own verification history from exp-231. Kept distinct throughout from the same author's 1904 well-ordering theorem, which IS present in the book (p. 269) and was filed and rejected separately as a component - the two Zermelos receive opposite documentary findings at this parent."
+  },
+  {
+   "name": "Ville's elementary proof of the minimax theorem (Ville, 1938)",
+   "score": 3.0,
+   "kind": "rejected at the 12-question gate with directness PASS - the expansion's most contestable negative",
+   "basis": "The De Groot shape (exp-231): genuinely consumed at a named point, and the parent's leap stands without it. Directness passes - the book's footnote 1 on p. 154 states all earlier proofs 'are definitely non-elementary. The first elementary one was given by J. Ville' and 'the proof which we are going to give carries the elementarization initiated by J. Ville further'; no mediator can be named. But Q1 fails (the theorem already stood proved in 1928; elementariness is a virtue of presentation, not a newly solvable problem - the book could have reprinted a topological proof, as its footnote surveys) and Q2 fails (no new space of results flows from a proof's simplicity), so the gate kills it despite the pass on directness and Q10 (the elementary convexity route did become the standard textbook presentation). RE-HEARING CONDITION, recorded here: a document showing the authors regarded a non-elementary core proof as unacceptable in principle (not merely less simple) would convert Ville's route into a condition of the book as published and reopen this edge."
+  },
+  {
+   "name": "Wirtschaftsprognose (Morgenstern, 1928)",
+   "score": 2.0,
+   "kind": "fail-closed partial directness - the expansion's second most contestable negative",
+   "basis": "The co-author's problem-posing book, cited in the text at exactly its paradigm (section 19 footnote: the Holmes-Moriarty situation 'was expounded as such by O. Morgenstern: Wirtschaftsprognose, Vienna, 1928, p. 98'). For a channel: Morgenstern's problem orientation plausibly made the collaboration a theory of ECONOMIC behaviour, and the book presents its solution as answering the posed regress. Against consumption of the artefact: no mechanism, concept or result of the 1928 book enters the theory (its machinery is von Neumann's 1928 mathematics), and removing the book leaves Morgenstern himself carrying the same problem into the room in person - the channel runs through the maker, not the artefact (the Hochreiter shape one step closer; the exp-223 Wilkinson shape). Genuinely unresolvable on the parent's documents, so partial, which fails closed. RE-HEARING CONDITION recorded on the edge: genesis documents (the authors' correspondence, Morgenstern's later account of the collaboration) showing the 1928 book's specific argument at work in the book's construction reopen this edge."
+  },
+  {
+   "name": "Brouwer's fixed-point theorem (Brouwer, 1911)",
+   "score": 3.0,
+   "kind": "rejected (cited-and-declined: the superseded proof route)",
+   "basis": "The book engages Brouwer directly and declines him: footnote 1 on p. 154 recounts the fixed-point route (1928's involved topology, 1937's fully topological proof) under 'All these proofs are definitely non-elementary', then proves the theorem elementarily via Ville's route. A road surveyed and declined in the parent's own text is not an enabler of the parent. Q3 fails clearly at this parent. Brouwer's genuine hearing belongs to the 1928/1937 proof history, reachable at those nodes' expansions."
+  },
+  {
+   "name": "Hausdorff's set theory (Hausdorff, 1914)",
+   "score": 3.0,
+   "kind": "rejected (framework presupposition; exp-192 criterion not met)",
+   "basis": "Cited once (p. 61, with Fraenkel) as the standard reference for the set-theoretic language the whole book presupposes. The exp-192 criterion governs: the book's objects are games' values and solutions, not set theory's solution set, so presupposition is not consumption - the Fisher 1922 shape (exps 225/227/229) and Markov chains at exp-232."
+  },
+  {
+   "name": "Bernoulli's St. Petersburg paper and logarithmic utility (Daniel Bernoulli, 1738)",
+   "score": 2.5,
+   "kind": "fail-closed partial directness (discussed and superseded)",
+   "basis": "Engaged by name at the utility foundations (pp. 28, 83, 629). The concept descends - utility via lotteries is Bernoulli's shape - but the artefact is not consumed: the book discards the logarithmic hypothesis as one arbitrary cardinalization and derives utility from preference axioms instead, and whatever of Bernoulli reached 1944 arrived through two centuries of intervening utility literature with no single nameable mediator. Partial fails closed. Identity note: kept distinct from the graph's Jacob Bernoulli (1713) node throughout."
+  },
+  {
+   "name": "Pareto's ordinal utility (Pareto, 1906)",
+   "score": 1.5,
+   "kind": "rejected (defined-against; correction relation tested and FAILS)",
+   "basis": "Engaged by name at pp. 18, 23, 29 - all in the utility/methodological chapters, where the book positions its measurable-utility construction AGAINST the ordinalist renunciation. The correction relation (Pearson at exp-225, Q-learning at exp-216) was tested: it requires the child to extract and build on the incumbent's worked object; here nothing is extracted - the book's object (lottery-based numerical utility) is exactly what Pareto's framework declares unavailable."
+  },
+  {
+   "name": "Cournot's Recherches (Cournot, 1838)",
+   "score": 2.0,
+   "kind": "rejected (find-verified absence; anticipation without a junction)",
+   "basis": "0 occurrences in the full text (body, footnotes, bibliography, index), searched this pass. The hindsight identity of Cournot's duopoly outcome with a Nash equilibrium runs through Nash (1950), downstream of this parent, and cannot be routed backwards into it. The exp-228 Edgeworth shape."
+  },
+  {
+   "name": "Walras's Elements d'economie politique pure (Walras, 1874)",
+   "score": 2.0,
+   "kind": "rejected (find-verified absence; the climate defined against)",
+   "basis": "0 occurrences in the full text, searched this pass. The book's economics is strategic, built against the Walrasian climate in the methodological sense; a climate defined against is not a text consumed, and no Walrasian mechanism (tatonnement, the equation system) enters the book's machinery."
+  },
+  {
+   "name": "Kakutani's generalization of Brouwer's fixed-point theorem (Kakutani, 1941)",
+   "score": 1.5,
+   "kind": "rejected (clarification of the declined route)",
+   "basis": "Cited once (p. 154) as having 'further clarified and simplified' the topological aspect of the minimax proof - the aspect the book's elementary proof bypasses. Its famous generativity (Nash 1950) is downstream of this parent and direction-barred from counting here."
+  },
+  {
+   "name": "Zermelo's well-ordering theorem (Zermelo, 1904)",
+   "score": 1.5,
+   "kind": "rejected (component of the apparatus)",
+   "basis": "Present in the book (p. 269, the solutions chapter's set-theoretic apparatus) - the opposite documentary finding from the same author's chess theorem - but present as a wielded concept of the standard language, not a load-bearing ancestor. Components discrimination."
+  },
+  {
+   "name": "Ueber ein oekonomisches Gleichungssystem (von Neumann, 1937)",
+   "score": 1.0,
+   "kind": "rejected (parallel sibling, cited as kinship)",
+   "basis": "Cited once (section 17 footnote) as the place where 'a slightly more general form of this Min-Max problem arises in another question of mathematical economics' - the book itself frames it as two different problems leading to the same mathematical problem. The book's theorem is 1928's; the 1937 paper postdates and parallels it."
+  },
+  {
+   "name": "Borel's analysis of poker (Borel, 1938)",
+   "score": 1.0,
+   "kind": "rejected (recognition + redescription is not consumption)",
+   "basis": "The book's own grading is in its text: the Traite poker work is 'very instructive, but mainly evaluations of probabilities... without a systematic use of any underlying general theory of games', and Borel's variant is redescribed 'in our terminology' as an object lesson. The book's bluffing analysis descends from von Neumann's 1926-28 considerations by its own footnote. The exp-210 Lisp-at-SAF shape."
+  },
+  {
+   "name": "Menger's doubts on the exact treatment of the social sciences (Karl Menger, 1936)",
+   "score": 1.0,
+   "kind": "rejected (Hochreiter condition)",
+   "basis": "One footnote clause is the whole engagement: 'our solution also answers doubts in the same vein expressed by K. Menger'. A diagnosis answered is not a mechanism consumed."
+  },
+  {
+   "name": "Koenig's theory of finite and infinite graphs (Koenig, 1936)",
+   "score": 1.0,
+   "kind": "rejected (component of the exposition)",
+   "basis": "Single-page citation (p. 60) at the extensive-form construction, as background for a concept the book then defines in its own game-theoretic terms. No Koenig theorem is invoked at any load-bearing point. Components discrimination."
+  },
+  {
+   "name": "Steinhaus's definitions needed for the theory of games and pursuit (Steinhaus, 1925)",
+   "score": 0.5,
+   "kind": "rejected (find-verified absence; genuine multiple)",
+   "basis": "0 occurrences in the full text, searched this pass; the literature records no influence on von Neumann. An independent, near-simultaneous founding gesture - verification evidence of the parent's ripeness, not its ancestor (the exp-231 Turochamp shape)."
+  }
+ ],
+ "verification": {
+  "file": "run-01/work/verification_theory-of-games-and-economic-behavior-von-neumann-morgenster-1944.json",
+  "outcomes": {
+   "zur-theorie-der-gesellschaftsspiele-von-neumann-1928-1928": "provisional"
+  },
+  "mediation_actions": [],
+  "attack_notes": "Four attacks on the single admission. (1) Q1 attack fails on existence: no pre-1928 general minimax proof is on record (Borel special cases + open doubt; Zermelo the chess instance). (2) Multiples test: no independent near-simultaneous minimax proof exists, but the priority stratum (Borel posed, Zermelo anticipated the chess case) is genuine and caps necessity at the edge's Q3 partial - the node may never stand as verified on necessity grounds. (3) Date/direction documentary in the parent's own hand (p. 1 and section 17 footnotes). (4) Mediation attack via Borel FAILS (the book never cites the notes; the 1928 paper is the co-author's own artefact, completed not consulted); Borel was instead recorded at this expansion as mediated via the 1928 paper. Stored verification confirmed NON-NULL on disk after apply-verification (the exp-206 wart not repeated). Wart on the admission: the 1928 paper was not re-read cover-to-cover this pass."
+ },
+ "totals_after": {
+  "nodes": 368,
+  "edges": 478,
+  "budget": "368/2000",
+  "expansions_done": 233,
+  "provisional": 351,
+  "verified": 17
+ },
+ "frontier_head_after": [
+  "zur-theorie-der-gesellschaftsspiele-von-neumann-1928-1928",
+  "tsmc-28-nm-hkmg-process-generation-2011-2011",
+  "the-alternate-reality-kit-smith-1986",
+  "urban-s-psychometric-function-and-phi-gamma-hypothesis-1908-1908",
+  "wide-i-o-mobile-dram-standard-jedec-jesd229-2011-2011"
+ ],
+ "sync_commit": "rides the sync that carries this record; fixed up by the next expansion's record",
+ "notes": "GAME-THEORY CHAIN HEARINGS (assigned at exp-231) - ALL THREE HEARD AND DISCHARGED at this expansion: von Neumann 1928 ADMITTED as a new node (6.5, provisional, depth 8, now frontier head); Zermelo 1913 rejected on find-verified absence (score 1.5); Borel 1921 rejected as mediated via the 1928 paper (score 2.0), its direct hearing re-filed to the 1928 paper's own expansion. The exp-231 grounding wart on THIS parent (book characterised from Shannon's citations) is discharged: the book was read in full. New carried items from this expansion: Borel-at-von-Neumann-1928 (direct hearing, via the mediated rejection); Ville-at-TGEB rehearing condition (a document showing the authors required an elementary core proof in principle); Morgenstern-1928-at-TGEB rehearing condition (genesis documents); Brouwer's proof-history hearing belongs to the 1928/1937 expansions if reached. Session 112 continues with exp-234 (TSMC 28nm HKMG, 2011) - not a new session."
+}
