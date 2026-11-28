@@ -20490,3 +20490,122 @@
  "sync_commit": "5aaf136e",
  "brief_correction": "EXP-261 RECORD CARRIAGE: exp-261's run-log record was appended after its checkpoint sync 4477cd9c and rode THIS expansion's checkpoint sync 5aaf136e (run-log blob 8d8b1765, verified by qp-sync's tree check and independently by local git hash-object: graph 22b7c431, run-log 8d8b1765, index f291c579 - all matching). This record (exp-262) is appended after 5aaf136e and rides the next sync per house pattern; its carriage hash is owed discharge in exp-263's record. PROCESS NOTE: the pre-apply hash snapshot file /tmp/pre_hashes_exp262.json recorded in the session handoff was not present on disk at this point in the session (compaction boundary); the TSV and Alto verification hashes were instead compared against the expected values carried in the session record itself (TSV 61e2b441604b, Alto d16c2499f47b) and matched byte-identically after both applies - the check was performed and passed, only its pre-image source differed. TSV standing note unchanged: stored verification provisional and byte-identical (61e2b441604b), status field still reads 'verified' from the exp-238 incident; owner decision pending; untouched this session."
 }
+{
+ "expansion": 263,
+ "parent_id": "postscript-adobe-1984-1984",
+ "parent_name": "PostScript (Adobe, 1984)",
+ "session": 127,
+ "profile": "v4",
+ "grounding": "Warnock, 'The Origins of PostScript', IEEE Annals of the History of Computing (2018) - the parent author's own history - was read IN FULL this session (all sections: E&S/Joy/Design System, PARC/JaM, Interpress, the Adobe founding, the font problem, adoption) and governs the pricings wherever it speaks; the reference record (Wikipedia 'PostScript' history; CHM PostScript history; IEEE Spectrum 1988 case history) was read alongside and is followed only where the primary source is silent. The PostScript Language Reference itself was not re-read this session; no pricing turns on a language-semantics claim that the two histories do not jointly attest. Two absence/attribution claims rest on the primary source's own text: the Forth parenthesis ('at that time we had no knowledge of a similar approach taken by the Forth language') and the JaM basis statement ('basing our solution on JaM... This interpreted language would evolve into PostScript').",
+ "scout": {
+  "raw_filed": 16,
+  "distinct_after_resolve": 16,
+  "judge_pairs": 6,
+  "matched_existing": 3,
+  "dropped_year_bound": 0,
+  "note": "Document-grounded census of a thin, single-lineage pool: 16 candidates across L1/L2/L6/L9/L13/L19/L20/L21, argued dry or shortfall notes for all 23 lenses (builder: run-01/work/build_scout_postscript.py; candidates + dry_notes files). All six hearings assigned to this expansion by exp-262's record were discharged: Interpress, JaM, Press and Forth as filings, Mesa and Lisp as filings (Lisp matched the existing lisp-1960 node). Judge queue: 6 pairs - five name-containment artifacts vs the Xerox PARC institution node (all DIFFERENT, artefact vs institution, the exp-262 pattern) plus the Alto candidate vs the Alto node (SAME, matched_node_id alto-1973 verified after apply-judgments). Xerox PARC candidate auto-matched xerox-parc-1970. Resolve run in the foreground with MiniLM (no TF-IDF fallback); stage save verified on disk (stage=resolved, 16 distinct) before verdicts work, per protocol. One pre-apply correction, logged here per house pattern: the hand gate check caught the builder's expectation tally for Interpress (written 3.5, recomputed 4.0 from its own Q-verdicts); the expectation was corrected BEFORE the single apply, no verdict changed in substance (exp-262 priced Interpress 3.5 at Display PostScript - edge-scoped variance: one level closer to this parent, the same rejection scores higher and still fails on directness)."
+ },
+ "admissions": [
+  {
+   "name": "JaM (Gaffney, Newell & Warnock, Xerox PARC, 1978)",
+   "score": 6.0,
+   "kind": "NEW",
+   "note": "Ancestor-modified admission on the primary source: PostScript was expressly BASED on JaM ('This interpreted language would evolve into PostScript'), and both halves of the parent descend from this one artefact - the language machine (JaM is the E&S Design System re-implemented at PARC: operand, execution and dictionary stacks, procedures and dictionaries as data) and the imaging model (defined by Warnock & Wyatt and first implemented in JaM: paths of lines and third-order Bezier curves, fills, strokes, clipping, transformable text). Mediation attack via Interpress answered on the same text ('an entirely different approach than we had taken in the Interpress design'); the Design System sits BEHIND JaM, not between JaM and PostScript. Q3 honestly partial (the Design System on paper plus the E&S licence was an alternative base the team also held; JaM was never published or shipped). Verification outcome provisional, with the wart recorded: the admission rests substantially on the author's 2018 retrospective plus the reference record in agreement; no JaM manual was independently read. Discharges exp-262's deferred JaM hearing as an ADMISSION - reversing exp-262's own mediated pricing, which was correct AT THAT PARENT (two milestones stood between JaM and Display PostScript) and is not disturbed."
+  }
+ ],
+ "most_contestable_negative": {
+  "name": "Interpress (Xerox PARC, 1982)",
+  "score": 4.0,
+  "note": "The session's headline judgment, and the run's clearest case of the primary source reversing a lineage survey. Every survey routes PostScript through Interpress; Warnock's own history refuses the channel: Interpress became 'a mash-up of a declarative format and a JaM-like language', its 'fatal problem' was that 'it was not device independent (due to the font strategy)', he believed it 'could not be practically implemented', and Adobe 'took an entirely different approach than we had taken in the Interpress design... basing our solution on JaM'. What the parent takes from the Interpress episode is its requirements (page independence, font capability - a requirement served is not a mechanism consumed) and a negative lesson (a position argued against is not a path through). Directness partial, fail-closed, expressly NOT mediated - PostScript did not receive Interpress through an intermediary; it declined it. Re-hearing condition: an Adobe design document showing PostScript implementing an Interpress mechanism (its font strategy, its master encoding, its operator set as specified) reopens this edge. Discharges exp-262's deferred Interpress hearing as an argued rejection."
+ },
+ "other_rejections": [
+  {
+   "name": "Design System (Gaffney, Zima & Warnock, Evans & Sutherland, 1976)",
+   "score": 2.5,
+   "mediated_via": "JaM (Gaffney, Newell & Warnock, Xerox PARC, 1978)",
+   "note": "The origin of the language machine, reaching the parent through its re-implementation: 'I embarked on reproducing the E&S environment at PARC... We called this language JaM'. The strongest counter-consideration is documentary and recorded in the edge verdicts: Adobe 'licensed the design system from E&S' ('We needed no implementations') - the design was transacted to Adobe directly, but the language that 'would evolve into PostScript' is named in the same account as JaM. Re-hearing condition in the edge record: a document showing the Adobe team working from Design System documents rather than JaM. Its direct hearing belongs to JaM's own expansion, which now heads the frontier."
+  },
+  {
+   "name": "Forth (Moore, 1970)",
+   "score": 1.5,
+   "note": "Assigned hearing discharged as an argued rejection on the primary source: the stack machine at the head of the lineage was designed at E&S in 1975-78, and Warnock records '(at that time we had no knowledge of a similar approach taken by the Forth language)'. Documented non-transmission at the origin (the exp-259 Wang shape); secondary literature's 'clearly influenced by Forth' is a resemblance judgment and documents govern. Not mediated - Forth never entered the chain at all."
+  },
+  {
+   "name": "Alto (Xerox PARC, 1973)",
+   "score": 1.5,
+   "note": "LINK hearing (matched alto-1973): arena/substrate - JaM's development host, but the parent consumes no Alto mechanism and its device independence is precisely independence from the Alto-class bitmap substrate. Priced 1.5 at exp-262 for Display PostScript and re-derived identically one level down. Priced on the edge's verdicts only; stored verification OMITTED from the verification file and hash-checked byte-identical before/after apply (sha256 prefix d16c2499f47b, exp-238 discipline)."
+  },
+  {
+   "name": "Xerox PARC",
+   "score": 1.5,
+   "note": "LINK hearing (matched xerox-parc-1970): the lineage's home institution, acting through the artefacts priced on their own edges; the parent was made outside PARC by a company founded because Xerox would not disclose the work. Formation/occasion, directness partial fail-closed, expressly not mediated. Priced on the edge's verdicts only; stored verification omitted and hash-checked byte-identical (970cb9c73ee0)."
+  },
+  {
+   "name": "Cubic Bezier curves (Bezier / de Casteljau, 1962)",
+   "score": 1.5,
+   "mediated_via": "JaM (Gaffney, Newell & Warnock, Xerox PARC, 1978)",
+   "note": "Genuinely inside the parent's imaging model - and the choosing artefact is the mediator: 'we chose third-order Bezier curves' is Warnock's sentence about the model implemented into JaM. Its direct hearing belongs to JaM's own expansion."
+  },
+  {
+   "name": "METAFONT (Knuth, 1979)",
+   "score": 1.5,
+   "note": "Parallel, incompatible attack on the parent's central problem, priced by the parent's own author among the attacks made 'with little or no success'; Adobe's outline-distortion hinting shares no mechanism with METAFONT's pen-and-equation raster model. Defined-against / parallel multiple."
+  },
+  {
+   "name": "Joy (Gaffney, Evans & Sutherland, 1975)",
+   "score": 1.0,
+   "mediated_via": "Design System (Gaffney, Zima & Warnock, Evans & Sutherland, 1976)",
+   "note": "The lineage's seed - the interpreted-language existence proof whose success motivated the Design System, which JaM re-implemented. Two named milestones transform it before the parent."
+  },
+  {
+   "name": "Press format (Sproull & Newman, Xerox PARC, 1976)",
+   "score": 1.0,
+   "mediated_via": "Interpress (Xerox PARC, 1982)",
+   "note": "The incumbent the lineage defined itself against; a predecessor whose role is to be succeeded is mediated by its successor (exp-262 pricing re-derived one level closer). Its direct hearing belongs to Interpress's own expansion if that node is ever admitted - after this session's Interpress rejection, that path now runs through a future re-hearing of Interpress itself."
+  },
+  {
+   "name": "Mesa (Xerox PARC, 1976)",
+   "score": 1.0,
+   "mediated_via": "JaM (Gaffney, Newell & Warnock, Xerox PARC, 1978)",
+   "note": "Assigned hearing discharged: JaM was built by 'implementing this environment in Mesa'; the parent embodies the opposite choices (dynamic typing) and consumes no Mesa mechanism. The implementation language of the mediator is mediated via the mediator."
+  },
+  {
+   "name": "Lisp",
+   "score": 1.0,
+   "note": "LINK hearing (matched lisp-1960): assigned hearing discharged. Procedures-as-data and deferred execution resemble Lisp, but the same features are documented inside the E&S Design System of 1975-78, the artefact that carries them into this lineage through JaM; Warnock names Lisp only as a PARC environment in use. Shared framing without a junction. Priced on the edge's verdicts only; stored verification omitted and hash-checked byte-identical (7a3aeb4963b1)."
+  },
+  {
+   "name": "DVI format (Knuth, 1982)",
+   "score": 1.0,
+   "note": "Parallel device-independence answer from the typesetting tradition: a non-programmable glyph-placement stream with no imaging model - the properties whose absence defines the parent's leap. Ripeness evidence, not ancestry."
+  },
+  {
+   "name": "Scribe (Reid, 1980)",
+   "score": 1.0,
+   "note": "Its author's seat on the Interpress committee is a person's channel, not an artefact's; no Scribe mechanism appears in the parent. Person-carried adjacency (exps 251/253/257)."
+  },
+  {
+   "name": "Adobe Systems (Warnock & Geschke, 1982)",
+   "score": 1.0,
+   "note": "The parent's own house: formation/occasion, directness partial fail-closed, expressly not mediated - the carrier-institution shape at the parent where the institution is literally the maker. Hambrecht & Quist's $2M is funding, not inside the artefact, and is priced inside this note."
+  },
+  {
+   "name": "Warnock algorithm (Warnock, 1969)",
+   "score": 1.0,
+   "note": "Creator lineage only: a 3D hidden-surface result; the parent's 2D imaging model has no hidden surfaces and consumes no subdivision rendering. A different problem in kind, carried by the parent's author in person."
+  }
+ ],
+ "totals_after": {
+  "nodes": 401,
+  "edges": 518,
+  "expansions_done": 263,
+  "candidates_seen_cumulative": 9740,
+  "rejections_recorded_cumulative": 6442,
+  "harvesting_zeros_argued_cumulative": 33,
+  "provisional": 383,
+  "verified": 18,
+  "budget": "401/2000"
+ },
+ "sync_commit": "6e5c9718",
+ "brief_correction": "FIX-UP DISCHARGED: exp-262's run-log record rode sync 924ed45e (per its own brief_correction, owed discharge here); qp-sync's base-commit output at this expansion's checkpoint confirms 924ed45e as the parent commit of 6e5c9718, so exp-262's record is on the remote in that commit - discharged. This record (exp-263) is appended after checkpoint 6e5c9718 and rides the next sync per house pattern; its carriage hash is owed discharge in exp-264's record. PRE-APPLY HASH SNAPSHOT kept under run-01/work/pre_hashes_s127.json (not /tmp, per the exp-262 process note): all LINK targets of both session-127 expansions plus the TSV node, hashed as sha256(json.dumps(verification, sort_keys=True))[:12]. TSV standing note unchanged: stored verification provisional and byte-identical (61e2b441604b, re-verified after this expansion's apply), status field still reads 'verified' from the exp-238 incident; owner decision pending; untouched this session."
+}
