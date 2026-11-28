@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-11-28T21:45:20+00:00",
-  "expansions_done": 267,
-  "raw_candidates_seen": 9797,
+  "updated_at": "2026-11-28T21:50:32+00:00",
+  "expansions_done": 268,
+  "raw_candidates_seen": 9809,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -40369,6 +40369,57 @@
     "name": "Picture System (Evans & Sutherland, 1969)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-11-28T21:45:14+00:00"
+   },
+   {
+    "parent_id": "mach-rashid-tevanian-1985-1985",
+    "name": "Aleph kernel (University of Rochester, 1979)",
+    "reason": "mediated_via: Accent (Rashid & Robertson, CMU, 1981)",
+    "at": "2026-11-28T21:50:31+00:00",
+    "mediated_via": "Accent (Rashid & Robertson, CMU, 1981)"
+   },
+   {
+    "parent_id": "mach-rashid-tevanian-1985-1985",
+    "name": "RIG, Rochester's Intelligent Gateway (1976)",
+    "reason": "mediated_via: Accent (Rashid & Robertson, CMU, 1981)",
+    "at": "2026-11-28T21:50:31+00:00",
+    "mediated_via": "Accent (Rashid & Robertson, CMU, 1981)"
+   },
+   {
+    "parent_id": "mach-rashid-tevanian-1985-1985",
+    "name": "Unix (Thompson & Ritchie, 1969)",
+    "reason": "mediated_via: 4.2BSD Unix (CSRG, 1983)",
+    "at": "2026-11-28T21:50:31+00:00",
+    "mediated_via": "4.2BSD Unix (CSRG, 1983)"
+   },
+   {
+    "parent_id": "mach-rashid-tevanian-1985-1985",
+    "name": "Hydra (Wulf et al., CMU, 1974)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-28T21:50:31+00:00"
+   },
+   {
+    "parent_id": "mach-rashid-tevanian-1985-1985",
+    "name": "V kernel (Cheriton, Stanford, 1983)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-28T21:50:31+00:00"
+   },
+   {
+    "parent_id": "mach-rashid-tevanian-1985-1985",
+    "name": "DEMOS (Baskett et al., Los Alamos, 1977)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-28T21:50:31+00:00"
+   },
+   {
+    "parent_id": "mach-rashid-tevanian-1985-1985",
+    "name": "Carnegie Mellon University (1900)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-28T21:50:31+00:00"
+   },
+   {
+    "parent_id": "mach-rashid-tevanian-1985-1985",
+    "name": "VAX-11/780 (DEC, 1977)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-28T21:50:31+00:00"
    }
   ]
  },
@@ -50061,7 +50112,7 @@
    "prior_state": "Monolithic UNIX ports: one kernel, one machine at a time, services inseparable from the core.",
    "status": "provisional",
    "depth": 8,
-   "expanded": false,
+   "expanded": true,
    "priority": 5.0,
    "sources": [
     {
@@ -52231,6 +52282,64 @@
    },
    "merged_into": null,
    "created_at": "2026-11-28T21:45:14+00:00"
+  },
+  "accent-rashid-robertson-cmu-1981-1981": {
+   "id": "accent-rashid-robertson-cmu-1981-1981",
+   "name": "Accent (Rashid & Robertson, CMU, 1981)",
+   "aliases": [],
+   "year": 1981,
+   "domain": "operating systems",
+   "type": "other",
+   "definition": "CMU's network operating system kernel (Rashid & Robertson, SOSP 1981), built for the SPICE network of PERQ workstations: message passing via capability-protected ports integrated with virtual memory (copy-on-write transfer), so IPC performance was comparable to UNIX on equivalent hardware - the working artefact Mach incorporated and extended to multiprocessors.",
+   "bottleneck": "Before Accent, a network operating system for workstations had no way to move large data between programs without copying it through the kernel, because interprocess communication was not integrated with virtual memory.",
+   "leap": "Accent (Rashid & Robertson, CMU, SOSP 1981), built for the SPICE network of PERQ workstations, made the port - a kernel-protected message queue referenced by capabilities - the single communication and object-access mechanism, and integrated IPC with virtual memory so messages transferred data by copy-on-write mapping rather than copying; its evaluation (Fitzgerald & Rashid, TOCS 1986) showed performance comparable to UNIX on equivalent hardware.",
+   "prior_state": "RIG's message-based network access machine at Rochester and the Aleph kernel's copy-based communication; UNIX IPC as an assortment of pipes, files and ioctls with no capability protection or network transparency.",
+   "status": "provisional",
+   "depth": 9,
+   "expanded": false,
+   "priority": 6.0,
+   "sources": [
+    {
+     "title": "Accetta et al., 'Mach: A New Kernel Foundation for UNIX Development', USENIX Summer 1986",
+     "url": "https://www.cs.cmu.edu/afs/cs/project/mach/public/www/doc/published/usenix_mach_u86.pdf"
+    }
+   ],
+   "verification": {
+    "outcome": "provisional",
+    "notes": "Admitted at exp-268 (Mach expansion), grade 6.0, incorporation + ancestor-modified channel: the working Accent IPC/port system was the artefact the Mach project started from, and its design (capability-protected ports; VM/IPC integration) is the parent's conceptual core, extended into the multiprocessor domain with threads and OS personalities added. Documentary basis is the parent's own paper ('The design of Mach draws heavily on CMU's previous experience with the Accent network operating system'), the author's evolution record ('Mach is the logical successor to CMU's Accent kernel') and the project record ('Work started with the already functional Accent IPC/port system'). Attacks run: (1) Own-version - same team, earlier kernel: answered; Accent is a network OS for uniprocessor PERQ workstations, Mach a multiprocessor kernel foundation whose defining content (kernel threads, shared-memory VM, personalities, binary-compatible UNIX re-founding) is not in Accent; the documents use derivation language, not version language, and Accent continued to be published as a distinct system (TOCS 1986) alongside Mach - the incorporation channel (exps 256/257/265) is the run's strongest and is not defeated by shared authorship. (2) Mediation via RIG/Aleph: both are behind Accent, not between Accent and Mach; they are priced at this parent as mediated via Accent. (3) Performance inheritance rests on Fitzgerald & Rashid (TOCS 1986), the team's own integration study, cited by the parent paper - recorded as team testimony, one reason the outcome is provisional. Re-hearing condition: a Mach design document deriving the port/VM design from a different named base reopens this edge.",
+    "at": "2026-11-28T21:50:32+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-11-28T21:50:31+00:00"
+  },
+  "4-2bsd-unix-csrg-1983-1983": {
+   "id": "4-2bsd-unix-csrg-1983-1983",
+   "name": "4.2BSD Unix (CSRG, 1983)",
+   "aliases": [],
+   "year": 1983,
+   "domain": "operating systems",
+   "type": "other",
+   "definition": "Berkeley's 1983 UNIX release consolidating TCP/IP sockets, the Fast File System and demand-paged virtual memory into the standard source-available research UNIX - the complete system CMU took as the base to re-implement on Mach rather than replace.",
+   "bottleneck": "Before 4.2BSD, a university operating-system group wanting a complete, modern UNIX to build on had no single release combining virtual memory, TCP/IP networking and a fast file system in source form under a research licence.",
+   "leap": "4.2BSD (CSRG, Berkeley, 1983) consolidated TCP/IP networking with the socket interface, the Fast File System and demand-paged virtual memory into the standard research UNIX - the complete, source-available system other groups (CMU among them) took as the base to re-implement rather than replace.",
+   "prior_state": "4.1BSD and Research UNIX V7/System III: no integrated networking, slower file system; CMU's locally maintained 4.1 UNIX.",
+   "status": "provisional",
+   "depth": 9,
+   "expanded": false,
+   "priority": 4.5,
+   "sources": [
+    {
+     "title": "Mach project history record (Tevanian-era, CMU Mach project pages)",
+     "url": "https://www.cs.cmu.edu/afs/cs/project/mach/public/www/doc/machHist.html"
+    }
+   ],
+   "verification": {
+    "outcome": "provisional",
+    "notes": "Admitted at exp-268 (Mach expansion), grade 4.5, SCOPED to the consumed-personality channel ONLY (the exps 261/264/265/266 scoped-admission pattern): what Mach consumed from 4.2BSD is the system itself as code base and interface - the documented decision to re-implement 'a version of the existing 4.2BSD kernel' on Accent concepts, development hosted as code written directly into the 4.2BSD kernel, Mach-1's UNIX functionality being that BSD code running under Mach. The architecture channel is expressly REFUSED at this edge (Q6 fail recorded): the kernel's design concepts are Accent's, scored at Accent's edge (6.0). Attacks run: (1) Own-version from the other side - is Mach BSD's next version? No: different institution and team; BSD's own next version is 4.3BSD, filed at this parent and dropped by the year bound (1986 > 1985) on the record. (2) Mediation via Accent: the channels are parallel and discriminable - concepts vs code - and the history record states both halves of the decision in one sentence; neither artefact mediates the other. (3) Q1 attack: the impossibility flip is project viability, not a field-level technical impossibility - it lands partially (Q1 partial on the record) and caps the grade; the pass rests on Q2 + directness on the scoped channel. (4) Wart: the narrative of the re-implementation decision rests on the Tevanian-era project history record rather than a 1985 design memorandum; the parent paper itself (section 8) corroborates the consumption from the other side. Scope-reopening condition: a document showing Mach-1's UNIX layer was an independent clean-room reimplementation rather than BSD code re-hosted reopens this edge; the scope must never silently widen to the architecture channel.",
+    "at": "2026-11-28T21:50:32+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-11-28T21:50:31+00:00"
   }
  },
  "edges": [
@@ -103592,6 +103701,200 @@
     "counterfactual": "Remove Joy and the Design System does not happen when it did: the parent's own history states the team decided to build a complete interpreted language because the Joy implementation 'worked so well'; without the CAORF demonstration there is no interpreted-language programme at E&S Mountain View in 1975, and the shuttle-simulator database is attacked by the assembly route the project had already spent two years failing with.",
     "mediator": null,
     "evidence": "Warnock 2018, 'POSTSCRIPT MINUS 2': 'The Joy implementation was sort of a toy, but it worked so well that John Gaffney, PJ Zima, and I decided to build a complete interpreted language around a more sophisticated machine architecture.' The channel is ancestor-modified: the genus (interpreted operator language, procedural database construction, text intermediates) is carried; the species (register machine) is expressly replaced by the stack machine."
+   }
+  },
+  {
+   "predecessor_id": "accent-rashid-robertson-cmu-1981-1981",
+   "successor_id": "mach-rashid-tevanian-1985-1985",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "Accent flipped a measured impossibility: integrating VM and IPC made a message-based kernel's communication performance comparable to UNIX on equivalent hardware, where unintegrated designs paid kernel copying on every large transfer (Fitzgerald & Rashid, TOCS 1986, cited [3]). The parent inherits exactly this result - it is why a message-passing foundation for UNIX was performable at all.",
+     "source": "Accetta et al., 'Mach: A New Kernel Foundation for UNIX Development', USENIX Summer 1986",
+     "falsification": "Dies if the Fitzgerald & Rashid result is shown not to hold or not to be the parent's inheritance."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "Accent's port model unblocked the parent's whole design space: tasks, threads, external memory management and OS personalities are all built as port-mediated objects; the parent paper's concept list is Accent's, extended.",
+     "source": "Accetta et al., 'Mach: A New Kernel Foundation for UNIX Development', USENIX Summer 1986",
+     "falsification": "Dies if the parent's concepts are shown derived from another named system instead."
+    },
+    "Q3": {
+     "verdict": "partial",
+     "evidence": "Alternatives existed in the field (V, DEMOS), but for this team the documented path is their own Accent; necessity is argued from the documents, not from exhaustion of the field.",
+     "source": "Accetta et al., 'Mach: A New Kernel Foundation for UNIX Development', USENIX Summer 1986",
+     "falsification": "Dies if a document shows the parent was designed from a different base system."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "Accent's IPC performance was comparable to UNIX, not orders of magnitude better; the cost it collapsed was the copying overhead that had made message systems uncompetitive - scored partial.",
+     "source": "Accetta et al., 'Mach: A New Kernel Foundation for UNIX Development', USENIX Summer 1986",
+     "falsification": "Dies if the performance record shows no copying-cost collapse."
+    },
+    "Q5": {
+     "verdict": "fail",
+     "evidence": "The parent registers no new measured quantity of Accent's; the measurements are Accent's own (Fitzgerald & Rashid) and the parent's section 5.",
+     "source": "Accetta et al., 'Mach: A New Kernel Foundation for UNIX Development', USENIX Summer 1986",
+     "falsification": "Dies if a Mach measurement is shown to be an Accent quantity carried over as the parent's claim."
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "Accent supplied the explanatory model entire: ports as capability-protected object references, messages as the only communication, VM/IPC integration. The parent paper teaches Mach by teaching Accent's concepts first (section 2).",
+     "source": "Accetta et al., 'Mach: A New Kernel Foundation for UNIX Development', USENIX Summer 1986",
+     "falsification": "Dies if the parent's model is shown to come from a different source's vocabulary."
+    },
+    "Q7": {
+     "verdict": "pass",
+     "evidence": "The port is precisely a composability interface: an object reference others build on without the object's internals - the parent builds memory managers, servers and personalities on it.",
+     "source": "Accetta et al., 'Mach: A New Kernel Foundation for UNIX Development', USENIX Summer 1986",
+     "falsification": "Dies if the port is shown not to function as an opaque object interface in the parent."
+    },
+    "Q8": {
+     "verdict": "pass",
+     "evidence": "Accent's model crossed domains at the parent: from uniprocessor workstation networks to multiprocessor and distributed systems - the extension the parent paper announces in its abstract.",
+     "source": "Accetta et al., 'Mach: A New Kernel Foundation for UNIX Development', USENIX Summer 1986",
+     "falsification": "Dies if the multiprocessor extension is shown not to be Accent's model extended."
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "Starting from an already functional IPC/port system let the project iterate on a working base from the first day - an iteration-speed inheritance, scored partial.",
+     "source": "Accetta et al., 'Mach: A New Kernel Foundation for UNIX Development', USENIX Summer 1986",
+     "falsification": "Dies if the project record's 'already functional' claim is shown false."
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "Accent did not displace UNIX - it ran a workstation network; its displacement of copy-based IPC design inside CMU's line is real but local. Partial.",
+     "source": "Accetta et al., 'Mach: A New Kernel Foundation for UNIX Development', USENIX Summer 1986",
+     "falsification": "Dies if Accent is shown to have displaced an incumbent beyond CMU's line before Mach."
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "Accent is the trunk link of the documented chain RIG -> Aleph -> Accent -> Mach, named as such by the author of all three transitions.",
+     "source": "Accetta et al., 'Mach: A New Kernel Foundation for UNIX Development', USENIX Summer 1986",
+     "falsification": "Dies if the chain is shown to pass through a different intermediate system."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "The port/capability model permanently reset CMU's baseline and, through Mach, the field's; as a claim about irreversibility in 1985 it is partial.",
+     "source": "Accetta et al., 'Mach: A New Kernel Foundation for UNIX Development', USENIX Summer 1986",
+     "falsification": "Dies if the model is shown abandoned by the line after Mach."
+    }
+   },
+   "score": 6.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-11-28T21:50:31+00:00",
+   "leap": {
+    "prior_state": "RIG's message-based network access machine at Rochester and the Aleph kernel's copy-based communication; UNIX IPC as an assortment of pipes, files and ioctls with no capability protection or network transparency.",
+    "jump": "Accent integrated virtual memory and interprocess communication around the capability-protected port, making a message-based network operating system perform comparably to UNIX.",
+    "date": 1981
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove Accent and Mach does not happen when it did or in this form: the parent paper states the design 'draws heavily on CMU's previous experience with the Accent network operating system, extending that system's facilities into the multiprocessor domain', the author's evolution record calls Mach 'the logical successor to CMU's Accent kernel', and the project record states work started with the already functional Accent IPC/port system. Without Accent the team starts from RIG-era designs or another group's kernel - years later and differently shaped. The channel is incorporation of a working artefact plus ancestor-modification (multiprocessor extension, threads, personalities).",
+    "mediator": null,
+    "evidence": "Mach 1986, abstract and section 2 ('Accent Concepts'); Rashid 1986 ('Mach is the logical successor to CMU's Accent kernel'); Mach history record ('Work started with the already functional Accent IPC/port system')."
+   }
+  },
+  {
+   "predecessor_id": "4-2bsd-unix-csrg-1983-1983",
+   "successor_id": "mach-rashid-tevanian-1985-1985",
+   "verdicts": {
+    "Q1": {
+     "verdict": "partial",
+     "evidence": "The impossibility flipped is the project's viability: a new multiprocessor kernel that also had to BE a complete UNIX could not have been delivered on this schedule starting from nothing; starting inside the existing 4.2BSD kernel made a working system available 'long before it was complete'. Scored partial: it is a viability flip, not a technical impossibility in the field.",
+     "source": "Accetta et al., 'Mach: A New Kernel Foundation for UNIX Development', USENIX Summer 1986",
+     "falsification": "Dies if the record shows the project could have shipped equivalently starting from a clean sheet."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "4.2BSD unblocked the parent's defining space: because the base was the standard research UNIX, Mach could be 'a new kernel foundation for UNIX development' (the paper's title) rather than another research OS - every UNIX program, driver and service became the parent's to run, under a binary-compatibility requirement stated from the start.",
+     "source": "Accetta et al., 'Mach: A New Kernel Foundation for UNIX Development', USENIX Summer 1986",
+     "falsification": "Dies if Mach's UNIX compatibility is shown to have been incidental rather than the project's stated requirement."
+    },
+    "Q3": {
+     "verdict": "partial",
+     "evidence": "CMU's earlier base was its locally maintained 4.1 UNIX and could conceivably have served; System V was licence-encumbered. 4.2BSD was the documented choice, not the only conceivable one - partial.",
+     "source": "Accetta et al., 'Mach: A New Kernel Foundation for UNIX Development', USENIX Summer 1986",
+     "falsification": "Dies if a document shows another base was in fact used for Mach-1."
+    },
+    "Q4": {
+     "verdict": "pass",
+     "evidence": "The history record states the motive verbatim: 'in order to bring the system up as quickly as possible, the system would be implemented by starting with the existing BSD code' - the entire services layer of a production UNIX obtained at zero build cost is a development-cost collapse.",
+     "source": "Accetta et al., 'Mach: A New Kernel Foundation for UNIX Development', USENIX Summer 1986",
+     "falsification": "Dies if the record shows the BSD base cost more time than it saved."
+    },
+    "Q5": {
+     "verdict": "fail",
+     "evidence": "No measured quantity of 4.2BSD's registers the parent's effect.",
+     "source": "Accetta et al., 'Mach: A New Kernel Foundation for UNIX Development', USENIX Summer 1986",
+     "falsification": "Dies if a BSD metric is carried as a Mach claim."
+    },
+    "Q6": {
+     "verdict": "fail",
+     "evidence": "BSD supplied no explanatory model for the parent's design - the model is Accent's. This fail IS the scope discipline: the personality channel carries code and interface, not concepts.",
+     "source": "Accetta et al., 'Mach: A New Kernel Foundation for UNIX Development', USENIX Summer 1986",
+     "falsification": "Dies if the parent's design vocabulary is shown to be BSD's."
+    },
+    "Q7": {
+     "verdict": "partial",
+     "evidence": "The UNIX system-call interface is the composable surface the parent preserved - binary compatibility as an interface contract; scored partial because the interface is preserved, not created, here.",
+     "source": "Accetta et al., 'Mach: A New Kernel Foundation for UNIX Development', USENIX Summer 1986",
+     "falsification": "Dies if the compatibility requirement is shown absent from the parent's design."
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "The BSD base carried Mach into every UNIX shop that could run BSD - adoption reach across the field; partial.",
+     "source": "Accetta et al., 'Mach: A New Kernel Foundation for UNIX Development', USENIX Summer 1986",
+     "falsification": "Dies if Mach's spread is shown independent of its BSD compatibility."
+    },
+    "Q9": {
+     "verdict": "pass",
+     "evidence": "Hosted incremental development - portions of the system rewritten while the whole remained in production use (the paper: the system 'is currently in production use at CMU') - is an iteration-speed flip over big-bang kernel development.",
+     "source": "Accetta et al., 'Mach: A New Kernel Foundation for UNIX Development', USENIX Summer 1986",
+     "falsification": "Dies if the production-use claim is shown false for the Mach-1 period."
+    },
+    "Q10": {
+     "verdict": "fail",
+     "evidence": "4.2BSD displaced nothing on the parent's behalf; at this parent it is itself the thing being re-founded.",
+     "source": "Accetta et al., 'Mach: A New Kernel Foundation for UNIX Development', USENIX Summer 1986",
+     "falsification": "Dies if a displacement by 4.2BSD is the parent's mechanism."
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The BSD line is the parent's other trunk: the system's personality, user base and development method all descend through it.",
+     "source": "Accetta et al., 'Mach: A New Kernel Foundation for UNIX Development', USENIX Summer 1986",
+     "falsification": "Dies if Mach's UNIX content is shown to descend from a different release line."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "The re-implementation strategy - rebuild the foundation under the running system - permanently reset how kernels evolve; as a 1985 claim, partial.",
+     "source": "Accetta et al., 'Mach: A New Kernel Foundation for UNIX Development', USENIX Summer 1986",
+     "falsification": "Dies if the strategy is shown to have been a one-off expedient with no successors."
+    }
+   },
+   "score": 4.5,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-11-28T21:50:31+00:00",
+   "leap": {
+    "prior_state": "4.1BSD and Research UNIX V7/System III: no integrated networking, slower file system; CMU's locally maintained 4.1 UNIX.",
+    "jump": "Berkeley's 4.2BSD made the networked, VM UNIX the standard research platform, distributed in source form to universities.",
+    "date": 1983
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove 4.2BSD and the documented project does not happen in this form: the major change from the earlier experimental kernels was 'the decision to make a version of the existing 4.2BSD kernel re-implemented on the Accent message-passing concepts'; Mach was 'initially hosted as additional code written directly into the existing 4.2BSD kernel, allowing the team to work on the system long before it was complete', and Mach-1's UNIX functionality was that BSD code running under Mach (paper section 8: BSD functions provided by kernel-state threads). SCOPE: this pass covers ONLY the consumed-personality channel - the BSD system as the code base and interface that was re-implemented and run. The architecture channel is expressly REFUSED at this edge: the kernel's design concepts are Accent's, scored at Accent's edge. Scope-reopening condition: a document showing Mach-1's UNIX layer was an independent clean-room reimplementation rather than BSD code re-hosted reopens this edge.",
+    "mediator": null,
+    "evidence": "Mach history record (the re-implementation decision and hosted development, verbatim); Mach 1986 section 8 (Mach 'supplants most of the basic system interface functions of the UNIX 4.3BSD kernel', its functions provided by kernel-state threads - the configuration the 4.2 line grew into)."
    }
   }
  ],
@@ -441829,6 +442132,403 @@
     "judge_queue": [],
     "auto_merges": [],
     "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "mach-rashid-tevanian-1985-1985": {
+   "raw_candidates": [
+    {
+     "name": "Accent (Rashid & Robertson, CMU, 1981)",
+     "year": 1981,
+     "domain": "operating systems",
+     "lens": "L2",
+     "causal_claim": "Accent directly enabled Mach's leap: the parent's own paper states 'The design of Mach draws heavily on CMU's previous experience with the Accent network operating system, extending that system's facilities into the multiprocessor domain', and the project record states work started with the already functional Accent IPC/port system.",
+     "source_title": "Accetta et al., 'Mach: A New Kernel Foundation for UNIX Development', USENIX Summer 1986",
+     "source_url": "https://www.cs.cmu.edu/afs/cs/project/mach/public/www/doc/published/usenix_mach_u86.pdf",
+     "type": "other",
+     "definition": "CMU's network operating system kernel (Rashid & Robertson, SOSP 1981), built for the SPICE network of PERQ workstations: message passing via capability-protected ports integrated with virtual memory (copy-on-write transfer), so IPC performance was comparable to UNIX on equivalent hardware - the working artefact Mach incorporated and extended to multiprocessors."
+    },
+    {
+     "name": "4.2BSD Unix (CSRG, 1983)",
+     "year": 1983,
+     "domain": "operating systems",
+     "lens": "L1",
+     "causal_claim": "4.2BSD directly enabled Mach's leap in the consumed-personality channel: the project's defining decision (against its earlier experimental kernels) was to make 'a version of the existing 4.2BSD kernel re-implemented on the Accent message-passing concepts'; Mach was initially hosted as code written directly into the 4.2BSD kernel, and Mach-1's UNIX functionality was BSD code running under Mach - the channel expressly does NOT include the kernel architecture, which is Accent's.",
+     "source_title": "Mach project history record (Tevanian-era, CMU Mach project pages)",
+     "source_url": "https://www.cs.cmu.edu/afs/cs/project/mach/public/www/doc/machHist.html",
+     "type": "other",
+     "definition": "Berkeley's 1983 UNIX release consolidating TCP/IP sockets, the Fast File System and demand-paged virtual memory into the standard source-available research UNIX - the complete system CMU took as the base to re-implement on Mach rather than replace."
+    },
+    {
+     "name": "Aleph kernel (University of Rochester, 1979)",
+     "year": 1979,
+     "domain": "operating systems",
+     "lens": "L2",
+     "causal_claim": "Aleph is the documented predecessor of Accent (developed as a follow-on fixing Aleph's problems, notably data copying in communication, answered by MMU copy-on-write) - filed so the gate can price whether Aleph reaches Mach directly or only through Accent.",
+     "source_title": "Rashid, 'From RIG to Accent to Mach', in 'Evolving the UNIX System Interface to Support Multithreaded Programs' lineage record (1986)",
+     "source_url": "https://www.cs.cmu.edu/afs/cs/project/mach/public/www/doc/published/from_rig_to_accent_to_mach.pdf",
+     "type": "other",
+     "definition": "The University of Rochester's experimental message-based kernel (1979), Rashid's home system before CMU: communication copied data through the kernel, the defect Accent's VM-integrated IPC was designed to remove."
+    },
+    {
+     "name": "RIG, Rochester's Intelligent Gateway (1976)",
+     "year": 1976,
+     "domain": "operating systems",
+     "lens": "L20",
+     "causal_claim": "RIG is the root of the documented chain in the author's own words: 'The design and implementation of Accent was in turn based on experiences gained during the development of the University of Rochester's RIG system' - filed so the gate can price the chain's final link at this parent.",
+     "source_title": "Rashid, 'From RIG to Accent to Mach' (1986)",
+     "source_url": "https://www.cs.cmu.edu/afs/cs/project/mach/public/www/doc/published/from_rig_to_accent_to_mach.pdf",
+     "type": "other",
+     "definition": "Rochester's message-based network access machine software (from 1976): processes communicating by messages to ports on a Data General Eclipse minicomputer gateway - the system on which Rashid learned message-based operating system design before building Accent."
+    },
+    {
+     "name": "Unix (Thompson & Ritchie, 1969)",
+     "year": 1969,
+     "domain": "operating systems",
+     "lens": "L20",
+     "causal_claim": "Unix is the ancestor of the personality Mach runs - filed as a LINK candidate so the gate can price whether the 1969 artefact reaches Mach directly or only through the BSD code actually consumed (Ritchie & Thompson 1974 is reference [12] of the parent paper, a citation of the system's description, not of consumed code).",
+     "source_title": "Accetta et al., 'Mach: A New Kernel Foundation for UNIX Development', USENIX Summer 1986",
+     "source_url": "https://www.cs.cmu.edu/afs/cs/project/mach/public/www/doc/published/usenix_mach_u86.pdf",
+     "type": "other",
+     "definition": "Thompson and Ritchie's Bell Labs operating system (from 1969): the hierarchical file system, processes, pipes and the portable C implementation from which the Berkeley line - and hence Mach's UNIX personality - descends."
+    },
+    {
+     "name": "Hydra (Wulf et al., CMU, 1974)",
+     "year": 1974,
+     "domain": "operating systems",
+     "lens": "L19",
+     "causal_claim": "Hydra is CMU's own earlier capability-based object kernel (on C.mmp) - the departmental tradition behind Accent's capability-protected ports; the parent paper cites the Hydra book and Jones's 1978 object-model paper, so the gate must price a citation-cluster/tradition channel against a discriminable junction.",
+     "source_title": "Accetta et al., 'Mach: A New Kernel Foundation for UNIX Development', USENIX Summer 1986",
+     "source_url": "https://www.cs.cmu.edu/afs/cs/project/mach/public/www/doc/published/usenix_mach_u86.pdf",
+     "type": "device",
+     "definition": "CMU's capability-based object-oriented kernel for the C.mmp multiprocessor (1970s; book 1981): kernels, objects and capabilities as the protection model - the home institution's prior answer to the question Accent and Mach later answered differently."
+    },
+    {
+     "name": "V kernel (Cheriton, Stanford, 1983)",
+     "year": 1983,
+     "domain": "operating systems",
+     "lens": "L6",
+     "causal_claim": "The V kernel is the era's other famous message-passing microkernel (Stanford, distributed, from Thoth's line) - filed as the parallel-multiple hearing: no document channels V into CMU's design, and the parent paper does not cite it.",
+     "source_title": "Cheriton, 'The V Distributed System', Communications of the ACM 31(3), 1988",
+     "source_url": "https://dl.acm.org/doi/10.1145/42392.42404",
+     "type": "other",
+     "definition": "David Cheriton's distributed message-passing kernel at Stanford (from 1983): small kernel, process groups, remote IPC - developed in parallel with Mach from the Thoth tradition, independently."
+    },
+    {
+     "name": "DEMOS (Baskett et al., Los Alamos, 1977)",
+     "year": 1977,
+     "domain": "operating systems",
+     "lens": "L3",
+     "causal_claim": "DEMOS is the earlier message-passing operating system (links as capabilities, on the Cray-1) - filed as the cross-field parallel hearing: a genuine prior answer to message-based OS design with no documented channel to CMU.",
+     "source_title": "Baskett, Howard & Montague, 'Task Communication in DEMOS', SOSP 1977",
+     "source_url": "https://dl.acm.org/doi/10.1145/800214.806562",
+     "type": "other",
+     "definition": "Los Alamos' message-passing operating system for the Cray-1 (1977): tasks communicating over capability-like links - an independent, earlier realization of the message-based OS idea."
+    },
+    {
+     "name": "Carnegie Mellon University (1900)",
+     "year": 1900,
+     "domain": "research institutions",
+     "lens": "L21",
+     "causal_claim": "CMU is the carrier institution: it housed Hydra, Accent, the SPICE project (1981-85) and Mach itself, and held the DARPA contract (ARPA Order No. 4864, contract N00039-85-C-1034, acknowledged in the parent paper) - filed so the gate can price formation at the institution that carried three generations of the line; the DARPA funding is priced inside this candidate's evaluation (funding is not inside the artefact).",
+     "source_title": "Accetta et al., 'Mach: A New Kernel Foundation for UNIX Development', USENIX Summer 1986",
+     "source_url": "https://www.cs.cmu.edu/afs/cs/project/mach/public/www/doc/published/usenix_mach_u86.pdf",
+     "type": "institution",
+     "definition": "The university whose computer science department ran the C.mmp/Hydra programme, the SPICE workstation project (Accent on ~150 PERQs) and then the Mach project under DARPA sponsorship."
+    },
+    {
+     "name": "VAX-11/780 (DEC, 1977)",
+     "year": 1977,
+     "domain": "computers",
+     "lens": "L9",
+     "causal_claim": "The VAX-11/780 is the parent's primary development and production machine (Mach was 'designed to allow the same kernel source to be used for both VAX and RT/PC implementations') - filed as the proximate-platform hearing: a machine-independent kernel design consumes no VAX mechanism.",
+     "source_title": "Accetta et al., 'Mach: A New Kernel Foundation for UNIX Development', USENIX Summer 1986",
+     "source_url": "https://www.cs.cmu.edu/afs/cs/project/mach/public/www/doc/published/usenix_mach_u86.pdf",
+     "type": "device",
+     "definition": "DEC's first VAX (1977): the 32-bit minicomputer on which BSD UNIX and then Mach primarily ran; Mach also targeted the IBM RT PC and the Encore Multimax under one binary kernel image line."
+    },
+    {
+     "name": "Matchmaker (Jones, Rashid & Thompson, CMU, 1985)",
+     "year": 1985,
+     "domain": "operating systems / programming tools",
+     "lens": "L13",
+     "causal_claim": "Matchmaker is the parent's own companion tool (the IPC interface definition language, January 1985, reference [10] of the parent paper) - filed DELIBERATELY at the parent's own year so its year-bound drop is on the record: a same-year companion of the artefact is not its ancestor (exp-252/258 pattern).",
+     "source_title": "Accetta et al., 'Mach: A New Kernel Foundation for UNIX Development', USENIX Summer 1986",
+     "source_url": "https://www.cs.cmu.edu/afs/cs/project/mach/public/www/doc/published/usenix_mach_u86.pdf",
+     "type": "other",
+     "definition": "CMU's language for specifying remote-operation interfaces and generating IPC stubs (1985) - built alongside Mach to make its port-based IPC programmable, a sibling tool of the parent, not a predecessor."
+    },
+    {
+     "name": "4.3BSD Unix (CSRG, 1986)",
+     "year": 1986,
+     "domain": "operating systems",
+     "lens": "L1",
+     "causal_claim": "4.3BSD is the EXISTING node whose functions Mach-1 provided under its own kernel ('Mach supplanted most of the basic system interface functions of the UNIX 4.3BSD kernel') - filed DELIBERATELY at 1986, after the parent's 1985, so its year-bound drop is on the record: the personality target of the parent's later configuration is downstream of the parent, not its ancestor (the consumed base was 4.2BSD).",
+     "source_title": "Accetta et al., 'Mach: A New Kernel Foundation for UNIX Development', USENIX Summer 1986",
+     "source_url": "https://www.cs.cmu.edu/afs/cs/project/mach/public/www/doc/published/usenix_mach_u86.pdf",
+     "type": "other",
+     "definition": "Berkeley's 1986 UNIX release - the version whose system interface Mach 1.0 implemented with kernel-state threads; chronologically the parent's successor configuration, already a node in the graph via its own lineage."
+    }
+   ],
+   "resolution": {
+    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+    "distinct": [
+     {
+      "cand_id": "accent-rashid-robertson-cmu-1981-1981",
+      "candidate": {
+       "name": "Accent (Rashid & Robertson, CMU, 1981)",
+       "year": 1981,
+       "domain": "operating systems",
+       "lens": "L2",
+       "causal_claim": "Accent directly enabled Mach's leap: the parent's own paper states 'The design of Mach draws heavily on CMU's previous experience with the Accent network operating system, extending that system's facilities into the multiprocessor domain', and the project record states work started with the already functional Accent IPC/port system.",
+       "source_title": "Accetta et al., 'Mach: A New Kernel Foundation for UNIX Development', USENIX Summer 1986",
+       "source_url": "https://www.cs.cmu.edu/afs/cs/project/mach/public/www/doc/published/usenix_mach_u86.pdf",
+       "type": "other",
+       "definition": "CMU's network operating system kernel (Rashid & Robertson, SOSP 1981), built for the SPICE network of PERQ workstations: message passing via capability-protected ports integrated with virtual memory (copy-on-write transfer), so IPC performance was comparable to UNIX on equivalent hardware - the working artefact Mach incorporated and extended to multiprocessors."
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Accent (Rashid & Robertson, CMU, 1981)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "4-2bsd-unix-csrg-1983-1983",
+      "candidate": {
+       "name": "4.2BSD Unix (CSRG, 1983)",
+       "year": 1983,
+       "domain": "operating systems",
+       "lens": "L1",
+       "causal_claim": "4.2BSD directly enabled Mach's leap in the consumed-personality channel: the project's defining decision (against its earlier experimental kernels) was to make 'a version of the existing 4.2BSD kernel re-implemented on the Accent message-passing concepts'; Mach was initially hosted as code written directly into the 4.2BSD kernel, and Mach-1's UNIX functionality was BSD code running under Mach - the channel expressly does NOT include the kernel architecture, which is Accent's.",
+       "source_title": "Mach project history record (Tevanian-era, CMU Mach project pages)",
+       "source_url": "https://www.cs.cmu.edu/afs/cs/project/mach/public/www/doc/machHist.html",
+       "type": "other",
+       "definition": "Berkeley's 1983 UNIX release consolidating TCP/IP sockets, the Fast File System and demand-paged virtual memory into the standard source-available research UNIX - the complete system CMU took as the base to re-implement on Mach rather than replace."
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "4.2BSD Unix (CSRG, 1983)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "aleph-kernel-university-of-rochester-1979-1979",
+      "candidate": {
+       "name": "Aleph kernel (University of Rochester, 1979)",
+       "year": 1979,
+       "domain": "operating systems",
+       "lens": "L2",
+       "causal_claim": "Aleph is the documented predecessor of Accent (developed as a follow-on fixing Aleph's problems, notably data copying in communication, answered by MMU copy-on-write) - filed so the gate can price whether Aleph reaches Mach directly or only through Accent.",
+       "source_title": "Rashid, 'From RIG to Accent to Mach', in 'Evolving the UNIX System Interface to Support Multithreaded Programs' lineage record (1986)",
+       "source_url": "https://www.cs.cmu.edu/afs/cs/project/mach/public/www/doc/published/from_rig_to_accent_to_mach.pdf",
+       "type": "other",
+       "definition": "The University of Rochester's experimental message-based kernel (1979), Rashid's home system before CMU: communication copied data through the kernel, the defect Accent's VM-integrated IPC was designed to remove."
+      },
+      "members": [
+       2
+      ],
+      "member_names": [
+       "Aleph kernel (University of Rochester, 1979)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "rig-rochester-s-intelligent-gateway-1976-1976",
+      "candidate": {
+       "name": "RIG, Rochester's Intelligent Gateway (1976)",
+       "year": 1976,
+       "domain": "operating systems",
+       "lens": "L20",
+       "causal_claim": "RIG is the root of the documented chain in the author's own words: 'The design and implementation of Accent was in turn based on experiences gained during the development of the University of Rochester's RIG system' - filed so the gate can price the chain's final link at this parent.",
+       "source_title": "Rashid, 'From RIG to Accent to Mach' (1986)",
+       "source_url": "https://www.cs.cmu.edu/afs/cs/project/mach/public/www/doc/published/from_rig_to_accent_to_mach.pdf",
+       "type": "other",
+       "definition": "Rochester's message-based network access machine software (from 1976): processes communicating by messages to ports on a Data General Eclipse minicomputer gateway - the system on which Rashid learned message-based operating system design before building Accent."
+      },
+      "members": [
+       3
+      ],
+      "member_names": [
+       "RIG, Rochester's Intelligent Gateway (1976)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "unix-thompson-ritchie-1969-1969",
+      "candidate": {
+       "name": "Unix (Thompson & Ritchie, 1969)",
+       "year": 1969,
+       "domain": "operating systems",
+       "lens": "L20",
+       "causal_claim": "Unix is the ancestor of the personality Mach runs - filed as a LINK candidate so the gate can price whether the 1969 artefact reaches Mach directly or only through the BSD code actually consumed (Ritchie & Thompson 1974 is reference [12] of the parent paper, a citation of the system's description, not of consumed code).",
+       "source_title": "Accetta et al., 'Mach: A New Kernel Foundation for UNIX Development', USENIX Summer 1986",
+       "source_url": "https://www.cs.cmu.edu/afs/cs/project/mach/public/www/doc/published/usenix_mach_u86.pdf",
+       "type": "other",
+       "definition": "Thompson and Ritchie's Bell Labs operating system (from 1969): the hierarchical file system, processes, pipes and the portable C implementation from which the Berkeley line - and hence Mach's UNIX personality - descends."
+      },
+      "members": [
+       4
+      ],
+      "member_names": [
+       "Unix (Thompson & Ritchie, 1969)"
+      ],
+      "matched_node_id": "unix-thompson-ritchie-1969-1969",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "hydra-wulf-et-al-cmu-1974-1974",
+      "candidate": {
+       "name": "Hydra (Wulf et al., CMU, 1974)",
+       "year": 1974,
+       "domain": "operating systems",
+       "lens": "L19",
+       "causal_claim": "Hydra is CMU's own earlier capability-based object kernel (on C.mmp) - the departmental tradition behind Accent's capability-protected ports; the parent paper cites the Hydra book and Jones's 1978 object-model paper, so the gate must price a citation-cluster/tradition channel against a discriminable junction.",
+       "source_title": "Accetta et al., 'Mach: A New Kernel Foundation for UNIX Development', USENIX Summer 1986",
+       "source_url": "https://www.cs.cmu.edu/afs/cs/project/mach/public/www/doc/published/usenix_mach_u86.pdf",
+       "type": "device",
+       "definition": "CMU's capability-based object-oriented kernel for the C.mmp multiprocessor (1970s; book 1981): kernels, objects and capabilities as the protection model - the home institution's prior answer to the question Accent and Mach later answered differently."
+      },
+      "members": [
+       5
+      ],
+      "member_names": [
+       "Hydra (Wulf et al., CMU, 1974)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "v-kernel-cheriton-stanford-1983-1983",
+      "candidate": {
+       "name": "V kernel (Cheriton, Stanford, 1983)",
+       "year": 1983,
+       "domain": "operating systems",
+       "lens": "L6",
+       "causal_claim": "The V kernel is the era's other famous message-passing microkernel (Stanford, distributed, from Thoth's line) - filed as the parallel-multiple hearing: no document channels V into CMU's design, and the parent paper does not cite it.",
+       "source_title": "Cheriton, 'The V Distributed System', Communications of the ACM 31(3), 1988",
+       "source_url": "https://dl.acm.org/doi/10.1145/42392.42404",
+       "type": "other",
+       "definition": "David Cheriton's distributed message-passing kernel at Stanford (from 1983): small kernel, process groups, remote IPC - developed in parallel with Mach from the Thoth tradition, independently."
+      },
+      "members": [
+       6
+      ],
+      "member_names": [
+       "V kernel (Cheriton, Stanford, 1983)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "demos-baskett-et-al-los-alamos-1977-1977",
+      "candidate": {
+       "name": "DEMOS (Baskett et al., Los Alamos, 1977)",
+       "year": 1977,
+       "domain": "operating systems",
+       "lens": "L3",
+       "causal_claim": "DEMOS is the earlier message-passing operating system (links as capabilities, on the Cray-1) - filed as the cross-field parallel hearing: a genuine prior answer to message-based OS design with no documented channel to CMU.",
+       "source_title": "Baskett, Howard & Montague, 'Task Communication in DEMOS', SOSP 1977",
+       "source_url": "https://dl.acm.org/doi/10.1145/800214.806562",
+       "type": "other",
+       "definition": "Los Alamos' message-passing operating system for the Cray-1 (1977): tasks communicating over capability-like links - an independent, earlier realization of the message-based OS idea."
+      },
+      "members": [
+       7
+      ],
+      "member_names": [
+       "DEMOS (Baskett et al., Los Alamos, 1977)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "carnegie-mellon-university-1900-1900",
+      "candidate": {
+       "name": "Carnegie Mellon University (1900)",
+       "year": 1900,
+       "domain": "research institutions",
+       "lens": "L21",
+       "causal_claim": "CMU is the carrier institution: it housed Hydra, Accent, the SPICE project (1981-85) and Mach itself, and held the DARPA contract (ARPA Order No. 4864, contract N00039-85-C-1034, acknowledged in the parent paper) - filed so the gate can price formation at the institution that carried three generations of the line; the DARPA funding is priced inside this candidate's evaluation (funding is not inside the artefact).",
+       "source_title": "Accetta et al., 'Mach: A New Kernel Foundation for UNIX Development', USENIX Summer 1986",
+       "source_url": "https://www.cs.cmu.edu/afs/cs/project/mach/public/www/doc/published/usenix_mach_u86.pdf",
+       "type": "institution",
+       "definition": "The university whose computer science department ran the C.mmp/Hydra programme, the SPICE workstation project (Accent on ~150 PERQs) and then the Mach project under DARPA sponsorship."
+      },
+      "members": [
+       8
+      ],
+      "member_names": [
+       "Carnegie Mellon University (1900)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "vax-11-780-dec-1977-1977",
+      "candidate": {
+       "name": "VAX-11/780 (DEC, 1977)",
+       "year": 1977,
+       "domain": "computers",
+       "lens": "L9",
+       "causal_claim": "The VAX-11/780 is the parent's primary development and production machine (Mach was 'designed to allow the same kernel source to be used for both VAX and RT/PC implementations') - filed as the proximate-platform hearing: a machine-independent kernel design consumes no VAX mechanism.",
+       "source_title": "Accetta et al., 'Mach: A New Kernel Foundation for UNIX Development', USENIX Summer 1986",
+       "source_url": "https://www.cs.cmu.edu/afs/cs/project/mach/public/www/doc/published/usenix_mach_u86.pdf",
+       "type": "device",
+       "definition": "DEC's first VAX (1977): the 32-bit minicomputer on which BSD UNIX and then Mach primarily ran; Mach also targeted the IBM RT PC and the Encore Multimax under one binary kernel image line."
+      },
+      "members": [
+       9
+      ],
+      "member_names": [
+       "VAX-11/780 (DEC, 1977)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [
+     {
+      "candidate": {
+       "name": "Matchmaker (Jones, Rashid & Thompson, CMU, 1985)",
+       "year": 1985,
+       "domain": "operating systems / programming tools",
+       "lens": "L13",
+       "causal_claim": "Matchmaker is the parent's own companion tool (the IPC interface definition language, January 1985, reference [10] of the parent paper) - filed DELIBERATELY at the parent's own year so its year-bound drop is on the record: a same-year companion of the artefact is not its ancestor (exp-252/258 pattern).",
+       "source_title": "Accetta et al., 'Mach: A New Kernel Foundation for UNIX Development', USENIX Summer 1986",
+       "source_url": "https://www.cs.cmu.edu/afs/cs/project/mach/public/www/doc/published/usenix_mach_u86.pdf",
+       "type": "other",
+       "definition": "CMU's language for specifying remote-operation interfaces and generating IPC stubs (1985) - built alongside Mach to make its port-based IPC programmable, a sibling tool of the parent, not a predecessor."
+      },
+      "reason": "dated on/after parent year 1985"
+     },
+     {
+      "candidate": {
+       "name": "4.3BSD Unix (CSRG, 1986)",
+       "year": 1986,
+       "domain": "operating systems",
+       "lens": "L1",
+       "causal_claim": "4.3BSD is the EXISTING node whose functions Mach-1 provided under its own kernel ('Mach supplanted most of the basic system interface functions of the UNIX 4.3BSD kernel') - filed DELIBERATELY at 1986, after the parent's 1985, so its year-bound drop is on the record: the personality target of the parent's later configuration is downstream of the parent, not its ancestor (the consumed base was 4.2BSD).",
+       "source_title": "Accetta et al., 'Mach: A New Kernel Foundation for UNIX Development', USENIX Summer 1986",
+       "source_url": "https://www.cs.cmu.edu/afs/cs/project/mach/public/www/doc/published/usenix_mach_u86.pdf",
+       "type": "other",
+       "definition": "Berkeley's 1986 UNIX release - the version whose system interface Mach 1.0 implemented with kernel-state threads; chronologically the parent's successor configuration, already a node in the graph via its own lineage."
+      },
+      "reason": "dated on/after parent year 1985"
+     }
+    ],
     "prefiltered": []
    },
    "judge_queue": [],
