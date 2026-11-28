@@ -19981,3 +19981,111 @@
  "sync_commit": "f4ec28ce",
  "brief_correction": "Per the session-124 brief, exp-256's record sync_commit = 5635d474 is discharged HERE: qp-sync's output for this checkpoint confirms 5635d474 as the base commit it extended, i.e. the sync that carried exp-256's run-log record (exp-256's own record named its graph/index checkpoint e6891543, the same two-sync pattern as exps 255/256). This expansion's graph/index checkpoint is f4ec28ce; its run-log record rides the next sync. PROCESS NOTE: the first apply-verification invocation in this expansion silently applied nothing because the file's top-level key was 'nodes' where the CLI reads 'verifications' (cmd_apply_verification: json.load(f).get('verifications', [])); caught by the mandatory on-disk verification check (both survivors' stored verification read back null), the file key was corrected and the verification re-applied and re-verified on disk (both provisional, non-null). No graph state was harmed: the failed invocation wrote nothing. Recorded so the format requirement is explicit for future sessions: verification files use the top-level key 'verifications'. TSV NODE: hash-checked before and after both applies - stored verification byte-identical (sha256 of sort_keys JSON, first 12 hex 61e2b441604b), status field 'verified' with stored outcome 'provisional', exactly as at session start; the standing owner decision is untouched, as instructed."
 }
+{
+ "expansion": 258,
+ "parent_id": "4-3bsd-unix-csrg-1986-1986",
+ "parent_name": "4.3BSD Unix (CSRG, 1986)",
+ "session": 124,
+ "profile": "v4",
+ "grounding": "McKusick, 'Twenty Years of Berkeley Unix', in Open Sources (O'Reilly, 1999), read IN FULL (chamechan.jp PDF mirror, text layer clean): the CSRG's founding (Fabry's fall-1979 proposal; 18-month DARPA contract from April 1980; second contract at ~5x funding 4.2's goals - faster filesystem, flexible IPC, integrated networking - with a steering committee including BBN's Gurwitz); 3BSD (Babaoglu's VM kernel on 32V, Dec 1979) as the success that convinced DARPA; 4.2BSD (Aug 1983: FFS by McKusick integrated by June 1982 in 4.1b; IPC/sockets by Joy and Leffler; 'when Rob Gurwitz released an early implementation of the TCP/IP protocols to Berkeley, Joy integrated it into the system and tuned its performance'); 4.3BSD ('most of the complaints about 4.2BSD were about its performance'; 'Karels' and my first year on the project was spent tuning and polishing the system'; release announced June 1985, halted by BBN's complaint that Berkeley had never updated to BBN's final networking code; Karels incorporated good ideas but kept the Berkeley code base; DARPA had Muuss evaluate both; 'the final decision by DARPA was that 4.3BSD would stick with the Berkeley code base'; 'the polished 4.3BSD system was finally released in June 1986'); the vendor-adoption sentence ('System V had neither networking nor the Berkeley Fast filesystem'). The parent node's stored record (written at exp-204 from the NeXTSTEP edge) already priced the generic-infrastructure attack and System V as the standing Q3 rival; consistent throughout. SCOPE: the retrospective is a single (authoritative, participant) witness; no absence claim in this expansion goes beyond what McKusick's full text and the parent's stored record support. Salus's Quarter Century was surveyed at the meta pass, not re-read.",
+ "scout": {
+  "raw_filed": 13,
+  "distinct_after_resolve": 12,
+  "judge_pairs": 0,
+  "matched_existing": 0,
+  "dropped_year_bound": 1,
+  "note": "Document-grounded census (the exps 241-257 pattern): McKusick's full retrospective determines this parent's ancestry pool; 13 filings across L1x3, L2x3, L9x2, L16x2, L6, L15, L21, all 23 lenses accounted in dry_notes (floors met at L1 and L2). The one year-bound drop is BIND (1986), filed DELIBERATELY at the parent's own year in the exp-252 Tobin pattern: BIND was first shipped WITH 4.3BSD - a component born inside the parent release, not a predecessor - and resolve's drop surfaces that fact honestly rather than re-dating it. The graph's existing node 'Unix (Thompson & Ritchie, 1969)' was deliberately NOT filed: the artefact Berkeley consumed is 32V (a port OF V7); filing both would double-count one channel under two names (recorded in the L3 dry note; the 1969 node's hearing belongs to 32V's expansion if ever run). Resolve run in the FOREGROUND with MiniLM (no fallback); save verified on disk (stage=resolved, 12 distinct) before verdicts work."
+ },
+ "admissions": [],
+ "harvesting_zero": {
+  "argued": true,
+  "count": 32,
+  "note": "The run's 32nd argued harvesting zero, and the first at a software-release parent whose entire ancestry is a single institutional lineage. The zero is structural, not a scouting failure: everything that enabled 4.3BSD reaches it through exactly two shapes, both of which the gates exist to refuse - (a) its own earlier form (4.2BSD, 3.0, own-version discipline) carrying the whole 32V -> 3BSD -> 4.x chain and every 4.2 component (FFS, sockets, TCP/IP, BBN's code) as mediation through the cited final link; and (b) formation/arena/platform relations (CSRG commissioning, ARPANET demand, the VAX platform) that register or charter the work without being consumed as mechanisms. The parent's own author supplies the calibration: 4.3 is 4.2 'tuned and polished' - a continuation, and a continuation has no proximate enabling step outside itself. The lineage's real ancestors are not denied; they are priced at the link where they were actually consumed (4.2BSD's expansion, if ever run, is where FFS/sockets/BBN/32V/3BSD get their direct hearings - the rediscovery pattern of exps 203/256)."
+ },
+ "most_contestable_negative": {
+  "name": "4.2BSD Unix (1983)",
+  "score": 3.0,
+  "note": "Own-version discipline, directness PARTIAL fail-closed - the highest-scoring rejection shape in the run (tied with the Defence of Mendel's Laws at exp-249, also 3.0). The channel is real (4.3 IS 4.2's code base continued by the same group) and that identity is precisely why it fails as an enabling step: 4.3 performs no work ON 4.2 as an object - no ratification or characterization (the exp-255 Chentsov/Rao shape, tested and NOT met), no extraction-and-building (the correction relation, tested and NOT met), no design-time consumption of a predecessor's test results between distinct artefacts (the exp-256 TX-0/TX-2 shape, tested and NOT met: TX-2 was DESIGNED on TX-0's proofs; 4.3 was EDITED from 4.2's text). McKusick's own verbs govern: tuning, polishing, refining. RE-HEARING CONDITION: a 4.3-era design document shown to treat 4.2BSD as an object of work (a characterization, a formal extraction, a redesign derived FROM 4.2 as a studied artefact rather than continued as a code base) reopens this hearing."
+ },
+ "other_rejections": [
+  {
+   "name": "BBN TCP/IP implementation for Unix (Gurwitz, 1981)",
+   "score": 2.0,
+   "mediated_via": "4.2BSD Unix (1983)",
+   "note": "The expansion's one genuinely contested adjudication, and the record is unusually complete: BBN's code entered the line only via Joy's 4.2 integration, and at 4.3 the relationship was formally severed (BBN's complaint; Karels incorporated selected ideas but kept the Berkeley code base; DARPA decided on Muuss's evaluation for Berkeley's base). Ideas incorporated from an evaluated rival are not the artefact consumed; what survived arrived filtered through 4.2."
+  },
+  {
+   "name": "Berkeley Fast Filesystem (McKusick et al., 1984)",
+   "score": 2.0,
+   "mediated_via": "4.2BSD Unix (1983)",
+   "note": "A component of the parent's own earlier form, arriving through that form: implemented for 4.2 (integrated June 1982 in 4.1b), inherited unchanged by 4.3, whose documented work programme contains no filesystem redesign. Also subject to the components-of-a-leap discrimination."
+  },
+  {
+   "name": "Socket IPC interface (1982)",
+   "score": 1.5,
+   "mediated_via": "4.2BSD Unix (1983)",
+   "note": "Designed for and first shipped in 4.2 (Joy & Leffler); 4.3 refines implementations inside the model but the model itself is inherited through the 4.2 release."
+  },
+  {
+   "name": "TCP/IP protocols (Cerf & Kahn, 1974; RFC 791/793, 1981)",
+   "score": 1.5,
+   "mediated_via": "4.2BSD Unix (1983)",
+   "note": "Reaches 4.3 as the Berkeley implementation integrated in 4.2; 4.3 implements no new protocol. Two discriminations stack: a requirement served (DARPA's mandate) is not a mechanism consumed, and the chain is carried by its cited final link. Q2 scored pass - the suite's generativity is total - and the gate still refuses, as designed."
+  },
+  {
+   "name": "Computer Systems Research Group (CSRG, Berkeley, 1980)",
+   "score": 1.5,
+   "note": "Directness PARTIAL fail-closed, expressly NOT mediated (the exp-256 Lincoln distinction): the group's charter IS the DARPA contract - commissioning, formation's strongest form, still formation; the group acts through its releases, filed separately."
+  },
+  {
+   "name": "32V Unix (Bell Labs, 1979)",
+   "score": 1.5,
+   "mediated_via": "4.2BSD Unix (1983)",
+   "note": "The chain 32V -> 3BSD -> 4.0/4.1 -> 4.2 -> 4.3 is carried at this parent by its cited final link. Nothing in 4.3's work consumes 32V as an object distinct from the line it heads."
+  },
+  {
+   "name": "3BSD virtual memory kernel (Babaoglu, 1979)",
+   "score": 1.5,
+   "mediated_via": "4.2BSD Unix (1983)",
+   "note": "Genuinely the kernel ancestor of 4.3's kernel - and genuinely mediated at this parent by the 4.x line. Its direct hearing belongs to the 4.x ancestors' expansions (the rediscovery pattern)."
+  },
+  {
+   "name": "VAX-11/780 (DEC, 1977)",
+   "score": 1.0,
+   "note": "Proximate platform (exp-248 rule): 4.3's VAX-ness was settled at 3BSD in 1979; 4.3's leap is software tuning, and the programme's direction was already portability (Tahoe, 1988, as the parent's own later form). A platform registers the work; it is not a conduit, so no mediator is named."
+  },
+  {
+   "name": "UNIX System V (AT&T, 1983)",
+   "score": 1.0,
+   "note": "Rival / defined-against without extraction: at this date the documented influence runs the other way (vendors shipped 4.2 code because System V lacked networking and the FFS). The correction relation tested and NOT met."
+  },
+  {
+   "name": "sendmail (Allman, 1983)",
+   "score": 1.0,
+   "note": "Component of the distribution (components-of-a-leap discrimination): 4.3's documented programme contains no mail work; sendmail arrives as one shipped utility among many."
+  },
+  {
+   "name": "ARPANET (1969)",
+   "score": 1.0,
+   "note": "Arena / demand context: the network the programme was FOR. 4.3 consumes no ARPANET mechanism (the protocols are filed separately); a requirement served is not a mechanism consumed (exp-256's SAGE pricing)."
+  },
+  {
+   "name": "BIND name server (1986)",
+   "score": null,
+   "note": "Filed deliberately and dropped by resolve's year bound (same year as the parent): BIND was first shipped WITH 4.3BSD - a component born inside the parent release, not a predecessor. The drop is the honest surface of that fact (exp-252 Tobin pattern); never re-dated."
+  }
+ ],
+ "totals_after": {
+  "nodes": 395,
+  "edges": 512,
+  "expansions_done": 258,
+  "candidates_seen_cumulative": 9672,
+  "rejections_recorded_cumulative": 6381,
+  "harvesting_zeros_argued_cumulative": 32,
+  "provisional": 377,
+  "verified": 18,
+  "budget": "395/2000"
+ },
+ "sync_commit": "6a5bea99",
+ "brief_correction": "This expansion's graph/index checkpoint is 6a5bea99, which also carried exp-257's run-log record (appended after its f4ec28ce checkpoint). exp-257's record sync (5635d474, discharging exp-256) was confirmed by qp-sync's base-commit output at the exp-257 checkpoint and is recorded in exp-257's brief_correction. This record rides the next sync; its hash is reported to the owner in the session-124 report for discharge in exp-259's record, per house pattern. TSV NODE: hash-checked before and after the apply - stored verification byte-identical (61e2b441604b), status 'verified' with stored outcome 'provisional', untouched, as instructed. No verification file was written for this expansion (no survivors)."
+}
