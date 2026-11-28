@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-11-28T20:21:29+00:00",
-  "expansions_done": 259,
-  "raw_candidates_seen": 9684,
+  "updated_at": "2026-11-28T20:28:11+00:00",
+  "expansions_done": 260,
+  "raw_candidates_seen": 9693,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -39748,6 +39748,50 @@
     "name": "Project Whirlwind (MIT Digital Computer Laboratory, 1946)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-11-28T20:21:29+00:00"
+   },
+   {
+    "parent_id": "surface-barrier-transistor-philco-1953-1953",
+    "name": "Shockley, The theory of p-n junctions in semiconductors and p-n junction transistors (1949)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-28T20:27:51+00:00"
+   },
+   {
+    "parent_id": "surface-barrier-transistor-philco-1953-1953",
+    "name": "Zone refining (Pfann, Bell Labs, 1952)",
+    "reason": "mediated_via: Single-crystal germanium (Teal & Little, Bell Labs, 1950)",
+    "at": "2026-11-28T20:27:51+00:00",
+    "mediated_via": "Single-crystal germanium (Teal & Little, Bell Labs, 1950)"
+   },
+   {
+    "parent_id": "surface-barrier-transistor-philco-1953-1953",
+    "name": "Alloy-junction transistor (1952)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-28T20:27:51+00:00"
+   },
+   {
+    "parent_id": "surface-barrier-transistor-philco-1953-1953",
+    "name": "Grown-junction transistor (Teal & Sparks, Bell Labs, 1950)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-28T20:27:51+00:00"
+   },
+   {
+    "parent_id": "surface-barrier-transistor-philco-1953-1953",
+    "name": "Bell Telephone Laboratories transistor licensing and teaching programme (1952)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-28T20:27:51+00:00"
+   },
+   {
+    "parent_id": "surface-barrier-transistor-philco-1953-1953",
+    "name": "Philco Corporation (Research Division and Lansdale Tube Company division, transistor programme from c. 1950)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-28T20:27:51+00:00"
+   },
+   {
+    "parent_id": "surface-barrier-transistor-philco-1953-1953",
+    "name": "Crystal detector (cat's-whisker metal-semiconductor rectifier, 1906)",
+    "reason": "mediated_via: Point-contact transistor (Bardeen & Brattain, Bell Labs, 1947)",
+    "at": "2026-11-28T20:27:51+00:00",
+    "mediated_via": "Point-contact transistor (Bardeen & Brattain, Bell Labs, 1947)"
    }
   ]
  },
@@ -51247,7 +51291,7 @@
    "prior_state": "Point-contact and alloy/grown-junction transistors limited to low frequencies; high-speed logic meant vacuum tubes.",
    "status": "provisional",
    "depth": 9,
-   "expanded": false,
+   "expanded": true,
    "priority": 6.0,
    "sources": [
     {
@@ -51262,6 +51306,64 @@
    },
    "merged_into": null,
    "created_at": "2026-11-28T20:04:41+00:00"
+  },
+  "point-contact-transistor-bardeen-brattain-bell-labs-1947-1947": {
+   "id": "point-contact-transistor-bardeen-brattain-bell-labs-1947-1947",
+   "name": "Point-contact transistor (Bardeen & Brattain, Bell Labs, 1947)",
+   "aliases": [],
+   "year": 1947,
+   "domain": "computing machinery",
+   "type": "technology",
+   "definition": "Bell Telephone Laboratories' first transistor (Bardeen & Brattain, demonstrated December 1947): two closely spaced gold point contacts on a germanium crystal, whose surface-barrier rectification and minority-carrier injection produced amplification - with the surface-barrier transistor, one of the two metal-semiconductor transistor types, as distinct from the p-n junction line.",
+   "bottleneck": "Before the point-contact transistor (1947), no solid-state device could amplify, because the metal-semiconductor contact was a rectifier only and amplification lived in vacuum tubes.",
+   "leap": "Bardeen and Brattain's point-contact transistor (demonstrated December 1947) made a metal-semiconductor contact amplify: two gold points on germanium, surface-barrier rectification plus minority-carrier injection at the emitter point - the first transistor, and the device of which the surface-barrier transistor is the manufacturable high-frequency re-embodiment.",
+   "prior_state": "Amplification meant vacuum tubes; the metal-semiconductor (cat's-whisker) contact was a detector rectifier with no gain.",
+   "status": "provisional",
+   "depth": 10,
+   "expanded": false,
+   "priority": 5.0,
+   "sources": [
+    {
+     "title": "Surface-barrier transistor (Wikipedia); Early Transistor Technologies (transistorhistory): 'The first transistor, the point contact transistor developed at Bell Laboratories and the later surface barrier transistor developed by Philco are examples of metal-semiconductor types'",
+     "url": "https://en.wikipedia.org/wiki/Surface-barrier_transistor"
+    }
+   ],
+   "verification": {
+    "outcome": "provisional",
+    "notes": "Adversarial verification (exp-260). Q1 attack: was solid-state amplification truly impossible before Dec 1947, or merely unfashionable? No earlier amplifying solid-state device is documented (Lilienfeld's 1920s-30s field-effect patents were never reduced to a working device; the record's first working transistor is this one) - attack fails. Multiples test on Q3: the device is a unique event (Bardeen & Brattain, one laboratory, one week in December 1947); no independent simultaneous transistor exists - but Q3 stays partial on the recorded ground that the parent's necessity claim covers its MECHANISM (metal-semiconductor contacts), not 'a transistor' in the abstract, the junction line having existed in parallel by 1953. Date/direction: demonstrated December 1947, announced June 1948; parent December 1953 - forward, six years, with the parent's own record framing the SBT as an improvement on this device. Mediation attacks: (i) via the alloy-junction transistor - FAILS, the SBT contains no alloyed junction; its contacts are electroplated surface barriers, and the device taxonomy classes the SBT with this candidate's metal-semiconductor type, explicitly distinct from the p-n junction line; the alloy device is the incumbent the parent's process replaced (rejected in this census as prior state in person). (ii) via Shockley's 1949 junction theory - FAILS as a mediation of THIS edge: the theory is a frame/diagnosis channel, heard separately in this census and rejected fail-closed on the Hochreiter condition; the artefactual channel (the contact device itself) is not routed through a paper. (iii) via the crystal detector (1906) - that is this candidate's own ancestry, not a mediator between candidate and parent; the detector was heard in this census and rejected as mediated via THIS candidate, its direct hearing assigned to this node's own expansion. Grounding: Bell System history ch. 1 and the transistorhistory taxonomy; Bradley's Dec 1953 principles paper located but not read cover-to-cover (the exp-257 scope limit carries) - no absence claim in this verification rests on Bradley's text. Outcome provisional (fresh admission).",
+    "at": "2026-11-28T20:28:11+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-11-28T20:27:51+00:00"
+  },
+  "single-crystal-germanium-teal-little-bell-labs-1950-1950": {
+   "id": "single-crystal-germanium-teal-little-bell-labs-1950-1950",
+   "name": "Single-crystal germanium (Teal & Little, Bell Labs, 1950)",
+   "aliases": [],
+   "year": 1950,
+   "domain": "computing machinery",
+   "type": "material",
+   "definition": "Gordon K. Teal and John E. Little's perfection of Czochralski crystal pulling for germanium at Bell Laboratories (1950): device-grade single-crystal germanium of controlled resistivity and minority-carrier lifetime, replacing the polycrystalline material of the 1947 devices.",
+   "bottleneck": "Before single-crystal germanium (1950), transistor material was polycrystalline and erratic, because grain boundaries and uncontrolled impurity made device characteristics irreproducible from blank to blank.",
+   "leap": "Teal and Little's perfection of Czochralski pulling for germanium (Bell Labs, 1950) made device-grade single-crystal germanium - controlled resistivity, long minority-carrier lifetime, uniform from slice to slice - an available material, the substrate every subsequent transistor type was machined from.",
+   "prior_state": "Polycrystalline germanium of the 1947 devices: usable for a demonstration, unusable as a controlled engineering material.",
+   "status": "provisional",
+   "depth": 10,
+   "expanded": false,
+   "priority": 4.5,
+   "sources": [
+    {
+     "title": "Radio & TV News, The Philco Surface Barrier Transistor (Aug 1957, via RF Cafe): 'blanks of single-crystal n-type germanium are cut and etched to a thickness of 0.003 inch'; Semiconductors, Crystal Growing and Purification (Czochralski process 'perfected for growing germanium and silicon single crystals by Gordon K. Teal and John E. Little at Bell Laboratories in 1950')",
+     "url": "https://www.rfcafe.com/references/radio-news/amazing-surface-barrier-transistor-august-1957-radio-tv-news.htm"
+    }
+   ],
+   "verification": {
+    "outcome": "provisional",
+    "notes": "Adversarial verification (exp-260). Q1 attack: could the parent have been manufactured on polycrystalline germanium, making the crystal a mere convenience? The parent's own production record specifies single-crystal n-type blanks, and its defining operation - etching a base to a few ten-thousandths of an inch against a transit-time purity bar - presupposes single-crystal uniformity and minority-carrier lifetime; no polycrystalline SBT production is documented - attack fails. Multiples test on Q3: crystal pulling diffused industry-wide after Bell's 1952 licensing, and other growth practitioners existed by 1953; Q3 therefore stays partial, with the node standing as the artefact CLASS (device-grade pulled single-crystal germanium, first perfected by Teal & Little in 1950), not as one supplier's output. Date/direction: Teal & Little's perfection of Czochralski pulling for germanium, 1950; parent announced December 1953 - forward. The Czochralski method's own 1917 origin is this candidate's ancestry (a technique of 1917 perfected for a new material in 1950 is this node's recorded leap, not a mediation of the parent's edge: what the parent consumes is the 1950 material, which did not exist in 1917). Mediation attack via zone refining (Pfann, 1952) - FAILS in the direction attempted and is recorded inverted: zone refining is UPSTREAM of this candidate (it purifies the feedstock from which crystals are pulled), so it cannot sit between the crystal and the parent; it was heard in this census and rejected as mediated via THIS candidate, its direct hearing assigned to this node's own expansion. Honesty limit recorded: the surveyed record does not document Philco's specific crystal supplier or purification route for SBT blanks - the admission rests on the parent's own production record naming the material class it consumed, which is the claim the node makes. Outcome provisional (fresh admission).",
+    "at": "2026-11-28T20:28:11+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-11-28T20:27:51+00:00"
   }
  },
  "edges": [
@@ -101459,6 +101561,200 @@
     "counterfactual": "Remove the SBT and TX-0's first chartered purpose has no subject at 5 MHz: every one of its roughly 3,600 logic transistors is a Philco L-5122 surface-barrier transistor, a type developed by the Philco Research Division under Lincoln subcontract precisely to guarantee the SBT's switching properties (McKenzie, TRANSISTORS). The junction transistors of 1953-55 ran orders of magnitude slower; the SBT was the world's first high-frequency transistor (up to 60 MHz; Bradley, Proc. IRE, Dec 1953). This is the exp-247/256 shape: the specific enabling step, consumed in bulk inside the parent.",
     "mediator": null,
     "evidence": "McKenzie, TRANSISTORS: 'The type L-5122 transistors used in the TX-0 were developed by the Philco Research Division under a subcontract, to determine a set of specifications that would guarantee the switching properties of the surface-barrier transistor (SBT).' CIRCUITRY: TX-0's basic circuits are designed around the SBT's grounded-base configuration, in plug-in packages, about 3,600 of them."
+   }
+  },
+  {
+   "predecessor_id": "point-contact-transistor-bardeen-brattain-bell-labs-1947-1947",
+   "successor_id": "surface-barrier-transistor-philco-1953-1953",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "Before December 1947 solid-state amplification was impossible at all; the point-contact device is the event that made any transistor - including this parent - a solvable problem.",
+     "source": "Bell System history, ch. 1 (the transistor's invention, 1947)",
+     "falsification": "This pass dies if an amplifying solid-state device predating the point-contact transistor is documented."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked the entire transistor space - every device type of the 1950s, the parent's included, is a working-out of transistor action first demonstrated here.",
+     "source": "Bell System history, ch. 1",
+     "falsification": "This pass dies if the parent's line is shown to descend from an independent amplification principle."
+    },
+    "Q3": {
+     "verdict": "partial",
+     "evidence": "For the parent's specific mechanism the point-contact line is the only source - but the junction line existed in parallel by 1953, so necessity is claimed for the mechanism, not for 'a transistor' in the abstract; that is why this is partial, honestly.",
+     "source": "Early Transistor Technologies taxonomy (two families: metal-semiconductor and p-n junction)",
+     "falsification": "This partial dies if the SBT's contacts are shown to be true alloyed p-n junctions rather than surface barriers, which would move the parent into the junction line."
+    },
+    "Q4": {
+     "verdict": "fail",
+     "evidence": "The point-contact device itself collapsed no cost: hand-set points, irreproducible, a laboratory artefact - cost collapse belongs to the alloy line and to the parent's own production process.",
+     "source": "Bell System history, ch. 1 (point-contact development and its limits)",
+     "falsification": "This fail dies if point-contact devices are shown in cheap mass production."
+    },
+    "Q5": {
+     "verdict": "fail",
+     "evidence": "It defined no measurement the parent used; the parent's measurand (alpha cut-off) is the junction theory's.",
+     "source": "Bradley, Proc. IRE Dec 1953 (the parent's own specification practice)",
+     "falsification": "This fail dies if a point-contact-era metric is shown in the parent's record."
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "The device embodied and forced the surface-barrier model of the metal-semiconductor contact (Bardeen's surface-states account of its action) - the explanatory model the parent's very name and Bradley's principles paper work in.",
+     "source": "Early Transistor Technologies taxonomy (metal-semiconductor type); the parent's name itself: surface-BARRIER transistor",
+     "falsification": "This pass dies if Bradley's principles are shown to rest on a model with no descent from the point-contact's surface-barrier account."
+    },
+    "Q7": {
+     "verdict": "fail",
+     "evidence": "The point-contact geometry was famously NOT composable - it could not be manufactured twice the same way; composability is the parent's contribution, not the candidate's.",
+     "source": "Bell System history, ch. 1",
+     "falsification": "This fail dies if a standard point-contact package is shown in production use."
+    },
+    "Q8": {
+     "verdict": "pass",
+     "evidence": "Transistor action unlocked every electronic field at once; the parent's computer-logic application is one instance of the space this device opened.",
+     "source": "Bell System history, ch. 1",
+     "falsification": "This pass dies if the parent's field is shown to have been opened by a different device."
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "For the first time engineers could iterate transistor circuits on a bench device - a real collapse of the experiment loop, though the device's own irreproducibility limited it.",
+     "source": "Bell System history, ch. 1",
+     "falsification": "This partial dies if the record shows no circuit development on point-contact devices before junction types."
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "Point-contact transistors did enter the first transistorized products (hearing aids, 1952) and displaced tubes there, before junction types displaced the point-contact itself.",
+     "source": "Bell System history, ch. 1 (early transistor manufacture)",
+     "falsification": "This partial dies if the first products are shown to have used junction devices only."
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The trunk node of the entire device lineage this graph traces on the hardware side - the parent is four edges from it by design of the trace.",
+     "source": "Bell System history, ch. 1; the graph's own structure (exp-257: the generic Transistor was TX-0's mediated candidate, mediated via THIS parent)",
+     "falsification": "This pass dies if the lineage is shown to root in the junction line with the point-contact as a side branch that the parent does not touch."
+    },
+    "Q12": {
+     "verdict": "pass",
+     "evidence": "Once solid-state amplification existed, electronics never returned to an all-tube baseline; the reset is permanent and dates from this device.",
+     "source": "Bell System history, ch. 1",
+     "falsification": "This pass dies if a post-1947 return to tube-only design is documented."
+    }
+   },
+   "score": 5.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-11-28T20:27:51+00:00",
+   "leap": {
+    "prior_state": "Point-contact and alloy/grown-junction transistors limited to low frequencies; high-speed logic meant vacuum tubes.",
+    "jump": "Philco's electrochemically etched germanium surface-barrier transistor (announced December 1953) was the first high-frequency transistor - up to 60 MHz - and the first transistor suitable for high-speed computer logic.",
+    "date": 1953
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove the point-contact transistor and the parent has no device to re-embody: the SBT's emitter and collector are rectifying metal-semiconductor contacts on germanium - the point-contact's mechanism - and the reference record frames the SBT as an improvement on the point-contact transistor specifically. The junction line alone does not produce the parent: the SBT contains no grown or alloyed p-n junction as its active contact, and the device taxonomy classes it with the point-contact type (metal-semiconductor), not with the junction types. Mediation check: the alloy-junction transistor is NOT a mediator - nothing of it is inside the SBT; it is the incumbent the SBT's process replaced, heard separately. The channel is ancestor-modified (L2): same contact physics, new embodiment (electroplated contacts, etched-thin base).",
+    "mediator": null,
+    "evidence": "Surface-barrier transistor (Wikipedia): 'developed by Philco in 1953 as an improvement to the alloy-junction transistor and the earlier point-contact transistor'; Early Transistor Technologies taxonomy: the point-contact transistor and the Philco surface-barrier transistor are the two metal-semiconductor types, distinct from the p-n junction line."
+   }
+  },
+  {
+   "predecessor_id": "single-crystal-germanium-teal-little-bell-labs-1950-1950",
+   "successor_id": "surface-barrier-transistor-philco-1953-1953",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "A controlled transistor was not solvable in polycrystalline material; single-crystal germanium is the material event that made device characteristics a designable quantity - and the parent's specified input.",
+     "source": "Crystal-growing survey (Teal & Little, 1950); Radio & TV News (Aug 1957) production record",
+     "falsification": "This pass dies if the parent's production is shown to have run on polycrystalline blanks."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked the whole junction-transistor space as well as the parent's: grown junctions are grown IN single crystals, alloy and surface-barrier devices are machined FROM them.",
+     "source": "Bell System history, ch. 1 (crystal growth and the junction transistor)",
+     "falsification": "This pass dies if a 1950s device type is shown manufactured from polycrystalline material at scale."
+    },
+    "Q3": {
+     "verdict": "partial",
+     "evidence": "By 1953 crystal pulling was practiced beyond Bell (the method diffused with licensing), so the channel is the artefact class, not a single supplier - necessity holds for the class, which is what the node names.",
+     "source": "Bell System history, ch. 1 (information disclosure and teaching)",
+     "falsification": "This partial dies if a non-pulled single-crystal source (e.g. vapour-grown) is shown supplying the parent's blanks."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "Uniform blanks collapsed the sorting-and-rejection cost of device manufacture, though pulling itself was a skilled, expensive process in 1950-53.",
+     "source": "Bell System history, ch. 1",
+     "falsification": "This partial dies if device yields are shown unchanged by single-crystal material."
+    },
+    "Q5": {
+     "verdict": "fail",
+     "evidence": "It defined no measurement; lifetime and resistivity became specifiable, but the measurands are the device theory's.",
+     "source": "Crystal-growing survey",
+     "falsification": "This fail dies if a Teal-defined material metric is shown in the parent's specification."
+    },
+    "Q6": {
+     "verdict": "partial",
+     "evidence": "Crystal perfection as an engineering variable - the idea that material quality is designed, not found - is a genuine model contribution, though the parent's design model proper is the device theory's.",
+     "source": "Crystal-growing survey (Teal's programme at Bell)",
+     "falsification": "This partial dies if the parent's record treats material as a given rather than a specified input."
+    },
+    "Q7": {
+     "verdict": "fail",
+     "evidence": "A material is not an interface; nothing composed on the crystal as an abstraction.",
+     "source": "Candidate definition",
+     "falsification": "This fail dies if a standard blank specification from Teal's work is shown adopted by Philco."
+    },
+    "Q8": {
+     "verdict": "pass",
+     "evidence": "Single-crystal semiconductor material unlocked every field the transistor entered, and later the integrated circuit's substrate practice.",
+     "source": "Crystal-growing survey",
+     "falsification": "This pass dies if the parent's field is shown independent of the material."
+    },
+    "Q9": {
+     "verdict": "fail",
+     "evidence": "Pulling was slow, skilled work; it did not itself collapse the parent's experiment loop - the parent's loop was collapsed by its etch process.",
+     "source": "Crystal-growing survey",
+     "falsification": "This fail dies if Philco's iteration is shown gated on crystal supply improvements."
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "Single-crystal displaced polycrystalline as the default transistor material within the parent's own moment.",
+     "source": "Bell System history, ch. 1 ('from 1949 or 1950 onward, monocrystalline material has been used exclusively' - crystal-growing survey)",
+     "falsification": "This partial dies if polycrystalline devices are shown in production after 1953."
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The trunk material of the transistor era: every device line of the 1950s, this parent included, stands on it.",
+     "source": "Bell System history, ch. 1; crystal-growing survey",
+     "falsification": "This pass dies if the era's devices are shown rooted in a different material event."
+    },
+    "Q12": {
+     "verdict": "pass",
+     "evidence": "Semiconductor manufacture never returned to polycrystalline device material; the baseline reset is permanent.",
+     "source": "Crystal-growing survey",
+     "falsification": "This pass dies if a return to polycrystalline device blanks is documented."
+    }
+   },
+   "score": 4.5,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-11-28T20:27:51+00:00",
+   "leap": {
+    "prior_state": "Point-contact and alloy/grown-junction transistors limited to low frequencies; high-speed logic meant vacuum tubes.",
+    "jump": "Philco's electrochemically etched germanium surface-barrier transistor (announced December 1953) was the first high-frequency transistor - up to 60 MHz - and the first transistor suitable for high-speed computer logic.",
+    "date": 1953
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove pulled single-crystal germanium and the parent cannot be manufactured: its own production record begins 'blanks of single-crystal n-type germanium are cut and etched to a thickness of 0.003 inch', and a base etched to a few ten-thousandths of an inch with a transit-time purity bar presupposes single-crystal uniformity and lifetime. Consumption is direct and documented in the parent's process description - the blank is the artefact the parent's process machines. Mediation check: zone refining (1952) is UPSTREAM of this candidate (it purifies the feedstock the crystal is pulled from), so it cannot mediate between the crystal and the parent; it is heard separately and rejected as mediated via this candidate.",
+    "mediator": null,
+    "evidence": "Radio & TV News, The Philco Surface Barrier Transistor (Aug 1957): the manufacture begins with 'blanks of single-crystal n-type germanium'; crystal-growing survey: the Czochralski process 'perfected for growing germanium and silicon single crystals by Gordon K. Teal and John E. Little at Bell Laboratories in 1950'."
    }
   }
  ],
@@ -434602,6 +434898,319 @@
       "reason": "dated on/after parent year 1951"
      }
     ],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "surface-barrier-transistor-philco-1953-1953": {
+   "raw_candidates": [
+    {
+     "name": "Point-contact transistor (Bardeen & Brattain, Bell Labs, 1947)",
+     "year": 1947,
+     "domain": "computing machinery",
+     "lens": "L2",
+     "type": "technology",
+     "definition": "Bell Telephone Laboratories' first transistor (Bardeen & Brattain, demonstrated December 1947): two closely spaced gold point contacts on a germanium crystal, whose surface-barrier rectification and minority-carrier injection produced amplification - with the surface-barrier transistor, one of the two metal-semiconductor transistor types, as distinct from the p-n junction line.",
+     "causal_claim": "The surface-barrier transistor directly descends from the point-contact transistor: the reference record frames the SBT as an improvement on the point-contact transistor, and the device taxonomy classes both as metal-semiconductor types - Philco kept the point-contact's rectifying metal-semiconductor contact physics and replaced its fragile hand-set points with electroplated surface-barrier contacts on an electrochemically thinned base, which is what made the type fast and producible.",
+     "source_title": "Surface-barrier transistor (Wikipedia); Early Transistor Technologies (transistorhistory): 'The first transistor, the point contact transistor developed at Bell Laboratories and the later surface barrier transistor developed by Philco are examples of metal-semiconductor types'",
+     "source_url": "https://en.wikipedia.org/wiki/Surface-barrier_transistor"
+    },
+    {
+     "name": "Single-crystal germanium (Teal & Little, Bell Labs, 1950)",
+     "year": 1950,
+     "domain": "computing machinery",
+     "lens": "L10",
+     "type": "material",
+     "definition": "Gordon K. Teal and John E. Little's perfection of Czochralski crystal pulling for germanium at Bell Laboratories (1950): device-grade single-crystal germanium of controlled resistivity and minority-carrier lifetime, replacing the polycrystalline material of the 1947 devices.",
+     "causal_claim": "Single-crystal germanium is the parent's consumed material: the SBT's own production record specifies that manufacture begins with blanks of single-crystal n-type germanium cut and etched to 0.003 inch, and the device's thin-base transit-time performance presupposes the lifetime and uniformity only pulled single crystals gave - polycrystalline germanium could not hold a uniform few-ten-thousandths-of-an-inch base.",
+     "source_title": "Radio & TV News, The Philco Surface Barrier Transistor (Aug 1957, via RF Cafe): 'blanks of single-crystal n-type germanium are cut and etched to a thickness of 0.003 inch'; Semiconductors, Crystal Growing and Purification (Czochralski process 'perfected for growing germanium and silicon single crystals by Gordon K. Teal and John E. Little at Bell Laboratories in 1950')",
+     "source_url": "https://www.rfcafe.com/references/radio-news/amazing-surface-barrier-transistor-august-1957-radio-tv-news.htm"
+    },
+    {
+     "name": "Shockley, The theory of p-n junctions in semiconductors and p-n junction transistors (1949)",
+     "year": 1949,
+     "domain": "computing machinery",
+     "lens": "L5",
+     "type": "theory",
+     "definition": "William Shockley's Bell System Technical Journal paper (July 1949) formulating the junction transistor: minority-carrier injection across p-n junctions and base transit time as the determinants of gain and frequency response - the theory that names base width as the frequency bottleneck of the transistor art.",
+     "causal_claim": "Shockley's theory is claimed as the parent's enabling diagnosis because it identifies the variable Philco's process attacks: frequency response is set by minority-carrier transit across the base, so a base etched to a few ten-thousandths of an inch reads as the theory's prescription executed, and the SBT is specified in the theory's frame (emitter, base, collector, transit time, alpha cut-off).",
+     "source_title": "A History of Engineering and Science in the Bell System, Electronics Technology vol., ch. 1 (the junction transistor from Shockley's theoretical proposal); Lojek, History of Semiconductor Engineering: 'all consistent with the theory of William Shockley, published in June 1949'",
+     "source_url": "https://telecomarchive.s3.us-east-2.amazonaws.com/docs/bsp-archive/6-digit/500-472.pdf"
+    },
+    {
+     "name": "Zone refining (Pfann, Bell Labs, 1952)",
+     "year": 1952,
+     "domain": "computing machinery",
+     "lens": "L11",
+     "type": "method",
+     "definition": "William G. Pfann's zone refining (Transactions AIME 194, 1952): repeated molten-zone passes sweep impurities to an ingot's end, purifying germanium to less than one detectable part in 10^10 - the purification that made transistor-grade germanium a commodity input.",
+     "causal_claim": "Zone refining is claimed as the parent's material enabler because the SBT's thin base sets a severe purity and minority-carrier-lifetime bar (the Philco process record opens with preparing high-purity germanium, its purity requirement set by transit-time margin) and zone refining was, from 1952, the transistor industry's adopted route to that purity.",
+     "source_title": "Zone melting (Britannica): 'first used in the early 1950s to purify germanium for transistors... less than one part of detectable impurity in 10,000,000,000 parts of germanium. The method was adopted in transistor manufacture around the world'; Pfann historical note (Cambridge/MRS Bulletin)",
+     "source_url": "https://mendel-preview.dev-ext.britannica.com/science/zone-melting"
+    },
+    {
+     "name": "Alloy-junction transistor (1952)",
+     "year": 1952,
+     "domain": "computing machinery",
+     "lens": "L6",
+     "type": "technology",
+     "definition": "The alloy-junction transistor (industry production from c. 1952): indium dots alloyed into a germanium wafer to form p-n junctions - the mass-producible, inexpensive transistor of the early 1950s, frequency-limited to the audio range by uncontrolled alloy geometry; Philco's own entry into transistors was PNP germanium alloy audio devices.",
+     "causal_claim": "The alloy-junction transistor is claimed as the parent's enabling incumbent because the reference record frames the SBT as an improvement on it and it was Philco's own production line: the SBT answers its documented limit - alloying cannot control base width, so frequency response stays at audio - by etching the base instead of alloying into it.",
+     "source_title": "Surface-barrier transistor (Wikipedia): 'developed by Philco in 1953 as an improvement to the alloy-junction transistor and the earlier point-contact transistor'; Bell System history (alloy junction technology: 'potentially inexpensive to manufacture... frequency response was limited'); Transistor Museum, Philco gallery (entry began with PNP germanium alloy audio devices)",
+     "source_url": "https://en.wikipedia.org/wiki/Surface-barrier_transistor"
+    },
+    {
+     "name": "Grown-junction transistor (Teal & Sparks, Bell Labs, 1950)",
+     "year": 1950,
+     "domain": "computing machinery",
+     "lens": "L2",
+     "type": "technology",
+     "definition": "The first junction-transistor embodiment (Morgan Sparks changing the melt's doping during Gordon Teal's crystal growth, 12 April 1950): successive n-p-n regions grown into one crystal and cut into bars - stable and reproducible where point contacts were not, but with base widths around 25 micrometres and severe contacting problems that kept frequency response poor.",
+     "causal_claim": "The grown-junction transistor is claimed as the parent's ancestor because it first embodied the junction transistor - but its mechanism (junctions grown into the crystal bulk) is not the SBT's mechanism (etched surface-barrier contacts), and its documented limit, base width and poor frequency response, is the parent's prior state rather than its channel.",
+     "source_title": "The History of the Bipolar Transistor (halbleiter.org): Sparks/Teal, April 1950; Lojek summary (electronicdesign): 'On April 12, 1950, the first junction (NPN) transistor was born... the base area was barely 25 um thick and hard to connect to... performance was still lousy'",
+     "source_url": "https://www.halbleiter.org/en/history/the-history-of-the-bipolar-transistor/"
+    },
+    {
+     "name": "Bell Telephone Laboratories transistor licensing and teaching programme (1952)",
+     "year": 1952,
+     "domain": "computing machinery",
+     "lens": "L21",
+     "type": "institution",
+     "definition": "Bell Laboratories' deliberate industry-wide disclosure of the transistor: the 1951-52 teaching symposia for licensees and the 1952 patent-licensing programme that carried transistor know-how - crystal growing, junction formation, device practice - to every major American electronics firm.",
+     "causal_claim": "Bell's licensing and teaching is claimed as the parent's knowledge channel because Philco's transistor entry (alloy devices in the early 1950s) was made inside the industry Bell had just taught and licensed; the SBT programme's engineers worked a field whose basic know-how Bell had broadcast one to two years before.",
+     "source_title": "A History of Engineering and Science in the Bell System, Electronics Technology vol., ch. 1, section II: 'Initial Transistor Development... Information Disclosure and Teaching'",
+     "source_url": "https://telecomarchive.s3.us-east-2.amazonaws.com/docs/bsp-archive/6-digit/500-472.pdf"
+    },
+    {
+     "name": "Philco Corporation (Research Division and Lansdale Tube Company division, transistor programme from c. 1950)",
+     "year": 1950,
+     "domain": "computing machinery",
+     "lens": "L21",
+     "type": "institution",
+     "definition": "The parent's own house: Philco's Research Division and its Lansdale Tube Company division, which entered transistors in the early 1950s with PNP germanium alloy audio devices and developed and produced the surface-barrier transistor at Lansdale.",
+     "causal_claim": "Philco is claimed as the parent's institutional enabler because the SBT was conceived, developed and produced inside this one corporation's research division and Lansdale plant - the institution employed Bradley, Tiley and Williams, held the process patents, and ran the production line; the early SBT development also rode military demand (a U.S. Army Signal Corps contract, per the Transistor Museum record).",
+     "source_title": "Transistor Museum, Philco Historic Germanium Computer Transistors gallery (SBT developed by Philco in the mid-1950s under a U.S. Army Signal Corps contract; 2N240/SB100 production); Surface-barrier transistor (Wikipedia): 'developed and produced at the Lansdale Tube Company-division of Philco Corporation'",
+     "source_url": "http://semiconductormuseum.com/PhotoGallery/Photogallery_Philco_Historic_Germanium_Computer_Transistors.pdf"
+    },
+    {
+     "name": "Crystal detector (cat's-whisker metal-semiconductor rectifier, 1906)",
+     "year": 1906,
+     "domain": "computing machinery",
+     "lens": "L19",
+     "type": "technology",
+     "definition": "The wireless era's point-contact metal-semiconductor rectifier (Braun's 1874 observation of point-contact rectification; Pickard's silicon detector and Dunwoody's carborundum detector, patented 1906): a metal whisker pressed on a semiconductor crystal, rectifying by the metal-semiconductor contact - the device physics the 1947 point-contact transistor inherited and made amplifying.",
+     "causal_claim": "The crystal detector is claimed as the parent's deep ancestor because the SBT's emitter and collector are metal-semiconductor surface barriers - the detector's rectifying contact, twice re-embodied - but the chain runs detector -> point-contact transistor (1947) -> SBT, and the middle link is where the contact became a transistor.",
+     "source_title": "Early Transistor Technologies (transistorhistory): metal-semiconductor transistors from 1947, the type's prehistory in point-contact rectification",
+     "source_url": "https://sites.google.com/site/transistorhistory/early-transistor-technologies"
+    }
+   ],
+   "resolution": {
+    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+    "distinct": [
+     {
+      "cand_id": "point-contact-transistor-bardeen-brattain-bell-labs-1947-1947",
+      "candidate": {
+       "name": "Point-contact transistor (Bardeen & Brattain, Bell Labs, 1947)",
+       "year": 1947,
+       "domain": "computing machinery",
+       "lens": "L2",
+       "type": "technology",
+       "definition": "Bell Telephone Laboratories' first transistor (Bardeen & Brattain, demonstrated December 1947): two closely spaced gold point contacts on a germanium crystal, whose surface-barrier rectification and minority-carrier injection produced amplification - with the surface-barrier transistor, one of the two metal-semiconductor transistor types, as distinct from the p-n junction line.",
+       "causal_claim": "The surface-barrier transistor directly descends from the point-contact transistor: the reference record frames the SBT as an improvement on the point-contact transistor, and the device taxonomy classes both as metal-semiconductor types - Philco kept the point-contact's rectifying metal-semiconductor contact physics and replaced its fragile hand-set points with electroplated surface-barrier contacts on an electrochemically thinned base, which is what made the type fast and producible.",
+       "source_title": "Surface-barrier transistor (Wikipedia); Early Transistor Technologies (transistorhistory): 'The first transistor, the point contact transistor developed at Bell Laboratories and the later surface barrier transistor developed by Philco are examples of metal-semiconductor types'",
+       "source_url": "https://en.wikipedia.org/wiki/Surface-barrier_transistor"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Point-contact transistor (Bardeen & Brattain, Bell Labs, 1947)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "single-crystal-germanium-teal-little-bell-labs-1950-1950",
+      "candidate": {
+       "name": "Single-crystal germanium (Teal & Little, Bell Labs, 1950)",
+       "year": 1950,
+       "domain": "computing machinery",
+       "lens": "L10",
+       "type": "material",
+       "definition": "Gordon K. Teal and John E. Little's perfection of Czochralski crystal pulling for germanium at Bell Laboratories (1950): device-grade single-crystal germanium of controlled resistivity and minority-carrier lifetime, replacing the polycrystalline material of the 1947 devices.",
+       "causal_claim": "Single-crystal germanium is the parent's consumed material: the SBT's own production record specifies that manufacture begins with blanks of single-crystal n-type germanium cut and etched to 0.003 inch, and the device's thin-base transit-time performance presupposes the lifetime and uniformity only pulled single crystals gave - polycrystalline germanium could not hold a uniform few-ten-thousandths-of-an-inch base.",
+       "source_title": "Radio & TV News, The Philco Surface Barrier Transistor (Aug 1957, via RF Cafe): 'blanks of single-crystal n-type germanium are cut and etched to a thickness of 0.003 inch'; Semiconductors, Crystal Growing and Purification (Czochralski process 'perfected for growing germanium and silicon single crystals by Gordon K. Teal and John E. Little at Bell Laboratories in 1950')",
+       "source_url": "https://www.rfcafe.com/references/radio-news/amazing-surface-barrier-transistor-august-1957-radio-tv-news.htm"
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "Single-crystal germanium (Teal & Little, Bell Labs, 1950)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "shockley-the-theory-of-p-n-junctions-in-semiconductors-and-p-1949",
+      "candidate": {
+       "name": "Shockley, The theory of p-n junctions in semiconductors and p-n junction transistors (1949)",
+       "year": 1949,
+       "domain": "computing machinery",
+       "lens": "L5",
+       "type": "theory",
+       "definition": "William Shockley's Bell System Technical Journal paper (July 1949) formulating the junction transistor: minority-carrier injection across p-n junctions and base transit time as the determinants of gain and frequency response - the theory that names base width as the frequency bottleneck of the transistor art.",
+       "causal_claim": "Shockley's theory is claimed as the parent's enabling diagnosis because it identifies the variable Philco's process attacks: frequency response is set by minority-carrier transit across the base, so a base etched to a few ten-thousandths of an inch reads as the theory's prescription executed, and the SBT is specified in the theory's frame (emitter, base, collector, transit time, alpha cut-off).",
+       "source_title": "A History of Engineering and Science in the Bell System, Electronics Technology vol., ch. 1 (the junction transistor from Shockley's theoretical proposal); Lojek, History of Semiconductor Engineering: 'all consistent with the theory of William Shockley, published in June 1949'",
+       "source_url": "https://telecomarchive.s3.us-east-2.amazonaws.com/docs/bsp-archive/6-digit/500-472.pdf"
+      },
+      "members": [
+       2
+      ],
+      "member_names": [
+       "Shockley, The theory of p-n junctions in semiconductors and p-n junction transistors (1949)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "zone-refining-pfann-bell-labs-1952-1952",
+      "candidate": {
+       "name": "Zone refining (Pfann, Bell Labs, 1952)",
+       "year": 1952,
+       "domain": "computing machinery",
+       "lens": "L11",
+       "type": "method",
+       "definition": "William G. Pfann's zone refining (Transactions AIME 194, 1952): repeated molten-zone passes sweep impurities to an ingot's end, purifying germanium to less than one detectable part in 10^10 - the purification that made transistor-grade germanium a commodity input.",
+       "causal_claim": "Zone refining is claimed as the parent's material enabler because the SBT's thin base sets a severe purity and minority-carrier-lifetime bar (the Philco process record opens with preparing high-purity germanium, its purity requirement set by transit-time margin) and zone refining was, from 1952, the transistor industry's adopted route to that purity.",
+       "source_title": "Zone melting (Britannica): 'first used in the early 1950s to purify germanium for transistors... less than one part of detectable impurity in 10,000,000,000 parts of germanium. The method was adopted in transistor manufacture around the world'; Pfann historical note (Cambridge/MRS Bulletin)",
+       "source_url": "https://mendel-preview.dev-ext.britannica.com/science/zone-melting"
+      },
+      "members": [
+       3
+      ],
+      "member_names": [
+       "Zone refining (Pfann, Bell Labs, 1952)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "alloy-junction-transistor-1952-1952",
+      "candidate": {
+       "name": "Alloy-junction transistor (1952)",
+       "year": 1952,
+       "domain": "computing machinery",
+       "lens": "L6",
+       "type": "technology",
+       "definition": "The alloy-junction transistor (industry production from c. 1952): indium dots alloyed into a germanium wafer to form p-n junctions - the mass-producible, inexpensive transistor of the early 1950s, frequency-limited to the audio range by uncontrolled alloy geometry; Philco's own entry into transistors was PNP germanium alloy audio devices.",
+       "causal_claim": "The alloy-junction transistor is claimed as the parent's enabling incumbent because the reference record frames the SBT as an improvement on it and it was Philco's own production line: the SBT answers its documented limit - alloying cannot control base width, so frequency response stays at audio - by etching the base instead of alloying into it.",
+       "source_title": "Surface-barrier transistor (Wikipedia): 'developed by Philco in 1953 as an improvement to the alloy-junction transistor and the earlier point-contact transistor'; Bell System history (alloy junction technology: 'potentially inexpensive to manufacture... frequency response was limited'); Transistor Museum, Philco gallery (entry began with PNP germanium alloy audio devices)",
+       "source_url": "https://en.wikipedia.org/wiki/Surface-barrier_transistor"
+      },
+      "members": [
+       4
+      ],
+      "member_names": [
+       "Alloy-junction transistor (1952)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "grown-junction-transistor-teal-sparks-bell-labs-1950-1950",
+      "candidate": {
+       "name": "Grown-junction transistor (Teal & Sparks, Bell Labs, 1950)",
+       "year": 1950,
+       "domain": "computing machinery",
+       "lens": "L2",
+       "type": "technology",
+       "definition": "The first junction-transistor embodiment (Morgan Sparks changing the melt's doping during Gordon Teal's crystal growth, 12 April 1950): successive n-p-n regions grown into one crystal and cut into bars - stable and reproducible where point contacts were not, but with base widths around 25 micrometres and severe contacting problems that kept frequency response poor.",
+       "causal_claim": "The grown-junction transistor is claimed as the parent's ancestor because it first embodied the junction transistor - but its mechanism (junctions grown into the crystal bulk) is not the SBT's mechanism (etched surface-barrier contacts), and its documented limit, base width and poor frequency response, is the parent's prior state rather than its channel.",
+       "source_title": "The History of the Bipolar Transistor (halbleiter.org): Sparks/Teal, April 1950; Lojek summary (electronicdesign): 'On April 12, 1950, the first junction (NPN) transistor was born... the base area was barely 25 um thick and hard to connect to... performance was still lousy'",
+       "source_url": "https://www.halbleiter.org/en/history/the-history-of-the-bipolar-transistor/"
+      },
+      "members": [
+       5
+      ],
+      "member_names": [
+       "Grown-junction transistor (Teal & Sparks, Bell Labs, 1950)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "bell-telephone-laboratories-transistor-licensing-and-teachin-1952",
+      "candidate": {
+       "name": "Bell Telephone Laboratories transistor licensing and teaching programme (1952)",
+       "year": 1952,
+       "domain": "computing machinery",
+       "lens": "L21",
+       "type": "institution",
+       "definition": "Bell Laboratories' deliberate industry-wide disclosure of the transistor: the 1951-52 teaching symposia for licensees and the 1952 patent-licensing programme that carried transistor know-how - crystal growing, junction formation, device practice - to every major American electronics firm.",
+       "causal_claim": "Bell's licensing and teaching is claimed as the parent's knowledge channel because Philco's transistor entry (alloy devices in the early 1950s) was made inside the industry Bell had just taught and licensed; the SBT programme's engineers worked a field whose basic know-how Bell had broadcast one to two years before.",
+       "source_title": "A History of Engineering and Science in the Bell System, Electronics Technology vol., ch. 1, section II: 'Initial Transistor Development... Information Disclosure and Teaching'",
+       "source_url": "https://telecomarchive.s3.us-east-2.amazonaws.com/docs/bsp-archive/6-digit/500-472.pdf"
+      },
+      "members": [
+       6
+      ],
+      "member_names": [
+       "Bell Telephone Laboratories transistor licensing and teaching programme (1952)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "philco-corporation-research-division-and-lansdale-tube-compa-1950",
+      "candidate": {
+       "name": "Philco Corporation (Research Division and Lansdale Tube Company division, transistor programme from c. 1950)",
+       "year": 1950,
+       "domain": "computing machinery",
+       "lens": "L21",
+       "type": "institution",
+       "definition": "The parent's own house: Philco's Research Division and its Lansdale Tube Company division, which entered transistors in the early 1950s with PNP germanium alloy audio devices and developed and produced the surface-barrier transistor at Lansdale.",
+       "causal_claim": "Philco is claimed as the parent's institutional enabler because the SBT was conceived, developed and produced inside this one corporation's research division and Lansdale plant - the institution employed Bradley, Tiley and Williams, held the process patents, and ran the production line; the early SBT development also rode military demand (a U.S. Army Signal Corps contract, per the Transistor Museum record).",
+       "source_title": "Transistor Museum, Philco Historic Germanium Computer Transistors gallery (SBT developed by Philco in the mid-1950s under a U.S. Army Signal Corps contract; 2N240/SB100 production); Surface-barrier transistor (Wikipedia): 'developed and produced at the Lansdale Tube Company-division of Philco Corporation'",
+       "source_url": "http://semiconductormuseum.com/PhotoGallery/Photogallery_Philco_Historic_Germanium_Computer_Transistors.pdf"
+      },
+      "members": [
+       7
+      ],
+      "member_names": [
+       "Philco Corporation (Research Division and Lansdale Tube Company division, transistor programme from c. 1950)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "crystal-detector-cat-s-whisker-metal-semiconductor-rectifier-1906",
+      "candidate": {
+       "name": "Crystal detector (cat's-whisker metal-semiconductor rectifier, 1906)",
+       "year": 1906,
+       "domain": "computing machinery",
+       "lens": "L19",
+       "type": "technology",
+       "definition": "The wireless era's point-contact metal-semiconductor rectifier (Braun's 1874 observation of point-contact rectification; Pickard's silicon detector and Dunwoody's carborundum detector, patented 1906): a metal whisker pressed on a semiconductor crystal, rectifying by the metal-semiconductor contact - the device physics the 1947 point-contact transistor inherited and made amplifying.",
+       "causal_claim": "The crystal detector is claimed as the parent's deep ancestor because the SBT's emitter and collector are metal-semiconductor surface barriers - the detector's rectifying contact, twice re-embodied - but the chain runs detector -> point-contact transistor (1947) -> SBT, and the middle link is where the contact became a transistor.",
+       "source_title": "Early Transistor Technologies (transistorhistory): metal-semiconductor transistors from 1947, the type's prehistory in point-contact rectification",
+       "source_url": "https://sites.google.com/site/transistorhistory/early-transistor-technologies"
+      },
+      "members": [
+       8
+      ],
+      "member_names": [
+       "Crystal detector (cat's-whisker metal-semiconductor rectifier, 1906)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
     "prefiltered": []
    },
    "judge_queue": [],
