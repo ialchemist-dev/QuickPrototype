@@ -20180,3 +20180,84 @@
  "sync_commit": "d155b716",
  "brief_correction": "FIX-UP DISCHARGED: exp-258's record sync_commit = 0d0c1861 - confirmed directly: this expansion's checkpoint sync (qp-sync) reported base commit 0d0c1861, i.e. 0d0c1861 is the sync that carried exp-258's run-log record (exp-258's own record named its graph/index checkpoint 6a5bea99). This expansion's graph/index checkpoint is d155b716 (blob SHAs independently recomputed locally and matched: graph 35a58079, run-log 6c54997c, index 9176c0d2); this run-log record rides the next sync, whose hash is to be discharged in exp-260's record per house pattern. RECOVERY NOTE: session 125's first worker ended without a report after completing exp-259's scout and resolve; this record and the session-125 completion report account for both the orphaned work (adopted after audit - see the scout note) and the recovery's own verdicts work. No verification file was written for this expansion (no survivors - the exp-258 pattern). TSV NODE: hash-checked before and after the apply - stored verification byte-identical (61e2b441604b), status 'verified' with stored outcome 'provisional', untouched, as instructed; the owner's accept-vs-repair decision is still pending and was not disturbed."
 }
+{
+ "expansion": 260,
+ "parent_id": "surface-barrier-transistor-philco-1953-1953",
+ "parent_name": "Surface-barrier transistor (Philco, 1953)",
+ "session": 125,
+ "profile": "v4",
+ "grounding": "The parent node's stored record and verification (written at exp-257 from McKenzie RLE-TR-627 TRANSISTORS/CIRCUITRY, read in full there, and the surface-barrier reference record); Bradley, The Surface-Barrier Transistor: Part I, Proc. IRE 41(12), Dec 1953 - located, NOT read cover-to-cover (the exp-257 scope limit carries into this expansion and is priced in the Shockley hearing); the SBT reference record (Wikipedia, on Bradley and the Philco production literature): the jet-etch/electroplate process, up to 60 MHz, Lansdale Tube Company division, the Williams & Tiley precision-etch patent US 2,885,571 (filed 1954); Radio & TV News, The Philco Surface Barrier Transistor (Aug 1957): the production process in detail ('blanks of single-crystal n-type germanium are cut and etched to a thickness of 0.003 inch', paired electrolyte jets, infrared endpoint measurement, polarity reversal to electroplate indium contacts) and the surface-barrier physics (the barrier extends ~one ten-thousandth of an inch into the crystal; emitter-collector spacing of the same order); Keihner, A High Frequency Transistor Analysis (NPS thesis, 1956, from a ten-week Philco industrial tour): the electrolytic etching process and the junction transistor 'conceived by Shockley less than ten years ago'; A History of Engineering and Science in the Bell System, Electronics Technology vol., ch. 1 (the transistor's invention; crystal growth and the junction transistor; Information Disclosure and Teaching; alloy junction technology - 'potentially inexpensive... frequency response was limited'); Early Transistor Technologies taxonomy (transistorhistory): the point-contact transistor and the Philco SBT are the two METAL-SEMICONDUCTOR types, distinct from the p-n junction line; grown junctions 'extraordinarily expensive... only viable for military use'; the history of the bipolar transistor (halbleiter.org): Sparks/Teal April 1950, by 1951 surpassing point-contact in important respects; Lojek, History of Semiconductor Engineering (the first junction transistor 12 April 1950, base ~25 um, 'performance was still lousy'; Shockley's theory published June 1949); the crystal-growing survey (Czochralski pulling 'perfected for growing germanium and silicon single crystals by Gordon K. Teal and John E. Little at Bell Laboratories in 1950'; monocrystalline material used exclusively from 1949/50); zone melting (Britannica) and the Pfann historical note (zone refining first used in the early 1950s to purify germanium for transistors, below 1 part in 10^10, adopted worldwide); Transistor Museum, Philco gallery (Philco's entry via PNP germanium alloy audio devices; early SBTs developed under a U.S. Army Signal Corps contract; 2N240/SB100 production). SCOPE: Bradley's Part I/II texts were not obtained in full; no absence claim in this expansion rests on them, and the one hearing that turns on Bradley's derivations (Shockley) is failed closed precisely because the text was not read.",
+ "scout": {
+  "raw_filed": 9,
+  "distinct_after_resolve": 9,
+  "judge_pairs": 0,
+  "matched_existing": 0,
+  "dropped_year_bound": 0,
+  "note": "Document-grounded census (the exps 241-259 pattern): the Bell System history plus the SBT production record fully determine this parent's ancestry pool; 9 filings across L2x2, L21x2, L5, L6, L10, L11, L19, with all 23 lenses accounted in dry_notes (argued shortfalls at L2/L5/L6/L10/L21; the parent's own etch process and apparatus dry-noted as own substance at L1/L11/L14 - the Williams & Tiley etch patent was filed 1954, after the announcement, and is the parent's own production patent; Bardeen's surface-states theory considered and NOT filed at L19/L20 - no document in the record connects Bradley's principles paper to it, and filings are not made on speculation, the exp-259 pattern). Concept search before scouting confirmed no existing graph node for any planned candidate (no transistor/germanium/crystal node exists outside the parent itself). Resolve run and its save verified on disk (stage=resolved, 9 distinct, MiniLM, no fallback) before verdicts work. Verdicts: 9 evaluations == 9 distinct; the hand gate check (replicated score.py logic) reproduced exactly the 2 intended survivors before the single apply. No LINK candidates (0 matched existing)."
+ },
+ "admissions": [
+  {
+   "name": "Point-contact transistor (Bardeen & Brattain, Bell Labs, 1947)",
+   "score": 5.0,
+   "kind": "NEW",
+   "note": "ANCESTOR MODIFIED - the device the parent re-embodies: the SBT's emitter and collector are rectifying metal-semiconductor contacts on germanium, the point-contact's mechanism, and the reference record frames the SBT as an improvement on the point-contact transistor; the device taxonomy classes both as metal-semiconductor types, distinct from the p-n junction line the parent does NOT descend through. Philco kept the contact physics and replaced the fragile hand-set points with electroplated surface-barrier contacts on an electrochemically thinned base - the embodiment change is the parent's leap, the mechanism identity is the channel. Mediation attacks via the alloy-junction transistor (nothing of it is inside the SBT; it is the replaced incumbent) and via Shockley's theory (a frame channel, heard separately) both fail on the record - see the verification notes. Q3 partial honestly: necessity is claimed for the mechanism, not for 'a transistor' in the abstract. New rediscovery path opened: the crystal detector (1906), rejected in this census as mediated via this node, has its direct hearing assigned to this node's own expansion."
+  },
+  {
+   "name": "Single-crystal germanium (Teal & Little, Bell Labs, 1950)",
+   "score": 4.5,
+   "kind": "NEW",
+   "note": "CONSUMED MATERIAL - named in the parent's own production record: manufacture begins with 'blanks of single-crystal n-type germanium' cut and etched to 0.003 inch, and a base etched to a few ten-thousandths of an inch against a transit-time purity bar presupposes pulled single-crystal uniformity and minority-carrier lifetime; polycrystalline material of the 1947 devices could not hold it. Q3 partial (the artefact class is the node; pulling had diffused beyond Bell by 1953). The Czochralski method's 1917 origin is this node's own ancestry, not a mediation of the parent's edge (the 1950 material did not exist in 1917). New rediscovery path opened: zone refining (1952), rejected in this census as mediated via this node, has its direct hearing assigned to this node's own expansion."
+  }
+ ],
+ "most_contestable_negative": {
+  "name": "Shockley, The theory of p-n junctions in semiconductors and p-n junction transistors (1949)",
+  "score": 2.5,
+  "note": "The diagnosis hearing, failed closed at directness PARTIAL: the parent's specification vocabulary (emitter, base, collector, transit time, alpha cut-off) and its target variable (base width) are genuinely the theory's, and the theory passes the question gate (Q2 pass, Q3 partial) - this is the Hochreiter shape in its purest form. What the record does not show is consumption: the parent's own principles paper (Bradley, Part I) develops the SURFACE-BARRIER mechanism - a metal-semiconductor contact theory - rather than deriving the device from Shockley's p-n junction equations, and Bradley's text was located but not read cover-to-cover (the exp-257 scope limit, carried honestly). A diagnosis answered is not consumed unless the parent's documents derive from it; on the documents actually read, the derivation is not shown, and partial directness fails closed. RE-HEARING CONDITION: Bradley's Part I/II text shown to derive the SBT's design equations from Shockley's 1949 paper reopens this hearing."
+ },
+ "other_rejections": [
+  {
+   "name": "Zone refining (Pfann, Bell Labs, 1952)",
+   "score": 2.0,
+   "mediated_via": "Single-crystal germanium (Teal & Little, Bell Labs, 1950)",
+   "note": "Its product reaches the parent only as an input to crystal pulling - the consumed artefact named in the parent's production record is the pulled blank, and any zone-refined purity arrives embodied in it; the chain is carried by its cited final link. Recorded honestly in addition: the surveyed record does not document Philco's own purification route for SBT blanks (the process record states the purity requirement, not its supplier), so even the upstream claim rests on industry practice. Its direct hearing belongs to the crystal's expansion (rediscovery path opened by this census)."
+  },
+  {
+   "name": "Alloy-junction transistor (1952)",
+   "score": 2.0,
+   "note": "Defined-against + own-line prior state in person: the reference record frames the SBT as an improvement on the alloy transistor, and the alloy line was Philco's own first product (PNP germanium alloy audio devices) - the state its research division jumped FROM, named in the parent's stored prior_state ('alloy/grown-junction transistors limited to low frequencies'). The SBT contains no alloyed junction; its contacts are electroplated surface barriers formed by the process that replaces alloying precisely because alloying cannot control base width."
+  },
+  {
+   "name": "Grown-junction transistor (Teal & Sparks, Bell Labs, 1950)",
+   "score": 1.5,
+   "note": "Parallel junction embodiment, no channel: the first working junction transistor, but the SBT's contacts are not grown junctions and its base is not a grown region; the grown line's documented limits (base ~25 um, contacting, 'performance was still lousy') are the parent's prior state, and the taxonomy classes the parent with the metal-semiconductor family, not this line."
+  },
+  {
+   "name": "Bell Telephone Laboratories transistor licensing and teaching programme (1952)",
+   "score": 1.5,
+   "note": "Directness PARTIAL fail-closed: knowledge diffusion at institutional scale - the institutional form of person-carried formation / practice transfer (exps 251/253/257). Bell's symposia and licences plausibly timed Philco's entry, but no Bell artefact or mechanism is inside the parent, whose specific step (electrochemical etching) is Philco's own and outside the licensed art."
+  },
+  {
+   "name": "Philco Corporation (Research Division and Lansdale Tube Company division, transistor programme from c. 1950)",
+   "score": 1.5,
+   "note": "Directness PARTIAL fail-closed, expressly NOT mediated (the exp-256/257/258/259 carrier-institution distinction): the parent's own house - it employed Bradley, Tiley and Williams, held the process patents, ran the Lansdale line, and rode Army Signal Corps demand. Authorship and commissioning are formation's strongest form, still formation; the institution acts through the artefacts it carried, heard separately in this census."
+  },
+  {
+   "name": "Crystal detector (cat's-whisker metal-semiconductor rectifier, 1906)",
+   "score": 1.0,
+   "mediated_via": "Point-contact transistor (Bardeen & Brattain, Bell Labs, 1947)",
+   "note": "The chain runs detector -> point-contact transistor -> SBT, and the middle link is where the rectifying contact became a transistor: Philco's engineers re-embodied the 1947 device, not 1906 wireless practice, and the surface-barrier model the parent works in is the point-contact era's account. The chain is carried by its cited final link; the detector's direct hearing is assigned to the point-contact node's own expansion (rediscovery path opened by this census)."
+  }
+ ],
+ "totals_after": {
+  "nodes": 397,
+  "edges": 514,
+  "expansions_done": 260,
+  "candidates_seen_cumulative": 9693,
+  "rejections_recorded_cumulative": 6399,
+  "provisional": 379,
+  "verified": 18,
+  "budget": "397/2000"
+ },
+ "sync_commit": "d9bf1c70",
+ "brief_correction": "This expansion's graph/index checkpoint is d9bf1c70 (qp-sync base d155b716, confirming exp-259's checkpoint chain; blob SHAs verified by qp-sync and independently recomputed locally: graph 1fe08501, run-log at checkpoint 9d970345, index d0f971c4). This run-log record rides the next sync; its hash is to be discharged in exp-261's record per house pattern. SESSION 125 COMPLETE with this record (exps 259 + 260, the first of them a recovery adoption) - session 126 NOT started, per brief. Verification file for this expansion used the top-level key 'verifications' (the exp-257 format lesson applied); both survivors' stored verification read back non-null/provisional on disk after apply. TSV NODE: hash-checked before and after every apply of the session - stored verification byte-identical (61e2b441604b), status 'verified' with stored outcome 'provisional', untouched, as instructed; the owner's accept-vs-repair decision is still pending. Carried conditions updated: Bradley-derivation re-hearing condition (Shockley-at-SBT, this record); Ferramic procurement re-hearing condition and Papian citation re-hearing condition (exp-259); Whirlwind-at-core-memory is DISCHARGED (heard at exp-259 from the other side, rejected as host/charter); new rediscovery paths: crystal detector at the point-contact transistor's expansion, zone refining at single-crystal germanium's expansion."
+}
