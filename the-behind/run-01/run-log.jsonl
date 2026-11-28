@@ -18336,3 +18336,113 @@
  "sync_commit": "rides the sync that carries this record; fixed up by the next expansion's record",
  "notes": "Session 111 continues: expansion 232 (Ney, Essen & Kneser 1994) follows this checkpoint in the same session. The deferred-hearing ledger after this expansion: the game-theory chain (von Neumann 1928, Zermelo 1913, Borel 1921) is now assigned to the Theory of Games (1944) node's own expansion, which heads the frontier; Bouton's hearing belongs to the Hardy & Wright textbook's level if that node is ever admitted and expanded; De Groot at Shannon carries the recorded re-hearing condition above. The exp-230 El Ajedrecista scope note is closed - the hearing was held here and discharged as an argued rejection."
 }
+{
+ "ts": "2026-11-28T15:37:00Z",
+ "event": "expansion",
+ "session": 111,
+ "expansion": 232,
+ "parent": "structuring-probabilistic-dependences-in-stochastic-language-1994",
+ "parent_name": "Structuring probabilistic dependences in stochastic language modelling (Ney, Essen & Kneser, 1994)",
+ "parent_year": 1994,
+ "parent_depth": 5,
+ "date": "2026-11-28",
+ "brief_correction": "No stored pipeline stage existed for this parent at session start (verified directly), and no leftover builder files from any prior worker existed for it, so the expansion ran fresh. FIX-UP DISCHARGED: exp-231's sync_commit is 9632a46a (independently verified: qp-sync reported base commit 8af088d0 - exp-230's sync, closing that chain - and all three blob SHAs were recomputed locally and matched: graph a65ccbde, run-log 578513d7, index 87c21114). One framing in the session brief needs correction on the record: the brief describes this node as enabling Kneser-Ney 'at edge 5.0' as if from the child's side - the graph confirms the edge runs FROM this node TO kneser-ney-smoothing-1995 at 5.0, alongside Katz at 5.5 into the same child; the node's own ancestry was entirely unheard before this expansion (no incoming edges).",
+ "grounding": "GROUNDING GAP, recorded honestly (exp-208 pattern): the paper's full text is paywalled (ScienceDirect) and the Semantic Scholar API returned HTTP 429, so the paper's verbatim reference list was NOT obtained and NO absence claim in this expansion is find-verified - a deliberate contrast with exp-231, where the parent was read in full. The expansion rests on three documents: (1) the paper's published abstract (two independent renderings agree verbatim), which enumerates its structures - nonlinear interpolation as an alternative to linear interpolation; equivalence classes for word histories and single words; cache memory and word associations; the leaving-one-out method 'systematically used' for the optimal estimation of linear and nonlinear interpolation parameters; an automatic clustering procedure 'adapted' for the classes; experiments on a German and an English text database; (2) Chen & Goodman, 'An Empirical Study of Smoothing Techniques for Language Modeling', Harvard TR-10-98 (1998), read in full this pass - the field's standard survey, whose section 2.6 attributes absolute discounting to this paper, reports that the paper sets the discount D 'through deleted estimation on the training data' arriving at D = n1/(n1 + 2 n2), and motivates the method through the Good-Turing estimate and Church & Gale (1991); its section 2.8 places Katz as 'the canonical example of backoff smoothing' against the interpolated family the parent belongs to; (3) Rosenfeld, 'Two Decades of Statistical Language Modeling' (Proc. IEEE 2000), whose bibliography documents the authors' own Eurospeech 1993 clustering paper. Every verdict that would turn on the unobtained reference list is failed closed below with a rehearing condition keyed to obtaining the paper's text.",
+ "scout": {
+  "raw_filings": 10,
+  "matched_existing": 3,
+  "judge_queue": 0,
+  "distinct": 10,
+  "dropped_year_bound": [],
+  "note": "Document census over the grounding documents above: 10 filings across 7 lenses, the remaining lenses and both meta passes dry or shortfall with argued notes in run-01/work/dry_notes_structuring-probabilistic-dependences-in-stochastic-language-1994.json (including the argued non-filing of the RWTH/Philips-Aachen formation at L21 and of the word-association structure at L2, whose trigger-model literature is 1993-94, at or after the parent). Resolve ran on MiniLM (no fallback), matched the three existing nodes by identity (deleted interpolation, Good-Turing, Katz - matched_node_id verified for each), and queued no judge pairs. Count check: 10 evaluations == 10 distinct; a hand gate check (replicated logic) reproduced exactly the two LINK survivors before the single apply-verdicts. One mid-course correction, made BEFORE applying and logged here per discipline: Good-Turing's Q1 was first written partial (pricing the alternative deleted-estimation derivation into solvability); on re-examination that is a necessity point belonging to Q3 (already partial), and Q1 was corrected to pass with its falsification carrying the downgrade condition - the same Q1/Q3 separation applied at exp-231 to von Neumann 1928. The correction changed the hand gate check from one survivor to the intended two; no verdict was altered after apply."
+ },
+ "admissions": [
+  {
+   "node": "deleted-interpolation-jelinek-mercer-1980",
+   "name": "Deleted interpolation (Jelinek & Mercer, 1980)",
+   "link": "LINK",
+   "grade": 6.0,
+   "basis": "The parent's estimation machinery entire: its distributions are interpolations of higher- and lower-order models (Chen & Goodman section 2.6's first sentence on the method: 'like Jelinek-Mercer smoothing, involves the interpolation of higher- and lower-order models'), and every parameter - linear and nonlinear interpolation weights per the abstract's 'leaving-one-out method systematically used', and the discount constant itself per the survey's 'setting D through deleted estimation' - is estimated by the candidate's deleted estimation. Q1 pass, Q2 pass, Q3 partial (held-out estimation is a genuine alternative route), directness pass. The hearing is documented on the edge's verdicts per the deviation precedent (exps 210/213/218/219/221/222/224/226): the target already carries a substantive verification record from its own admission, which was NOT overwritten - confirmed on disk after apply."
+  },
+  {
+   "node": "good-turing-frequency-estimation-good-1953-1953",
+   "name": "Good-Turing frequency estimation (Good, 1953)",
+   "link": "LINK",
+   "grade": 4.0,
+   "basis": "The parent's headline estimator - absolute discounting, which the standard survey attributes to this paper - sets its discount by the closed form D = n1/(n1 + 2 n2): a quantity built entirely from the candidate's frequency-of-frequency statistics and equal to the candidate's discount for the low-count stratum; the survey motivates the method through the Good-Turing estimate in so many words, via Church & Gale's finding that the average Good-Turing discount is largely constant for counts >= 3 (which is why a constant discount works). Q1 pass (the unseen-mass problem was unsolvable-in-principle before 1953), Q3 partial (necessity capped twice: a deleted-estimation derivation exists in principle, and Katz 1987 had already operationalised Good-Turing for language models), directness pass (the mechanism is inside the estimator's formula, not a pointer). WART on the edge, stated in its directness evidence: the parent's verbatim reference list was not obtained this pass, so the LINK rests on the documented closed form plus the standard survey's presentation, not on a sighted citation line. RE-HEARING CONDITION: if the paper's reference list is obtained and lacks Good (1953), this edge is first in line for rehearing (the EOQ-at-AHM condition pattern, exp-226). The target is a VERIFIED node; its verification record was not touched - confirmed on disk after apply."
+  }
+ ],
+ "notable_rejections": [
+  {
+   "name": "Katz backing-off estimation for sparse data (Katz, 1987)",
+   "score": 2.0,
+   "kind": "fail-closed partial directness (the expansion's most contestable negative)",
+   "basis": "The exp-206 discrimination (consumed vs compared) applied under a stated evidence gap. On the available documents the parent is an interpolation paper and Katz is the rival combination discipline - the survey's own taxonomy sets them as parallel families. Whether the parent also uses backing-off as a component (a common arrangement, and the arrangement of its own group's 1995 successor paper, at which Katz IS admitted) cannot be verified or excluded without the paper's text, which was not obtained; genuinely unresolvable, so partial, which fails closed. RE-HEARING CONDITION recorded on the edge: the parent's text or reference list showing backing-off used as a component of its framework, not merely benchmarked, reopens this edge. Edge-scoped: Katz's admissions at Kneser-Ney (1995) and elsewhere stand untouched."
+  },
+  {
+   "name": "Class-based n-gram models of natural language (Brown et al., 1992)",
+   "score": 3.0,
+   "kind": "fail-closed partial directness (framework frame vs consumed mechanism, unresolvable on the documents)",
+   "basis": "The parent's title-level device - equivalence classes of words and histories - is this candidate's modelling idea, and it is the field-defining paper of that structure two years before the parent. But the parent's abstract says its clustering procedure 'has been adapted', its criterion (maximum likelihood) differs from Brown's (mutual information), and the proximate documented source of the procedure is the group's own Eurospeech 1993 paper. Whether the parent consumes Brown directly or works inside the frame Brown created cannot be settled without the text; partial fails closed."
+  },
+  {
+   "name": "Markov chains (Markov, 1913)",
+   "score": 3.0,
+   "kind": "rejected (framework presupposition; the exp-192 criterion applied as the brief directed)",
+   "basis": "The brief flagged the framework-presupposition line for this parent and it arises in its purest form: n-gram models ARE Markov models (the survey states it in terms), and the parent presupposes that framework entire. The exp-192 criterion decides it: the parent's object is not the Markov chain or its solution set - it is the structuring and estimation of conditional distributions inside Markov models. Presupposition is not consumption; Fisher 1922's three hearings (exps 225/227/229) are the same shape with the same outcome."
+  },
+  {
+   "name": "A comparison of the enhanced Good-Turing and deleted estimation methods (Church & Gale, 1991)",
+   "score": 1.5,
+   "kind": "rejected (the survey's retrospective justification is not the parent's channel)",
+   "basis": "The constancy finding that motivates a constant discount enters the record in Chen & Goodman's voice in 1998 ('We can motivate absolute discounting using the Good-Turing estimate. Church and Gale (1991) show...'). A justification supplied by later surveyors is not consumption by the parent in 1994. RE-HEARING CONDITION: the parent's reference list, if obtained and if it cites Church & Gale, reopens this hearing."
+  },
+  {
+   "name": "Improved clustering techniques for class-based statistical language modeling (Kneser & Ney, 1993)",
+   "score": 1.0,
+   "kind": "rejected (own-version precursor)",
+   "basis": "The authors' own Eurospeech 1993 paper is the documented home of the clustering procedure the parent 'adapted'. Own-version discipline (Samuel's 701 program at exp-230): ancestry runs to the canonical statement - the 1994 journal paper - not to its conference precursor for one component."
+  },
+  {
+   "name": "A cache-based natural language model for speech recognition (Kuhn & De Mori, 1990)",
+   "score": 1.0,
+   "kind": "rejected (component structure adopted; components discrimination)",
+   "basis": "The cache is one of the parent's four considered structures, adopted and classified by the parent ('a special type of self-association'). Remove it and the parent's leap - the structuring framework with its matched estimation - stands on the other three structures. A component of the framework is not the framework's enabler."
+  },
+  {
+   "name": "The zero-frequency problem (Witten & Bell, 1991)",
+   "score": 1.5,
+   "kind": "rejected (parallel estimator; the survey's own wording is similarity)",
+   "basis": "Chen & Goodman state the relationship themselves: the parent's interpolation weight 'is similar to the analogous factor for Witten-Bell smoothing... and can be viewed as approximating the same value'. Two estimators converging on the same quantity from different home fields (compression; deleted estimation) is a multiple - verification evidence, not ancestry."
+  },
+  {
+   "name": "Prediction and entropy of printed English (Shannon, 1951)",
+   "score": 1.5,
+   "kind": "rejected (field climate / presupposition)",
+   "basis": "The n-gram prediction enterprise and entropy evaluation are the air the parent breathes; no mechanism of the paper is consumed by the parent's structuring or estimation on any document available to this pass. Importance without a channel is not ancestry."
+  }
+ ],
+ "verification": {
+  "file": null,
+  "outcomes": {},
+  "mediation_actions": [],
+  "attack_notes": "No verification file was applied for this expansion, by design: both survivors are LINKs to nodes carrying substantive verification records from their own admissions (Jelinek-Mercer: provisional with notes; Good-Turing: verified), and the deviation precedent (exps 210/213/218/219/221/222/224/226, and exp-219's LINK-only shape) forbids overwriting them - the adversarial hearings are documented in full on the two edges' verdicts and directness records instead, including the Good-Turing edge's wart and rehearing condition and the Jelinek-Mercer edge's multiples note (Katz named as the rival discipline, holding its Q3 at partial). Both targets' stored verification records were confirmed present and untouched on disk after apply-verdicts. No new nodes were created, so no fresh-admission verification arises."
+ },
+ "totals_after": {
+  "nodes": 367,
+  "edges": 477,
+  "budget": "367/2000",
+  "expansions_done": 232,
+  "provisional": 350,
+  "verified": 17
+ },
+ "frontier_head_after": [
+  "theory-of-games-and-economic-behavior-von-neumann-morgenster-1944",
+  "tsmc-28-nm-hkmg-process-generation-2011-2011",
+  "the-alternate-reality-kit-smith-1986",
+  "urban-s-psychometric-function-and-phi-gamma-hypothesis-1908-1908",
+  "wide-i-o-mobile-dram-standard-jedec-jesd229-2011-2011"
+ ],
+ "sync_commit": "rides the sync that carries this record; fixed up by the next expansion's record",
+ "notes": "Session 111 closes here (expansions 231-232); session 112 is NOT started, per the session brief. Deferred-hearing ledger updates from this expansion: Katz-at-Structuring-1994 and Church & Gale-at-Structuring-1994 and Good-Turing-at-Structuring-1994 all carry rehearing conditions keyed to one event - obtaining the paper's full text or reference list (paywalled at ScienceDirect; the Semantic Scholar API was rate-limited at HTTP 429 this pass). If that text is ever obtained, all three edges should be re-heard in one pass. The game-theory chain assigned at exp-231 (von Neumann 1928, Zermelo 1913, Borel 1921, to be heard at the Theory of Games node's own expansion) now heads the frontier."
+}

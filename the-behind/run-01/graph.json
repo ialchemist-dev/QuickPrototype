@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-11-28T15:27:16+00:00",
-  "expansions_done": 231,
-  "raw_candidates_seen": 9209,
+  "updated_at": "2026-11-28T15:36:30+00:00",
+  "expansions_done": 232,
+  "raw_candidates_seen": 9219,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -37177,6 +37177,54 @@
     "name": "Cybernetics (Wiener, 1948)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-11-28T15:27:07+00:00"
+   },
+   {
+    "parent_id": "structuring-probabilistic-dependences-in-stochastic-language-1994",
+    "name": "Katz backing-off estimation for sparse data (Katz, 1987)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-28T15:36:30+00:00"
+   },
+   {
+    "parent_id": "structuring-probabilistic-dependences-in-stochastic-language-1994",
+    "name": "A comparison of the enhanced Good-Turing and deleted estimation methods (Church & Gale, 1991)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-28T15:36:30+00:00"
+   },
+   {
+    "parent_id": "structuring-probabilistic-dependences-in-stochastic-language-1994",
+    "name": "Class-based n-gram models of natural language (Brown et al., 1992)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-28T15:36:30+00:00"
+   },
+   {
+    "parent_id": "structuring-probabilistic-dependences-in-stochastic-language-1994",
+    "name": "A cache-based natural language model for speech recognition (Kuhn & De Mori, 1990)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-28T15:36:30+00:00"
+   },
+   {
+    "parent_id": "structuring-probabilistic-dependences-in-stochastic-language-1994",
+    "name": "The zero-frequency problem (Witten & Bell, 1991)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-28T15:36:30+00:00"
+   },
+   {
+    "parent_id": "structuring-probabilistic-dependences-in-stochastic-language-1994",
+    "name": "Improved clustering techniques for class-based statistical language modeling (Kneser & Ney, 1993)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-28T15:36:30+00:00"
+   },
+   {
+    "parent_id": "structuring-probabilistic-dependences-in-stochastic-language-1994",
+    "name": "Markov chains (Markov, 1913)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-28T15:36:30+00:00"
+   },
+   {
+    "parent_id": "structuring-probabilistic-dependences-in-stochastic-language-1994",
+    "name": "Prediction and entropy of printed English (Shannon, 1951)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-28T15:36:30+00:00"
    }
   ]
  },
@@ -43949,7 +43997,7 @@
    "prior_state": "Unstructured full-history dependence with linear discounting and interpolation practice assembled ad hoc.",
    "status": "provisional",
    "depth": 5,
-   "expanded": false,
+   "expanded": true,
    "priority": 5.0,
    "sources": [],
    "verification": {
@@ -94463,6 +94511,200 @@
     "counterfactual": "Remove the theory of games as the 1944 book presents it and the parent's design loses its stated foundation at both load-bearing points: section 2's derivation that every chess position is won, drawn or lost (cited to this book by name) and section 4's move-choice rule, which is the book's minimax prescription - maximise over one's own moves the minimum over the opponent's - applied to the evaluation function. The design would be a heuristic recipe without its correctness notion.",
     "mediator": null,
     "evidence": "Citation + instantiation: '(von Neumann and Morgenstern, 1944)' inline at the trichotomy step (section 2); the pure/mixed strategy vocabulary expressly taken from 'the theory of games' (section 2); formula (1) of section 4 is the alternating Max/Min recursion; the reference list cites the book at p. 125. The mediation attack via the 1928 paper fails: the book is not a pointer to the paper - it re-proves minimax in general form and itself contains the chess analysis Shannon cites; the consumed artefact is the book."
+   }
+  },
+  {
+   "predecessor_id": "deleted-interpolation-jelinek-mercer-1980",
+   "successor_id": "structuring-probabilistic-dependences-in-stochastic-language-1994",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "Before deleted estimation, a sparse corpus could not fit its own smoothing parameters - the counts consumed the data and the weights had to come from elsewhere; deleted estimation flipped that, and the parent's whole parameter programme (weights and discount alike, per its abstract and the survey) runs on the flip.",
+     "source": "Ney, Essen & Kneser (1994), abstract as published; Chen & Goodman, Harvard TR-10-98 (1998), section 2.6",
+     "falsification": "Dies if the parent is shown to have estimated its parameters from held-out data instead - the abstract's 'leaving-one-out... systematically used' and the survey's 'through deleted estimation' contradict that."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked the interpolation family of sparse estimators as a working technology; the parent's framework is one of its constructions, and the era's language modelling ran on it.",
+     "source": "Chen & Goodman, Harvard TR-10-98 (1998), section 2.6",
+     "falsification": "Dies if the parent's framework is shown to stand outside the interpolation family - the survey places it inside in its first sentence on the method."
+    },
+    "Q3": {
+     "verdict": "partial",
+     "evidence": "Held-out estimation is a genuine alternative route to the same parameters, so the candidate was not the only conceivable path; it is, however, the documented one at both load-bearing points (weights and discount).",
+     "source": "Ney, Essen & Kneser (1994), abstract as published",
+     "falsification": "Upgrades to pass if held-out estimation is shown to have been impracticable at the parent's data scale; downgrades if a parent document names a different estimation route."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "It collapsed the data cost of parameter estimation (no separate held-out corpus), a real but bounded economy.",
+     "source": "Ney, Essen & Kneser (1994), abstract as published",
+     "falsification": "-"
+    },
+    "Q5": {
+     "verdict": "partial",
+     "evidence": "It made smoothing parameters empirically determinable from the training data rather than set by hand - measurability of the machinery, not of the phenomenon.",
+     "source": "Chen & Goodman, Harvard TR-10-98 (1998), section 2.6",
+     "falsification": "-"
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "Interpolation across orders IS the explanatory model of sparse estimation the parent thinks in: its nonlinear interpolation is a deliberate generalisation of the candidate's linear form, and its discounting is defined inside the interpolated combination.",
+     "source": "Chen & Goodman, Harvard TR-10-98 (1998), section 2.6",
+     "falsification": "Dies if the parent's forms are shown to be independent constructions merely resembling interpolation - the survey's 'like Jelinek-Mercer smoothing' and the abstract's parameter programme contradict that."
+    },
+    "Q7": {
+     "verdict": "partial",
+     "evidence": "The interpolation form is a composable abstraction others extend (the parent extends it), though it is a method, not an interface.",
+     "source": "Chen & Goodman, Harvard TR-10-98 (1998), section 2.6",
+     "falsification": "-"
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "Its reach covers speech recognition and NLP estimation generally; at this parent the reach is the framework itself.",
+     "source": "Chen & Goodman, Harvard TR-10-98 (1998), section 2.6",
+     "falsification": "-"
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "Re-estimating parameters from the same data shortened model-development iteration, modestly.",
+     "source": "Ney, Essen & Kneser (1994), abstract as published",
+     "falsification": "-"
+    },
+    "Q10": {
+     "verdict": "pass",
+     "evidence": "Deleted estimation with interpolation became the default estimation machinery of classical language modelling; raw frequencies and hand-set weights stopped being the path.",
+     "source": "Chen & Goodman, Harvard TR-10-98 (1998), section 2.6",
+     "falsification": "Dies if the era's practice is shown to have run on held-out weights instead - the survey record contradicts that."
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "A trunk node of this lineage: the parent's machinery descends from it directly, not through intermediaries.",
+     "source": "Ney, Essen & Kneser (1994), abstract as published; Chen & Goodman, Harvard TR-10-98 (1998), section 2.6",
+     "falsification": "-"
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "The baseline it reset - parameters estimated from the training data itself - is permanent practice, though later methods re-derive it in other forms.",
+     "source": "Chen & Goodman, Harvard TR-10-98 (1998), section 2.6",
+     "falsification": "-"
+    }
+   },
+   "score": 6.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-11-28T15:36:30+00:00",
+   "leap": {
+    "prior_state": "Unstructured full-history dependence with linear discounting and interpolation practice assembled ad hoc.",
+    "jump": "Ney, Essen & Kneser (1994) structured the conditional distributions of a stochastic language model inside one framework: equivalence classes over word histories and single words (found by automatic maximum-likelihood clustering), nonlinear interpolation, cache and association structures for long-distance dependences, and absolute discounting whose discount is set by deleted estimation - dependence structure and its estimator designed together.",
+    "date": 1994
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove deleted interpolation and the parent loses its estimation machinery entire: its distributions are interpolations of higher- and lower-order models (the candidate's form), and every parameter the framework needs - linear and nonlinear interpolation weights, and the absolute-discounting constant itself - is set by the candidate's deleted estimation, which the parent's abstract says it uses 'systematically' and the field's survey confirms for the discount in so many words. What the parent adds (nonlinear forms, the discount, the class structures) is built inside the candidate's machinery, not alongside it.",
+    "mediator": null,
+    "evidence": "Abstract: 'For the optimal estimation of nonlinear and linear interpolation parameters, the leaving-one-out method is systematically used.' Chen & Goodman section 2.6: the parent's absolute discounting is 'like Jelinek-Mercer smoothing, involves the interpolation of higher- and lower-order models', and 'Ney, Essen, and Kneser (1994) suggest setting D through deleted estimation on the training data.' Citation-plus-instantiation in its estimation form: the consumed artefact is the candidate's method, used as the parent's working machinery. LINK hearing documented here on the edge per the deviation precedent - the target node already carries a substantive verification record from its own admission, which is not overwritten."
+   }
+  },
+  {
+   "predecessor_id": "good-turing-frequency-estimation-good-1953-1953",
+   "successor_id": "structuring-probabilistic-dependences-in-stochastic-language-1994",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "The candidate made a specific unsolvable problem solvable: before 1953, the total probability mass of unseen events - and with it any principled discount - could not be estimated from a sample at all; the frequency-of-frequency construction made it estimable (the singleton proportion), and the parent's discount is that estimable quantity in flattened closed form, D = n1/(n1 + 2 n2). The existence of a second derivation route (deleted estimation) is a necessity question, priced at Q3, not a solvability question.",
+     "source": "Chen & Goodman, Harvard TR-10-98 (1998), section 2.6",
+     "falsification": "This pass dies if the parent's text, when obtained, shows its D derived purely by deleted estimation with the n1/n2 form coincidental and no Good-Turing content - the recorded rehearing condition on this edge."
+    },
+    "Q2": {
+     "verdict": "partial",
+     "evidence": "The candidate unblocked discounting estimation as a field; at this parent it supplies one estimator's constant, inside a framework whose other machinery comes from elsewhere.",
+     "source": "Chen & Goodman, Harvard TR-10-98 (1998), section 2.6",
+     "falsification": "-"
+    },
+    "Q3": {
+     "verdict": "partial",
+     "evidence": "Necessity is capped twice over: deleted estimation offers an alternative derivation of a discount, and Katz (1987) had already operationalised Good-Turing discounting for language models - the parent could have taken the device from either neighbour. What it demonstrably took is the frequency-of-frequency form itself.",
+     "source": "Chen & Goodman, Harvard TR-10-98 (1998), section 2.6",
+     "falsification": "-"
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "The closed form collapses discount-setting to two counts of the training profile - a real economy of estimation, bounded in size.",
+     "source": "Chen & Goodman, Harvard TR-10-98 (1998), section 2.6",
+     "falsification": "-"
+    },
+    "Q5": {
+     "verdict": "pass",
+     "evidence": "Frequency-of-frequency is precisely a measurability construction: it made the unseen mass and the per-count discounts computable from the sample - and the parent's D is computed from exactly those statistics (n1, n2).",
+     "source": "Chen & Goodman, Harvard TR-10-98 (1998), section 2.6",
+     "falsification": "Dies if D's n1/n2 are shown to be something other than frequency-of-frequency counts - they are defined as such in the survey's presentation of the parent's estimate."
+    },
+    "Q6": {
+     "verdict": "partial",
+     "evidence": "The discounting-by-profile idea is the explanatory seed of the parent's estimator, flattened to a constant - a model consumed in simplified form.",
+     "source": "Chen & Goodman, Harvard TR-10-98 (1998), section 2.6",
+     "falsification": "-"
+    },
+    "Q7": {
+     "verdict": "fail",
+     "evidence": "The candidate is an estimator, not a composable interface or standard.",
+     "source": "Chen & Goodman, Harvard TR-10-98 (1998), section 2.6",
+     "falsification": "-"
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "The candidate's own reach (ecology, cryptography's prehistory, language modelling) is broad; at this parent only the language-modelling channel is in play.",
+     "source": "Chen & Goodman, Harvard TR-10-98 (1998), section 2.6",
+     "falsification": "-"
+    },
+    "Q9": {
+     "verdict": "fail",
+     "evidence": "No iteration-speed effect at this parent.",
+     "source": "Chen & Goodman, Harvard TR-10-98 (1998), section 2.6",
+     "falsification": "-"
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "Discounting read off the count profile became default practice in the lineage - through Katz's explicit use and this parent's flattening alike.",
+     "source": "Chen & Goodman, Harvard TR-10-98 (1998), section 2.6",
+     "falsification": "-"
+    },
+    "Q11": {
+     "verdict": "partial",
+     "evidence": "A trunk of the wider estimation lineage; at this parent it is one of two load-bearing ancestors, the other being deleted interpolation.",
+     "source": "Chen & Goodman, Harvard TR-10-98 (1998), section 2.6",
+     "falsification": "-"
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "The frequency-of-frequency baseline is permanent in estimation theory; its specific flattening here is one artefact of it.",
+     "source": "Chen & Goodman, Harvard TR-10-98 (1998), section 2.6",
+     "falsification": "-"
+    }
+   },
+   "score": 4.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-11-28T15:36:30+00:00",
+   "leap": {
+    "prior_state": "Unstructured full-history dependence with linear discounting and interpolation practice assembled ad hoc.",
+    "jump": "Ney, Essen & Kneser (1994) structured the conditional distributions of a stochastic language model inside one framework: equivalence classes over word histories and single words (found by automatic maximum-likelihood clustering), nonlinear interpolation, cache and association structures for long-distance dependences, and absolute discounting whose discount is set by deleted estimation - dependence structure and its estimator designed together.",
+    "date": 1994
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove Good-Turing and the parent's headline estimator loses its closed form: the discount is set as D = n1/(n1 + 2 n2), a quantity built entirely from the candidate's statistics (the numbers of n-grams seen exactly once and twice) and equal to the candidate's discount for the low-count stratum - the reason a CONSTANT discount works at all is the candidate's discount being empirically near-constant for larger counts, as the field's survey states when presenting this very method. The mechanism (discount read off the frequency-of-frequency profile) is inside the parent's estimator, not a pointer to it.",
+    "mediator": null,
+    "evidence": "Chen & Goodman section 2.6, presenting the parent's method: 'They arrive at the estimate D = n1/(n1 + 2n2)' and 'We can motivate absolute discounting using the Good-Turing estimate. Church and Gale (1991) show empirically that the average Good-Turing discount associated with n-grams with larger counts (r >= 3) is largely constant over r.' WART, recorded: the parent's verbatim reference list was not obtained this pass (paywall; the scholarly API was rate-limited), so this LINK rests on the estimator's documented closed form and the standard survey's presentation of it, not on a sighted citation line; if the paper's reference list is later obtained and lacks Good (1953), this edge is first in line for rehearing - the same condition pattern as EOQ at exp-226. LINK hearing documented on the edge per the deviation precedent; the target is a verified node whose record is not overwritten."
    }
   }
  ],
@@ -410821,6 +411063,312 @@
      "note": "gray-zone band 0.80-0.92; adjudicate SAME / DIFFERENT / SUBTYPE"
     }
    ],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "structuring-probabilistic-dependences-in-stochastic-language-1994": {
+   "raw_candidates": [
+    {
+     "name": "Deleted interpolation (Jelinek & Mercer)",
+     "year": 1980,
+     "type": "method",
+     "lens": "L1",
+     "causal_claim": "The parent's entire estimation machinery is this candidate's: its conditional distributions are built by interpolating higher- and lower-order models, and its parameters - linear and nonlinear interpolation weights and the discount alike - are estimated by the candidate's deleted-estimation (leaving-one-out) procedure, which the parent's abstract says it uses 'systematically'.",
+     "definition": "Jelinek & Mercer's method for estimating Markov-source parameters from sparse data: interpolate higher- and lower-order relative frequencies, with the interpolation weights themselves estimated by deleted estimation - holding out each token in turn so the training data estimates its own smoothing.",
+     "evidence": "Ney, Essen & Kneser (1994), abstract as published (ScienceDirect / Semantic Scholar renderings): 'For the optimal estimation of nonlinear and linear interpolation parameters, the leaving-one-out method is systematically used.' Chen & Goodman, 'An Empirical Study of Smoothing Techniques for Language Modeling', Harvard TR-10-98 (1998) section 2.6: absolute discounting (this parent) is 'like Jelinek-Mercer smoothing, involves the interpolation of higher- and lower-order models', and the parent sets its discount 'through deleted estimation on the training data'."
+    },
+    {
+     "name": "Good-Turing frequency estimation (Good, 1953)",
+     "year": 1953,
+     "type": "method",
+     "lens": "L1",
+     "causal_claim": "The parent's headline estimator - absolute discounting - sets its discount by the closed form D = n1/(n1 + 2 n2), a construction built entirely from frequency-of-frequency counts (n1, n2 = the numbers of n-grams seen exactly once and twice): the candidate's machinery, in the flattened form the candidate's own estimate takes for low counts.",
+     "definition": "Good's estimator (published by Turing's wartime work's postwar form): the total probability of unseen species is estimated by the proportion of singletons, and each count r is re-estimated from the frequency-of-frequency profile n_r - the founding device of discounting estimation.",
+     "evidence": "Chen & Goodman, 'An Empirical Study of Smoothing Techniques for Language Modeling', Harvard TR-10-98 (1998) section 2.6: the parent 'suggest[s] setting D through deleted estimation... They arrive at the estimate D = n1/(n1 + 2n2)'; and 'We can motivate absolute discounting using the Good-Turing estimate. Church and Gale (1991) show empirically that the average Good-Turing discount associated with n-grams with larger counts (r >= 3) is largely constant over r' - i.e. a constant discount is the Good-Turing discount flattened, which is the parent's construction."
+    },
+    {
+     "name": "Katz backing-off estimation for sparse data (Katz, 1987)",
+     "year": 1987,
+     "type": "method",
+     "lens": "L14",
+     "causal_claim": "Filed as the rival combination discipline: backing-off is the alternative scheme to the parent's interpolation for redistributing discounted mass, and the parent's framework is standardly presented against it; whether the parent consumes it as a component or only compares against it cannot be verified without the paper's text.",
+     "definition": "Katz's backing-off estimator: use the higher-order estimate where counts suffice; otherwise fall back to the lower-order distribution scaled by a factor alpha, with Good-Turing discounts deciding what 'suffice' means - the canonical alternative to interpolation.",
+     "evidence": "Chen & Goodman, 'An Empirical Study of Smoothing Techniques for Language Modeling', Harvard TR-10-98 (1998): Katz smoothing is surveyed as the canonical backoff method (section 2.8: 'Katz smoothing is the canonical example of backoff smoothing'), in parallel with - not inside - the interpolation family the parent belongs to. No document available to this pass shows the parent using backing-off as a component."
+    },
+    {
+     "name": "A comparison of the enhanced Good-Turing and deleted estimation methods (Church & Gale, 1991)",
+     "year": 1991,
+     "type": "paper",
+     "lens": "L13",
+     "causal_claim": "Filed as the justification stratum of the parent's estimator: the field's survey motivates the parent's constant discount through this paper's empirical finding that the average Good-Turing discount is roughly constant for counts r >= 3; whether the parent itself cites or uses it is unverifiable on the available documents.",
+     "definition": "Church & Gale's empirical study of English bigram estimation, comparing enhanced Good-Turing against deleted estimation and establishing how Good-Turing discounts behave across count ranges.",
+     "evidence": "Chen & Goodman, 'An Empirical Study of Smoothing Techniques for Language Modeling', Harvard TR-10-98 (1998) section 2.6 cites this paper for the empirical constancy that motivates the parent's constant discount - the survey's retrospective justification, not shown to be the parent's own channel."
+    },
+    {
+     "name": "Class-based n-gram models of natural language (Brown et al., 1992)",
+     "year": 1992,
+     "type": "method",
+     "lens": "L5",
+     "causal_claim": "The priority document for the class-dependence structure: the parent's framework structures dependences through equivalence classes of words and histories, the modelling idea this paper defined for the field two years earlier; the parent's own clustering procedure, however, is described in its abstract as 'adapted', and its proximate source is the Aachen group's own 1993 clustering paper.",
+     "definition": "Brown et al.'s class-based n-gram models: words partitioned into equivalence classes (induced by a mutual-information clustering), so that probabilities factor through class transitions - the field-defining construction of word-class language modelling.",
+     "evidence": "Ney, Essen & Kneser (1994), abstract as published (ScienceDirect / Semantic Scholar renderings): 'equivalence classes for word histories and single words' are among the structures the parent introduces, with 'an automatic clustering procedure adapted' to determine them."
+    },
+    {
+     "name": "A cache-based natural language model for speech recognition (Kuhn & De Mori, 1990)",
+     "year": 1990,
+     "type": "method",
+     "lens": "L2",
+     "causal_claim": "The origin of the cache structure the parent adopts as one of its four dependence structures: the parent's abstract lists cache memory among the structures it considers, viewing the cache as 'a special type of self-association' for long-distance dependences.",
+     "definition": "Kuhn & De Mori's cache model: a dynamic component that raises the probability of words recently seen in the current text, interpolated with the static n-gram model - the first cache language model.",
+     "evidence": "Ney, Essen & Kneser (1994), abstract as published (ScienceDirect / Semantic Scholar renderings): 'cache memory and word associations' are among the structures considered; 'the cache model may be viewed as a special type of self-association'."
+    },
+    {
+     "name": "The zero-frequency problem (Witten & Bell, 1991)",
+     "year": 1991,
+     "type": "method",
+     "lens": "L14",
+     "causal_claim": "A parallel estimator family set beside the parent in every survey: its interpolation weight is built from the count of distinct continuations N1+, the same quantity that normalises the parent's absolute discounting - a similarity the survey itself notes; similarity is not consumption.",
+     "definition": "Witten & Bell's zero-frequency estimator (from text compression): the probability of a novel continuation after a history is estimated from the number of distinct continuations that history has actually shown, giving the Witten-Bell smoothing method.",
+     "evidence": "Chen & Goodman, 'An Empirical Study of Smoothing Techniques for Language Modeling', Harvard TR-10-98 (1998) section 2.6: 'the scaling factor in equation (19) [the parent's] is similar to the analogous factor for Witten-Bell smoothing... and can be viewed as approximating the same value, the probability of a novel word following a history' - the survey's comparison, in its own words a similarity."
+    },
+    {
+     "name": "Improved clustering techniques for class-based statistical language modeling (Kneser & Ney, 1993)",
+     "year": 1993,
+     "type": "paper",
+     "lens": "L20",
+     "causal_claim": "The authors' own immediately prior paper: the clustering procedure the parent's abstract says 'has been adapted' for determining word equivalence classes is this Eurospeech 1993 paper's procedure - the same group's earlier, partial statement of one component of the parent.",
+     "definition": "Kneser & Ney's Eurospeech 1993 paper presenting their maximum-likelihood clustering techniques for class-based language models - the Aachen group's own precursor to the parent's class construction.",
+     "evidence": "Rosenfeld, 'Two Decades of Statistical Language Modeling' (Proc. IEEE 2000), bibliography item [34]: 'Reinhard Kneser and Hermann Ney. Improved clustering techniques for class-based statistical language modeling. Eurospeech 1993.' Ney, Essen & Kneser (1994), abstract as published (ScienceDirect / Semantic Scholar renderings): 'an automatic clustering procedure has been adapted' for the parent's classes."
+    },
+    {
+     "name": "Markov chains (Markov, 1913)",
+     "year": 1913,
+     "type": "theory",
+     "lens": "L5",
+     "causal_claim": "The presupposed framework: the parent structures dependences inside Markov (n-gram) models; its object is the structuring and estimation of those models' conditional distributions, not the Markov chain or its solution set.",
+     "definition": "Markov's chains of dependent trials and the Markov property: the future depends on the past only through the present state - the dependence skeleton every n-gram model, the parent included, is built on.",
+     "evidence": "Chen & Goodman, 'An Empirical Study of Smoothing Techniques for Language Modeling', Harvard TR-10-98 (1998) section 1.1: 'an n-gram model can be interpreted as a Markov model of order n-1... This terminology comes from the area of Markov models (Markov, 1913), of which n-gram models are an instance.'"
+    },
+    {
+     "name": "Prediction and entropy of printed English (Shannon, 1951)",
+     "year": 1951,
+     "type": "paper",
+     "lens": "L6",
+     "causal_claim": "The field's climate document: next-symbol prediction with n-gram statistics and entropy as the measure of a language model - the framing inside which the parent's whole enterprise sits, with no specific mechanism of it consumed by the parent's structuring or estimation.",
+     "definition": "Shannon's study of printed English as a stochastic process: prediction experiments bounding English's entropy, founding the n-gram view of language the parent's field inherits.",
+     "evidence": "Filed as the deep-roots hearing for the parent's enterprise; no document available to this pass shows a mechanism of it inside the parent's framework."
+    }
+   ],
+   "resolution": {
+    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+    "distinct": [
+     {
+      "cand_id": "deleted-interpolation-jelinek-mercer-1980",
+      "candidate": {
+       "name": "Deleted interpolation (Jelinek & Mercer)",
+       "year": 1980,
+       "type": "method",
+       "lens": "L1",
+       "causal_claim": "The parent's entire estimation machinery is this candidate's: its conditional distributions are built by interpolating higher- and lower-order models, and its parameters - linear and nonlinear interpolation weights and the discount alike - are estimated by the candidate's deleted-estimation (leaving-one-out) procedure, which the parent's abstract says it uses 'systematically'.",
+       "definition": "Jelinek & Mercer's method for estimating Markov-source parameters from sparse data: interpolate higher- and lower-order relative frequencies, with the interpolation weights themselves estimated by deleted estimation - holding out each token in turn so the training data estimates its own smoothing.",
+       "evidence": "Ney, Essen & Kneser (1994), abstract as published (ScienceDirect / Semantic Scholar renderings): 'For the optimal estimation of nonlinear and linear interpolation parameters, the leaving-one-out method is systematically used.' Chen & Goodman, 'An Empirical Study of Smoothing Techniques for Language Modeling', Harvard TR-10-98 (1998) section 2.6: absolute discounting (this parent) is 'like Jelinek-Mercer smoothing, involves the interpolation of higher- and lower-order models', and the parent sets its discount 'through deleted estimation on the training data'."
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Deleted interpolation (Jelinek & Mercer)"
+      ],
+      "matched_node_id": "deleted-interpolation-jelinek-mercer-1980",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "good-turing-frequency-estimation-good-1953-1953",
+      "candidate": {
+       "name": "Good-Turing frequency estimation (Good, 1953)",
+       "year": 1953,
+       "type": "method",
+       "lens": "L1",
+       "causal_claim": "The parent's headline estimator - absolute discounting - sets its discount by the closed form D = n1/(n1 + 2 n2), a construction built entirely from frequency-of-frequency counts (n1, n2 = the numbers of n-grams seen exactly once and twice): the candidate's machinery, in the flattened form the candidate's own estimate takes for low counts.",
+       "definition": "Good's estimator (published by Turing's wartime work's postwar form): the total probability of unseen species is estimated by the proportion of singletons, and each count r is re-estimated from the frequency-of-frequency profile n_r - the founding device of discounting estimation.",
+       "evidence": "Chen & Goodman, 'An Empirical Study of Smoothing Techniques for Language Modeling', Harvard TR-10-98 (1998) section 2.6: the parent 'suggest[s] setting D through deleted estimation... They arrive at the estimate D = n1/(n1 + 2n2)'; and 'We can motivate absolute discounting using the Good-Turing estimate. Church and Gale (1991) show empirically that the average Good-Turing discount associated with n-grams with larger counts (r >= 3) is largely constant over r' - i.e. a constant discount is the Good-Turing discount flattened, which is the parent's construction."
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "Good-Turing frequency estimation (Good, 1953)"
+      ],
+      "matched_node_id": "good-turing-frequency-estimation-good-1953-1953",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "katz-backing-off-estimation-for-sparse-data-katz-1987-1987",
+      "candidate": {
+       "name": "Katz backing-off estimation for sparse data (Katz, 1987)",
+       "year": 1987,
+       "type": "method",
+       "lens": "L14",
+       "causal_claim": "Filed as the rival combination discipline: backing-off is the alternative scheme to the parent's interpolation for redistributing discounted mass, and the parent's framework is standardly presented against it; whether the parent consumes it as a component or only compares against it cannot be verified without the paper's text.",
+       "definition": "Katz's backing-off estimator: use the higher-order estimate where counts suffice; otherwise fall back to the lower-order distribution scaled by a factor alpha, with Good-Turing discounts deciding what 'suffice' means - the canonical alternative to interpolation.",
+       "evidence": "Chen & Goodman, 'An Empirical Study of Smoothing Techniques for Language Modeling', Harvard TR-10-98 (1998): Katz smoothing is surveyed as the canonical backoff method (section 2.8: 'Katz smoothing is the canonical example of backoff smoothing'), in parallel with - not inside - the interpolation family the parent belongs to. No document available to this pass shows the parent using backing-off as a component."
+      },
+      "members": [
+       2
+      ],
+      "member_names": [
+       "Katz backing-off estimation for sparse data (Katz, 1987)"
+      ],
+      "matched_node_id": "katz-backing-off-estimation-for-sparse-data-katz-1987-1987",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "a-comparison-of-the-enhanced-good-turing-and-deleted-estimat-1991",
+      "candidate": {
+       "name": "A comparison of the enhanced Good-Turing and deleted estimation methods (Church & Gale, 1991)",
+       "year": 1991,
+       "type": "paper",
+       "lens": "L13",
+       "causal_claim": "Filed as the justification stratum of the parent's estimator: the field's survey motivates the parent's constant discount through this paper's empirical finding that the average Good-Turing discount is roughly constant for counts r >= 3; whether the parent itself cites or uses it is unverifiable on the available documents.",
+       "definition": "Church & Gale's empirical study of English bigram estimation, comparing enhanced Good-Turing against deleted estimation and establishing how Good-Turing discounts behave across count ranges.",
+       "evidence": "Chen & Goodman, 'An Empirical Study of Smoothing Techniques for Language Modeling', Harvard TR-10-98 (1998) section 2.6 cites this paper for the empirical constancy that motivates the parent's constant discount - the survey's retrospective justification, not shown to be the parent's own channel."
+      },
+      "members": [
+       3
+      ],
+      "member_names": [
+       "A comparison of the enhanced Good-Turing and deleted estimation methods (Church & Gale, 1991)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "class-based-n-gram-models-of-natural-language-brown-et-al-19-1992",
+      "candidate": {
+       "name": "Class-based n-gram models of natural language (Brown et al., 1992)",
+       "year": 1992,
+       "type": "method",
+       "lens": "L5",
+       "causal_claim": "The priority document for the class-dependence structure: the parent's framework structures dependences through equivalence classes of words and histories, the modelling idea this paper defined for the field two years earlier; the parent's own clustering procedure, however, is described in its abstract as 'adapted', and its proximate source is the Aachen group's own 1993 clustering paper.",
+       "definition": "Brown et al.'s class-based n-gram models: words partitioned into equivalence classes (induced by a mutual-information clustering), so that probabilities factor through class transitions - the field-defining construction of word-class language modelling.",
+       "evidence": "Ney, Essen & Kneser (1994), abstract as published (ScienceDirect / Semantic Scholar renderings): 'equivalence classes for word histories and single words' are among the structures the parent introduces, with 'an automatic clustering procedure adapted' to determine them."
+      },
+      "members": [
+       4
+      ],
+      "member_names": [
+       "Class-based n-gram models of natural language (Brown et al., 1992)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "a-cache-based-natural-language-model-for-speech-recognition-1990",
+      "candidate": {
+       "name": "A cache-based natural language model for speech recognition (Kuhn & De Mori, 1990)",
+       "year": 1990,
+       "type": "method",
+       "lens": "L2",
+       "causal_claim": "The origin of the cache structure the parent adopts as one of its four dependence structures: the parent's abstract lists cache memory among the structures it considers, viewing the cache as 'a special type of self-association' for long-distance dependences.",
+       "definition": "Kuhn & De Mori's cache model: a dynamic component that raises the probability of words recently seen in the current text, interpolated with the static n-gram model - the first cache language model.",
+       "evidence": "Ney, Essen & Kneser (1994), abstract as published (ScienceDirect / Semantic Scholar renderings): 'cache memory and word associations' are among the structures considered; 'the cache model may be viewed as a special type of self-association'."
+      },
+      "members": [
+       5
+      ],
+      "member_names": [
+       "A cache-based natural language model for speech recognition (Kuhn & De Mori, 1990)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "the-zero-frequency-problem-witten-bell-1991-1991",
+      "candidate": {
+       "name": "The zero-frequency problem (Witten & Bell, 1991)",
+       "year": 1991,
+       "type": "method",
+       "lens": "L14",
+       "causal_claim": "A parallel estimator family set beside the parent in every survey: its interpolation weight is built from the count of distinct continuations N1+, the same quantity that normalises the parent's absolute discounting - a similarity the survey itself notes; similarity is not consumption.",
+       "definition": "Witten & Bell's zero-frequency estimator (from text compression): the probability of a novel continuation after a history is estimated from the number of distinct continuations that history has actually shown, giving the Witten-Bell smoothing method.",
+       "evidence": "Chen & Goodman, 'An Empirical Study of Smoothing Techniques for Language Modeling', Harvard TR-10-98 (1998) section 2.6: 'the scaling factor in equation (19) [the parent's] is similar to the analogous factor for Witten-Bell smoothing... and can be viewed as approximating the same value, the probability of a novel word following a history' - the survey's comparison, in its own words a similarity."
+      },
+      "members": [
+       6
+      ],
+      "member_names": [
+       "The zero-frequency problem (Witten & Bell, 1991)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "improved-clustering-techniques-for-class-based-statistical-l-1993",
+      "candidate": {
+       "name": "Improved clustering techniques for class-based statistical language modeling (Kneser & Ney, 1993)",
+       "year": 1993,
+       "type": "paper",
+       "lens": "L20",
+       "causal_claim": "The authors' own immediately prior paper: the clustering procedure the parent's abstract says 'has been adapted' for determining word equivalence classes is this Eurospeech 1993 paper's procedure - the same group's earlier, partial statement of one component of the parent.",
+       "definition": "Kneser & Ney's Eurospeech 1993 paper presenting their maximum-likelihood clustering techniques for class-based language models - the Aachen group's own precursor to the parent's class construction.",
+       "evidence": "Rosenfeld, 'Two Decades of Statistical Language Modeling' (Proc. IEEE 2000), bibliography item [34]: 'Reinhard Kneser and Hermann Ney. Improved clustering techniques for class-based statistical language modeling. Eurospeech 1993.' Ney, Essen & Kneser (1994), abstract as published (ScienceDirect / Semantic Scholar renderings): 'an automatic clustering procedure has been adapted' for the parent's classes."
+      },
+      "members": [
+       7
+      ],
+      "member_names": [
+       "Improved clustering techniques for class-based statistical language modeling (Kneser & Ney, 1993)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "markov-chains-markov-1913-1913",
+      "candidate": {
+       "name": "Markov chains (Markov, 1913)",
+       "year": 1913,
+       "type": "theory",
+       "lens": "L5",
+       "causal_claim": "The presupposed framework: the parent structures dependences inside Markov (n-gram) models; its object is the structuring and estimation of those models' conditional distributions, not the Markov chain or its solution set.",
+       "definition": "Markov's chains of dependent trials and the Markov property: the future depends on the past only through the present state - the dependence skeleton every n-gram model, the parent included, is built on.",
+       "evidence": "Chen & Goodman, 'An Empirical Study of Smoothing Techniques for Language Modeling', Harvard TR-10-98 (1998) section 1.1: 'an n-gram model can be interpreted as a Markov model of order n-1... This terminology comes from the area of Markov models (Markov, 1913), of which n-gram models are an instance.'"
+      },
+      "members": [
+       8
+      ],
+      "member_names": [
+       "Markov chains (Markov, 1913)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "prediction-and-entropy-of-printed-english-shannon-1951-1951",
+      "candidate": {
+       "name": "Prediction and entropy of printed English (Shannon, 1951)",
+       "year": 1951,
+       "type": "paper",
+       "lens": "L6",
+       "causal_claim": "The field's climate document: next-symbol prediction with n-gram statistics and entropy as the measure of a language model - the framing inside which the parent's whole enterprise sits, with no specific mechanism of it consumed by the parent's structuring or estimation.",
+       "definition": "Shannon's study of printed English as a stochastic process: prediction experiments bounding English's entropy, founding the n-gram view of language the parent's field inherits.",
+       "evidence": "Filed as the deep-roots hearing for the parent's enterprise; no document available to this pass shows a mechanism of it inside the parent's framework."
+      },
+      "members": [
+       9
+      ],
+      "member_names": [
+       "Prediction and entropy of printed English (Shannon, 1951)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
    "judgments_applied": true,
    "stage": "evaluated"
   }
