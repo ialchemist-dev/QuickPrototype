@@ -19080,3 +19080,112 @@
  ],
  "carried": "New re-hearing condition: LPDDR2-at-Wide-I/O (keyed to obtaining JESD229's normative text). New flag for the owner: the TSV node's status field reads 'verified' after this session's corrected verification incident (its verification record is provisional and verbatim) - see the admission entry. Session 114 closes with this expansion; session 115 (Good-Turing 1953, then Godel 1931) is not started, per the brief."
 }
+{
+ "ts": "2026-11-28T16:50:49Z",
+ "event": "expansion",
+ "session": 115,
+ "expansion": 239,
+ "parent": "good-turing-frequency-estimation-good-1953-1953",
+ "parent_name": "Good-Turing frequency estimation (Good, 1953)",
+ "parent_year": 1953,
+ "parent_depth": 6,
+ "date": "2026-11-28",
+ "brief_correction": "FIX-UP DISCHARGED: exp-238's sync_commit is 6816bc89 (the Wide I/O checkpoint; exp-237's 8acdb0f6 was discharged in exp-238's record). No stored pipeline stage existed for this parent at session start (checked graph.json expansions - the parent id was absent), and no leftover builder files for it existed in run-01/work/, so the expansion ran fresh end to end. Orientation verified the graph at 368 nodes / 482 edges, expansions_done 238, provisional 350 / verified 18 before this expansion's work. The standing note was honoured: the TSV node was not touched this expansion. The exp-232 rehearing condition keyed to the Ney-Essen-Kneser text concerns the EDGE into Ney et al. (1994), not this expansion; this parent's ancestry was judged on its own documents.",
+ "grounding": "Parent grounded in its own full text: Good (1953), 'The population frequencies of species and the estimation of population parameters', Biometrika 40(3-4):237-264, read in full this pass via the JSTOR scan (UPenn course copy; the Columbia 'good-turing.pdf' is Hsu's lecture notes and was not used). Key text facts, all find-verified against the scan: abstract ('Turing is acknowledged for the most interesting formula in this part of the work'; 'including Yule's characteristic and Shannon's entropy'); sec. 1 (formula (2) 'first suggested to me, together with an intuitive demonstration, by Dr A. M. Turing several years ago... a very large part of the credit for the present paper should be given to him'; Goodman (1949) 'practically no overlapping'; Jeffreys (1948, sec. 3.23) 'superficially the same problem', via Johnson (1932), whose methods 'are not intended to be applicable when n_0 is unknown'); sec. 2 proof uses Bayes's theorem by name; sec. 6 (c_{1,1} 'is called the entropy in the modern theory of communication (see Shannon, 1948)'; Yule's characteristic = 10,000 E_{2,0}(1-1/N) 'in effect used by Yule (1944)'; Good (1950b, p. 103) estimates 'implicit... no attempt being made to smooth the n_r's'); sec. 7 (H2 'was used by Greenwood & Yule (1920) and by Fisher (see Corbet et al. 1943)'; H3 = Fisher's logarithmic-series case; H1 = Pearson's Type I, H2 = Type III, H4 'intermediate between Pearson's Types III and V'; H7 discussed via Zipf (1949, pp. 546-7) and Yule (1944, p. 55)); sec. 8 (example (i) = Williams's Macrolepidoptera data 'summarized from Williams's data (Corbet et al. 1943)', N = 15,609, S = 240, headline coverage '(35 +/- 5)/15,609'; example (ii) = Eldridge's statistics via 'a summary of Zipf's summary', N = 43,989, S = 6,001; Whittaker & Robinson's five-point formula tried, 'did not give quite as convincing results'). Complete reference list transcribed and find-checked: Fisher (1922), Bayes (1763) and Laplace are ABSENT from it (find-verified); Turing has no entry (no publication exists). Provenance: Good (1979), 'A. M. Turing's statistical work in World War II', Biometrika 66:393-396, read in full ('An account is given of A. M. Turing's unpublished contributions to statistics during 1941 or 1940'; Good 'his main statistical assistant in 1941'); Balabdaoui & Kulagina (2021), Oberwolfach Snapshot 8/2021 (the estimator arose estimating bigram/trigram distributions for naval Enigma in Hut 8; sec. 1.2 documents the add-constant/Laplace failure at large class counts); Orlitsky et al. (2016), PNAS 113(47) (the species problem's 'most popular formulation, introduced by Fisher et al. [1943]').",
+ "scout": {
+  "raw_filings": 23,
+  "matched_existing": 3,
+  "judge_queue": 0,
+  "distinct": 23,
+  "dropped_year_bound": [],
+  "note": "Document-grounded census: 23 filings (L1 x4, L3 x3, L4 x3, L17 x3, L2 x2, L6 x2, L8 x2, L13 x2, L20 x1, plus the L5 metric and L19 problem-document channels covered in the dry notes' accounting) with 19 argued dry/shortfall notes covering all 23 lenses in run-01/work/dry_notes_good-turing-frequency-estimation-good-1953-1953.json. The census is anchored on the parent's own reference list (26 entries), its sec. 1 problem census, and its sec. 7 hypothesis taxonomy - every name in the parent's documents was filed or argued dry; Lenses with no possible pool (infrastructure, standards, training corpora, datasets-as-products, funding, geography) are argued dry from the paper's genre (a methods paper whose entire material world is its citations). Resolve ran on MiniLM (sentence-transformers/all-MiniLM-L6-v2, no TF-IDF fallback) in the FOREGROUND; the graph save was verified on disk (stage: resolved) before verdicts work. Count check: 23 evaluations == 23 distinct; a hand gate check (score.py logic imported and run in the verdicts builder) reproduced exactly the two intended survivors before the single apply-verdicts. No pre-apply corrections were needed. Matched existing nodes: Fisher (1922), Bayes (1763), Laplace (1812) - all three LINK hearings argued and rejected (see notable_rejections); no LINK was admitted, so no LINK target's verification record was at risk this expansion (the exp-238 lesson was applied by construction: the verification file contains only the two NEW nodes)."
+ },
+ "admissions": [
+  {
+   "name": "Turing's estimator for unseen events (devised at Bletchley Park, 1941)",
+   "score": 7.5,
+   "kind": "NEW node turing-s-estimator-for-unseen-events-devised-at-bletchley-pa-1941 (depth 7, provisional)",
+   "basis": "Citation + instantiation in the strongest form the run records: the candidate is not cited by the parent, it is constitutive of it. Abstract: 'Turing is acknowledged for the most interesting formula in this part of the work.' Sec. 1: 'The formula (2) was first suggested to me, together with an intuitive demonstration, by Dr A. M. Turing several years ago. Hence a very large part of the credit for the present paper should be given to him, and I am most grateful to him for allowing me to publish this work.' The formula r* = (r+1)n_{r+1}/n_r and its corollary, the unseen mass n_1/N (eq. (9)), ARE the parent's leap; remove the candidate and the paper's headline vanishes. Q1 pass, Q2 pass, Q3 partial (the result was ripe in exactly one other place - the Bletchley programme itself; an empirical-Bayes derivation exists in principle and Robbins 1956 is post-parent). Mediation attacks run and failed: via Banburismus (the estimator is a separable device; Good's testimony attaches it to Turing personally, and the channel into the paper is the personal suggestion plus permission to publish) and via Good (1950) (the parent states the formula and the smoothing are not in the book). WART, recorded on the node's verification record: the candidate was never published by its deviser and no wartime document is public in the obtained record - the admission rests on the parent author's testimony in the parent document, corroborated by Good (1979); the devising year is filed as 1941 on Good (1979)'s dating ('1941 or 1940'), while the 1953 text says only 'several years ago'. Provisional for exactly this reason."
+  },
+  {
+   "name": "Fisher, Corbet & Williams, The relation between the number of species in a sample and the number of individuals (1943)",
+   "score": 6.5,
+   "kind": "NEW node corbet-fisher-williams-the-relation-between-the-number-of-sp-1943 (depth 7, provisional)",
+   "basis": "Citation + instantiation at three points of use in the parent: (i) the problem - sec. 1 takes up the species-sampling question this paper posed, in the form this paper posed it (the retrospective record agrees: Orlitsky et al. 2016, 'Its most popular formulation, introduced by Fisher et al. [1943]'); (ii) the incumbent fit - sec. 7(iii) treats Fisher's logarithmic-series case (H3) and describes Fisher's estimation method ('The method used by Fisher was to equate the observed values...', solved via the table of x/(1-x)); (iii) the data and the headline demonstration - sec. 8 example (i) runs formula (2) on Williams's Macrolepidoptera data '(Corbet et al. 1943)' (N = 15,609, S = 240), computes Fisher's smoothing n_r^F as one of four smoothings, and draws the paper's headline coverage number from this dataset. Q1 partial (the paper solves the problem in its parametric form; the parent's distribution-free form it does not), Q2 pass, Q3 partial (the parent's formula owes this paper nothing; the vocabulary tradition offered a second road in - necessity is for the problem-and-data package, not the formula). Mediation attack via Fisher (1922) run and failed: the 1943 paper's machinery is its own, and Fisher (1922) was heard separately at this parent and rejected. WART on the verification record: the 1943 paper was not re-read cover-to-cover this pass; the admission rests on the parent's text at its three points of use (read in full), Williams (1943, Nature) read in full, and the retrospective record."
+  }
+ ],
+ "notable_rejections": [
+  {
+   "name": "Shannon, A mathematical theory of communication (1948)",
+   "score": 3.0,
+   "kind": "rejected - fail-closed partial directness; THE EXPANSION'S MOST CONTESTABLE NEGATIVE; re-hearing condition recorded",
+   "basis": "The channel is real and named: sec. 6 estimates 'Shannon's entropy' (abstract), with 'c_{1,1} is called the entropy in the modern theory of communication (see Shannon, 1948)', and formulas (33)-(40) estimate it from the smoothed n_r. But what crosses is a DEFINITION - the quantity to be estimated - not the estimating mechanism: the estimator is Turing's formula and Good's smoothing, and nothing of Shannon's machinery (coding theorems, capacity, the source model) is inside the parent. Remove Shannon's paper and the parent renames c_{1,1} - which it already defines intrinsically as a moment constant of the population before Shannon is invoked - and loses a motivation, not a method. A target quantity supplied is not the leap supplied (the Yule-characteristic discrimination at this same parent, one grade stronger because the parameter is newer and more famous). RE-HEARING CONDITION: a Good document (draft or correspondence) showing sec. 6's estimation programme organized around estimating Shannon's quantity, rather than the quantity being one member of the c_{t,0} family Good defines independently, reopens this edge."
+  },
+  {
+   "name": "Yule, The Statistical Study of Literary Vocabulary (1944)",
+   "score": 2.5,
+   "kind": "rejected - fail-closed partial directness; parameter supplied is not the estimator supplied",
+   "basis": "The parent estimates Yule's characteristic as one output of its parameter family (sec. 6: 'E_{2,0} is in effect used by Yule (1944)... and he calls 10,000 E_{2,0}(1 - 1/N) the characteristic of the material'), and its abstract's cautionary argument (a good fit can 'give quite the wrong value for Yule's characteristic') is conducted with the parent's own machinery. The measure estimated is not the mechanism estimating; remove the book and the parent loses one named target parameter and one debating point, its formula and proof untouched."
+  },
+  {
+   "name": "Fisher, On the mathematical foundations of theoretical statistics (1922) - LINK hearing",
+   "score": 1.0,
+   "kind": "rejected - framework presupposition (exp-192 criterion); fourth hearing of this node (exps 225, 227, 229)",
+   "basis": "The parent's object is an estimator, not the 1922 paper's solution set, and the estimator does not maximize a likelihood - it replaces likelihood estimates where they fail. The correction relation was tested in its strongest form (the formula reprices the ML estimate r/N cell by cell) and fails on the documents: Fisher (1922) is find-verified ABSENT from the parent's complete reference list and nowhere cited in its text; the ML estimate the parent corrects reaches it as the field's common practice and as Fisher's 1943 fitting method, not as a worked object of the 1922 artefact. Edge-scoped: the node's other edges are untouched."
+  },
+  {
+   "name": "Bayes, An essay towards solving a problem in the doctrine of chances (1763) - LINK hearing",
+   "score": 1.0,
+   "kind": "rejected - framework presupposition (exp-192 criterion; parity Ars Conjectandi at exp-235)",
+   "basis": "The theorem is the parent's proof engine by name (sec. 2: 'by using Bayes's theorem in the form that the final probabilities are proportional to the initial ones times the likelihoods'), but the parent's object is an estimator, not the theorem's solution set, and its distinctive move - priors read off the sample's own frequency-of-frequencies, the empirical-Bayes character Good's 2000 retrospective names - is precisely what is NOT in the 1763 artefact. The Essay is find-verified ABSENT from the parent's reference list: the theorem reaches the paper as the field's common property, wielded by name. A warrant wielded is not a mechanism consumed. Edge-scoped."
+  },
+  {
+   "name": "Laplace, Theorie analytique des probabilites (1812) - LINK hearing",
+   "score": 1.0,
+   "kind": "rejected - anticipation without a junction, on find-verified absence",
+   "basis": "The rule of succession is the classical answer to the parent's exact question, and the add-constant family descends from it - but Laplace is find-verified ABSENT from the parent's complete reference list and nowhere named in its full text: the parent's route to the unseen mass (n_1/N, from Turing's formula) is never derived from, compared with, or routed through the succession rule anywhere in the paper. The parent's silence is itself the finding: the estimator was devised in a cryptanalytic programme that did not consult the classical succession literature. The strongest absence case in this census. Edge-scoped."
+  },
+  {
+   "name": "Johnson, Appendix to W. E. Johnson's Probability (1932)",
+   "score": 1.0,
+   "kind": "rejected - discussed-and-distinguished prior art; Q3 clear fail (the parent demonstrably emerged without it)",
+   "basis": "The parent's sec. 1 names the channel and closes it: Jeffreys 'refers to some earlier work of Johnson (1932). The methods of Johnson and Jeffreys depend on assumptions that... are not always acceptable. Moreover, their methods are not intended to be applicable when n_0 is unknown.' Johnson's sufficientness postulate prices unseen classes only under assumptions the parent's distribution-free stance is defined against; no formula or derivation of Johnson's is inside the parent."
+  },
+  {
+   "name": "Jeffreys, Theory of Probability, 2nd ed. (1948)",
+   "score": 1.0,
+   "kind": "rejected - fail-closed partial directness; the parent's nearest named neighbour, distinguished in its own text",
+   "basis": "Sec. 1 calls the sec. 3.23 'multiple sampling' treatment 'superficially the same problem', notes its assumptions are 'not always acceptable' (Jeffreys's own caveat) and that it is 'not intended to be applicable when n_0 is unknown', and takes the matter up in sec. 2 only to proceed by a different route. The correction relation was tested: the parent extracts no worked object from sec. 3.23. A treatment the work replies to without deriving from (the Halasz & Moran shape, exp-236)."
+  },
+  {
+   "name": "Zipf, Selected Studies of the Principle of Relative Frequency in Language (1932)",
+   "score": 1.5,
+   "kind": "rejected - mediated_via Zipf, Human Behaviour and the Principle of Least Effort (1949)",
+   "basis": "Mediation on the parent's own documentary record: the reference list entry carries the parenthesis '(Mentioned in Yule (1944) and Zipf (1949).)', and sec. 7(vii)'s discussion of H7 is conducted through 'Zipf (1949, pp. 546-7), where there are further references' and Yule's (1944, p. 55) objections. Every channel from the 1932 artefact into the parent's text passes through the 1949 restatement or Yule's critique; the parent consumes the law in its 1949 form."
+  },
+  {
+   "name": "Eldridge, Six Thousand Common English Words (1911)",
+   "score": 0.5,
+   "kind": "rejected - mediated_via Zipf, Human Behaviour and the Principle of Least Effort (1949)",
+   "basis": "The dataset of example (ii) is genuinely consumed - but the parent's own words price the channel twice over: 'Eldridge's statistics (1911) are summarized by Zipf (1949, pp. 64 and 25). We give a summary of Zipf's summary', and the reference entry reads '(Mentioned in Zipf (1949).)' The 1911 artefact itself was not consulted; the data reach the parent inside the 1949 book, in Zipf's selection and tabulation."
+  }
+ ],
+ "other_rejections_summary": "Greenwood & Yule (1920) 1.5 - component hypothesis H2 inside sec. 7's taxonomy (components discrimination). Zipf (1949) 1.5 - component hypothesis H7 plus data carriage for one of four examples; contrasted on its record with the FCW admission (problem + first example + incumbent fit). Jeffreys & Jeffreys (1946) 1.0 - textbook apparatus at two derivation points of sec. 6 (the Czuber shape, exp-237). Whittaker & Robinson (1944) 1.0 - a wielded smoothing formula tried on example (ii) and set aside ('did not give quite as convincing results'). Good (1950) 1.0 - author-carriage / own-version: the parent's own sentence prices it ('estimates of c_{t,0} are implicit... no attempt being made to smooth the n_r's'); the channel runs through the author, not a consumed mechanism (the Morgenstern-1928 shape, exp-233). Pearson's system of frequency curves (1895) 1.0 - taxonomy labels for six of nine hypotheses (Types I/III/V), parity with exp-237's hearing of the same candidate at 1.0. Goodman (1949) 1.0 - the sibling problem under the opposite supposition; the parent: 'There is practically no overlapping between the present work and that of Goodman.' Preston (1948) 1.5 and Anscombe (1950) 1.0 - census/bibliography presence with no take-up in secs. 7-8 (Preston's lognormal is not even among the nine hypotheses). Simpson (1949) 0.5 - one attributed remark inside sec. 6's moment derivation. Newbold (1927) 0.5 and Chambers & Yule (1942) 0.5 - sec. 1 census citations only, taken up nowhere.",
+ "totals_after": {
+  "nodes": 370,
+  "edges": 484,
+  "expansions_done": 239,
+  "provisional": 352,
+  "verified": 18,
+  "budget": "370/2000"
+ },
+ "frontier_next": [
+  "Turing's estimator for unseen events (1941)",
+  "Fisher, Corbet & Williams (1943)",
+  "Godel's incompleteness theorems (1931)",
+  "Nowlan ML competitive learning (1990)",
+  "Sketchpad (1963)"
+ ],
+ "sync_commit": "This record's sync_commit rides the sync that carries this record; fixed up by the next expansion's record (house pattern).",
+ "carried": "New re-hearing condition: Shannon-1948-at-Good-Turing (keyed to a Good draft or correspondence showing sec. 6's programme organized around estimating Shannon's quantity). The two mediated rejections (Zipf 1932, Eldridge 1911) record their direct hearings as belonging to the Zipf (1949) node's expansion if that node is ever admitted elsewhere. Session 115 continues with exp-240 (Godel 1931) after this checkpoint."
+}
