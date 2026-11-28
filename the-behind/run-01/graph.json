@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-11-28T21:31:55+00:00",
-  "expansions_done": 266,
-  "raw_candidates_seen": 9788,
+  "updated_at": "2026-11-28T21:45:20+00:00",
+  "expansions_done": 267,
+  "raw_candidates_seen": 9797,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -40320,6 +40320,55 @@
     "name": "Okhotsimskii & Eneev, variational flight paper (1957)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-11-28T21:31:32+00:00"
+   },
+   {
+    "parent_id": "design-system-gaffney-zima-warnock-evans-sutherland-1976-1976",
+    "name": "PDP-11 (DEC, 1970)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-28T21:45:14+00:00"
+   },
+   {
+    "parent_id": "design-system-gaffney-zima-warnock-evans-sutherland-1976-1976",
+    "name": "Forth (Moore, 1970)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-28T21:45:14+00:00"
+   },
+   {
+    "parent_id": "design-system-gaffney-zima-warnock-evans-sutherland-1976-1976",
+    "name": "Burroughs B5000 stack architecture (1961)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-28T21:45:14+00:00"
+   },
+   {
+    "parent_id": "design-system-gaffney-zima-warnock-evans-sutherland-1976-1976",
+    "name": "Sketchpad",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-28T21:45:14+00:00"
+   },
+   {
+    "parent_id": "design-system-gaffney-zima-warnock-evans-sutherland-1976-1976",
+    "name": "Evans & Sutherland (1968)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-28T21:45:14+00:00"
+   },
+   {
+    "parent_id": "design-system-gaffney-zima-warnock-evans-sutherland-1976-1976",
+    "name": "CAORF (Computer Aided Operations Research Facility, 1974)",
+    "reason": "mediated_via: Joy (Gaffney, Evans & Sutherland, 1975)",
+    "at": "2026-11-28T21:45:14+00:00",
+    "mediated_via": "Joy (Gaffney, Evans & Sutherland, 1975)"
+   },
+   {
+    "parent_id": "design-system-gaffney-zima-warnock-evans-sutherland-1976-1976",
+    "name": "Warnock algorithm (Warnock, 1969)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-28T21:45:14+00:00"
+   },
+   {
+    "parent_id": "design-system-gaffney-zima-warnock-evans-sutherland-1976-1976",
+    "name": "Picture System (Evans & Sutherland, 1969)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-28T21:45:14+00:00"
    }
   ]
  },
@@ -52051,7 +52100,7 @@
    "prior_state": "Joy, a register-based interpreted toy that worked for one database (CAORF) but was not a complete language architecture; assembly-language database construction on a PDP-11 with 32K words.",
    "status": "provisional",
    "depth": 11,
-   "expanded": false,
+   "expanded": true,
    "priority": 6.5,
    "sources": [
     {
@@ -52153,6 +52202,35 @@
    },
    "merged_into": null,
    "created_at": "2026-11-28T21:31:32+00:00"
+  },
+  "joy-gaffney-evans-sutherland-1975-1975": {
+   "id": "joy-gaffney-evans-sutherland-1975-1975",
+   "name": "Joy (Gaffney, Evans & Sutherland, 1975)",
+   "aliases": [],
+   "year": 1975,
+   "domain": "computer graphics / programming languages",
+   "type": "other",
+   "definition": "Gaffney's interpreted register-machine language built at E&S Mountain View (1974-75): a fictitious machine whose operators were arbitrarily powerful, executing text programs with no compile step, arguments passed through registers, so the CAORF New York Harbor database could be built by small programs writing intermediate text files instead of assembly code against an unspecified final format.",
+   "bottleneck": "Before Joy, building a graphical database at E&S meant writing assembly programs against a final format that did not yet exist, because no interpreted language let the database be built procedurally and re-targeted as the format was defined.",
+   "leap": "Joy (Gaffney, E&S Mountain View, 1974-75) was the first interpreted language in the E&S line: a fictitious register machine whose operators were arbitrarily powerful, executing text programs with no compile step, so that the CAORF New York Harbor database could be built by small programs writing intermediate text files rather than by assembly code against an unspecified format.",
+   "prior_state": "Assembly-language programming on a PDP-11 with 32K words; a database whose final format was undefined because the image-generator electronics had not been designed.",
+   "status": "provisional",
+   "depth": 12,
+   "expanded": false,
+   "priority": 5.0,
+   "sources": [
+    {
+     "title": "Warnock, 'The Origins of PostScript', IEEE Annals of the History of Computing (2018)",
+     "url": "https://gwern.net/doc/design/typography/2018-warnock.pdf"
+    }
+   ],
+   "verification": {
+    "outcome": "provisional",
+    "notes": "Admitted at exp-267 (Design System expansion), grade 5.0, ancestor-modified channel: the genus is carried (interpreted operator language; graphical databases built procedurally; text intermediates decoupled from the final format) and the species is expressly replaced (register machine -> fictitious stack machine with a complete type inventory). This hearing was assigned at exp-265, where Joy was rejected as mediated via the Design System; heard directly here, the mediation direction reverses: Joy is the immediate predecessor, and CAORF is priced as mediated via Joy at this same parent. Attacks run: (1) Self-carriage - same makers (Gaffney, Warnock): priced on its merits per exps 254/265; the derivation is stated by the author as a causal design decision ('worked so well that we decided to build a complete interpreted language') and the artefact genuinely changed form, so self-carriage does not defeat it. (2) Own-version (a node cannot be its own ancestor, exp-259 Papian shape): answered - Joy is a different, complete, delivered artefact (a register machine built for and consumed by a different project, CAORF, in service 1975-83), not the parent's own substance in draft; the parent generalizes it under a different architecture for a different customer problem (shuttle vs harbor). (3) Mediation via CAORF: CAORF is behind Joy, not between Joy and the parent; the parent's record names Joy, not CAORF, as the experience acted on. (4) Testimony: the admission rests substantially on Warnock's 2018 retrospective; neither a Joy manual nor the Design System's own manual was read - the Design System manual was searched for a second time this session (ACM DL, CHM, bitsavers queries) and not located, so the exp-265 wart stands and the outcome is provisional for exactly this reason. Re-hearing condition: production of a Joy or Design System manual contradicting the register-to-stack derivation reopens this edge.",
+    "at": "2026-11-28T21:45:20+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-11-28T21:45:14+00:00"
   }
  },
  "edges": [
@@ -103417,6 +103495,103 @@
     "counterfactual": "Remove Courant's construction and the parent loses its stated main idea: 'The main idea of the present treatment stems from material presented by Prof. R. Courant in a 1941 address' and the descent section opens 'Following Courant (19), we now introduce a parameter a as a second independent variable'. The parent's descent machinery (Eqs. 13-18, the gradient [P]_phi of Eq. 30) is that construction instantiated, not merely inspired.",
     "mediator": null,
     "evidence": "Kelley 1960, introduction and 'Descent Parameter' section, both quoted verbatim above; ref 19 of the parent's list is the address as published (Bull. AMS 49(1), Jan. 1943). SCOPED admission: the channel consumed is the descent construction only. The address's wider programme (equilibrium and vibration problems, existence theory) is not consumed, and Courant & Hilbert (ref 23) is priced in the scout's L3 tail note, not on this edge. The institutional channel (Kelley's Sc.D. at NYU, Courant's institute) is real but is NOT the carrier priced here: the document channel is independently stated by the parent's own text, so this is not person-carriage (the exp-251/253 shape refused). SCOPE-REOPENING CONDITION: a reading of the 1943 address showing the descent-parameter construction absent from it (i.e. that ref 19's content is only the equilibrium/vibration theory) reopens this edge."
+   }
+  },
+  {
+   "predecessor_id": "joy-gaffney-evans-sutherland-1975-1975",
+   "successor_id": "design-system-gaffney-zima-warnock-evans-sutherland-1976-1976",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "Joy flipped database construction from impossible-in-window to delivered: the CAORF database of ~4,000 structures was built procedurally and the simulator delivered in one year, after two elapsed years in which 'essentially nothing had been accomplished' by the hardware-first route.",
+     "source": "Warnock, 'The Origins of PostScript', IEEE Annals (2018)",
+     "falsification": "Dies if a record shows the CAORF database was in fact built by the assembly route with Joy marginal to it."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "Joy demonstrated a new space - interpreted languages for building graphical databases procedurally - that the parent then generalized into a complete language architecture; the line runs on to JaM and PostScript.",
+     "source": "Warnock, 'The Origins of PostScript', IEEE Annals (2018)",
+     "falsification": "Dies if the Design System's record shows it was conceived independently of Joy's demonstration (e.g. a prior E&S language programme Joy merely joined)."
+    },
+    "Q3": {
+     "verdict": "partial",
+     "evidence": "The documented path runs through Joy's success, but interpreted stack languages existed elsewhere (Forth) and the team could conceivably have arrived otherwise; necessity is argued from the author's causal statement, not from exhaustion of alternatives.",
+     "source": "Warnock, 'The Origins of PostScript', IEEE Annals (2018)",
+     "falsification": "Dies if a document shows the Design System was designed before or independently of Joy's CAORF success."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "Joy collapsed the CAORF database effort to a one-year delivery; in relation to the parent it de-risked the approach rather than cutting the parent's own build cost by orders of magnitude.",
+     "source": "Warnock, 'The Origins of PostScript', IEEE Annals (2018)",
+     "falsification": "Dies if CAORF records show the database effort was not in fact the schedule-critical path."
+    },
+    "Q5": {
+     "verdict": "fail",
+     "evidence": "No measured quantity registers Joy's effect; its evidence is the delivery record.",
+     "source": "Warnock, 'The Origins of PostScript', IEEE Annals (2018)",
+     "falsification": "Dies if a contemporary E&S document quantifies Joy's productivity effect."
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "Joy supplied the explanatory model the parent deliberately rebuilds in complete form - interpreted operators over a fictitious machine, programs writing text intermediates. Warnock: 'This was my first exposure to the possibilities of an interpreted computer language.'",
+     "source": "Warnock, 'The Origins of PostScript', IEEE Annals (2018)",
+     "falsification": "Dies if the Design System's design documents derive the model from another named source."
+    },
+    "Q7": {
+     "verdict": "partial",
+     "evidence": "Joy's intermediate text files were a real decoupling interface (construction programs vs the final-format generator), but the interface served one project, not a community of builders.",
+     "source": "Warnock, 'The Origins of PostScript', IEEE Annals (2018)",
+     "falsification": "Dies if the text-file interface is shown to have been an internal implementation detail rather than the decoupling that made the unspecified-format problem tractable."
+    },
+    "Q8": {
+     "verdict": "fail",
+     "evidence": "Joy itself unlocked nothing outside the CAORF project; the cross-domain crossings happen at the parent's children (JaM, PostScript), not at Joy.",
+     "source": "Warnock, 'The Origins of PostScript', IEEE Annals (2018)",
+     "falsification": "Dies if Joy is documented in use on a second, different-domain project before the Design System."
+    },
+    "Q9": {
+     "verdict": "pass",
+     "evidence": "Interpreted execution with no compile step, small per-structure programs written as the harbour was photographed, and hand-edited text files to fix errors is exactly an iteration-speed flip over the assembly route.",
+     "source": "Warnock, 'The Origins of PostScript', IEEE Annals (2018)",
+     "falsification": "Dies if the record shows Joy programs were in practice batch-compiled or slow to change."
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "Joy displaced assembly database construction inside the CAORF project only; it was 'sort of a toy' by its author's own word, not a field default.",
+     "source": "Warnock, 'The Origins of PostScript', IEEE Annals (2018)",
+     "falsification": "Dies if Joy became E&S's standard database tool across projects before the Design System replaced it."
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "Joy is the trunk link of the documented chain: remove it and the lineage Design System -> JaM -> PostScript loses its first link and its stated cause.",
+     "source": "Warnock, 'The Origins of PostScript', IEEE Annals (2018)",
+     "falsification": "Dies if an earlier E&S interpreted language is documented between CAORF and Joy."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "Once demonstrated, the interpreted approach was never abandoned by this line; as a claim about the field at large it is only partial.",
+     "source": "Warnock, 'The Origins of PostScript', IEEE Annals (2018)",
+     "falsification": "Dies if the team is shown to have returned to assembly database construction after Joy."
+    }
+   },
+   "score": 5.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-11-28T21:45:14+00:00",
+   "leap": {
+    "prior_state": "Assembly-language programming on a PDP-11 with 32K words; a database whose final format was undefined because the image-generator electronics had not been designed.",
+    "jump": "Gaffney's Joy made database construction a programming task instead of an assembly task: operators of arbitrary power interpreted text programs, each small program generating an intermediate text file for one structure type, the files later merged into the final database - the CAORF simulator was delivered in one year and used 1975-1983.",
+    "date": 1975
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove Joy and the Design System does not happen when it did: the parent's own history states the team decided to build a complete interpreted language because the Joy implementation 'worked so well'; without the CAORF demonstration there is no interpreted-language programme at E&S Mountain View in 1975, and the shuttle-simulator database is attacked by the assembly route the project had already spent two years failing with.",
+    "mediator": null,
+    "evidence": "Warnock 2018, 'POSTSCRIPT MINUS 2': 'The Joy implementation was sort of a toy, but it worked so well that John Gaffney, PJ Zima, and I decided to build a complete interpreted language around a more sophisticated machine architecture.' The channel is ancestor-modified: the genus (interpreted operator language, procedural database construction, text intermediates) is carried; the species (register machine) is expressly replaced by the stack machine."
    }
   }
  ],
@@ -441344,6 +441519,319 @@
      "note": "gray-zone band 0.80-0.92; adjudicate SAME / DIFFERENT / SUBTYPE"
     }
    ],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "design-system-gaffney-zima-warnock-evans-sutherland-1976-1976": {
+   "raw_candidates": [
+    {
+     "name": "Joy (Gaffney, Evans & Sutherland, 1975)",
+     "year": 1975,
+     "domain": "computer graphics / programming languages",
+     "lens": "L2",
+     "causal_claim": "Joy directly enabled the Design System's leap by demonstrating, on the CAORF harbor database, that an interpreted language with arbitrarily powerful operators could build a graphical database procedurally - Warnock 2018: 'The Joy implementation was sort of a toy, but it worked so well that John Gaffney, PJ Zima, and I decided to build a complete interpreted language around a more sophisticated machine architecture.'",
+     "source_title": "Warnock, 'The Origins of PostScript', IEEE Annals of the History of Computing (2018)",
+     "source_url": "https://gwern.net/doc/design/typography/2018-warnock.pdf",
+     "type": "other",
+     "definition": "Gaffney's interpreted register-machine language built at E&S Mountain View (1974-75): a fictitious machine whose operators were arbitrarily powerful, executing text programs with no compile step, arguments passed through registers, so the CAORF New York Harbor database could be built by small programs writing intermediate text files instead of assembly code against an unspecified final format."
+    },
+    {
+     "name": "PDP-11 (DEC, 1970)",
+     "year": 1970,
+     "domain": "computers",
+     "lens": "L9",
+     "causal_claim": "The PDP-11 hosted the Design System's implementation (developed on a PDP-11, 1975-78) and the CAORF system before it (PDP-11/45, 32K words) - filed as the consumed machine so the gate can price hosting vs conduction: the parent is a FICTITIOUS machine whose design consumes no PDP-11 mechanism.",
+     "source_title": "Warnock, 'The Origins of PostScript', IEEE Annals of the History of Computing (2018)",
+     "source_url": "https://gwern.net/doc/design/typography/2018-warnock.pdf",
+     "type": "device",
+     "definition": "DEC's 16-bit minicomputer line (from 1970), the standard controller/host of E&S graphics systems of the era; the CAORF image generators were driven by a PDP-11/45 and the Design System implementation was developed on a PDP-11 between 1975 and 1978."
+    },
+    {
+     "name": "Forth (Moore, 1970)",
+     "year": 1970,
+     "domain": "programming languages",
+     "lens": "L19",
+     "causal_claim": "Forth is the famous independent stack-machine interpreted language - filed so its hearing is on the record at the artefact Warnock's non-transmission statement is actually about: 'The architecture suggested by John Gaffney was to be based on a fictitious stack machine (at that time we had no knowledge of a similar approach taken by the Forth language).'",
+     "source_title": "Warnock, 'The Origins of PostScript', IEEE Annals of the History of Computing (2018)",
+     "source_url": "https://gwern.net/doc/design/typography/2018-warnock.pdf",
+     "type": "other",
+     "definition": "Charles Moore's threaded-code stack language (from 1970): an interpreted language built on operand-stack evaluation and a dictionary of words - the era's best-known fictitious stack machine, developed independently of and unknown to the E&S team."
+    },
+    {
+     "name": "Burroughs B5000 stack architecture (1961)",
+     "year": 1961,
+     "domain": "computer architecture",
+     "lens": "L19",
+     "causal_claim": "The B5000 is the canonical hardware stack machine - filed as the anticipation hearing for the parent's central idea: no document places B5000 knowledge inside the E&S Mountain View office, and the parent's stack machine is fictitious (software) where the B5000's is hardware.",
+     "source_title": "Organick, Computer System Organization: The B5700/B6700 Series (1973)",
+     "source_url": "https://archive.org/details/computersystemor0000orga",
+     "type": "device",
+     "definition": "Burroughs' descriptor-based stack computer (1961): expression evaluation on a hardware operand stack with tagged descriptors - the first famous stack architecture, a hardware realization of the idea the Design System later realized as a fictitious (interpreted) machine."
+    },
+    {
+     "name": "Sketchpad",
+     "year": 1963,
+     "domain": "computer graphics",
+     "lens": "L20",
+     "causal_claim": "Sketchpad is the creator-lineage candidate: Sutherland co-founded E&S and Warnock's 1966-69 PhD ran under Evans and Sutherland on the Utah ARPA grant - filed so the gate can price person-carried formation vs mechanism: no Sketchpad mechanism (constraints, instancing, direct manipulation) is documented inside the Design System.",
+     "source_title": "Warnock, 'The Origins of PostScript', IEEE Annals of the History of Computing (2018)",
+     "source_url": "https://gwern.net/doc/design/typography/2018-warnock.pdf",
+     "type": "other",
+     "definition": "Ivan Sutherland's interactive graphics system (MIT, 1963): constraint-based direct manipulation of line drawings on the TX-2 - the founding artefact of the Utah/E&S graphics lineage that trained the Design System's makers."
+    },
+    {
+     "name": "Evans & Sutherland (1968)",
+     "year": 1968,
+     "domain": "computer graphics industry",
+     "lens": "L21",
+     "causal_claim": "E&S is the carrier institution: it housed the Mountain View office, Dave Evans commissioned the team (Warnock hired Gaffney, Zima, Barton, Lewis in 1974), and 'this entire effort was funded by E&S and a number of consulting projects' - filed so the gate can price formation/commissioning at the parent where the institution directly employed the makers.",
+     "source_title": "Warnock, 'The Origins of PostScript', IEEE Annals of the History of Computing (2018)",
+     "source_url": "https://gwern.net/doc/design/typography/2018-warnock.pdf",
+     "type": "institution",
+     "definition": "The computer-graphics company founded in 1968 by David Evans and Ivan Sutherland out of the University of Utah's ARPA graphics programme; its Mountain View office (1974-78) built CAORF, Joy and the Design System."
+    },
+    {
+     "name": "CAORF (Computer Aided Operations Research Facility, 1974)",
+     "year": 1974,
+     "domain": "simulation / computer graphics",
+     "lens": "L4",
+     "causal_claim": "CAORF is the demand complex that posed the parent's problem - a five-projector ship-handling simulator for the US Maritime Academy whose 3D harbor database had to be built in one year against an unspecified final format; the parent's forward demand (the NASA space-shuttle simulator database and other E&S customers) is priced inside this candidate's evaluation.",
+     "source_title": "Warnock, 'The Origins of PostScript', IEEE Annals of the History of Computing (2018)",
+     "source_url": "https://gwern.net/doc/design/typography/2018-warnock.pdf",
+     "type": "other",
+     "definition": "E&S's ship-bridge simulation facility built under a Philco-Ford subcontract for the US Maritime Academy (1974-75): a five-projector graphics system simulating a ship entering New York Harbor, whose database of ~4,000 structures was built with Joy and whose success occasioned the Design System."
+    },
+    {
+     "name": "Warnock algorithm (Warnock, 1969)",
+     "year": 1969,
+     "domain": "computer graphics",
+     "lens": "L20",
+     "causal_claim": "The co-designer's own earlier artefact - filed for the creator-lineage record: a hidden-surface subdivision algorithm is a different genus from an interpreted database language, and no mechanism of it appears in the parent (priced 1.0 at exps 263/265 for PostScript and JaM).",
+     "source_title": "Warnock, 'The Origins of PostScript', IEEE Annals of the History of Computing (2018)",
+     "source_url": "https://gwern.net/doc/design/typography/2018-warnock.pdf",
+     "type": "method",
+     "definition": "Warnock's 1969 Utah PhD hidden-surface algorithm: recursive subdivision of the image area until each region is trivially resolvable - a rendering algorithm, not a language or database mechanism."
+    },
+    {
+     "name": "Picture System (Evans & Sutherland, 1969)",
+     "year": 1969,
+     "domain": "computer graphics hardware",
+     "lens": "L6",
+     "causal_claim": "The E&S display line is the parent's output side - Warnock: 'Instead of graphic operators, we interfaced to the E&S graphic displays' - filed so the gate can price presence-verified/routing-wrong: the displays consumed the databases; they did not enable the language that built them.",
+     "source_title": "Callan, 'The Architecture of the Picture System', Evans & Sutherland",
+     "source_url": "https://web.nps.edu/Academics/Schools/GSEAS/Departments/Physics/Faculty/Olsen/Papers/p13-callan.pdf",
+     "type": "device",
+     "definition": "E&S's line-drawing display system line (from 1969; LDS-1 then Picture System 1/2): PDP-11-controlled vector display processors that rendered the graphical databases E&S software built - the incumbent display architecture of the parent's own house."
+    }
+   ],
+   "resolution": {
+    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+    "distinct": [
+     {
+      "cand_id": "joy-gaffney-evans-sutherland-1975-1975",
+      "candidate": {
+       "name": "Joy (Gaffney, Evans & Sutherland, 1975)",
+       "year": 1975,
+       "domain": "computer graphics / programming languages",
+       "lens": "L2",
+       "causal_claim": "Joy directly enabled the Design System's leap by demonstrating, on the CAORF harbor database, that an interpreted language with arbitrarily powerful operators could build a graphical database procedurally - Warnock 2018: 'The Joy implementation was sort of a toy, but it worked so well that John Gaffney, PJ Zima, and I decided to build a complete interpreted language around a more sophisticated machine architecture.'",
+       "source_title": "Warnock, 'The Origins of PostScript', IEEE Annals of the History of Computing (2018)",
+       "source_url": "https://gwern.net/doc/design/typography/2018-warnock.pdf",
+       "type": "other",
+       "definition": "Gaffney's interpreted register-machine language built at E&S Mountain View (1974-75): a fictitious machine whose operators were arbitrarily powerful, executing text programs with no compile step, arguments passed through registers, so the CAORF New York Harbor database could be built by small programs writing intermediate text files instead of assembly code against an unspecified final format."
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Joy (Gaffney, Evans & Sutherland, 1975)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "pdp-11-dec-1970-1970",
+      "candidate": {
+       "name": "PDP-11 (DEC, 1970)",
+       "year": 1970,
+       "domain": "computers",
+       "lens": "L9",
+       "causal_claim": "The PDP-11 hosted the Design System's implementation (developed on a PDP-11, 1975-78) and the CAORF system before it (PDP-11/45, 32K words) - filed as the consumed machine so the gate can price hosting vs conduction: the parent is a FICTITIOUS machine whose design consumes no PDP-11 mechanism.",
+       "source_title": "Warnock, 'The Origins of PostScript', IEEE Annals of the History of Computing (2018)",
+       "source_url": "https://gwern.net/doc/design/typography/2018-warnock.pdf",
+       "type": "device",
+       "definition": "DEC's 16-bit minicomputer line (from 1970), the standard controller/host of E&S graphics systems of the era; the CAORF image generators were driven by a PDP-11/45 and the Design System implementation was developed on a PDP-11 between 1975 and 1978."
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "PDP-11 (DEC, 1970)"
+      ],
+      "matched_node_id": "pdp-11-dec-1970-1970",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "forth-moore-1970-1970",
+      "candidate": {
+       "name": "Forth (Moore, 1970)",
+       "year": 1970,
+       "domain": "programming languages",
+       "lens": "L19",
+       "causal_claim": "Forth is the famous independent stack-machine interpreted language - filed so its hearing is on the record at the artefact Warnock's non-transmission statement is actually about: 'The architecture suggested by John Gaffney was to be based on a fictitious stack machine (at that time we had no knowledge of a similar approach taken by the Forth language).'",
+       "source_title": "Warnock, 'The Origins of PostScript', IEEE Annals of the History of Computing (2018)",
+       "source_url": "https://gwern.net/doc/design/typography/2018-warnock.pdf",
+       "type": "other",
+       "definition": "Charles Moore's threaded-code stack language (from 1970): an interpreted language built on operand-stack evaluation and a dictionary of words - the era's best-known fictitious stack machine, developed independently of and unknown to the E&S team."
+      },
+      "members": [
+       2
+      ],
+      "member_names": [
+       "Forth (Moore, 1970)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "burroughs-b5000-stack-architecture-1961-1961",
+      "candidate": {
+       "name": "Burroughs B5000 stack architecture (1961)",
+       "year": 1961,
+       "domain": "computer architecture",
+       "lens": "L19",
+       "causal_claim": "The B5000 is the canonical hardware stack machine - filed as the anticipation hearing for the parent's central idea: no document places B5000 knowledge inside the E&S Mountain View office, and the parent's stack machine is fictitious (software) where the B5000's is hardware.",
+       "source_title": "Organick, Computer System Organization: The B5700/B6700 Series (1973)",
+       "source_url": "https://archive.org/details/computersystemor0000orga",
+       "type": "device",
+       "definition": "Burroughs' descriptor-based stack computer (1961): expression evaluation on a hardware operand stack with tagged descriptors - the first famous stack architecture, a hardware realization of the idea the Design System later realized as a fictitious (interpreted) machine."
+      },
+      "members": [
+       3
+      ],
+      "member_names": [
+       "Burroughs B5000 stack architecture (1961)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "sketchpad-1963",
+      "candidate": {
+       "name": "Sketchpad",
+       "year": 1963,
+       "domain": "computer graphics",
+       "lens": "L20",
+       "causal_claim": "Sketchpad is the creator-lineage candidate: Sutherland co-founded E&S and Warnock's 1966-69 PhD ran under Evans and Sutherland on the Utah ARPA grant - filed so the gate can price person-carried formation vs mechanism: no Sketchpad mechanism (constraints, instancing, direct manipulation) is documented inside the Design System.",
+       "source_title": "Warnock, 'The Origins of PostScript', IEEE Annals of the History of Computing (2018)",
+       "source_url": "https://gwern.net/doc/design/typography/2018-warnock.pdf",
+       "type": "other",
+       "definition": "Ivan Sutherland's interactive graphics system (MIT, 1963): constraint-based direct manipulation of line drawings on the TX-2 - the founding artefact of the Utah/E&S graphics lineage that trained the Design System's makers."
+      },
+      "members": [
+       4
+      ],
+      "member_names": [
+       "Sketchpad"
+      ],
+      "matched_node_id": "sketchpad-1963",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "evans-sutherland-1968-1968",
+      "candidate": {
+       "name": "Evans & Sutherland (1968)",
+       "year": 1968,
+       "domain": "computer graphics industry",
+       "lens": "L21",
+       "causal_claim": "E&S is the carrier institution: it housed the Mountain View office, Dave Evans commissioned the team (Warnock hired Gaffney, Zima, Barton, Lewis in 1974), and 'this entire effort was funded by E&S and a number of consulting projects' - filed so the gate can price formation/commissioning at the parent where the institution directly employed the makers.",
+       "source_title": "Warnock, 'The Origins of PostScript', IEEE Annals of the History of Computing (2018)",
+       "source_url": "https://gwern.net/doc/design/typography/2018-warnock.pdf",
+       "type": "institution",
+       "definition": "The computer-graphics company founded in 1968 by David Evans and Ivan Sutherland out of the University of Utah's ARPA graphics programme; its Mountain View office (1974-78) built CAORF, Joy and the Design System."
+      },
+      "members": [
+       5
+      ],
+      "member_names": [
+       "Evans & Sutherland (1968)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "caorf-computer-aided-operations-research-facility-1974-1974",
+      "candidate": {
+       "name": "CAORF (Computer Aided Operations Research Facility, 1974)",
+       "year": 1974,
+       "domain": "simulation / computer graphics",
+       "lens": "L4",
+       "causal_claim": "CAORF is the demand complex that posed the parent's problem - a five-projector ship-handling simulator for the US Maritime Academy whose 3D harbor database had to be built in one year against an unspecified final format; the parent's forward demand (the NASA space-shuttle simulator database and other E&S customers) is priced inside this candidate's evaluation.",
+       "source_title": "Warnock, 'The Origins of PostScript', IEEE Annals of the History of Computing (2018)",
+       "source_url": "https://gwern.net/doc/design/typography/2018-warnock.pdf",
+       "type": "other",
+       "definition": "E&S's ship-bridge simulation facility built under a Philco-Ford subcontract for the US Maritime Academy (1974-75): a five-projector graphics system simulating a ship entering New York Harbor, whose database of ~4,000 structures was built with Joy and whose success occasioned the Design System."
+      },
+      "members": [
+       6
+      ],
+      "member_names": [
+       "CAORF (Computer Aided Operations Research Facility, 1974)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "warnock-algorithm-warnock-1969-1969",
+      "candidate": {
+       "name": "Warnock algorithm (Warnock, 1969)",
+       "year": 1969,
+       "domain": "computer graphics",
+       "lens": "L20",
+       "causal_claim": "The co-designer's own earlier artefact - filed for the creator-lineage record: a hidden-surface subdivision algorithm is a different genus from an interpreted database language, and no mechanism of it appears in the parent (priced 1.0 at exps 263/265 for PostScript and JaM).",
+       "source_title": "Warnock, 'The Origins of PostScript', IEEE Annals of the History of Computing (2018)",
+       "source_url": "https://gwern.net/doc/design/typography/2018-warnock.pdf",
+       "type": "method",
+       "definition": "Warnock's 1969 Utah PhD hidden-surface algorithm: recursive subdivision of the image area until each region is trivially resolvable - a rendering algorithm, not a language or database mechanism."
+      },
+      "members": [
+       7
+      ],
+      "member_names": [
+       "Warnock algorithm (Warnock, 1969)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "picture-system-evans-sutherland-1969-1969",
+      "candidate": {
+       "name": "Picture System (Evans & Sutherland, 1969)",
+       "year": 1969,
+       "domain": "computer graphics hardware",
+       "lens": "L6",
+       "causal_claim": "The E&S display line is the parent's output side - Warnock: 'Instead of graphic operators, we interfaced to the E&S graphic displays' - filed so the gate can price presence-verified/routing-wrong: the displays consumed the databases; they did not enable the language that built them.",
+       "source_title": "Callan, 'The Architecture of the Picture System', Evans & Sutherland",
+       "source_url": "https://web.nps.edu/Academics/Schools/GSEAS/Departments/Physics/Faculty/Olsen/Papers/p13-callan.pdf",
+       "type": "device",
+       "definition": "E&S's line-drawing display system line (from 1969; LDS-1 then Picture System 1/2): PDP-11-controlled vector display processors that rendered the graphical databases E&S software built - the incumbent display architecture of the parent's own house."
+      },
+      "members": [
+       8
+      ],
+      "member_names": [
+       "Picture System (Evans & Sutherland, 1969)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
    "judgments_applied": true,
    "stage": "evaluated"
   }
