@@ -18605,3 +18605,140 @@
  "sync_commit": "rides the sync that carries this record; fixed up by the next expansion's record",
  "notes": "GAME-THEORY CHAIN HEARINGS (assigned at exp-231) - ALL THREE HEARD AND DISCHARGED at this expansion: von Neumann 1928 ADMITTED as a new node (6.5, provisional, depth 8, now frontier head); Zermelo 1913 rejected on find-verified absence (score 1.5); Borel 1921 rejected as mediated via the 1928 paper (score 2.0), its direct hearing re-filed to the 1928 paper's own expansion. The exp-231 grounding wart on THIS parent (book characterised from Shannon's citations) is discharged: the book was read in full. New carried items from this expansion: Borel-at-von-Neumann-1928 (direct hearing, via the mediated rejection); Ville-at-TGEB rehearing condition (a document showing the authors required an elementary core proof in principle); Morgenstern-1928-at-TGEB rehearing condition (genesis documents); Brouwer's proof-history hearing belongs to the 1928/1937 expansions if reached. Session 112 continues with exp-234 (TSMC 28nm HKMG, 2011) - not a new session."
 }
+{
+ "ts": "2026-11-28T16:00:00Z",
+ "event": "expansion",
+ "session": 112,
+ "expansion": 234,
+ "parent": "tsmc-28-nm-hkmg-process-generation-2011-2011",
+ "parent_name": "TSMC 28 nm HKMG process generation (2011)",
+ "parent_year": 2011,
+ "parent_depth": 5,
+ "date": "2026-11-28",
+ "brief_correction": "No stored pipeline stage existed for this parent at session start and no leftover builder files from any prior worker existed for it, so the expansion ran fresh. FIX-UP DISCHARGED: exp-233's sync_commit is 5573f66b (independently verified: qp-sync reported base commit 70d70856 - exp-232's sync, closing that chain - and all three blob SHAs were recomputed locally with git hash-object and matched exactly: graph a02f77ef, run-log 05ac0dbc, index fd76f631). One naming correction on the record: the session-54 rejection record names the low-k candidate 'Black Diamond carbon-doped oxide low-k dielectric (Applied Materials, 1999)'; the graph node's exact name is 'Black Diamond low-k dielectric film (Applied Materials, 1998)'. The census filed the node's exact name/year, and resolve matched it to the node by identity - the 1999 form is a filing variant from the 20SoC scout, not a second artefact. One documentary discrepancy recorded, not resolved (exp-210 pattern): the IEDM 2008 record (Real World Tech) describes TSMC's 32/28nm research process as GATE-FIRST with embedded SiGe, while TSMC's production record (press releases, Aug 2009; symposium reports, 2010) is uniformly GATE-LAST for the production 28HP/HPL family, the switch from an initially planned gate-first approach being itself a symposium topic. The stored node record (gate-last) follows the production documents; the research-vehicle description is noted here and in the census evidence.",
+ "grounding": "Parent grounded in: TSMC press releases (29 Sep 2008, the full-node announcement: both HKMG and SiON options, 28HP as 'TSMC's first HKMG technology' benchmarked against 40G, 28LP against 40LP; 24 Aug 2009, the HPL addition: 'We developed a gate-last approach for TSMC's 28nm high-k metal gate family', Jack Sun); EDN's Chiang symposium report (15 Apr 2010: four variants, three of them 'TSMC's first venture into a production high-k/metal-gate gate stack', 28HP ~15% faster than 40G); SemiWiki symposium reports (2010: TSMC ran parallel 28nm projects - gate-first, gate-last, poly - and selected gate-last with restricted design rules on scalability/performance/yield; Chiang on 40nm as the 'learning' experience that produced those RDRs; Tech-On module counts: 45/40nm introduced ArF immersion + third-generation strained silicon + low-k at k = 2.5, while 28nm's new technologies are the new gate + the gate-last switch + fourth-generation strain + low-resistance Cu); Real World Tech on the IEDM 2008 TSMC paper (28nm: up to 10 Cu layers with ELK k <= 2.55, ~30% metal-capacitance reduction vs 45nm; second-generation 193nm immersion, NA 1.35, all critical layers; SRAM cell 0.13 um2); Intel's 2007 launch record (hafnium HKMG announced 27 Jan 2007, Penryn production Nov 2007, claimed two-year lead); IEEE Spectrum's high-k account (by 2003 the industry's labs had converged on hafnium-based dielectrics). Volume production of 28HP/28HPL/28LP was announced Oct 2011 with >80 tape-outs. The five carried hearings were recovered verbatim from graph run_state.rejected (all five mediated_via this node at the 20SoC expansion, session 54) and from that expansion's run-log record; the TSMC-line chain records (0.18 um, 0.13 um, 90 nm verdicts builders) were read for the damascene/Black Diamond/CMP discriminations before judging.",
+ "scout": {
+  "raw_filings": 15,
+  "matched_existing": 5,
+  "judge_queue": 3,
+  "distinct": 15,
+  "dropped_year_bound": [],
+  "note": "Census of 15 filings: the five carried hearings (damascene L1, Black Diamond L1, Intel HKMG L1, TSMC 40nm L2, TSMC 90nm L2) plus the chain links (65nm, 0.13 um), CMP, strained silicon, immersion lithography, the hafnium material stratum, ITRS 2007, Bohr 1995, the foundry model, and Dennard scaling; argued dry/shortfall notes for all 23 lenses and both meta passes in run-01/work/dry_notes_tsmc-28-nm-hkmg-process-generation-2011-2011.json (including the argued non-filings: double patterning - it arrives at 20nm, not 28; the FinFET formulation - the defined-against hearing lives at 20SoC, both directions already on record; the gate-last scheme itself - an intra-firm selection among parallel internal projects, no separable external artefact; the 32nm SiON sibling line - own-version). Resolve ran on MiniLM (no fallback), matched the five LINK filings to their existing nodes by identity (matched_node_id verified for each: damascene, Black Diamond, 90nm, 0.13 um, CMP), and queued 3 judge pairs - all TSMC-generation lookalikes (40nm vs the 20SoC node; 40nm vs 65nm; 90nm vs 65nm), all judged DIFFERENT with reasons logged, distinct count unchanged at 15. Count check: 15 evaluations == 15 distinct; a hand gate check (replicated logic) reproduced exactly zero survivors before the single apply-verdicts. Resolve ran in the foreground this expansion and the graph save was verified before verdicts work. No pre-apply corrections were needed."
+ },
+ "admissions": [],
+ "notable_rejections": [
+  {
+   "name": "TSMC 40 nm process generation (2008)",
+   "score": 2.5,
+   "kind": "fail-closed partial directness (intra-firm formation) - CARRIED HEARING FROM SESSION 54; the expansion's most contestable negative",
+   "basis": "The immediate predecessor platform, heard directly at last. For a channel: the parent's SiON half (28LP) is the 40LP line's evolutionary shrink; every 28nm performance claim is benchmarked against 40G/40LP; and Chiang's symposium account records 40nm's yield campaign as the 'learning' that produced the restricted design rules 28nm was designed under. Against admission, the sessions 54/55 documentary standard governs intra-firm generation edges: a consumption document describing the child as retaining the predecessor's flow/formula with mechanisms named (the shape that admitted 20SoC at 16FF+ and admitted THIS node at 20SoC). None exists for 28nm vis-a-vis 40nm in the obtained record - the symposium record for 28nm enumerates what CHANGED (new gate, gate-last switch, strain gen-4, low-resistance Cu); benchmarking is comparison, not consumption (exp-206); practice transfer from a yield campaign is the firm's own learning. Generational continuity without a consumption document is formation (session 55, applied to this very node at 16FF+). RE-HEARING CONDITION recorded on the edge: a TSMC symposium/annual-report/technology description stating 28nm retains or relies on the 40nm flow, BEOL or formula with mechanisms named reopens this edge - and with it the five mediation records at this expansion that name the 40nm generation as mediator. Symmetry noted: this node was itself refused at 16FF+ in exactly this shape, then admitted at 20SoC when the document was produced; the same door stands open here."
+  },
+  {
+   "name": "High-k metal gate technology (Intel 45 nm, 2007)",
+   "score": 3.0,
+   "kind": "fail-closed partial directness (demonstration without mechanism transfer) - CARRIED HEARING FROM SESSION 54; second most contestable negative",
+   "basis": "Heard at the qualification node itself, as session 54 assigned ('TSMC's operative HKMG is its own gate-last form whose qualification node is 28 nm'). Intel's 2007 production proof de-risked HKMG industry-wide and set the competitive clock (TSMC's HKMG slipped from 32nm to 28nm under that pressure, EE Times Sep 2008) - but no mechanism crossed: TSMC's gate-last integration is the opposite integration from Intel's gate-first form, developed through parallel internal projects (gate-first/gate-last/poly) and selected on its own criteria; Intel's recipes were undisclosed; and the hafnium material was a field-wide convergence by 2003 (IEEE Spectrum, by Intel's own team), so even the material is not Intel's transfer. A demonstration answered is not a mechanism consumed. RE-HEARING CONDITION: a TSMC document crediting Intel's 2007 demonstration as the trigger or de-risking basis for its own HKMG programme's timing or form reopens this edge."
+  },
+  {
+   "name": "Copper damascene interconnect technology (IBM, 1997)",
+   "score": 3.0,
+   "kind": "rejected, mediated_via: TSMC 40 nm process generation (2008) - CARRIED HEARING FROM SESSION 54",
+   "basis": "Discharged by the proximate-platform rule, applied one level down from session 54's own treatment (where this node was the named mediator for 20SoC): 28nm's BEOL is its predecessor platform's qualified Cu/ELK stack, received by unbroken intra-firm descent. The chain below is closed on the graph's records - at 90nm mediated via the 0.13 um carrier, at 0.13 um mediated via 0.18 um, at 0.18 um ADMITTED on that generation's own documents (where its TSMC-line ancestry lives). Edge-scoped: the node's verified status and its 0.18 um admission stand untouched (confirmed on disk after apply)."
+  },
+  {
+   "name": "Black Diamond low-k dielectric film (Applied Materials, 1998)",
+   "score": 2.0,
+   "kind": "fail-closed partial directness (identity of artefact) - CARRIED HEARING FROM SESSION 54",
+   "basis": "The low-k half of the BEOL hearing, judged separately from damascene as assigned at session 54. The parent's dielectric is an extremely-low-k film at k <= 2.55 and the 40nm generation's low-k was already k = 2.5 - the porous descendant class of the candidate's product line, two film generations removed from the dense SiOC artefact of 1998. Parity with the 90nm hearing of the same candidate (fail-closed partial on the same identity question); its TSMC-line admission stands at 0.13 um (TSMC PR, 18 Jan 2001). The 20SoC record's caution governs the class: the consumed instance is 'the firm's own and publicly unnamed'. RE-HEARING CONDITION: a TSMC 28nm document naming its production dielectric as a Black Diamond film reopens this edge."
+  },
+  {
+   "name": "TSMC 90 nm process generation",
+   "score": 1.5,
+   "kind": "rejected, mediated_via: TSMC 40 nm process generation (2008) - CARRIED HEARING FROM SESSION 54",
+   "basis": "Three generations up the line; everything this parent receives from that stratum (the Cu/low-k stack, strain at gen-1 there, gen-4 here) arrives through the intervening platforms, proximately 40nm - the same proximate-platform rule session 54 applied when it named THIS node as 90nm's mediator for 20SoC. The candidate is an existing, expanded node; the refusal is edge-scoped."
+  },
+  {
+   "name": "Chemical-mechanical planarization (IBM, 1983)",
+   "score": 2.5,
+   "kind": "rejected, mediated_via: Copper damascene interconnect technology (IBM, 1997)",
+   "basis": "Parity with its hearings at 90nm and 20SoC, both recorded mediated via damascene ('the chain carried by its cited final link'): CMP's channel into any TSMC platform runs inside the damascene flow it enables. The chain at this parent reads CMP -> damascene -> 40nm platform -> 28nm."
+  },
+  {
+   "name": "TSMC 0.13 µm process generation (2001)",
+   "score": 1.5,
+   "kind": "rejected, mediated_via: TSMC 40 nm process generation (2008)",
+   "basis": "The qualification carrier of the firm's Cu/low-k complex - the role the 90nm expansion documented - sits three platforms below this parent, each re-qualifying and evolving the stack (dielectric k 2.9 -> 2.5 -> <= 2.55). LINK refusal, edge-scoped; the node's own record stands."
+  },
+  {
+   "name": "TSMC 65 nm process generation (2006)",
+   "score": 1.0,
+   "kind": "rejected, mediated_via: TSMC 40 nm process generation (2008)",
+   "basis": "The chain's middle link, filed for completeness (at 20SoC only the 90 and 40 nm links were filed). No graph node exists for this generation; the mediation names the proximate platform, per the run's practice of naming non-node mediators (exp-216 precedent)."
+  },
+  {
+   "name": "Strained silicon channel engineering (2002)",
+   "score": 1.5,
+   "kind": "rejected, mediated_via: TSMC 40 nm process generation (2008)",
+   "basis": "At this parent strain is the firm's fourth generation of the technique (module counts: gen-3 at 45/40nm, gen-4 at 28nm) - a continued formula knob descending intra-firm, treated exactly as 20SoC treated it ('one of the continued formula's named knobs'), here filed separately so the knob's mediation is on this parent's record too."
+  },
+  {
+   "name": "Dennard constant-field scaling (1974)",
+   "score": 3.0,
+   "kind": "rejected (framework presupposition, defined-against form; exp-192 criterion not met)",
+   "basis": "The parent's leap exists precisely where Dennard scaling failed (the oxide could no longer thin, so the gate stack changed materials) - presupposition-by-failure is not consumption; the parent's object is a process platform, not the scaling law's solution set. The Pareto-at-exp-233 shape: a foil's necessity is dialectical, not causal."
+  },
+  {
+   "name": "193 nm ArF immersion lithography (2006)",
+   "score": 2.5,
+   "kind": "rejected (generic substrate, inherited equipment class)",
+   "basis": "Second-generation immersion (NA 1.35) patterned all the parent's critical layers - and was introduced at TSMC at the 45/40nm generation, presupposed by every platform of the era. Essentiality without individuation is the anti-PDP-7: no 28nm document singles out its lithography, and no designer-participation junction (the exp-224 PDP-6 distinguisher) exists."
+  },
+  {
+   "name": "Hafnium-based high-k gate dielectric materials (2003)",
+   "score": 2.0,
+   "kind": "rejected (component of the gate stack; field-wide common stock)",
+   "basis": "The material stratum filed separately from Intel's productization: an essential ingredient is a component, not an ancestor (components discrimination), and the convergence was the whole field's by 2003, with no individuated artefact or document channel. The same record caps Intel HKMG's necessity in its own verdict."
+  },
+  {
+   "name": "Bohr, Interconnect scaling - the real limiter to high performance ULSI (1995)",
+   "score": 2.5,
+   "kind": "fail-closed partial directness (diagnosis; Hochreiter condition) - parity with its 20SoC hearing",
+   "basis": "Argued fresh, same outcome as session 54: the parent's Cu/ELK stack executes the diagnosis's programme, but the diagnosis was answered by the whole Cu/low-k line across five generations; a diagnosis answered is not a mechanism consumed, and no generation of the line cites the paper."
+  },
+  {
+   "name": "Pure-play foundry model (TSMC, 1987)",
+   "score": 2.0,
+   "kind": "rejected (formation - the parent IS the institution acting)",
+   "basis": "The ACL-at-DCI shape (exp-214): the foundry model is the parent's existence condition and supplies no element of the platform's content. An ancestor of everything the firm ships is an edge to nothing in particular."
+  },
+  {
+   "name": "ITRS technology roadmap, 2007 edition (2007)",
+   "score": 1.0,
+   "kind": "rejected (requirement specification)",
+   "basis": "Parity with the ITRS refusal at 20SoC: a requirement served is not a mechanism consumed, and this parent's documents implement no roadmap clause - its node naming and its HKMG timing both departed from the roadmap's expectations, on the contemporary record (EE Times, Sep 2008)."
+  }
+ ],
+ "verification": {
+  "file": null,
+  "outcomes": {},
+  "mediation_actions": [],
+  "attack_notes": "No verification file arises: the expansion admitted nothing (an argued harvesting zero - the run's 24th, after Pushshift exp-208, Intel FP design exp-223 and EOQ exp-228 most recently in this lineage's neighbourhood). All five LINK candidates were rejected, so no existing node's verification record was touched - confirmed on disk after apply-verdicts: damascene still verified/verified, Black Diamond, 90nm, 0.13 um and CMP still provisional with their records intact. The zero is a platform-inheritance zero, argued as such: every channel into this parent runs through the firm's own preceding platform or is a component/substrate/framework of the platform, and the run's documentary standard for intra-firm generation edges (a consumption document with mechanisms named) is met at 20SoC and 16FF+ but not at 28nm - whose own symposium record enumerates discontinuities. The parent's stored record (provisional, admitted at 20SoC, session 54) is unchanged."
+ },
+ "totals_after": {
+  "nodes": 368,
+  "edges": 478,
+  "budget": "368/2000",
+  "expansions_done": 234,
+  "provisional": 351,
+  "verified": 17
+ },
+ "frontier_head_after": [
+  "zur-theorie-der-gesellschaftsspiele-von-neumann-1928-1928",
+  "the-alternate-reality-kit-smith-1986",
+  "urban-s-psychometric-function-and-phi-gamma-hypothesis-1908-1908",
+  "wide-i-o-mobile-dram-standard-jedec-jesd229-2011-2011",
+  "good-turing-frequency-estimation-good-1953-1953"
+ ],
+ "sync_commit": "rides the sync that carries this record; fixed up by the next expansion's record",
+ "notes": "Session 112 closes here (expansions 233-234); session 113 is NOT started, per the session brief. The 28nm node's five recorded mediations from session 54 are ALL DISCHARGED as direct hearings at this expansion: damascene (mediated via the 40nm generation), Black Diamond (fail-closed partial, identity), Intel HKMG (fail-closed partial, demonstration without transfer), TSMC 90nm (mediated via the 40nm generation), TSMC 40nm (fail-closed partial, formation - the expansion's most contestable negative). The 40nm generation now carries the process line's weight: five of this expansion's six mediated rejections name it as mediator, and its own rehearing condition (a TSMC consumption document for 28nm) would reopen all of them in one pass. New carried items: Borel's direct hearing at the von Neumann 1928 node's expansion (from exp-233); Ville-at-TGEB and Morgenstern-1928-at-TGEB rehearing conditions (exp-233); Black Diamond-at-28nm and Intel-HKMG-at-28nm rehearing conditions (this expansion). Frontier head is now the 1928 minimax paper - the game-theory chain's next link is the frontier's head, with Borel's hearing waiting inside it."
+}
