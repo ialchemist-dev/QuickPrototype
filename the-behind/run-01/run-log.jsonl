@@ -21032,3 +21032,98 @@
  "sync_commit": "00bcad0d",
  "brief_correction": "FIX-UP DISCHARGED: exp-266's run-log record rode sync 4ffe4e5e - this expansion's checkpoint (00bcad0d) was built directly on base commit 4ffe4e5e per qp-sync's output, and the run-log blob that commit carries ends with exp-266's record; the carriage owed in exp-266's brief_correction is discharged. This record (exp-267) is appended after checkpoint 00bcad0d and rides the next sync per house pattern; its carriage hash is owed discharge in exp-268's record. Checkpoint verification: qp-sync re-read the remote tree and matched all 3 blob SHAs; independently re-verified against local git hash-object (graph 58d7313d, run-log 4dddd47c, index d3f613d9 - all MATCH). Integrity: pre-apply snapshot run-01/work/pre_hashes_s129.json (403 stored verification records); after this expansion's applies, ALL 403 pre-existing records re-hashed byte-identical (0 changed), incl. both LINK targets of this expansion (PDP-11, Sketchpad), which were omitted from the verification file per the exp-238 lesson. TSV standing note unchanged: stored verification provisional and byte-identical (61e2b441604b, re-verified this session), status field still reads 'verified' from the exp-238 incident; owner decision pending; untouched. Session-129 state at this record: 407 nodes / 524 edges, expansions_done 267, provisional 389 / verified 18; frontier head now Mach (1985) -> McCarthy, ALGOL X data types (1964) -> Wald (1939) -> Bliss, Lectures on the Calculus of Variations (1946) -> Bode & Shannon (1950) -> Cantor 1891 diagonal paper -> point-contact transistor (1947), with Joy (1975) newly queued behind the Design System line. Carried items from this expansion: Joy's re-hearing condition (a Joy or Design System manual contradicting the register-to-stack derivation); the Design System manual remains unlocated after two searches - any future recovery of it reopens this expansion's grounding."
 }
+{
+ "expansion": 268,
+ "parent_id": "mach-rashid-tevanian-1985-1985",
+ "parent_name": "Mach (Rashid & Tevanian, CMU, 1985)",
+ "session": 129,
+ "profile": "v4",
+ "grounding": "Accetta, Baron, Bolosky, Golub, Rashid, Tevanian & Young, 'Mach: A New Kernel Foundation for UNIX Development', USENIX Summer 1986, read IN FULL this session incl. its complete 12-item reference list eyeballed (Aleph, RIG, V, DEMOS, Thoth, Amoeba, Chorus all find-verified ABSENT from it - absence claims rest on the complete legible list, exps 252/254/264/266 pattern); Rashid, 'From RIG to Accent to Mach' (1986) evolution record (the chain RIG -> Accent -> Mach in the author's own words; a secondary record derives Accent from Rochester's Aleph (1979) as well - both recorded, documents govern: Rashid's paper names RIG as Accent's basis, the Aleph derivation is the standard secondary account and is consistent with it); the Tevanian-era Mach project history record (the 4.2BSD re-implementation decision and hosted development, quoted verbatim in the verdicts). Scope stated honestly: the 4.2BSD narrative rests on the project history record corroborated by the parent paper's section 8, not on a 1985 design memorandum - the wart is recorded in 4.2BSD's verification entry.",
+ "scout": {
+  "raw_filed": 12,
+  "distinct_after_resolve": 10,
+  "judge_pairs": 0,
+  "matched_existing": 1,
+  "dropped_year_bound": 2,
+  "note": "MiniLM (sentence-transformers/all-MiniLM-L6-v2) loaded and used for real in resolve; judge queue empty. Two DELIBERATE year-bound filings so their drops are on the record: Matchmaker (1985, the parent's own companion IPC tool - same year, a sibling not an ancestor) and 4.3BSD Unix (1986, the existing node whose interface Mach-1 implemented - the parent's successor configuration, downstream not ancestry; the consumed base was 4.2BSD). PERQ dry-noted at L9 (Accent's platform, never a Mach host). The parallel-multiple tail (Thoth 1979, Amoeba 1983, Chorus 1984) is priced collectively inside DEMOS's evaluation and StarOS (1979) inside Hydra's, per the exp-254/266 pattern."
+ },
+ "admissions": [
+  {
+   "name": "Accent (Rashid & Robertson, CMU, 1981)",
+   "score": 6.0,
+   "kind": "NEW (incorporation + ancestor-modified)",
+   "note": "The working Accent IPC/port system was the artefact the Mach project started from ('Work started with the already functional Accent IPC/port system'); its design - capability-protected ports, VM/IPC integration (Fitzgerald & Rashid: performance comparable to UNIX) - is the parent's conceptual core, extended into the multiprocessor domain with threads and personalities added. Parent paper: 'The design of Mach draws heavily on CMU's previous experience with the Accent network operating system.' Own-version attack answered in verification (different artefact class and problem; derivation language, not version language; Accent published as a distinct system, TOCS 1986, alongside Mach). Provisional: the performance inheritance rests on the team's own study."
+  },
+  {
+   "name": "4.2BSD Unix (CSRG, 1983)",
+   "score": 4.5,
+   "kind": "NEW (SCOPED - consumed-personality channel only)",
+   "note": "Fifth scoped admission (exps 261/264/265/266 pattern). What Mach consumed from 4.2BSD is the system itself as code base and interface: the documented decision to re-implement 'a version of the existing 4.2BSD kernel' on Accent concepts, development hosted as code written directly into the 4.2BSD kernel ('allowing the team to work on the system long before it was complete'), Mach-1's UNIX functionality being that BSD code running under Mach. The architecture channel is expressly REFUSED at this edge (Q6 fail recorded): the design concepts are Accent's, scored at Accent's edge. Attacks run in verification: own-version from the other side (BSD's own next version is 4.3BSD, year-dropped here), mediation via Accent (channels parallel and discriminable - concepts vs code), Q1 viability-vs-impossibility (lands partial, caps the grade). Scope-reopening condition recorded; the scope must never silently widen."
+  }
+ ],
+ "most_contestable_negative": {
+  "name": "RIG, Rochester's Intelligent Gateway (1976)",
+  "score": 2.0,
+  "note": "The highest-scoring rejection of the session and the most contestable: the chain's root in the author's own words ('the design and implementation of Accent was in turn based on experiences gained during the development of RIG'), scored generously for its own field (2.0) - but everything RIG transmitted reached Mach through Accent, the artefact the parent paper names and the system the project started from; the chain is carried by its cited final link, and RIG is absent from the parent paper's complete reference list. A reader who prices lineage by intellectual descent rather than by artefact consumption would admit RIG; the run's discipline prices the consumed artefact."
+ },
+ "other_rejections": [
+  {
+   "name": "Aleph kernel (University of Rochester, 1979)",
+   "score": 1.5,
+   "note": "MEDIATED VIA ACCENT: Accent's documented predecessor (the follow-on fixing Aleph's copy-based communication); its lessons were embodied in Accent's design. Absent from the parent paper's text and complete reference list."
+  },
+  {
+   "name": "Unix (Thompson & Ritchie, 1969)",
+   "score": 1.5,
+   "note": "LINK, priced on edge verdicts only, omitted from the verification file (exp-238 lesson); stored verification hash byte-identical after apply. MEDIATED VIA 4.2BSD: everything the 1969 artefact transmitted arrived as the specific code and interface of the admitted 4.2BSD; the parent paper's citation of Ritchie & Thompson 1974 [12] cites the system's published description as lineage, not consumed code."
+  },
+  {
+   "name": "Hydra (Wulf et al., CMU, 1974)",
+   "score": 1.5,
+   "note": "Tradition channel: the home institution's capability/object tradition, cited by the parent paper as a cluster ([4] Jones object model, [5] Hydra book) that cannot discriminate a consumed mechanism - the capability-protected port is credited by the paper to Accent. StarOS (1979) priced collectively here. Directness partial, fails closed, expressly NOT mediated (no single carrier artefact can be named on the documents; exp-244/266 shape)."
+  },
+  {
+   "name": "V kernel (Cheriton, Stanford, 1983)",
+   "score": 1.5,
+   "note": "Parallel multiple from the Thoth tradition: contemporaneous, uncited in the parent paper's complete reference list, no documented channel to CMU. Ripeness evidence, not ancestry."
+  },
+  {
+   "name": "Carnegie Mellon University (1900)",
+   "score": 1.5,
+   "note": "Carrier institution across three generations (Hydra, SPICE/Accent, Mach); the DARPA sponsorship (ARPA Order No. 4864, contract N00039-85-C-1034, acknowledged in the parent paper) is priced inside this evaluation - funding is not inside the artefact (exp-264). Directness partial, fails closed, expressly NOT mediated."
+  },
+  {
+   "name": "DEMOS (Baskett et al., Los Alamos, 1977)",
+   "score": 1.0,
+   "note": "Earlier independent message-passing realization (Cray-1), no channel, uncited. The collective tail is priced in its evaluation: Thoth (1979), Amoeba (1983), Chorus (1984) - same multiple shape, none cited, none channelled."
+  },
+  {
+   "name": "VAX-11/780 (DEC, 1977)",
+   "score": 1.0,
+   "note": "Proximate platform: Mach's primary host, but the paper's portability claim (same kernel source for VAX and RT PC; one binary image across VAX uniprocessors and multiprocessors) makes the design machine-independent by construction. Hosting is not conduction (exps 248/258/266). Directness partial, fails closed."
+  },
+  {
+   "name": "Matchmaker (Jones, Rashid & Thompson, CMU, 1985)",
+   "score": null,
+   "note": "Filed deliberately and DROPPED BY THE YEAR BOUND at resolve (dated the parent's own year): the parent's companion IPC interface tool - a sibling of the artefact, not its ancestor. Drop on the record per the exp-252/258 pattern."
+  },
+  {
+   "name": "4.3BSD Unix (CSRG, 1986)",
+   "score": null,
+   "note": "Filed deliberately and DROPPED BY THE YEAR BOUND at resolve (1986 > parent 1985): the existing node whose interface Mach-1 implemented with kernel-state threads - the parent's successor configuration, downstream of the parent, not its ancestor. The consumed base was 4.2BSD (admitted, scoped). Drop on the record."
+  }
+ ],
+ "totals_after": {
+  "nodes": 409,
+  "edges": 526,
+  "expansions_done": 268,
+  "candidates_seen_cumulative": 9809,
+  "rejections_recorded_cumulative": 6500,
+  "harvesting_zeros_argued_cumulative": 33,
+  "provisional": 391,
+  "verified": 18,
+  "budget": "409/2000"
+ },
+ "sync_commit": "4adeee92",
+ "brief_correction": "FIX-UP DISCHARGED: exp-267's run-log record rode THIS expansion's checkpoint sync 4adeee92 (built on base 00bcad0d, exp-267's own checkpoint; the run-log blob 65d586fa it carries ends with exp-267's record) - the carriage owed in exp-267's brief_correction is discharged. This record (exp-268) is appended after checkpoint 4adeee92 and rides the next sync per house pattern; its carriage hash is owed discharge in exp-269's record (session 130). Checkpoint verification: qp-sync re-read the remote tree and matched all 3 blob SHAs; independently re-verified against local git hash-object (graph 5e50a7a5, run-log 65d586fa, index a9f12273 - all MATCH). Integrity: after BOTH of session 129's expansions' applies, ALL 403 pre-existing stored verification records (snapshot run-01/work/pre_hashes_s129.json) re-hashed byte-identical (0 changed), incl. this expansion's LINK target Unix (omitted from the verification file per the exp-238 lesson) and both of exp-267's LINK targets. TSV standing note unchanged: stored verification provisional and byte-identical (61e2b441604b, re-verified this session), status field still reads 'verified' from the exp-238 incident; owner decision pending; untouched. SESSION 129 CLOSE: 409 nodes / 526 edges, expansions_done 268, provisional 391 / verified 18, budget 409/2000; cumulative 9,809 candidates seen, 6,500 rejections recorded, 33 argued harvesting zeros, merges 116. Frontier head now: McCarthy, ALGOL X data types (1964) -> Wald (1939) -> Bliss, Lectures on the Calculus of Variations (1946) -> Bode & Shannon (1950) -> Cantor 1891 diagonal paper -> point-contact transistor (1947) -> Accent (1981) -> Joy (1975) -> 4.2BSD (1983). Carried items from this expansion: the 4.2BSD scope-reopening condition; Accent's re-hearing condition (a Mach design document deriving the port/VM design from a different named base); RIG stands as the session's most contestable negative with its discrimination stated on the record."
+}

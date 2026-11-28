@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-11-28T21:50:32+00:00",
-  "expansions_done": 268,
-  "raw_candidates_seen": 9809,
+  "updated_at": "2026-11-28T22:02:19+00:00",
+  "expansions_done": 269,
+  "raw_candidates_seen": 9819,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -40420,6 +40420,50 @@
     "name": "VAX-11/780 (DEC, 1977)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-11-28T21:50:31+00:00"
+   },
+   {
+    "parent_id": "mccarthy-definition-of-new-data-types-in-algol-x-1964-1964",
+    "name": "Lisp (1960)",
+    "reason": "mediated_via: McCarthy, A Basis for a Mathematical Theory of Computation (1961)",
+    "at": "2026-11-28T22:02:14+00:00",
+    "mediated_via": "McCarthy, A Basis for a Mathematical Theory of Computation (1961)"
+   },
+   {
+    "parent_id": "mccarthy-definition-of-new-data-types-in-algol-x-1964-1964",
+    "name": "ALGOL 58 (1958)",
+    "reason": "mediated_via: ALGOL 60 (1960)",
+    "at": "2026-11-28T22:02:14+00:00",
+    "mediated_via": "ALGOL 60 (1960)"
+   },
+   {
+    "parent_id": "mccarthy-definition-of-new-data-types-in-algol-x-1964-1964",
+    "name": "COBOL record structure (1960)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-28T22:02:14+00:00"
+   },
+   {
+    "parent_id": "mccarthy-definition-of-new-data-types-in-algol-x-1964-1964",
+    "name": "FORTRAN EQUIVALENCE statement (1957)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-28T22:02:14+00:00"
+   },
+   {
+    "parent_id": "mccarthy-definition-of-new-data-types-in-algol-x-1964-1964",
+    "name": "CPL (Barron et al., 1963)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-28T22:02:14+00:00"
+   },
+   {
+    "parent_id": "mccarthy-definition-of-new-data-types-in-algol-x-1964-1964",
+    "name": "Church, The Calculi of Lambda-Conversion / simple theory of types (1940)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-28T22:02:14+00:00"
+   },
+   {
+    "parent_id": "mccarthy-definition-of-new-data-types-in-algol-x-1964-1964",
+    "name": "IFIP Working Group 2.1 on ALGOL (1960)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-28T22:02:14+00:00"
    }
   ]
  },
@@ -42896,7 +42940,9 @@
   "algol-60-1960": {
    "id": "algol-60-1960",
    "name": "ALGOL 60",
-   "aliases": [],
+   "aliases": [
+    "ALGOL 60 (1960)"
+   ],
    "year": 1960,
    "domain": "programming languages",
    "type": "method",
@@ -42924,6 +42970,10 @@
     {
      "title": "Hoare, Record Handling, ALGOL Bulletin 21.3.6 (Nov 1965) / WG 2.1 Working Paper (Oct 1965), full text read this session",
      "url": "http://archive.computerhistory.org/resources/text/algol/ACM_Algol_bulletin/1061032/p39-hoare.pdf"
+    },
+    {
+     "title": "McCarthy, 'Definition of new data types in ALGOL X', ALGOL Bulletin No. 18 (Oct 1964), AB18.3.12, pp.45-46",
+     "url": "https://archive.computerhistory.org/resources/text/algol/algol_bulletin/A18/A18P45.GIF"
     }
    ],
    "verification": {
@@ -51600,7 +51650,7 @@
    "prior_state": "ALGOL 60's fixed scalar types and arrays; structured values simulated by parallel arrays and conventions.",
    "status": "provisional",
    "depth": 8,
-   "expanded": false,
+   "expanded": true,
    "priority": 5.0,
    "sources": [
     {
@@ -52340,6 +52390,35 @@
    },
    "merged_into": null,
    "created_at": "2026-11-28T21:50:31+00:00"
+  },
+  "mccarthy-a-basis-for-a-mathematical-theory-of-computation-19-1961": {
+   "id": "mccarthy-a-basis-for-a-mathematical-theory-of-computation-19-1961",
+   "name": "McCarthy, A Basis for a Mathematical Theory of Computation (1961)",
+   "aliases": [],
+   "year": 1961,
+   "domain": "programming language theory",
+   "type": "paper",
+   "definition": "McCarthy's 1961 paper (published in Braffort & Hirschberg, Computer Programming and Formal Systems, 1963) laying out a mathematical theory of computation: recursive function definitions over data spaces, with s.2.6 generating new data spaces from old by Cartesian product and direct (tagged) union - the mathematical originals of the product and sum type constructions.",
+   "bottleneck": "Before 1961, there was no mathematical account of how new kinds of data are generated from old ones: a programming-language designer wanting user-defined compound types had machine storage layouts and ad hoc record formats, but no construction kit - no defined operations that produce a new data space from given ones, with defined elements and defined access.",
+   "leap": "In s.2.6 of 'A Basis for a Mathematical Theory of Computation' (1961), McCarthy defines exactly two ways of generating new data spaces from existing ones: the Cartesian product A x B, whose elements are ordered pairs, and the direct union A + B, the union of two non-intersecting sets whose elements are subscripted with the set they come from so the source of any element is always recoverable - the product and sum constructions stated as mathematics, three years before they were proposed as language declarations.",
+   "prior_state": "Data as machine words and storage overlays; compound data as fixed record formats in business languages; no generative theory of data spaces.",
+   "status": "provisional",
+   "depth": 9,
+   "expanded": false,
+   "priority": 5.5,
+   "sources": [
+    {
+     "title": "Hillel Wayne, 'A Very Early History of Algebraic Data Types', hillelwayne.com",
+     "url": "https://www.hillelwayne.com/post/algdt-history/"
+    }
+   ],
+   "verification": {
+    "outcome": "provisional",
+    "notes": "Admitted at exp-269 (McCarthy ALGOL X data types expansion), grade 5.5, NEW node. Channel: author-carriage + ancestor-modified - s.2.6 of the 1961 paper defines exactly two ways of generating new data spaces (Cartesian product A x B; direct union A + B of non-intersecting sets, elements subscripted with their source set), and the 1964 note restates both as language declarations (cartesian: projections + constructor; union: labelling-forced disjointness, discriminant d, injections, guarded extractions - the 1961 subscript made syntactic). Attacks run: (1) Mediation via set theory - the constructions ARE set operations, but generic mathematics is the answer's shape, not an input (exp-264); the operative artefact is this formulation of them for computation, and the parent works from it. (2) Mediation via Lisp - the author's data thinking also lives in Lisp, but the note contains no Lisp mechanism and the lineage record routes the constructions through the 1961 text; Lisp was rejected at this same expansion as mediated via THIS node, and its direct hearing belongs to this node's own expansion. (3) Self-carriage discount - scored on merits per the standing pattern (passed exps 242/243/265/267): the channel is total but the artefact is a distinct, prior, published formulation, not the parent's own earlier draft (contrast the exp-259/266 own-version refusals, where the candidate was the parent's substance in an earlier binding; here the genus itself changes - mathematics to language design - which is the ancestor-modified shape). WART, recorded: the 1961 paper's text was priced through Wayne's history quoting s.2.6 verbatim plus the parent text read in full; the Basis paper itself was not independently read cover to cover this session. Re-hearing condition: a reading of the Basis paper showing s.2.6's constructions absent or materially different reopens this edge.",
+    "at": "2026-11-28T22:02:19+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-11-28T22:02:14+00:00"
   }
  },
  "edges": [
@@ -103896,6 +103975,200 @@
     "mediator": null,
     "evidence": "Mach history record (the re-implementation decision and hosted development, verbatim); Mach 1986 section 8 (Mach 'supplants most of the basic system interface functions of the UNIX 4.3BSD kernel', its functions provided by kernel-state threads - the configuration the 4.2 line grew into)."
    }
+  },
+  {
+   "predecessor_id": "mccarthy-a-basis-for-a-mathematical-theory-of-computation-19-1961",
+   "successor_id": "mccarthy-definition-of-new-data-types-in-algol-x-1964-1964",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "The 1961 constructions flipped an expressibility impossibility: before them there was no defined way to SAY what a new kind of data is, generated from known kinds; after them, any compound datum is a product, any alternative datum a tagged union, recursively. The parent's whole proposal is this flip restated as syntax.",
+     "source": "McCarthy, 'Definition of new data types in ALGOL X', ALGOL Bulletin No. 18 (Oct 1964), AB18.3.12, pp.45-46 (read in full, CHM page images)",
+     "falsification": "Dies if an earlier generative account of data spaces (two named constructions with element discipline) is produced."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "The constructions unblocked the parent's design space entire: the note's three declarations are cartesian (product), union (sum) and overload (operators over the generated types) - the 1961 pair plus its arithmetic. Nothing else in the note needs another source.",
+     "source": "McCarthy, 'Definition of new data types in ALGOL X', ALGOL Bulletin No. 18 (Oct 1964), AB18.3.12, pp.45-46 (read in full, CHM page images)",
+     "falsification": "Dies if the note's declarations are shown derived from a different named construction kit."
+    },
+    "Q3": {
+     "verdict": "partial",
+     "evidence": "Set theory offered products and disjoint unions for a century, but as generic mathematics, not as a data-space generation discipline stated for computation; the necessity scored is of this formulation, not of the underlying set operations - partial.",
+     "source": "McCarthy, 'Definition of new data types in ALGOL X', ALGOL Bulletin No. 18 (Oct 1964), AB18.3.12, pp.45-46 (read in full, CHM page images)",
+     "falsification": "Dies if the parent is shown to work from a set-theory text directly rather than the 1961 formulation."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "No order-of-magnitude cost collapse is claimed; the gain is design cost - a type system for a new language becomes two constructions instead of an enumeration - scored partial.",
+     "source": "McCarthy, 'Definition of new data types in ALGOL X', ALGOL Bulletin No. 18 (Oct 1964), AB18.3.12, pp.45-46 (read in full, CHM page images)",
+     "falsification": "Dies if the design-cost claim is shown illusory (e.g. the constructions sufficed for nothing beyond the note's examples)."
+    },
+    "Q5": {
+     "verdict": "fail",
+     "evidence": "No measured quantity registers the effect; the constructions are definitions, not measurements.",
+     "source": "McCarthy, 'Definition of new data types in ALGOL X', ALGOL Bulletin No. 18 (Oct 1964), AB18.3.12, pp.45-46 (read in full, CHM page images)",
+     "falsification": "Dies if a 1961 measurement is shown to be the parent's inheritance."
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "The 1961 paper supplies the parent's explanatory model entire: a data type IS a space generated from simpler spaces by product and union. The note teaches its declarations in exactly those terms.",
+     "source": "McCarthy, 'Definition of new data types in ALGOL X', ALGOL Bulletin No. 18 (Oct 1964), AB18.3.12, pp.45-46 (read in full, CHM page images)",
+     "falsification": "Dies if the parent's model is shown to come from a different source's vocabulary (e.g. a type theory)."
+    },
+    "Q7": {
+     "verdict": "pass",
+     "evidence": "The constructions are precisely a composability interface: generated spaces are themselves inputs to further generation, so arbitrary compound types compose from simple ones without new machinery - the property the parent's declarations exist to expose to programmers.",
+     "source": "McCarthy, 'Definition of new data types in ALGOL X', ALGOL Bulletin No. 18 (Oct 1964), AB18.3.12, pp.45-46 (read in full, CHM page images)",
+     "falsification": "Dies if the constructions are shown non-compositional in the 1961 text."
+    },
+    "Q8": {
+     "verdict": "pass",
+     "evidence": "The constructions crossed domains at the parent: from a mathematical theory of computation (1961) into the declaration system of a programming language (1964) - the crossing is the parent's own act and the edge records it.",
+     "source": "McCarthy, 'Definition of new data types in ALGOL X', ALGOL Bulletin No. 18 (Oct 1964), AB18.3.12, pp.45-46 (read in full, CHM page images)",
+     "falsification": "Dies if the 1961 constructions are shown to have been stated as language design already."
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "Having the constructions pre-formed let the note be two pages: statement, not search. An iteration-speed inheritance of the author's own prior work - partial.",
+     "source": "McCarthy, 'Definition of new data types in ALGOL X', ALGOL Bulletin No. 18 (Oct 1964), AB18.3.12, pp.45-46 (read in full, CHM page images)",
+     "falsification": "Dies if the note's brevity is shown unrelated to the prior formulation."
+    },
+    "Q10": {
+     "verdict": "fail",
+     "evidence": "The 1961 paper displaced no incumbent practice; it was a theory paper whose constructions waited for the parent to become design.",
+     "source": "McCarthy, 'Definition of new data types in ALGOL X', ALGOL Bulletin No. 18 (Oct 1964), AB18.3.12, pp.45-46 (read in full, CHM page images)",
+     "falsification": "Dies if a pre-1964 displacement by the Basis paper is documented."
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "This is the trunk link of the ADT lineage as the secondary record itself tells it: Wayne's history of algebraic data types runs 1961 Basis -> 1964 ALGOL X note -> Hoare -> Landin -> the modern sum/product type. The parent's own child (Hoare's record classes, exp-253) hangs from the parent; the 1961 paper is what the parent hangs from.",
+     "source": "McCarthy, 'Definition of new data types in ALGOL X', ALGOL Bulletin No. 18 (Oct 1964), AB18.3.12, pp.45-46 (read in full, CHM page images)",
+     "falsification": "Dies if the lineage is shown to pass through a different intermediate artefact."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "Product and sum are now the permanent baseline of type design; as a claim about irreversibility from 1961 alone, partial - the permanence was earned by the descendants.",
+     "source": "McCarthy, 'Definition of new data types in ALGOL X', ALGOL Bulletin No. 18 (Oct 1964), AB18.3.12, pp.45-46 (read in full, CHM page images)",
+     "falsification": "Dies if the constructions are shown abandoned by the line after the parent."
+    }
+   },
+   "score": 5.5,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-11-28T22:02:14+00:00",
+   "leap": {
+    "prior_state": "Data as machine words and storage overlays; compound data as fixed record formats in business languages; no generative theory of data spaces.",
+    "jump": "McCarthy's 1961 paper generates new data spaces from old by exactly two constructions - Cartesian product and tagged direct union - the mathematical originals of product and sum types.",
+    "date": 1961
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove the 1961 formulation and the 1964 note loses its content: the note's cartesian declaration is the 1961 Cartesian product of data spaces (same construction, same worked example family - compound quantities built from components, with projections), and its union declaration is the 1961 direct union with the tagging discipline made syntactic (components 'forced to be disjoint by labelling them', a discriminant function d, injections and guarded extractions - the 1961 subscript that records which set an element came from, turned into a run-time discriminant). The channel is author-carriage plus ancestor-modification: the same person carries his own two constructions from a theory of computation into the declaration system of a programming language, modifying each (product gains named projections and a constructor; union gains labelled disjointness and guarded extraction). No third artefact intervenes: the parent note cites nothing, and the secondary record (Wayne's history, quoting both texts) routes the constructions through 1961, not through Lisp, COBOL or any language implementation.",
+    "mediator": null,
+    "evidence": "Wayne's history quoting Basis s.2.6 ('There are two ways of generating new data spaces from existing ones... The cartesian product A x B... The direct union... is the union of two non-intersecting sets'); the parent text (cartesian declaration a = t1 x ... x tk with projections b_i and constructor c; union declaration with labelling, discriminant d, injections b_i, extractions c_i under conditional guards)."
+   }
+  },
+  {
+   "predecessor_id": "algol-60-1960",
+   "successor_id": "mccarthy-definition-of-new-data-types-in-algol-x-1964-1964",
+   "verdicts": {
+    "Q1": {
+     "verdict": "partial",
+     "evidence": "The impossibility flipped is institutional-technical: without a single standard language there is nothing for a type-extension proposal to attach to. Scored partial: the flip is the existence of the shared object, not of the type idea.",
+     "source": "McCarthy, 'Definition of new data types in ALGOL X', ALGOL Bulletin No. 18 (Oct 1964), AB18.3.12, pp.45-46 (read in full, CHM page images)",
+     "falsification": "Dies if the note is shown addressed to a different base language."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "ALGOL 60 unblocked the parent's space: its declaration system is the exact surface the note extends, and its successor process is the venue that made the note a design act rather than a remark.",
+     "source": "McCarthy, 'Definition of new data types in ALGOL X', ALGOL Bulletin No. 18 (Oct 1964), AB18.3.12, pp.45-46 (read in full, CHM page images)",
+     "falsification": "Dies if the note's declarations are shown framed against another language's system."
+    },
+    "Q3": {
+     "verdict": "partial",
+     "evidence": "A proposal could in principle have been framed for another language; the documents frame it for ALGOL X over ALGOL 60 - necessity argued from the record, partial.",
+     "source": "McCarthy, 'Definition of new data types in ALGOL X', ALGOL Bulletin No. 18 (Oct 1964), AB18.3.12, pp.45-46 (read in full, CHM page images)",
+     "falsification": "Dies if a parallel framing for a different base is documented."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "The standard collapsed the cost of design discourse - one Report instead of per-machine dialects - but no measured collapse is the parent's inheritance; partial.",
+     "source": "McCarthy, 'Definition of new data types in ALGOL X', ALGOL Bulletin No. 18 (Oct 1964), AB18.3.12, pp.45-46 (read in full, CHM page images)",
+     "falsification": "Dies if the standardization is shown irrelevant to the note."
+    },
+    "Q5": {
+     "verdict": "fail",
+     "evidence": "No measured quantity of ALGOL 60's registers the parent's effect.",
+     "source": "McCarthy, 'Definition of new data types in ALGOL X', ALGOL Bulletin No. 18 (Oct 1964), AB18.3.12, pp.45-46 (read in full, CHM page images)",
+     "falsification": "Dies if an ALGOL 60 metric is carried as the parent's claim."
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "ALGOL 60 supplies the frame the parent thinks in: quantities have declared types, programs are built from declarations and procedures - the note's question (what may a declaration declare?) is ALGOL 60's question extended.",
+     "source": "McCarthy, 'Definition of new data types in ALGOL X', ALGOL Bulletin No. 18 (Oct 1964), AB18.3.12, pp.45-46 (read in full, CHM page images)",
+     "falsification": "Dies if the parent's framing vocabulary is shown to be another system's."
+    },
+    "Q7": {
+     "verdict": "pass",
+     "evidence": "The declaration is precisely a composability interface: declare a thing once, use it everywhere without its internals. The parent's cartesian/union declarations are new entries in exactly this interface.",
+     "source": "McCarthy, 'Definition of new data types in ALGOL X', ALGOL Bulletin No. 18 (Oct 1964), AB18.3.12, pp.45-46 (read in full, CHM page images)",
+     "falsification": "Dies if ALGOL declarations are shown not to function as such an interface in the parent."
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "ALGOL 60 crossed every domain boundary of its era (the international scientific language); the parent inherits the reach, partial.",
+     "source": "McCarthy, 'Definition of new data types in ALGOL X', ALGOL Bulletin No. 18 (Oct 1964), AB18.3.12, pp.45-46 (read in full, CHM page images)",
+     "falsification": "Dies if the note's audience is shown purely local."
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "A fixed Report let design proposals be two-page deltas against a known text - an iteration-speed inheritance, partial.",
+     "source": "McCarthy, 'Definition of new data types in ALGOL X', ALGOL Bulletin No. 18 (Oct 1964), AB18.3.12, pp.45-46 (read in full, CHM page images)",
+     "falsification": "Dies if the note is shown to re-derive its base rather than amend it."
+    },
+    "Q10": {
+     "verdict": "fail",
+     "evidence": "At this parent ALGOL 60 displaces nothing; it is itself the thing being succeeded.",
+     "source": "McCarthy, 'Definition of new data types in ALGOL X', ALGOL Bulletin No. 18 (Oct 1964), AB18.3.12, pp.45-46 (read in full, CHM page images)",
+     "falsification": "Dies if a displacement by ALGOL 60 is the parent's mechanism."
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "ALGOL 60 is the trunk of the line the parent belongs to: ALGOL 58 -> ALGOL 60 -> ALGOL X process -> the parent note; the note's own child at exp-253 (Hoare's record handling) continues the same trunk.",
+     "source": "McCarthy, 'Definition of new data types in ALGOL X', ALGOL Bulletin No. 18 (Oct 1964), AB18.3.12, pp.45-46 (read in full, CHM page images)",
+     "falsification": "Dies if the parent's line is shown to descend from a different language standard."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "The declared-type discipline ALGOL 60 standardized never left language design; as a 1964-edge claim, partial.",
+     "source": "McCarthy, 'Definition of new data types in ALGOL X', ALGOL Bulletin No. 18 (Oct 1964), AB18.3.12, pp.45-46 (read in full, CHM page images)",
+     "falsification": "Dies if the discipline is shown abandoned by the line."
+    }
+   },
+   "score": 5.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-11-28T22:02:14+00:00",
+   "leap": {
+    "prior_state": "ALGOL 58 and machine dialects (FORTRAN, FLOW-MATIC): no shared declaration discipline, no successor process, types as storage classes.",
+    "jump": "ALGOL 60's Report made one declared-type language the international standard and the object every later ALGOL-line design - including the parent - amends.",
+    "date": 1960
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove ALGOL 60 and the parent has no object: the note is a proposal inside the ALGOL X process, and ALGOL X is defined as ALGOL 60's successor; the note's declarations are amendments to ALGOL 60's declaration system (which declares only simple quantities and arrays), written in its idiom (declarations, procedures with parameters, conditional expressions guarding the union extractions). The channel is the base-text relation (the exp-253 shape: the base text a paper amends clause by clause is consumed) - here the amendment is of the declaration system itself. The constructions the amendments ADD are not ALGOL 60's; they are scored at the 1961 Basis edge (5.5). What ALGOL 60 supplies is the language being amended, the declaration machinery being extended, and the process that commissioned the amendment.",
+    "mediator": null,
+    "evidence": "The parent text (a facility 'in ALGOL X' for defining new types; cartesian/union/overload framed as declarations alongside ALGOL's existing ones); the ALGOL X process record (WG 2.1's successor process for ALGOL 60)."
+   }
   }
  ],
  "merge_log": [
@@ -105290,6 +105563,30 @@
     "cosine": 0.7596
    },
    "reason": "Same artefact, same year, same maker: the candidate is the Xerox Alto workstation the existing node records."
+  },
+  {
+   "at": "2026-11-28T22:00:03+00:00",
+   "from_id": "cand:ALGOL 60 (1960)",
+   "into_id": "algol-60-1960",
+   "signals": [
+    "judge"
+   ],
+   "scores": {
+    "cosine": 0.8306
+   },
+   "reason": "Same artefact: the candidate is the 1960 Revised Report language (Naur et al.) whose declaration system the parent amends; the existing node is that same language under its short name. Same year (1960), same definition substance (block structure, lexical scope, the Report's language). The candidate card's emphasis on the declaration system is this expansion's angle, not a different artefact."
+  },
+  {
+   "at": "2026-11-28T22:00:03+00:00",
+   "from_id": "cand:Lisp (1960)",
+   "into_id": "lisp-1960",
+   "signals": [
+    "judge"
+   ],
+   "scores": {
+    "cosine": 0.7839
+   },
+   "reason": "Same artefact: the candidate is McCarthy's 1960 Lisp (S-expressions, conditional expressions, recursive functions); the existing node is that same language, its stored definition citing the same CACM 1960 paper. The candidate card's emphasis on the universal data form is this expansion's angle, not a different artefact."
   }
  ],
  "expansions": {
@@ -442532,6 +442829,467 @@
     "prefiltered": []
    },
    "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "mccarthy-definition-of-new-data-types-in-algol-x-1964-1964": {
+   "raw_candidates": [
+    {
+     "name": "McCarthy, A Basis for a Mathematical Theory of Computation (1961)",
+     "year": 1961,
+     "domain": "programming language theory",
+     "lens": "L20",
+     "causal_claim": "The parent's two constructions are this paper's two constructions, carried by the same author from mathematics into language design: s.2.6 of the 1961 paper defines exactly two ways of generating new data spaces from existing ones - the Cartesian product A x B and the direct union A + B, the union of two non-intersecting sets whose elements are subscripted with the set they come from (the tagging discipline the 1964 'union' declaration enforces by labelling). The 1964 note turns both into declarations (cartesian, union) of a programming language.",
+     "source_title": "Hillel Wayne, 'A Very Early History of Algebraic Data Types', hillelwayne.com",
+     "source_url": "https://www.hillelwayne.com/post/algdt-history/",
+     "type": "paper",
+     "definition": "McCarthy's 1961 paper (published in Braffort & Hirschberg, Computer Programming and Formal Systems, 1963) laying out a mathematical theory of computation: recursive function definitions over data spaces, with s.2.6 generating new data spaces from old by Cartesian product and direct (tagged) union - the mathematical originals of the product and sum type constructions."
+    },
+    {
+     "name": "ALGOL 60 (1960)",
+     "year": 1960,
+     "domain": "programming languages",
+     "lens": "L1",
+     "causal_claim": "The parent is a proposal to amend the ALGOL line: ALGOL X is the designated successor to ALGOL 60, and the note's declarations extend ALGOL 60's declaration system (type declarations for simple quantities) to user-defined compound types; the note presupposes and operates on ALGOL 60's language machinery (declarations, procedures, conditional expressions) throughout.",
+     "source_title": "McCarthy, 'Definition of new data types in ALGOL X', ALGOL Bulletin No. 18 (Oct 1964), AB18.3.12, pp.45-46",
+     "source_url": "https://archive.computerhistory.org/resources/text/algol/algol_bulletin/A18/A18P45.GIF",
+     "type": "other",
+     "definition": "The 1960 Revised Report language: block structure, lexical scope, recursive procedures, and a declaration system limited to simple types (integer, real, Boolean, arrays) - the base language whose successor process (ALGOL X) the parent addresses."
+    },
+    {
+     "name": "Lisp (1960)",
+     "year": 1960,
+     "domain": "programming languages",
+     "lens": "L2",
+     "causal_claim": "Filed so the gate can price the author's own other system: Lisp (same author, 1960) offered universal symbolic data (S-expressions) rather than user-defined types; the question is whether anything of Lisp's data mechanism reaches the parent, or whether the parent's typed constructions arrive only through the author's 1961 mathematical formulation.",
+     "source_title": "Hillel Wayne, 'A Very Early History of Algebraic Data Types', hillelwayne.com",
+     "source_url": "https://www.hillelwayne.com/post/algdt-history/",
+     "type": "other",
+     "definition": "McCarthy's 1960 list-processing language: one universal data form (the S-expression), conditional expressions and recursive functions over it - the untyped alternative to the parent's declared-type approach, from the same author."
+    },
+    {
+     "name": "ALGOL 58 (1958)",
+     "year": 1958,
+     "domain": "programming languages",
+     "lens": "L1",
+     "causal_claim": "Filed so the gate can price the earlier form of the base language: ALGOL 58 (IAL) is ALGOL 60's predecessor; any channel from it to the parent would run through ALGOL 60, which superseded it as the line's standard form.",
+     "source_title": "McCarthy, 'Definition of new data types in ALGOL X', ALGOL Bulletin No. 18 (Oct 1964), AB18.3.12, pp.45-46",
+     "source_url": "https://archive.computerhistory.org/resources/text/algol/algol_bulletin/A18/A18P45.GIF",
+     "type": "other",
+     "definition": "The 1958 International Algebraic Language, the Zurich/GAMM-ACM preliminary design that ALGOL 60 revised and replaced as the canonical ALGOL."
+    },
+    {
+     "name": "COBOL record structure (1960)",
+     "year": 1960,
+     "domain": "programming languages",
+     "lens": "L7",
+     "causal_claim": "Filed as the incumbent compound-data practice: COBOL's data division (1960) let programmers declare hierarchical record structures with named fields years before the parent - the question is whether any documented channel runs from business data processing practice into this ALGOL design note.",
+     "source_title": "Hillel Wayne, 'A Very Early History of Algebraic Data Types', hillelwayne.com",
+     "source_url": "https://www.hillelwayne.com/post/algdt-history/",
+     "type": "other",
+     "definition": "COBOL's 1960 data description: level-numbered record hierarchies with named elementary fields - the era's working compound-data mechanism, in the commercial rather than the ALGOL/scientific line."
+    },
+    {
+     "name": "FORTRAN EQUIVALENCE statement (1957)",
+     "year": 1957,
+     "domain": "programming languages",
+     "lens": "L7",
+     "causal_claim": "Filed as the defined-against incumbent for the parent's union: FORTRAN's EQUIVALENCE (1957) overlays distinct variables on the same storage - untagged, unchecked sharing - which retrospective accounts of the parent's union declaration frame as exactly the unsafe practice a labelled disjoint union with a discriminant replaces. Filed so the gate can price a defined-against relation on the record.",
+     "source_title": "Hillel Wayne, 'A Very Early History of Algebraic Data Types', hillelwayne.com",
+     "source_url": "https://www.hillelwayne.com/post/algdt-history/",
+     "type": "other",
+     "definition": "FORTRAN's storage-overlay declaration: two or more variables declared EQUIVALENT share memory, with no tag recording which interpretation is live - the era's only union-like device, and an unsafe one."
+    },
+    {
+     "name": "CPL (Barron et al., 1963)",
+     "year": 1963,
+     "domain": "programming languages",
+     "lens": "L2",
+     "causal_claim": "Filed as the parallel multiple: CPL (Cambridge/London, 1963) was the era's other ambitious ALGOL-line design effort; the question is whether any junction connects its data facilities to the parent's declarations, or whether the two are independent contemporaneous designs in the same problem space.",
+     "source_title": "Hillel Wayne, 'A Very Early History of Algebraic Data Types', hillelwayne.com",
+     "source_url": "https://www.hillelwayne.com/post/algdt-history/",
+     "type": "other",
+     "definition": "The Combined Programming Language (Barron, Buxton, Hartley, Nixon & Strachey, 1963): a large ALGOL-descended design from Cambridge and London, CPL's ambition contemporaneous with the ALGOL X discussions."
+    },
+    {
+     "name": "Church, The Calculi of Lambda-Conversion / simple theory of types (1940)",
+     "year": 1940,
+     "domain": "mathematical logic",
+     "lens": "L5",
+     "causal_claim": "Filed as the theoretical anticipation: Church's simple theory of types (1940) is the foundational typed formalism of the century; the question is whether the parent's type constructions descend from it by any documented channel, or whether they arrive through the author's own 1961 set-theoretic formulation (data spaces as sets, product and union as set constructions).",
+     "source_title": "Hillel Wayne, 'A Very Early History of Algebraic Data Types', hillelwayne.com",
+     "source_url": "https://www.hillelwayne.com/post/algdt-history/",
+     "type": "paper",
+     "definition": "Church's 1940 formulation of the simple theory of types: a hierarchy of types over individuals and functions, the reference typed system for mathematical logic - types as a logical discipline, not as data-space constructions a programmer declares."
+    },
+    {
+     "name": "IFIP Working Group 2.1 on ALGOL (1960)",
+     "year": 1960,
+     "domain": "institutions",
+     "lens": "L13",
+     "causal_claim": "Filed as the venue/formation candidate: WG 2.1 owns the ALGOL language and ran the ALGOL X successor process to which the parent is a contribution (published in the Bulletin the WG's community maintained); the question is whether the institution supplied any mechanism of the parent's design, or only the arena and the requirement.",
+     "source_title": "McCarthy, 'Definition of new data types in ALGOL X', ALGOL Bulletin No. 18 (Oct 1964), AB18.3.12, pp.45-46",
+     "source_url": "https://archive.computerhistory.org/resources/text/algol/algol_bulletin/A18/A18P45.GIF",
+     "type": "other",
+     "definition": "IFIP's working group for ALGOL (founded 1960): custodian of ALGOL 60 and sponsor of the successor-language process (ALGOL X, later ALGOL 68) - the institutional frame inside which the parent's proposal was made."
+    },
+    {
+     "name": "Hoare, Case expressions (ALGOL Bulletin No. 18, 1964)",
+     "year": 1964,
+     "domain": "programming languages",
+     "lens": "L2",
+     "causal_claim": "Deliberate same-year filing (the exp-258/268 pattern): Hoare's 'Case expressions' is item AB18.3.7 of the SAME issue of the ALGOL Bulletin as the parent (AB18.3.12) - the discriminated-union companion piece (selection over labelled alternatives) in the same design conversation. Filed so its year-bound drop is on the record; direction and simultaneity are the gate's to note, not a scout's to hide.",
+     "source_title": "McCarthy, 'Definition of new data types in ALGOL X', ALGOL Bulletin No. 18 (Oct 1964), AB18.3.12, pp.45-46",
+     "source_url": "https://archive.computerhistory.org/resources/text/algol/algol_bulletin/A18/A18P45.GIF",
+     "type": "paper",
+     "definition": "Hoare's October 1964 ALGOL Bulletin proposal for case expressions - selection on a discriminant - the consumption-side companion to the parent's union declaration, published five items earlier in the same issue."
+    }
+   ],
+   "resolution": {
+    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+    "distinct": [
+     {
+      "cand_id": "mccarthy-a-basis-for-a-mathematical-theory-of-computation-19-1961",
+      "candidate": {
+       "name": "McCarthy, A Basis for a Mathematical Theory of Computation (1961)",
+       "year": 1961,
+       "domain": "programming language theory",
+       "lens": "L20",
+       "causal_claim": "The parent's two constructions are this paper's two constructions, carried by the same author from mathematics into language design: s.2.6 of the 1961 paper defines exactly two ways of generating new data spaces from existing ones - the Cartesian product A x B and the direct union A + B, the union of two non-intersecting sets whose elements are subscripted with the set they come from (the tagging discipline the 1964 'union' declaration enforces by labelling). The 1964 note turns both into declarations (cartesian, union) of a programming language.",
+       "source_title": "Hillel Wayne, 'A Very Early History of Algebraic Data Types', hillelwayne.com",
+       "source_url": "https://www.hillelwayne.com/post/algdt-history/",
+       "type": "paper",
+       "definition": "McCarthy's 1961 paper (published in Braffort & Hirschberg, Computer Programming and Formal Systems, 1963) laying out a mathematical theory of computation: recursive function definitions over data spaces, with s.2.6 generating new data spaces from old by Cartesian product and direct (tagged) union - the mathematical originals of the product and sum type constructions."
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "McCarthy, A Basis for a Mathematical Theory of Computation (1961)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "algol-60-1960-1960",
+      "candidate": {
+       "name": "ALGOL 60 (1960)",
+       "year": 1960,
+       "domain": "programming languages",
+       "lens": "L1",
+       "causal_claim": "The parent is a proposal to amend the ALGOL line: ALGOL X is the designated successor to ALGOL 60, and the note's declarations extend ALGOL 60's declaration system (type declarations for simple quantities) to user-defined compound types; the note presupposes and operates on ALGOL 60's language machinery (declarations, procedures, conditional expressions) throughout.",
+       "source_title": "McCarthy, 'Definition of new data types in ALGOL X', ALGOL Bulletin No. 18 (Oct 1964), AB18.3.12, pp.45-46",
+       "source_url": "https://archive.computerhistory.org/resources/text/algol/algol_bulletin/A18/A18P45.GIF",
+       "type": "other",
+       "definition": "The 1960 Revised Report language: block structure, lexical scope, recursive procedures, and a declaration system limited to simple types (integer, real, Boolean, arrays) - the base language whose successor process (ALGOL X) the parent addresses."
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "ALGOL 60 (1960)"
+      ],
+      "matched_node_id": "algol-60-1960",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "lisp-1960-1960",
+      "candidate": {
+       "name": "Lisp (1960)",
+       "year": 1960,
+       "domain": "programming languages",
+       "lens": "L2",
+       "causal_claim": "Filed so the gate can price the author's own other system: Lisp (same author, 1960) offered universal symbolic data (S-expressions) rather than user-defined types; the question is whether anything of Lisp's data mechanism reaches the parent, or whether the parent's typed constructions arrive only through the author's 1961 mathematical formulation.",
+       "source_title": "Hillel Wayne, 'A Very Early History of Algebraic Data Types', hillelwayne.com",
+       "source_url": "https://www.hillelwayne.com/post/algdt-history/",
+       "type": "other",
+       "definition": "McCarthy's 1960 list-processing language: one universal data form (the S-expression), conditional expressions and recursive functions over it - the untyped alternative to the parent's declared-type approach, from the same author."
+      },
+      "members": [
+       2
+      ],
+      "member_names": [
+       "Lisp (1960)"
+      ],
+      "matched_node_id": "lisp-1960",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "algol-58-1958-1958",
+      "candidate": {
+       "name": "ALGOL 58 (1958)",
+       "year": 1958,
+       "domain": "programming languages",
+       "lens": "L1",
+       "causal_claim": "Filed so the gate can price the earlier form of the base language: ALGOL 58 (IAL) is ALGOL 60's predecessor; any channel from it to the parent would run through ALGOL 60, which superseded it as the line's standard form.",
+       "source_title": "McCarthy, 'Definition of new data types in ALGOL X', ALGOL Bulletin No. 18 (Oct 1964), AB18.3.12, pp.45-46",
+       "source_url": "https://archive.computerhistory.org/resources/text/algol/algol_bulletin/A18/A18P45.GIF",
+       "type": "other",
+       "definition": "The 1958 International Algebraic Language, the Zurich/GAMM-ACM preliminary design that ALGOL 60 revised and replaced as the canonical ALGOL."
+      },
+      "members": [
+       3
+      ],
+      "member_names": [
+       "ALGOL 58 (1958)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "cobol-record-structure-1960-1960",
+      "candidate": {
+       "name": "COBOL record structure (1960)",
+       "year": 1960,
+       "domain": "programming languages",
+       "lens": "L7",
+       "causal_claim": "Filed as the incumbent compound-data practice: COBOL's data division (1960) let programmers declare hierarchical record structures with named fields years before the parent - the question is whether any documented channel runs from business data processing practice into this ALGOL design note.",
+       "source_title": "Hillel Wayne, 'A Very Early History of Algebraic Data Types', hillelwayne.com",
+       "source_url": "https://www.hillelwayne.com/post/algdt-history/",
+       "type": "other",
+       "definition": "COBOL's 1960 data description: level-numbered record hierarchies with named elementary fields - the era's working compound-data mechanism, in the commercial rather than the ALGOL/scientific line."
+      },
+      "members": [
+       4
+      ],
+      "member_names": [
+       "COBOL record structure (1960)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "fortran-equivalence-statement-1957-1957",
+      "candidate": {
+       "name": "FORTRAN EQUIVALENCE statement (1957)",
+       "year": 1957,
+       "domain": "programming languages",
+       "lens": "L7",
+       "causal_claim": "Filed as the defined-against incumbent for the parent's union: FORTRAN's EQUIVALENCE (1957) overlays distinct variables on the same storage - untagged, unchecked sharing - which retrospective accounts of the parent's union declaration frame as exactly the unsafe practice a labelled disjoint union with a discriminant replaces. Filed so the gate can price a defined-against relation on the record.",
+       "source_title": "Hillel Wayne, 'A Very Early History of Algebraic Data Types', hillelwayne.com",
+       "source_url": "https://www.hillelwayne.com/post/algdt-history/",
+       "type": "other",
+       "definition": "FORTRAN's storage-overlay declaration: two or more variables declared EQUIVALENT share memory, with no tag recording which interpretation is live - the era's only union-like device, and an unsafe one."
+      },
+      "members": [
+       5
+      ],
+      "member_names": [
+       "FORTRAN EQUIVALENCE statement (1957)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "cpl-barron-et-al-1963-1963",
+      "candidate": {
+       "name": "CPL (Barron et al., 1963)",
+       "year": 1963,
+       "domain": "programming languages",
+       "lens": "L2",
+       "causal_claim": "Filed as the parallel multiple: CPL (Cambridge/London, 1963) was the era's other ambitious ALGOL-line design effort; the question is whether any junction connects its data facilities to the parent's declarations, or whether the two are independent contemporaneous designs in the same problem space.",
+       "source_title": "Hillel Wayne, 'A Very Early History of Algebraic Data Types', hillelwayne.com",
+       "source_url": "https://www.hillelwayne.com/post/algdt-history/",
+       "type": "other",
+       "definition": "The Combined Programming Language (Barron, Buxton, Hartley, Nixon & Strachey, 1963): a large ALGOL-descended design from Cambridge and London, CPL's ambition contemporaneous with the ALGOL X discussions."
+      },
+      "members": [
+       6
+      ],
+      "member_names": [
+       "CPL (Barron et al., 1963)"
+      ],
+      "matched_node_id": "cpl-barron-et-al-1963-1963",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "church-the-calculi-of-lambda-conversion-simple-theory-of-typ-1940",
+      "candidate": {
+       "name": "Church, The Calculi of Lambda-Conversion / simple theory of types (1940)",
+       "year": 1940,
+       "domain": "mathematical logic",
+       "lens": "L5",
+       "causal_claim": "Filed as the theoretical anticipation: Church's simple theory of types (1940) is the foundational typed formalism of the century; the question is whether the parent's type constructions descend from it by any documented channel, or whether they arrive through the author's own 1961 set-theoretic formulation (data spaces as sets, product and union as set constructions).",
+       "source_title": "Hillel Wayne, 'A Very Early History of Algebraic Data Types', hillelwayne.com",
+       "source_url": "https://www.hillelwayne.com/post/algdt-history/",
+       "type": "paper",
+       "definition": "Church's 1940 formulation of the simple theory of types: a hierarchy of types over individuals and functions, the reference typed system for mathematical logic - types as a logical discipline, not as data-space constructions a programmer declares."
+      },
+      "members": [
+       7
+      ],
+      "member_names": [
+       "Church, The Calculi of Lambda-Conversion / simple theory of types (1940)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "ifip-working-group-2-1-on-algol-1960-1960",
+      "candidate": {
+       "name": "IFIP Working Group 2.1 on ALGOL (1960)",
+       "year": 1960,
+       "domain": "institutions",
+       "lens": "L13",
+       "causal_claim": "Filed as the venue/formation candidate: WG 2.1 owns the ALGOL language and ran the ALGOL X successor process to which the parent is a contribution (published in the Bulletin the WG's community maintained); the question is whether the institution supplied any mechanism of the parent's design, or only the arena and the requirement.",
+       "source_title": "McCarthy, 'Definition of new data types in ALGOL X', ALGOL Bulletin No. 18 (Oct 1964), AB18.3.12, pp.45-46",
+       "source_url": "https://archive.computerhistory.org/resources/text/algol/algol_bulletin/A18/A18P45.GIF",
+       "type": "other",
+       "definition": "IFIP's working group for ALGOL (founded 1960): custodian of ALGOL 60 and sponsor of the successor-language process (ALGOL X, later ALGOL 68) - the institutional frame inside which the parent's proposal was made."
+      },
+      "members": [
+       8
+      ],
+      "member_names": [
+       "IFIP Working Group 2.1 on ALGOL (1960)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [
+     {
+      "pair_id": "cand-node:1:algol-60-1960",
+      "kind": "cand-node",
+      "a": {
+       "cand_index": 1,
+       "card": {
+        "name": "ALGOL 60 (1960)",
+        "aliases": [],
+        "year": 1960,
+        "domain": "programming languages",
+        "type": "other",
+        "definition": "The 1960 Revised Report language: block structure, lexical scope, recursive procedures, and a declaration system limited to simple types (integer, real, Boolean, arrays) - the base language whose successor process (ALGOL X) the parent addresses.",
+        "wikidata": null
+       }
+      },
+      "b": {
+       "node_id": "algol-60-1960",
+       "card": {
+        "name": "ALGOL 60",
+        "aliases": [],
+        "year": 1960,
+        "domain": "programming languages",
+        "type": "method",
+        "definition": "The algorithmic language of the 1960 Revised Report (Naur et al.), whose block structure made lexical scoping the discipline of an implemented language - the example from which, per the record, Sussman imported lexical scoping into Lisp.",
+        "wikidata": null
+       }
+      },
+      "similarity": 0.8306,
+      "note": "gray-zone band 0.80-0.92; adjudicate SAME / DIFFERENT / SUBTYPE"
+     },
+     {
+      "pair_id": "cand-node:2:lisp-1960",
+      "kind": "cand-node",
+      "a": {
+       "cand_index": 2,
+       "card": {
+        "name": "Lisp (1960)",
+        "aliases": [],
+        "year": 1960,
+        "domain": "programming languages",
+        "type": "other",
+        "definition": "McCarthy's 1960 list-processing language: one universal data form (the S-expression), conditional expressions and recursive functions over it - the untyped alternative to the parent's declared-type approach, from the same author.",
+        "wikidata": null
+       }
+      },
+      "b": {
+       "node_id": "lisp-1960",
+       "card": {
+        "name": "Lisp",
+        "aliases": [],
+        "year": 1960,
+        "domain": "programming languages",
+        "type": "method",
+        "definition": "John McCarthy's symbolic-processing language ('Recursive Functions of Symbolic Expressions and Their Computation by Machine, Part I', CACM 1960): s-expressions, lambda, conditional expressions and a meta-circular evaluator - the ancestor design of the whole Lisp family.",
+        "wikidata": null
+       }
+      },
+      "similarity": 0.7839,
+      "note": "gray-zone band 0.80-0.92; adjudicate SAME / DIFFERENT / SUBTYPE"
+     }
+    ],
+    "auto_merges": [],
+    "dropped": [
+     {
+      "candidate": {
+       "name": "Hoare, Case expressions (ALGOL Bulletin No. 18, 1964)",
+       "year": 1964,
+       "domain": "programming languages",
+       "lens": "L2",
+       "causal_claim": "Deliberate same-year filing (the exp-258/268 pattern): Hoare's 'Case expressions' is item AB18.3.7 of the SAME issue of the ALGOL Bulletin as the parent (AB18.3.12) - the discriminated-union companion piece (selection over labelled alternatives) in the same design conversation. Filed so its year-bound drop is on the record; direction and simultaneity are the gate's to note, not a scout's to hide.",
+       "source_title": "McCarthy, 'Definition of new data types in ALGOL X', ALGOL Bulletin No. 18 (Oct 1964), AB18.3.12, pp.45-46",
+       "source_url": "https://archive.computerhistory.org/resources/text/algol/algol_bulletin/A18/A18P45.GIF",
+       "type": "paper",
+       "definition": "Hoare's October 1964 ALGOL Bulletin proposal for case expressions - selection on a discriminant - the consumption-side companion to the parent's union declaration, published five items earlier in the same issue."
+      },
+      "reason": "dated on/after parent year 1964"
+     }
+    ],
+    "prefiltered": []
+   },
+   "judge_queue": [
+    {
+     "pair_id": "cand-node:1:algol-60-1960",
+     "kind": "cand-node",
+     "a": {
+      "cand_index": 1,
+      "card": {
+       "name": "ALGOL 60 (1960)",
+       "aliases": [],
+       "year": 1960,
+       "domain": "programming languages",
+       "type": "other",
+       "definition": "The 1960 Revised Report language: block structure, lexical scope, recursive procedures, and a declaration system limited to simple types (integer, real, Boolean, arrays) - the base language whose successor process (ALGOL X) the parent addresses.",
+       "wikidata": null
+      }
+     },
+     "b": {
+      "node_id": "algol-60-1960",
+      "card": {
+       "name": "ALGOL 60",
+       "aliases": [],
+       "year": 1960,
+       "domain": "programming languages",
+       "type": "method",
+       "definition": "The algorithmic language of the 1960 Revised Report (Naur et al.), whose block structure made lexical scoping the discipline of an implemented language - the example from which, per the record, Sussman imported lexical scoping into Lisp.",
+       "wikidata": null
+      }
+     },
+     "similarity": 0.8306,
+     "note": "gray-zone band 0.80-0.92; adjudicate SAME / DIFFERENT / SUBTYPE"
+    },
+    {
+     "pair_id": "cand-node:2:lisp-1960",
+     "kind": "cand-node",
+     "a": {
+      "cand_index": 2,
+      "card": {
+       "name": "Lisp (1960)",
+       "aliases": [],
+       "year": 1960,
+       "domain": "programming languages",
+       "type": "other",
+       "definition": "McCarthy's 1960 list-processing language: one universal data form (the S-expression), conditional expressions and recursive functions over it - the untyped alternative to the parent's declared-type approach, from the same author.",
+       "wikidata": null
+      }
+     },
+     "b": {
+      "node_id": "lisp-1960",
+      "card": {
+       "name": "Lisp",
+       "aliases": [],
+       "year": 1960,
+       "domain": "programming languages",
+       "type": "method",
+       "definition": "John McCarthy's symbolic-processing language ('Recursive Functions of Symbolic Expressions and Their Computation by Machine, Part I', CACM 1960): s-expressions, lambda, conditional expressions and a meta-circular evaluator - the ancestor design of the whole Lisp family.",
+       "wikidata": null
+      }
+     },
+     "similarity": 0.7839,
+     "note": "gray-zone band 0.80-0.92; adjudicate SAME / DIFFERENT / SUBTYPE"
+    }
+   ],
    "judgments_applied": true,
    "stage": "evaluated"
   }
