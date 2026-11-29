@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-11-29T00:40:21+00:00",
-  "expansions_done": 283,
-  "raw_candidates_seen": 10082,
+  "updated_at": "2026-11-29T00:44:26+00:00",
+  "expansions_done": 284,
+  "raw_candidates_seen": 10092,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -41867,6 +41867,61 @@
     "name": "Whitehead & Russell, Principia Mathematica (1910-1913)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-11-29T00:39:47+00:00"
+   },
+   {
+    "parent_id": "cubic-bezier-curves-bezier-de-casteljau-1962-1962",
+    "name": "Weierstrass approximation theorem (1885)",
+    "reason": "mediated_via: Bernstein polynomials (Bernstein, 1912)",
+    "at": "2026-11-29T00:44:13+00:00",
+    "mediated_via": "Bernstein polynomials (Bernstein, 1912)"
+   },
+   {
+    "parent_id": "cubic-bezier-curves-bezier-de-casteljau-1962-1962",
+    "name": "Schoenberg, spline functions (1946)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-29T00:44:13+00:00"
+   },
+   {
+    "parent_id": "cubic-bezier-curves-bezier-de-casteljau-1962-1962",
+    "name": "Lofting practice: physical splines, battens and French curves (shipbuilding and aircraft drafting)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-29T00:44:13+00:00"
+   },
+   {
+    "parent_id": "cubic-bezier-curves-bezier-de-casteljau-1962-1962",
+    "name": "APT - Automatically Programmed Tool (MIT, 1956)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-29T00:44:13+00:00"
+   },
+   {
+    "parent_id": "cubic-bezier-curves-bezier-de-casteljau-1962-1962",
+    "name": "MIT Servomechanisms Laboratory numerical-control milling machine demonstration (1952)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-29T00:44:13+00:00"
+   },
+   {
+    "parent_id": "cubic-bezier-curves-bezier-de-casteljau-1962-1962",
+    "name": "Runge, divergence of equidistant polynomial interpolation (1901)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-29T00:44:13+00:00"
+   },
+   {
+    "parent_id": "cubic-bezier-curves-bezier-de-casteljau-1962-1962",
+    "name": "Hermite interpolation (1878)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-29T00:44:13+00:00"
+   },
+   {
+    "parent_id": "cubic-bezier-curves-bezier-de-casteljau-1962-1962",
+    "name": "Lagrange interpolation (1795)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-29T00:44:13+00:00"
+   },
+   {
+    "parent_id": "cubic-bezier-curves-bezier-de-casteljau-1962-1962",
+    "name": "Chebyshev, theory of mechanisms and best uniform approximation (1854)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-11-29T00:44:13+00:00"
    }
   ]
  },
@@ -53648,7 +53703,7 @@
    "prior_state": "Curves specified as interpolating splines through points, or as raw polynomial coefficients; no control-point design representation in production use.",
    "status": "provisional",
    "depth": 11,
-   "expanded": false,
+   "expanded": true,
    "priority": 5.0,
    "sources": [
     {
@@ -54469,6 +54524,35 @@
    },
    "merged_into": null,
    "created_at": "2026-11-29T00:39:47+00:00"
+  },
+  "bernstein-polynomials-bernstein-1912-1912": {
+   "id": "bernstein-polynomials-bernstein-1912-1912",
+   "name": "Bernstein polynomials (Bernstein, 1912)",
+   "aliases": [],
+   "year": 1912,
+   "domain": "mathematics",
+   "type": "theory",
+   "definition": "Sergei Bernstein's 1912 basis polynomials b_{i,n}(t) = C(n,i) t^i (1-t)^(n-i) on [0,1], introduced for a constructive, probability-based proof of the Weierstrass approximation theorem - positive, partition-of-unity blending functions that half a century later became the standard representation basis for design curves.",
+   "bottleneck": "Before Bernstein (1912), polynomial approximation had no basis with the design properties the curve needs, because the power basis (1, t, t^2...) gives no geometric handle on a polynomial's shape and no positivity or partition-of-unity structure.",
+   "leap": "Bernstein's 1912 basis polynomials b_{i,n}(t) = C(n,i) t^i (1-t)^(n-i) on [0,1] - introduced for a constructive proof of Weierstrass's theorem - are positive, sum to 1, and weight each coefficient by a bump centred at i/n: the basis in which a polynomial becomes a weighted average of points.",
+   "prior_state": "Weierstrass's theorem (1885) guaranteed polynomial approximation exists; the available bases were the power basis and orthogonal systems, none of which ties a polynomial's coefficients to points in space.",
+   "status": "provisional",
+   "depth": 12,
+   "expanded": false,
+   "priority": 4.5,
+   "sources": [
+    {
+     "title": "Farouki, The Bernstein polynomial basis: A centennial retrospective, Computer Aided Geometric Design 29 (2012); Boehm, Farin & Kahmann, A survey of curve and surface methods in CAGD, Computer Aided Geometric Design 1 (1984); Bernstein-Bezier form, Encyclopedia of Mathematics",
+     "url": "https://www.sciencedirect.com/science/article/pii/S0167839612000192"
+    }
+   ],
+   "verification": {
+    "outcome": "provisional",
+    "notes": "Admitted at exp-284 (Cubic Bezier curves, Bezier / de Casteljau, 1962), grade 4.5, ANCESTOR-MODIFIED. Channel: the parent's mathematical substance is this basis - a Bezier curve is by definition the combination of its control points with Bernstein's basis polynomials b_{i,n}(t) = C(n,i) t^i (1-t)^(n-i); the parent's stored leap properties (affine invariance, convex-hull containment, endpoint interpolation) are theorems about this basis. Documentary pricing: Boehm, Farin & Kahmann's 1984 survey structures the parent's mathematics as its section 6 (Bernstein polynomials) and section 7 (the de Casteljau algorithm); Farouki's 2012 centennial retrospective and the Encyclopedia of Mathematics' 'Bernstein-Bezier form' article agree. THE DUAL-ORIGIN RECORD, priced not smoothed: the node's two halves reach the basis differently. (a) de Casteljau (Citroen, 1959; internal report 'Outillage methodes calcul', per the 1984 survey's reference list) built his work directly on the Bernstein basis and its recursive evaluation - documented consumption. (b) Bezier (Renault) derived an equivalent form from geometrical considerations (his initial construction was the intersection of two elliptic cylinders); his own basis functions - introduced under the pseudonym Onesime Durand - have Bernstein polynomials as their differences, which he found 'easier to manipulate for design'; the public identification of Bezier's form with the classical Bernstein basis was made by Forrest (1972) and Gordon & Riesenfeld (1974). Q3 was therefore priced PARTIAL in the verdicts - necessity holds for one half by consumption and for the other by identity-and-adoption - and the grade is 4.5, not 5.0, for exactly that reason. Non-transmission between the two programmes is documented by Bezier's own retrospective ('Citroen was secretive about the results obtained by Paul de Casteljau'; the French knew little of the American work, Ferguson's papers 'not much displayed before 1964', Coons's MAC-TR-41 not before 1967) - a positive finding that also governs the APT/MIT-NC rejections at this expansion. Mediation attacks run and failed: via de Casteljau (he is inside the parent node's own identity, not an intermediate artefact - a candidate cannot be mediated by the parent's own substance) and via Weierstrass (what is consumed is the construction, not the existence theorem; the theorem is the mediated party at this expansion). WART: Bernstein's 1912 paper's own text was not independently read this session; the admission rests on the parent's stored definition (the Bernstein form, verbatim), the 1984 survey's structure, Farouki 2012, and the Encyclopedia of Mathematics - three agreeing secondary sources plus the artefact's own form. REOPENING SHAPE: a document showing the 1962 form's blending functions to be a basis other than Bernstein's would reopen this edge (none is expected - the form is the definition). The exp-265 scope-reopening condition stays attached to the JaM edge and is not disturbed by this admission; this expansion heard the representation channel's own ancestry, as assigned.",
+    "at": "2026-11-29T00:44:26+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-11-29T00:44:13+00:00"
   }
  },
  "edges": [
@@ -108837,6 +108921,103 @@
     "counterfactual": "Remove [34] and section 7's foundation is missing: the monograph takes the theorems expressly, changing only notation. Mediation attack via the 1936 calculus run and failed: the theorems are about the system, proved in the programme's 1934 paper, and cited under their own bibliography number - the system does not contain its own syntactic theorem group as a citable artefact. Mediation via Kleene [35] run and failed: sections 8-9 cite [35] for different content (the arithmetic); the section 7 bracket is [34] on the PDF witness.",
     "mediator": null,
     "evidence": "Express taking in the parent's own section 7. The [34]/[35] bracket discrepancy between the two text layers is recorded in the grounding note and discharged by the PDF layer."
+   }
+  },
+  {
+   "predecessor_id": "bernstein-polynomials-bernstein-1912-1912",
+   "successor_id": "cubic-bezier-curves-bezier-de-casteljau-1962-1962",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "The parent IS this basis at work: a Bezier curve is by definition sum_i P_i * b_{i,n}(t) - remove the Bernstein basis and the artefact has no form at all. Boehm-Farin-Kahmann's survey structures the parent's mathematics as its sections 6 (Bernstein polynomials) and 7 (the de Casteljau algorithm for evaluating them).",
+     "source": "Farouki 2012; Boehm, Farin & Kahmann 1984; Bezier, How a Simple System Was Born; Encyclopedia of Mathematics (grounding_s137)",
+     "falsification": "this pass dies if the parent's stored form is shown to be a different basis (its definition is the Bernstein combination, verbatim)"
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "The basis is what made the control-polygon idea workable: positivity and partition of unity are exactly what give endpoint interpolation, convex-hull containment and affine invariance - the parent's stored leap properties are the basis's properties.",
+     "source": "Farouki 2012; Boehm, Farin & Kahmann 1984; Bezier, How a Simple System Was Born; Encyclopedia of Mathematics (grounding_s137)",
+     "falsification": "this pass dies if those properties are shown to come from another ingredient (they are theorems about this basis)"
+    },
+    "Q3": {
+     "verdict": "partial",
+     "evidence": "Priced partial, and the reason the grade is 4.5 not 5.0: for the node's Bezier half, the basis was not strictly necessary - Bezier derived an equivalent form from geometrical considerations (his first construction was the intersection of two elliptic cylinders) and the identity of his form with Bernstein's was recognised publicly only in 1972-74. For the de Casteljau half the consumption is direct and documented. The artefact as a whole (the merged node) stands on the basis in both halves - in one by consumption, in the other by identity and by Bezier's own adoption of the Bernstein form as 'easier to manipulate' - but necessity is half-and-half, and the price says so.",
+     "source": "Farouki 2012; Boehm, Farin & Kahmann 1984; Bezier, How a Simple System Was Born; Encyclopedia of Mathematics (grounding_s137)",
+     "falsification": ""
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "The basis collapsed the cost of specifying a curve to placing points - an economy realised by the parent, inherited from the basis's structure.",
+     "source": "Farouki 2012; Boehm, Farin & Kahmann 1984; Bezier, How a Simple System Was Born; Encyclopedia of Mathematics (grounding_s137)",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "The blending-function model - a curve as a weighted average of points, the weights Bernstein's - IS the design model the parent's users think in.",
+     "source": "Farouki 2012; Boehm, Farin & Kahmann 1984; Bezier, How a Simple System Was Born; Encyclopedia of Mathematics (grounding_s137)",
+     "falsification": "this pass dies if the parent's practice is shown to be power-basis computation with Bernstein as mere notation (the surveys present the Bernstein form as the working representation)"
+    },
+    "Q7": {
+     "verdict": "partial",
+     "evidence": "The basis is an interface in the representation sense: coefficients-as-points is the handle every later system (fonts, vector graphics, CAD kernels) builds on.",
+     "source": "Farouki 2012; Boehm, Farin & Kahmann 1984; Bezier, How a Simple System Was Born; Encyclopedia of Mathematics (grounding_s137)",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "The basis's reach, dormant 1912-59, becomes all of CAGD through this parent.",
+     "source": "Farouki 2012; Boehm, Farin & Kahmann 1984; Bezier, How a Simple System Was Born; Encyclopedia of Mathematics (grounding_s137)",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "The 1912 construction was itself a leap of approximation theory, priced here only for the channel consumed.",
+     "source": "Farouki 2012; Boehm, Farin & Kahmann 1984; Bezier, How a Simple System Was Born; Encyclopedia of Mathematics (grounding_s137)",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The trunk: Bernstein-Bezier form descends through this parent to B-splines' Bernstein segments, fonts and every vector-graphics cubic.",
+     "source": "Farouki 2012; Boehm, Farin & Kahmann 1984; Bezier, How a Simple System Was Born; Encyclopedia of Mathematics (grounding_s137)",
+     "falsification": "this pass dies if the later tradition is shown to descend from a different representation (the standard name is Bernstein-Bezier)"
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "The basis permanently changed what a polynomial's coefficients MEAN - from algebraic data to geometric handles - though the reset was only recognised from 1959.",
+     "source": "Farouki 2012; Boehm, Farin & Kahmann 1984; Bezier, How a Simple System Was Born; Encyclopedia of Mathematics (grounding_s137)",
+     "falsification": ""
+    }
+   },
+   "score": 4.5,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-11-29T00:44:13+00:00",
+   "leap": {
+    "prior_state": "Before 1962, a free-form curve existed for manufacture only as a physical master model (lofting) or as an interpolating spline through measured points: numbers could copy a shape or fit given points, but a designer could not specify a smooth curve directly - by a few movable points, most of them off the curve - in a form a computer could evaluate and a machine could cut.",
+    "jump": "Bezier at Renault and de Casteljau at Citroen (1959), independently and without transmission between the programmes, made a polynomial curve segment specifiable by a control polygon - two endpoints on the curve and off-curve control points that shape it - in the Bernstein basis: affine-invariant, contained in the control points' convex hull, stable to evaluate (de Casteljau's recursive algorithm). Design intent became numbers directly.",
+    "date": 1962
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove the Bernstein basis and the parent, as stored, is undefined: its curve is the basis's combination of control points. Mediation attack via de Casteljau run and failed on identity: de Casteljau is not an intermediate artefact between the basis and the parent - he is one of the parent's two authors, INSIDE the node's stored identity (own-substance); a candidate cannot be mediated by the parent's own substance. Mediation attack via Weierstrass run and failed: Bernstein's paper is not a conduit for the theorem - what the parent consumes is the basis (the construction), not the existence theorem it proved; the theorem is the mediated party (priced below). ANCESTOR-MODIFIED: the basis is consumed in a new USE - an approximation basis for functions becomes a design basis for curves, its coefficients reinterpreted as points in space.",
+    "mediator": null,
+    "evidence": "Documentary pricing: Boehm-Farin-Kahmann 1984 sections 6-7; Farouki 2012; the Encyclopedia of Mathematics ('Bernstein-Bezier form'). The dual-origin record is priced in the run-log: de Casteljau's consumption direct (1959), Bezier's half an independent geometric derivation converging to the same basis - variance priced at Q3, not smoothed."
    }
   }
  ],
@@ -457951,6 +458132,352 @@
        "Whitehead & Russell, Principia Mathematica (1910-1913)"
       ],
       "matched_node_id": "whitehead-russell-principia-mathematica-1910-1913-1910",
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "cubic-bezier-curves-bezier-de-casteljau-1962-1962": {
+   "raw_candidates": [
+    {
+     "name": "Bernstein polynomials (Bernstein, 1912)",
+     "year": 1912,
+     "domain": "mathematics",
+     "lens": "L1",
+     "causal_claim": "The parent's mathematical substance IS this basis: a Bezier curve is by definition the combination sum_i P_i * C(n,i) t^i (1-t)^(n-i) of its control points with Bernstein's basis polynomials. The channel is documented for the node's de Casteljau half (his 1959 Citroen work is built directly on the Bernstein basis and its recursive evaluation - Boehm-Farin-Kahmann 1984 sections 6-7) and is identity-of-form for the Bezier half, whose own basis functions have Bernstein polynomials as their differences and who adopted them as easier to manipulate; the public identification of the two was made by Forrest (1972) and Gordon & Riesenfeld (1974). Priced with the Bezier-side independence recorded, not smoothed (grounding note).",
+     "source_title": "Farouki, The Bernstein polynomial basis: A centennial retrospective, Computer Aided Geometric Design 29 (2012); Boehm, Farin & Kahmann, A survey of curve and surface methods in CAGD, Computer Aided Geometric Design 1 (1984); Bernstein-Bezier form, Encyclopedia of Mathematics",
+     "source_url": "https://www.sciencedirect.com/science/article/pii/S0167839612000192",
+     "type": "theory",
+     "definition": "Sergei Bernstein's 1912 basis polynomials b_{i,n}(t) = C(n,i) t^i (1-t)^(n-i) on [0,1], introduced for a constructive, probability-based proof of the Weierstrass approximation theorem - positive, partition-of-unity blending functions that half a century later became the standard representation basis for design curves."
+    },
+    {
+     "name": "Weierstrass approximation theorem (1885)",
+     "year": 1885,
+     "domain": "mathematics",
+     "lens": "L4",
+     "causal_claim": "The problem Bernstein's 1912 paper solved constructively: every continuous function on a closed interval is a uniform limit of polynomials. At THIS parent the theorem is two removes away - it posed the task Bernstein answered with the basis the parent consumes - so the mediation question (via Bernstein 1912, if admitted) is the verdict's.",
+     "source_title": "Bernstein-Bezier form, Encyclopedia of Mathematics; Farouki, The Bernstein polynomial basis: A centennial retrospective, Computer Aided Geometric Design 29 (2012)",
+     "source_url": "https://www.encyclopediaofmath.org/index.php/Bernstein-B%C3%A9zier_form",
+     "type": "theory",
+     "definition": "Weierstrass's 1885 theorem that continuous functions on a closed interval can be uniformly approximated by polynomials - the existence theorem Bernstein's 1912 construction made effective."
+    },
+    {
+     "name": "Schoenberg, spline functions (1946)",
+     "year": 1946,
+     "domain": "mathematics",
+     "lens": "L6",
+     "causal_claim": "The incumbent mathematical curve representation the parent displaces: Schoenberg's 1946 spline functions - piecewise polynomials interpolating given data points with maximal smoothness - are the standing answer to 'represent a smooth curve by numbers' when the car-body programmes began. The parent's representation is defined against interpolation: its control points mostly do NOT lie on the curve, and the designer moves handles rather than data points. Filed as the incumbent/prior-state case (the exp-265 record priced the JaM manual's natural-spline counter-evidence at Q3 for the CHILD edge; at this parent Schoenberg is heard directly).",
+     "source_title": "Schoenberg, Contributions to the problem of approximation of equidistant data by analytic functions, Quart. Appl. Math. 4 (1946)",
+     "source_url": "https://www.encyclopediaofmath.org/index.php/Bernstein-B%C3%A9zier_form",
+     "type": "theory",
+     "definition": "Isaac Schoenberg's 1946 spline functions: piecewise-polynomial curves passing through (interpolating) given data points with continuity of derivatives - the mathematical curve-representation incumbent of the postwar decades."
+    },
+    {
+     "name": "Lofting practice: physical splines, battens and French curves (shipbuilding and aircraft drafting)",
+     "year": 1935,
+     "domain": "mechanical engineering",
+     "lens": "L11",
+     "causal_claim": "The prior-state practice the parent digitises: draughtsmen drew hull and body curves by bending elastic battens (physical splines) held by lead weights ('ducks') through required points, and fairing them by eye - the master-model workflow Bezier's own retrospective describes ('designers of stamped parts used french curves and sweeps, but in fact the final standard was the master model'). Filed as the state jumped FROM, in person: a practice the parent replaces, not an artefact it consumes.",
+     "source_title": "Bezier, How a Simple System Was Born (retrospective, in Farin, Curves and Surfaces for CAGD)",
+     "source_url": "https://www.perlego.com/paid/book/1810284/curves-and-surfaces-for-cagd-a-practical-guide-pdf",
+     "type": "method",
+     "definition": "The draughting practice of defining smooth hull/body curves physically - elastic wooden or plastic battens bent through lead 'ducks', faired by eye and transferred via master models - standard in shipbuilding and aircraft/car-body lofting into the 1960s."
+    },
+    {
+     "name": "APT - Automatically Programmed Tool (MIT, 1956)",
+     "year": 1956,
+     "domain": "computer-aided manufacturing",
+     "lens": "L12",
+     "causal_claim": "The US numerical-control programme's part-programming language - the demand arena's flagship artefact: APT made machined shapes programmable from geometric statements in the same years the French programmes worked in secrecy. Bezier's own retrospective records that 'in France, at that time, very little was known about the work performed in the American aircraft industry' - documented non-transmission; and the parent's artefact is a curve REPRESENTATION, not a programming language. Filed as the demand-arena case (exps 256/267/281 pricing).",
+     "source_title": "Ross et al., APT (MIT, from 1956); non-transmission per Bezier, How a Simple System Was Born (retrospective, in Farin, Curves and Surfaces for CAGD)",
+     "source_url": "https://en.wikipedia.org/wiki/APT_(programming_language)",
+     "type": "software",
+     "definition": "APT (Automatically Programmed Tool), MIT's from-1956 programming language/system for numerically controlled machine tools - the American NC programme's way of specifying machined geometry."
+    },
+    {
+     "name": "MIT Servomechanisms Laboratory numerical-control milling machine demonstration (1952)",
+     "year": 1952,
+     "domain": "mechanical engineering",
+     "lens": "L14",
+     "causal_claim": "The 1952 public demonstration of a three-axis milling machine under numerical (punched-tape) control - the occasion/herald of the NC era whose demand for machine-drivable curve definitions is the parent's arena. No channel from the MIT machine to the Renault/Citroen representation work is documented; Bezier's retrospective places the French work in ignorance of the American. Filed as the herald/occasion case (exps 249/259).",
+     "source_title": "MIT Servomechanisms Laboratory NC demonstration (1952), as recorded in the NC histories",
+     "source_url": "https://en.wikipedia.org/wiki/Numerical_control",
+     "type": "machine",
+     "definition": "The 1952 MIT demonstration of numerical control: a Cincinnati milling machine retrofitted with servomechanism control reading punched tape - the founding public artefact of NC machining."
+    },
+    {
+     "name": "Runge, divergence of equidistant polynomial interpolation (1901)",
+     "year": 1901,
+     "domain": "mathematics",
+     "lens": "L5",
+     "causal_claim": "The classic diagnosis of why naive polynomial interpolation fails: Runge showed equidistant interpolation of even an analytic function diverges near the interval ends. Filed as the diagnosis case: the parent's representation answers the interpolation paradigm's instability generally (it does not interpolate at all), but no document routes the car-body programmes through Runge's finding - the Hochreiter condition (a diagnosis the parent's design is an answer to, in the documents) is the verdict's question.",
+     "source_title": "Runge, Ueber empirische Funktionen und die Interpolation zwischen aequidistanten Ordinaten, Z. Math. Phys. 46 (1901)",
+     "source_url": "https://en.wikipedia.org/wiki/Runge%27s_phenomenon",
+     "type": "theory",
+     "definition": "Carl Runge's 1901 demonstration that polynomial interpolation at equidistant points can diverge (Runge's phenomenon) - the standing diagnosis of the interpolation paradigm's limits."
+    },
+    {
+     "name": "Hermite interpolation (1878)",
+     "year": 1878,
+     "domain": "mathematics",
+     "lens": "L3",
+     "causal_claim": "The classical osculatory interpolation (values and derivatives matched at nodes) - part of the polynomial-representation tradition the parent's basis belongs to as mathematics. Filed as the generic-mathematics case: the cubic polynomial SPACE is shared by every parametric cubic; the parent's leap is the choice of basis and control structure, not the space (exp-264 shape pricing).",
+     "source_title": "Hermite, Sur la formule d'interpolation de Lagrange (1878)",
+     "source_url": "https://en.wikipedia.org/wiki/Hermite_interpolation",
+     "type": "theory",
+     "definition": "Charles Hermite's interpolation by polynomials matching prescribed values and derivatives at the nodes (1878) - the classical derivative-matching form of polynomial interpolation."
+    },
+    {
+     "name": "Lagrange interpolation (1795)",
+     "year": 1795,
+     "domain": "mathematics",
+     "lens": "L6",
+     "causal_claim": "The interpolation paradigm's founding form: the unique polynomial through given points, in Lagrange's basis. The parent's representation is defined against exactly this paradigm - a curve THROUGH its data - by substituting a curve SHAPED BY off-curve control points. Filed as the paradigm incumbent (with Schoenberg at L6 as its 1946 person).",
+     "source_title": "Lagrange, Lecons elementaires sur les mathematiques (1795)",
+     "source_url": "https://en.wikipedia.org/wiki/Lagrange_polynomial",
+     "type": "theory",
+     "definition": "Lagrange's interpolation polynomial (1795): the explicit basis form of the unique polynomial passing through given points - the founding artefact of interpolation as the way to represent a curve by numbers."
+    },
+    {
+     "name": "Chebyshev, theory of mechanisms and best uniform approximation (1854)",
+     "year": 1854,
+     "domain": "mathematics",
+     "lens": "L3",
+     "causal_claim": "The approximation-theory tradition's founder: Chebyshev's best-uniform-approximation theory (and his mechanisms work) is the lineage Bernstein's 1912 construction also sits in. At THIS parent no channel from Chebyshev's theory to the car-body programmes is documented beyond that shared tradition; filed so the tradition channel is priced and fails or passes on the record (exp-244 joint-citation/tradition pricing).",
+     "source_title": "Chebyshev, Theorie des mecanismes connus sous le nom de parallelogrammes (1854)",
+     "source_url": "https://www.encyclopediaofmath.org/index.php/Bernstein-B%C3%A9zier_form",
+     "type": "theory",
+     "definition": "Pafnuty Chebyshev's founding of best uniform approximation theory (1854 memoir on mechanisms/parallelograms and the equioscillation theory) - the tradition in which Bernstein's approximation construction stands."
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "bernstein-polynomials-bernstein-1912-1912",
+      "candidate": {
+       "name": "Bernstein polynomials (Bernstein, 1912)",
+       "year": 1912,
+       "domain": "mathematics",
+       "lens": "L1",
+       "causal_claim": "The parent's mathematical substance IS this basis: a Bezier curve is by definition the combination sum_i P_i * C(n,i) t^i (1-t)^(n-i) of its control points with Bernstein's basis polynomials. The channel is documented for the node's de Casteljau half (his 1959 Citroen work is built directly on the Bernstein basis and its recursive evaluation - Boehm-Farin-Kahmann 1984 sections 6-7) and is identity-of-form for the Bezier half, whose own basis functions have Bernstein polynomials as their differences and who adopted them as easier to manipulate; the public identification of the two was made by Forrest (1972) and Gordon & Riesenfeld (1974). Priced with the Bezier-side independence recorded, not smoothed (grounding note).",
+       "source_title": "Farouki, The Bernstein polynomial basis: A centennial retrospective, Computer Aided Geometric Design 29 (2012); Boehm, Farin & Kahmann, A survey of curve and surface methods in CAGD, Computer Aided Geometric Design 1 (1984); Bernstein-Bezier form, Encyclopedia of Mathematics",
+       "source_url": "https://www.sciencedirect.com/science/article/pii/S0167839612000192",
+       "type": "theory",
+       "definition": "Sergei Bernstein's 1912 basis polynomials b_{i,n}(t) = C(n,i) t^i (1-t)^(n-i) on [0,1], introduced for a constructive, probability-based proof of the Weierstrass approximation theorem - positive, partition-of-unity blending functions that half a century later became the standard representation basis for design curves."
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Bernstein polynomials (Bernstein, 1912)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "weierstrass-approximation-theorem-1885-1885",
+      "candidate": {
+       "name": "Weierstrass approximation theorem (1885)",
+       "year": 1885,
+       "domain": "mathematics",
+       "lens": "L4",
+       "causal_claim": "The problem Bernstein's 1912 paper solved constructively: every continuous function on a closed interval is a uniform limit of polynomials. At THIS parent the theorem is two removes away - it posed the task Bernstein answered with the basis the parent consumes - so the mediation question (via Bernstein 1912, if admitted) is the verdict's.",
+       "source_title": "Bernstein-Bezier form, Encyclopedia of Mathematics; Farouki, The Bernstein polynomial basis: A centennial retrospective, Computer Aided Geometric Design 29 (2012)",
+       "source_url": "https://www.encyclopediaofmath.org/index.php/Bernstein-B%C3%A9zier_form",
+       "type": "theory",
+       "definition": "Weierstrass's 1885 theorem that continuous functions on a closed interval can be uniformly approximated by polynomials - the existence theorem Bernstein's 1912 construction made effective."
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "Weierstrass approximation theorem (1885)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "schoenberg-spline-functions-1946-1946",
+      "candidate": {
+       "name": "Schoenberg, spline functions (1946)",
+       "year": 1946,
+       "domain": "mathematics",
+       "lens": "L6",
+       "causal_claim": "The incumbent mathematical curve representation the parent displaces: Schoenberg's 1946 spline functions - piecewise polynomials interpolating given data points with maximal smoothness - are the standing answer to 'represent a smooth curve by numbers' when the car-body programmes began. The parent's representation is defined against interpolation: its control points mostly do NOT lie on the curve, and the designer moves handles rather than data points. Filed as the incumbent/prior-state case (the exp-265 record priced the JaM manual's natural-spline counter-evidence at Q3 for the CHILD edge; at this parent Schoenberg is heard directly).",
+       "source_title": "Schoenberg, Contributions to the problem of approximation of equidistant data by analytic functions, Quart. Appl. Math. 4 (1946)",
+       "source_url": "https://www.encyclopediaofmath.org/index.php/Bernstein-B%C3%A9zier_form",
+       "type": "theory",
+       "definition": "Isaac Schoenberg's 1946 spline functions: piecewise-polynomial curves passing through (interpolating) given data points with continuity of derivatives - the mathematical curve-representation incumbent of the postwar decades."
+      },
+      "members": [
+       2
+      ],
+      "member_names": [
+       "Schoenberg, spline functions (1946)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "lofting-practice-physical-splines-battens-and-french-curves-1935",
+      "candidate": {
+       "name": "Lofting practice: physical splines, battens and French curves (shipbuilding and aircraft drafting)",
+       "year": 1935,
+       "domain": "mechanical engineering",
+       "lens": "L11",
+       "causal_claim": "The prior-state practice the parent digitises: draughtsmen drew hull and body curves by bending elastic battens (physical splines) held by lead weights ('ducks') through required points, and fairing them by eye - the master-model workflow Bezier's own retrospective describes ('designers of stamped parts used french curves and sweeps, but in fact the final standard was the master model'). Filed as the state jumped FROM, in person: a practice the parent replaces, not an artefact it consumes.",
+       "source_title": "Bezier, How a Simple System Was Born (retrospective, in Farin, Curves and Surfaces for CAGD)",
+       "source_url": "https://www.perlego.com/paid/book/1810284/curves-and-surfaces-for-cagd-a-practical-guide-pdf",
+       "type": "method",
+       "definition": "The draughting practice of defining smooth hull/body curves physically - elastic wooden or plastic battens bent through lead 'ducks', faired by eye and transferred via master models - standard in shipbuilding and aircraft/car-body lofting into the 1960s."
+      },
+      "members": [
+       3
+      ],
+      "member_names": [
+       "Lofting practice: physical splines, battens and French curves (shipbuilding and aircraft drafting)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "apt-automatically-programmed-tool-mit-1956-1956",
+      "candidate": {
+       "name": "APT - Automatically Programmed Tool (MIT, 1956)",
+       "year": 1956,
+       "domain": "computer-aided manufacturing",
+       "lens": "L12",
+       "causal_claim": "The US numerical-control programme's part-programming language - the demand arena's flagship artefact: APT made machined shapes programmable from geometric statements in the same years the French programmes worked in secrecy. Bezier's own retrospective records that 'in France, at that time, very little was known about the work performed in the American aircraft industry' - documented non-transmission; and the parent's artefact is a curve REPRESENTATION, not a programming language. Filed as the demand-arena case (exps 256/267/281 pricing).",
+       "source_title": "Ross et al., APT (MIT, from 1956); non-transmission per Bezier, How a Simple System Was Born (retrospective, in Farin, Curves and Surfaces for CAGD)",
+       "source_url": "https://en.wikipedia.org/wiki/APT_(programming_language)",
+       "type": "software",
+       "definition": "APT (Automatically Programmed Tool), MIT's from-1956 programming language/system for numerically controlled machine tools - the American NC programme's way of specifying machined geometry."
+      },
+      "members": [
+       4
+      ],
+      "member_names": [
+       "APT - Automatically Programmed Tool (MIT, 1956)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "mit-servomechanisms-laboratory-numerical-control-milling-mac-1952",
+      "candidate": {
+       "name": "MIT Servomechanisms Laboratory numerical-control milling machine demonstration (1952)",
+       "year": 1952,
+       "domain": "mechanical engineering",
+       "lens": "L14",
+       "causal_claim": "The 1952 public demonstration of a three-axis milling machine under numerical (punched-tape) control - the occasion/herald of the NC era whose demand for machine-drivable curve definitions is the parent's arena. No channel from the MIT machine to the Renault/Citroen representation work is documented; Bezier's retrospective places the French work in ignorance of the American. Filed as the herald/occasion case (exps 249/259).",
+       "source_title": "MIT Servomechanisms Laboratory NC demonstration (1952), as recorded in the NC histories",
+       "source_url": "https://en.wikipedia.org/wiki/Numerical_control",
+       "type": "machine",
+       "definition": "The 1952 MIT demonstration of numerical control: a Cincinnati milling machine retrofitted with servomechanism control reading punched tape - the founding public artefact of NC machining."
+      },
+      "members": [
+       5
+      ],
+      "member_names": [
+       "MIT Servomechanisms Laboratory numerical-control milling machine demonstration (1952)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "runge-divergence-of-equidistant-polynomial-interpolation-190-1901",
+      "candidate": {
+       "name": "Runge, divergence of equidistant polynomial interpolation (1901)",
+       "year": 1901,
+       "domain": "mathematics",
+       "lens": "L5",
+       "causal_claim": "The classic diagnosis of why naive polynomial interpolation fails: Runge showed equidistant interpolation of even an analytic function diverges near the interval ends. Filed as the diagnosis case: the parent's representation answers the interpolation paradigm's instability generally (it does not interpolate at all), but no document routes the car-body programmes through Runge's finding - the Hochreiter condition (a diagnosis the parent's design is an answer to, in the documents) is the verdict's question.",
+       "source_title": "Runge, Ueber empirische Funktionen und die Interpolation zwischen aequidistanten Ordinaten, Z. Math. Phys. 46 (1901)",
+       "source_url": "https://en.wikipedia.org/wiki/Runge%27s_phenomenon",
+       "type": "theory",
+       "definition": "Carl Runge's 1901 demonstration that polynomial interpolation at equidistant points can diverge (Runge's phenomenon) - the standing diagnosis of the interpolation paradigm's limits."
+      },
+      "members": [
+       6
+      ],
+      "member_names": [
+       "Runge, divergence of equidistant polynomial interpolation (1901)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "hermite-interpolation-1878-1878",
+      "candidate": {
+       "name": "Hermite interpolation (1878)",
+       "year": 1878,
+       "domain": "mathematics",
+       "lens": "L3",
+       "causal_claim": "The classical osculatory interpolation (values and derivatives matched at nodes) - part of the polynomial-representation tradition the parent's basis belongs to as mathematics. Filed as the generic-mathematics case: the cubic polynomial SPACE is shared by every parametric cubic; the parent's leap is the choice of basis and control structure, not the space (exp-264 shape pricing).",
+       "source_title": "Hermite, Sur la formule d'interpolation de Lagrange (1878)",
+       "source_url": "https://en.wikipedia.org/wiki/Hermite_interpolation",
+       "type": "theory",
+       "definition": "Charles Hermite's interpolation by polynomials matching prescribed values and derivatives at the nodes (1878) - the classical derivative-matching form of polynomial interpolation."
+      },
+      "members": [
+       7
+      ],
+      "member_names": [
+       "Hermite interpolation (1878)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "lagrange-interpolation-1795-1795",
+      "candidate": {
+       "name": "Lagrange interpolation (1795)",
+       "year": 1795,
+       "domain": "mathematics",
+       "lens": "L6",
+       "causal_claim": "The interpolation paradigm's founding form: the unique polynomial through given points, in Lagrange's basis. The parent's representation is defined against exactly this paradigm - a curve THROUGH its data - by substituting a curve SHAPED BY off-curve control points. Filed as the paradigm incumbent (with Schoenberg at L6 as its 1946 person).",
+       "source_title": "Lagrange, Lecons elementaires sur les mathematiques (1795)",
+       "source_url": "https://en.wikipedia.org/wiki/Lagrange_polynomial",
+       "type": "theory",
+       "definition": "Lagrange's interpolation polynomial (1795): the explicit basis form of the unique polynomial passing through given points - the founding artefact of interpolation as the way to represent a curve by numbers."
+      },
+      "members": [
+       8
+      ],
+      "member_names": [
+       "Lagrange interpolation (1795)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "chebyshev-theory-of-mechanisms-and-best-uniform-approximatio-1854",
+      "candidate": {
+       "name": "Chebyshev, theory of mechanisms and best uniform approximation (1854)",
+       "year": 1854,
+       "domain": "mathematics",
+       "lens": "L3",
+       "causal_claim": "The approximation-theory tradition's founder: Chebyshev's best-uniform-approximation theory (and his mechanisms work) is the lineage Bernstein's 1912 construction also sits in. At THIS parent no channel from Chebyshev's theory to the car-body programmes is documented beyond that shared tradition; filed so the tradition channel is priced and fails or passes on the record (exp-244 joint-citation/tradition pricing).",
+       "source_title": "Chebyshev, Theorie des mecanismes connus sous le nom de parallelogrammes (1854)",
+       "source_url": "https://www.encyclopediaofmath.org/index.php/Bernstein-B%C3%A9zier_form",
+       "type": "theory",
+       "definition": "Pafnuty Chebyshev's founding of best uniform approximation theory (1854 memoir on mechanisms/parallelograms and the equioscillation theory) - the tradition in which Bernstein's approximation construction stands."
+      },
+      "members": [
+       9
+      ],
+      "member_names": [
+       "Chebyshev, theory of mechanisms and best uniform approximation (1854)"
+      ],
+      "matched_node_id": null,
       "pending_judge": false
      }
     ],
