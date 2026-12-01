@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-01T11:30:36+00:00",
-  "expansions_done": 309,
-  "raw_candidates_seen": 10368,
+  "updated_at": "2026-12-01T11:34:50+00:00",
+  "expansions_done": 310,
+  "raw_candidates_seen": 10379,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -43361,6 +43361,54 @@
     "name": "Reinforcement learning in the multi-robot domain (Mataric)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-01T11:30:30+00:00"
+   },
+   {
+    "parent_id": "entity-relationship-model-chen-1976",
+    "name": "Relational model (Codd)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T11:34:46+00:00"
+   },
+   {
+    "parent_id": "entity-relationship-model-chen-1976",
+    "name": "CODASYL Data Base Task Group report",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T11:34:46+00:00"
+   },
+   {
+    "parent_id": "entity-relationship-model-chen-1976",
+    "name": "Data semantics (Abrial)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T11:34:46+00:00"
+   },
+   {
+    "parent_id": "entity-relationship-model-chen-1976",
+    "name": "An extensible semantic model of data base (Hainaut & Lecharlier)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T11:34:46+00:00"
+   },
+   {
+    "parent_id": "entity-relationship-model-chen-1976",
+    "name": "Modern Applied Algebra (Birkhoff & Bartee)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T11:34:46+00:00"
+   },
+   {
+    "parent_id": "entity-relationship-model-chen-1976",
+    "name": "Another look at data (Mealy)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T11:34:46+00:00"
+   },
+   {
+    "parent_id": "entity-relationship-model-chen-1976",
+    "name": "On the semantics of the relational model (Schmid & Swenson)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T11:34:46+00:00"
+   },
+   {
+    "parent_id": "entity-relationship-model-chen-1976",
+    "name": "Conceptual foundation of the infological approach (Sundgren)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T11:34:46+00:00"
    }
   ]
  },
@@ -56353,7 +56401,7 @@
    "prior_state": "Database design expressed directly in hierarchical, network or relational record structures, with no DBMS-independent conceptual level.",
    "status": "provisional",
    "depth": 5,
-   "expanded": false,
+   "expanded": true,
    "priority": 5.0,
    "sources": [
     {
@@ -56426,6 +56474,64 @@
    },
    "merged_into": null,
    "created_at": "2026-12-01T11:13:27+00:00"
+  },
+  "data-structure-diagrams-bachman-1969": {
+   "id": "data-structure-diagrams-bachman-1969",
+   "name": "Data structure diagrams (Bachman)",
+   "aliases": [],
+   "year": 1969,
+   "domain": "information modelling",
+   "type": "method",
+   "definition": "Bachman's data structure diagrams (1969): the diagrammatic technique for database design in the network model — record types as boxes, owner-member relationships as arrows — the standard design notation of the CODASYL/network tradition.",
+   "bottleneck": "Before Bachman's data structure diagrams, database design in the network tradition had no diagrammatic technique, because schemas were written as textual record and set declarations.",
+   "leap": "Bachman's data structure diagrams (1969) gave network-model database design its diagrammatic technique: record types as boxes and owner-member relationships as arrows, the design notation of the CODASYL tradition.",
+   "prior_state": "Textual schema declarations without a design notation.",
+   "status": "provisional",
+   "depth": 6,
+   "expanded": false,
+   "priority": 4.5,
+   "sources": [
+    {
+     "title": "Chen, The Entity-Relationship Model — Toward a Unified View of Data (ACM TODS 1(1), March 1976) — text read this session; quotations eyeball-checked",
+     "url": "https://userhome.brooklyn.cuny.edu/irudowsky/CIS717.1/articles/ERM_Chen1976.pdf"
+    }
+   ],
+   "verification": {
+    "outcome": "provisional",
+    "notes": "Adversarial verification, session 150 (exp-310), parent: Entity-Relationship model (Chen, 1976). ADMITTED 4.5, NEW node. Grounding (run-01/work/grounding_s150/grounding_exp310.md): Chen's TODS 1976 paper was read this session (OCR scan; quotations eyeball-checked against clean passages; no absence claim rests on find over the garbled text). The admission rests on the parent's own documentary pricing at three points: the acknowledgment ('This paper was motivated by a series of discussions with Charles Bachman'); s.1's adoption of the network model's 'more natural view of data by separating entities and relationships (to a certain extent)' — the separation ER completes; and s.4.1's derivation of Bachman's data structure diagram FROM the entity-relationship diagram (Fig. 21, 'The disciplined data structure diagram derived from the entity-relationship diagram'), which prices Bachman's form as the special case of ER's. ATTACK 1 (a derivation running ER -> Bachman shows Bachman is ER's output, not its input — the Codd objection): ANSWERED by distinguishing the two Bachman artefacts — what descends is the DIAGRAM TECHNIQUE and the network view (input, via the documented discussions and the s.1 adoption); what s.4.1 derives is the network model's SCHEMA expressed in that technique (output). The technique is the ancestor; its disciplined product is the descendant, and the same paper can hold both directions for different artefacts. ATTACK 2 (mediation via the CODASYL DBTG report, the network model's canonical text): ANSWERED — the report is filed and priced separately as the model's institutional form; the documented channel is Bachman personally (discussions) and his notation, not the committee text. ATTACK 3 (multiples: three models contend in 1976): RECORDED — Q3 is partial; the relational model is filed and rejected at this parent as the derived/defined-against view, and the entity set model is admitted on its own express-extension record. DATE/DIRECTION: Bachman 1969 (Data Base 1(2)) < TODS March 1976; the node's date is the diagrams paper, not Bachman's 1965 random-access paper (tail-priced in the scout) or the 1973 Turing lecture. GAP: Bachman's 1969 paper itself was not read in full this session; the edge rests on Chen's paper (its acknowledgment, s.1 and s.4.1), the publisher's reference listing, and the standard history of the network model — no absence claim about the 1969 text is made. RE-HEARING CONDITION: if Bachman's 1969 text, when read, shows the diagrams there lack the typed record/relationship structure Chen's derivation presupposes, or if a Chen-side document shows the ER diagram derived independently of Bachman's notation, this edge is re-heard. Outcome PROVISIONAL (text gap + condition).",
+    "at": "2026-12-01T11:34:50+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-01T11:34:46+00:00"
+  },
+  "data-structures-and-accessing-in-data-base-systems-the-diam-1973": {
+   "id": "data-structures-and-accessing-in-data-base-systems-the-diam-1973",
+   "name": "Data structures and accessing in data-base systems: the DIAM entity set model (Senko, Altman, Astrahan & Fehder)",
+   "aliases": [],
+   "year": 1973,
+   "domain": "information modelling",
+   "type": "theory",
+   "definition": "Senko et al.'s DIAM (1973): the entity set model — data described as entities (name-set/name pairs) and binary associations, organised by a multilevel structured description (the DIAM framework), IBM's semantic data model line.",
+   "bottleneck": "Before DIAM, data description had no multilevel framework separating the conceptual content of data from its storage structures, because each DBMS described data in its own access terms.",
+   "leap": "Senko, Altman, Astrahan & Fehder's DIAM (1973): the entity set model — data as entities (name-set/name pairs) with binary associations — organised by a multilevel structured description separating conceptual, storage, and device levels.",
+   "prior_state": "Single-level data description in each DBMS's access-path terms.",
+   "status": "provisional",
+   "depth": 6,
+   "expanded": false,
+   "priority": 4.5,
+   "sources": [
+    {
+     "title": "Chen, The Entity-Relationship Model — Toward a Unified View of Data (ACM TODS 1(1), March 1976) — text read this session; quotations eyeball-checked",
+     "url": "https://userhome.brooklyn.cuny.edu/irudowsky/CIS717.1/articles/ERM_Chen1976.pdf"
+    }
+   ],
+   "verification": {
+    "outcome": "provisional",
+    "notes": "Adversarial verification, session 150 (exp-310), parent: Entity-Relationship model (Chen, 1976). ADMITTED 4.5, NEW node. Grounding (run-01/work/grounding_s150/grounding_exp310.md): Chen's TODS 1976 paper read this session (same OCR discipline as the Bachman record). The admission rests on the parent's express taking statement: s.2.1, 'Extending the framework developed in [15, 25], we can identify four levels of views of data' — the four-level framework (Fig. 1) is the paper's organising construction — together with s.4.3's analysis and derivation of the entity set view (this work's model) and the acknowledgment's indebtedness 'to E.F. Codd and M.E. Senko for their valuable comments and discussions in revising this paper'. ATTACK 1 (framework presupposition fails — a framework a paper works inside is not a precursor): ANSWERED and RECORDED as the admission's live risk — the distinction priced in the verdicts is that Chen does not merely presuppose the levels, he EXTENDS a named framework in his construction's first step and says so; the exp-192-style exception is tested here on an express extension statement plus a full section deriving this work's model, which is documentary pricing, not milieu. If the distinction fails, the edge should fall at re-hearing. ATTACK 2 (the framework credit belongs jointly to [15] Hainaut & Lecharlier): ANSWERED — they are filed and rejected at this parent (2.0) because the apparatus extended is identifiable as DIAM's (the 'multilevel structured description' of Senko's own line, ref [24]) and the model derived in s.4.3 is Senko's; the joint bracket is recorded at partial in both records, edge-scoped. ATTACK 3 (multiples: the three-model contention): RECORDED — Q3 partial. DATE/DIRECTION: IBM Syst. J. 12(1), 1973 < March 1976. GAP: Senko et al.'s 1973 paper itself was not read in full this session; the edge rests on Chen's paper (s.2.1, s.4.3, acknowledgments), the reference-list record of the DIAM line ([24], [25]), and agreeing characterisations of DIAM as IBM's entity set model — no absence claim about the 1973 text is made. RE-HEARING CONDITION: if the 1973 text, when read, shows its multilevel framework differs in kind from the four levels Chen extends (e.g. the levels in Chen come from Hainaut & Lecharlier's construction instead), this edge is re-heard and the Hainaut & Lecharlier rejection at this parent is re-heard with it. Outcome PROVISIONAL (text gap + condition).",
+    "at": "2026-12-01T11:34:50+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-01T11:34:46+00:00"
   }
  },
  "edges": [
@@ -112928,6 +113034,200 @@
     "counterfactual": "Remove Skinnerian shaping and TAMER loses the technique it exists to operationalise: its problem is defined as enabling shaping, its signals are shaping's signals, and its name for the enterprise is taken from the animal-learning literature in its own footnote. No mediator: the clicker-training agent systems (Kaplan, Blumberg — filed and priced as parallel platforms) implement the technique for entertainment animals, but the parent cites the technique from the animal-learning literature directly (footnote 1, via Bouton's synthesis [6]), not through them; they are the technique's other descendants, not its route into this paper.",
     "mediator": null,
     "evidence": "Parent paper footnote 1 and s.1 (shaping definition and attribution); s.2.3 (clicker training priced as the technique's agent-practice class)."
+   }
+  },
+  {
+   "predecessor_id": "data-structure-diagrams-bachman-1969",
+   "successor_id": "entity-relationship-model-chen-1976",
+   "verdicts": {
+    "Q1": {
+     "verdict": "partial",
+     "evidence": "A conceptual diagram technique could in principle have been drawn from general graph notation; in documentary fact the parent's design technique is Bachman's, modified.",
+     "source": "Chen, The Entity-Relationship Model — Toward a Unified View of Data (ACM TODS 1(1), March 1976) — text read this session (abstract, ss.1, 2.1-2.2, 4.1, 4.3, acknowledgments, references [1]-[31]); grounding_s150/grounding_exp310.md",
+     "falsification": ""
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "Generative by the parent's own documentary pricing: the acknowledgment records 'This paper was motivated by a series of discussions with Charles Bachman'; s.1 takes from the network model its 'more natural view of data by separating entities and relationships (to a certain extent)' — the separation ER completes by making relationships first-class; and s.4.1 derives Bachman's data structure diagram FROM the entity-relationship diagram (Fig. 21: 'The disciplined data structure diagram derived from the entity-relationship diagram'), which prices the ER diagram as the generalisation of Bachman's form: same boxes-and-arrows design practice, with relationship diamonds added and record commitment removed.",
+     "source": "Chen, The Entity-Relationship Model — Toward a Unified View of Data (ACM TODS 1(1), March 1976) — text read this session (abstract, ss.1, 2.1-2.2, 4.1, 4.3, acknowledgments, references [1]-[31]); grounding_s150/grounding_exp310.md",
+     "falsification": "this pass dies if a Chen-side document shows the ER diagram was designed independently of Bachman's notation (e.g. a dated draft deriving it from flowcharts or semantic nets)"
+    },
+    "Q3": {
+     "verdict": "partial",
+     "evidence": "The relational and entity set models are the parallel multiples for the model level; for the diagrammatic technique itself Bachman's is the era's only database design notation.",
+     "source": "Chen, The Entity-Relationship Model — Toward a Unified View of Data (ACM TODS 1(1), March 1976) — text read this session (abstract, ss.1, 2.1-2.2, 4.1, 4.3, acknowledgments, references [1]-[31]); grounding_s150/grounding_exp310.md",
+     "falsification": ""
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "Bachman's notation collapsed the cost of communicating a network schema — the design practice ER's diagrams inherit.",
+     "source": "Chen, The Entity-Relationship Model — Toward a Unified View of Data (ACM TODS 1(1), March 1976) — text read this session (abstract, ss.1, 2.1-2.2, 4.1, 4.3, acknowledgments, references [1]-[31]); grounding_s150/grounding_exp310.md",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "partial",
+     "evidence": "The diagrams made schema structure visible and discussable — the property Chen's 'motivated by discussions' channel ran on.",
+     "source": "Chen, The Entity-Relationship Model — Toward a Unified View of Data (ACM TODS 1(1), March 1976) — text read this session (abstract, ss.1, 2.1-2.2, 4.1, 4.3, acknowledgments, references [1]-[31]); grounding_s150/grounding_exp310.md",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "Bachman supplied the worked model the parent modifies: a schema as a diagram of typed boxes joined by typed links — ER's diagram is that model with relationships promoted from arrows to objects.",
+     "source": "Chen, The Entity-Relationship Model — Toward a Unified View of Data (ACM TODS 1(1), March 1976) — text read this session (abstract, ss.1, 2.1-2.2, 4.1, 4.3, acknowledgments, references [1]-[31]); grounding_s150/grounding_exp310.md",
+     "falsification": "see Q2"
+    },
+    "Q7": {
+     "verdict": "partial",
+     "evidence": "The diagram practice is model-level portable — ER re-targets it from the network model to the conceptual level.",
+     "source": "Chen, The Entity-Relationship Model — Toward a Unified View of Data (ACM TODS 1(1), March 1976) — text read this session (abstract, ss.1, 2.1-2.2, 4.1, 4.3, acknowledgments, references [1]-[31]); grounding_s150/grounding_exp310.md",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "pass",
+     "evidence": "The channel is personal and textual at once: the acknowledgment's 'series of discussions with Charles Bachman' that 'motivated' the paper, the s.1 adoption of the network view, and the s.4.1 derivation of Bachman's diagram form from ER's — an express taking of the strongest documentary kind.",
+     "source": "Chen, The Entity-Relationship Model — Toward a Unified View of Data (ACM TODS 1(1), March 1976) — text read this session (abstract, ss.1, 2.1-2.2, 4.1, 4.3, acknowledgments, references [1]-[31]); grounding_s150/grounding_exp310.md",
+     "falsification": "see Q2"
+    },
+    "Q9": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "pass",
+     "evidence": "Bachman's diagrams (1969) precede Chen (1976) by seven years; direction fixed by the acknowledgment and the s.4.1 derivation's direction (ER -> Bachman form, hence Bachman form is the special case).",
+     "source": "Chen, The Entity-Relationship Model — Toward a Unified View of Data (ACM TODS 1(1), March 1976) — text read this session (abstract, ss.1, 2.1-2.2, 4.1, 4.3, acknowledgments, references [1]-[31]); grounding_s150/grounding_exp310.md",
+     "falsification": "this pass dies if the data structure diagrams are redated after 1976"
+    },
+    "Q11": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q12": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 4.5,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-01T11:34:46+00:00",
+   "leap": {
+    "prior_state": "Database design expressed directly in hierarchical, network or relational record structures, with no DBMS-independent conceptual level.",
+    "jump": "Chen's Entity-Relationship model (1976) gave data modelling its founding formalism — entity types with attributes, and relationships between them — on which conceptual schema design has rested since.",
+    "date": 1976
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove Bachman's diagrams and the parent loses both its documented motivation (the acknowledgment's discussions) and its design technique's ancestor: the ER diagram is Bachman's notation generalised, as the parent's own s.4.1 derivation (the data structure diagram as the disciplined special case of the ER diagram) demonstrates. No mediator: the CODASYL report is the same model's institutional form, filed and priced separately; the channel documented is Bachman personally and his notation, not the committee text.",
+    "mediator": null,
+    "evidence": "Parent paper acknowledgments ('motivated by a series of discussions with Charles Bachman'); s.1 (the network model's natural view); s.4.1 and Fig. 21 (the derivation)."
+   }
+  },
+  {
+   "predecessor_id": "data-structures-and-accessing-in-data-base-systems-the-diam-1973",
+   "successor_id": "entity-relationship-model-chen-1976",
+   "verdicts": {
+    "Q1": {
+     "verdict": "partial",
+     "evidence": "A multilevel framework could in principle have been assembled from the data-independence debate alone; in documentary fact the parent says it extends this one.",
+     "source": "Chen, The Entity-Relationship Model — Toward a Unified View of Data (ACM TODS 1(1), March 1976) — text read this session (abstract, ss.1, 2.1-2.2, 4.1, 4.3, acknowledgments, references [1]-[31]); grounding_s150/grounding_exp310.md",
+     "falsification": ""
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "Generative by the parent's own express statement: s.2.1 opens the model's construction with 'Extending the framework developed in [15, 25], we can identify four levels of views of data' — ER's four-level framework (the paper's organising structure, Fig. 1) is DIAM's multilevel description extended, and the entity set model of [25] is one of the three models ER unifies, analyses, and derives (s.4.3). The acknowledgment adds the personal channel: Chen is 'indebted to E.F. Codd and M.E. Senko for their valuable comments and discussions in revising this paper'.",
+     "source": "Chen, The Entity-Relationship Model — Toward a Unified View of Data (ACM TODS 1(1), March 1976) — text read this session (abstract, ss.1, 2.1-2.2, 4.1, 4.3, acknowledgments, references [1]-[31]); grounding_s150/grounding_exp310.md",
+     "falsification": "this pass dies if a Chen-side document shows the four-level framework was derived from another source and the [15, 25] citation is decorative"
+    },
+    "Q3": {
+     "verdict": "partial",
+     "evidence": "Hainaut & Lecharlier [15] are co-cited for the framework and are filed and priced separately; the multilevel apparatus is DIAM's signature (its own line's 'multilevel structured description'), and the entity set model unified in s.4.3 is Senko's.",
+     "source": "Chen, The Entity-Relationship Model — Toward a Unified View of Data (ACM TODS 1(1), March 1976) — text read this session (abstract, ss.1, 2.1-2.2, 4.1, 4.3, acknowledgments, references [1]-[31]); grounding_s150/grounding_exp310.md",
+     "falsification": ""
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "DIAM's levels collapsed the cost of separating what data means from how it is stored — the separation ER's conceptual level presupposes.",
+     "source": "Chen, The Entity-Relationship Model — Toward a Unified View of Data (ACM TODS 1(1), March 1976) — text read this session (abstract, ss.1, 2.1-2.2, 4.1, 4.3, acknowledgments, references [1]-[31]); grounding_s150/grounding_exp310.md",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "partial",
+     "evidence": "The entity set view made data content observable independently of access paths.",
+     "source": "Chen, The Entity-Relationship Model — Toward a Unified View of Data (ACM TODS 1(1), March 1976) — text read this session (abstract, ss.1, 2.1-2.2, 4.1, 4.3, acknowledgments, references [1]-[31]); grounding_s150/grounding_exp310.md",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "Senko supplied the worked model of a semantic data description — entities described by their associations, organised in levels — that ER's Level-1/Level-2 construction extends and whose entity set view s.4.3 derives.",
+     "source": "Chen, The Entity-Relationship Model — Toward a Unified View of Data (ACM TODS 1(1), March 1976) — text read this session (abstract, ss.1, 2.1-2.2, 4.1, 4.3, acknowledgments, references [1]-[31]); grounding_s150/grounding_exp310.md",
+     "falsification": "see Q2"
+    },
+    "Q7": {
+     "verdict": "partial",
+     "evidence": "The multilevel framework is model-portable — ER applies it across all three rival models at once (Fig. 1).",
+     "source": "Chen, The Entity-Relationship Model — Toward a Unified View of Data (ACM TODS 1(1), March 1976) — text read this session (abstract, ss.1, 2.1-2.2, 4.1, 4.3, acknowledgments, references [1]-[31]); grounding_s150/grounding_exp310.md",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "pass",
+     "evidence": "Expressly credited at the construction's first step (s.2.1's 'Extending the framework developed in [15, 25]') and personally in the acknowledgments — an express taking statement of the strongest documentary kind.",
+     "source": "Chen, The Entity-Relationship Model — Toward a Unified View of Data (ACM TODS 1(1), March 1976) — text read this session (abstract, ss.1, 2.1-2.2, 4.1, 4.3, acknowledgments, references [1]-[31]); grounding_s150/grounding_exp310.md",
+     "falsification": "see Q2"
+    },
+    "Q9": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "pass",
+     "evidence": "Senko et al. (1973) precede Chen (1976) by three years; direction fixed by the extension statement and the s.4.3 derivation.",
+     "source": "Chen, The Entity-Relationship Model — Toward a Unified View of Data (ACM TODS 1(1), March 1976) — text read this session (abstract, ss.1, 2.1-2.2, 4.1, 4.3, acknowledgments, references [1]-[31]); grounding_s150/grounding_exp310.md",
+     "falsification": "this pass dies if the DIAM paper is redated after 1976"
+    },
+    "Q11": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q12": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 4.5,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-01T11:34:46+00:00",
+   "leap": {
+    "prior_state": "Database design expressed directly in hierarchical, network or relational record structures, with no DBMS-independent conceptual level.",
+    "jump": "Chen's Entity-Relationship model (1976) gave data modelling its founding formalism — entity types with attributes, and relationships between them — on which conceptual schema design has rested since.",
+    "date": 1976
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove Senko et al. and the parent loses the framework its construction expressly extends: the four levels of views (Fig. 1, the paper's organising device) are DIAM's multilevel description continued, and the entity set model ER derives in s.4.3 is this work's model. No mediator: Hainaut & Lecharlier are co-cited at [15] but the apparatus extended is DIAM's and the model derived is Senko's; they are filed and priced separately as the parallel co-citation.",
+    "mediator": null,
+    "evidence": "Parent paper s.2.1 ('Extending the framework developed in [15, 25]'); s.4.3 (the entity set view derived); acknowledgments (the indebtedness to Senko)."
    }
   }
  ],
@@ -472388,6 +472688,378 @@
     "judge_queue": [],
     "auto_merges": [],
     "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "entity-relationship-model-chen-1976": {
+   "raw_candidates": [
+    {
+     "name": "Data structure diagrams (Bachman)",
+     "year": 1969,
+     "domain": "information modelling",
+     "lens": "L1",
+     "causal_claim": "The network model's diagrammatic technique the parent modifies — filed as the ancestor modified: Chen's acknowledgment records 'This paper was motivated by a series of discussions with Charles Bachman'; s.1 takes the network model as the view that 'provides a more natural view of data by separating entities and relationships (to a certain extent)', the separation ER completes; and s.4.1 derives Bachman's data structure diagram FROM the entity-relationship diagram (Figs. 20-21, 'The disciplined data structure diagram derived from the entity-relationship diagram'), offering ER as the design tool whose output is Bachman's form. The ER diagram is Bachman's diagram technique with relationships promoted to first-class diagram objects (diamonds) — Bachman's 1965 random-access paper [2] and his 1975 trends survey [4] are tail-priced with this filing.",
+     "source_title": "Chen, The Entity-Relationship Model — Toward a Unified View of Data (ACM TODS 1(1), March 1976) — text read this session; quotations eyeball-checked",
+     "source_url": "https://userhome.brooklyn.cuny.edu/irudowsky/CIS717.1/articles/ERM_Chen1976.pdf",
+     "type": "method",
+     "definition": "Bachman's data structure diagrams (1969): the diagrammatic technique for database design in the network model — record types as boxes, owner-member relationships as arrows — the standard design notation of the CODASYL/network tradition."
+    },
+    {
+     "name": "Data structures and accessing in data-base systems: the DIAM entity set model (Senko, Altman, Astrahan & Fehder)",
+     "year": 1973,
+     "domain": "information modelling",
+     "lens": "L1",
+     "causal_claim": "The framework source the parent expressly extends — filed as the ancestor extended: s.2.1 opens the model's construction with 'Extending the framework developed in [15, 25], we can identify four levels of views of data', where [25] is Senko et al.'s DIAM paper (IBM Syst. J. 12(1), 1973), whose multilevel description apparatus (cf. [24], DIAM II's 'multilevel structured description') the four-level framework continues; the entity set model [25] is one of the three models ER unifies and derives (s.4.3); and Chen's acknowledgment records indebtedness 'to E.F. Codd and M.E. Senko for their valuable comments and discussions in revising this paper'. Senko's DIAM II description-language paper [24] (1975) is tail-priced with this filing as the same line's later statement.",
+     "source_title": "Chen, The Entity-Relationship Model — Toward a Unified View of Data (ACM TODS 1(1), March 1976) — text read this session; quotations eyeball-checked",
+     "source_url": "https://userhome.brooklyn.cuny.edu/irudowsky/CIS717.1/articles/ERM_Chen1976.pdf",
+     "type": "theory",
+     "definition": "Senko et al.'s DIAM (1973): the entity set model — data described as entities (name-set/name pairs) and binary associations, organised by a multilevel structured description (the DIAM framework), IBM's semantic data model line."
+    },
+    {
+     "name": "Relational model (Codd)",
+     "year": 1970,
+     "domain": "information modelling",
+     "lens": "L19",
+     "causal_claim": "One of the three models the parent unifies — filed as the contestable case: s.1 names the relational model [8] as achieving 'a high degree of data independence' but losing 'some important semantic information about the real world'; the ER model is 'based on set theory and relation theory', defines a relationship set as a mathematical relation among entities, and s.4.2 derives the relational view from ER. Chen's acknowledgment records indebtedness to Codd for comments and discussions. Filed to be priced: the relational model is the view ER generalises and derives — whether that is descent or definition-against is the edge's question. Codd's 1971/1974 follow-ups [9]-[11] are tail-priced with this filing.",
+     "source_title": "Chen, The Entity-Relationship Model — Toward a Unified View of Data (ACM TODS 1(1), March 1976) — text read this session; quotations eyeball-checked",
+     "source_url": "https://userhome.brooklyn.cuny.edu/irudowsky/CIS717.1/articles/ERM_Chen1976.pdf",
+     "type": "theory",
+     "definition": "Codd's relational model (1970): data as mathematical relations (tables) over domains, with data independence from access paths — the founding formalism of relational databases."
+    },
+    {
+     "name": "CODASYL Data Base Task Group report",
+     "year": 1971,
+     "domain": "information modelling",
+     "lens": "L16",
+     "causal_claim": "The network model's standardisation artefact: cited as [7] among the network model's sources in s.1 ('the network model [2, 3, 7]'). Filed as the model class's institutional form: the DBTG report specifies the network DBMS architecture whose record structures are the parent's stored prior state; the channel into ER runs through Bachman's diagram technique and model, priced at the Bachman filing.",
+     "source_title": "Chen, The Entity-Relationship Model — Toward a Unified View of Data (ACM TODS 1(1), March 1976) — text read this session; quotations eyeball-checked",
+     "source_url": "https://userhome.brooklyn.cuny.edu/irudowsky/CIS717.1/articles/ERM_Chen1976.pdf",
+     "type": "method",
+     "definition": "The CODASYL Data Base Task Group report (1971): the standard specification of the network database model — record types, set types, and navigational access — implemented by the era's commercial DBMSs."
+    },
+    {
+     "name": "Data semantics (Abrial)",
+     "year": 1974,
+     "domain": "information modelling",
+     "lens": "L19",
+     "causal_claim": "The database-semantics work the parent cites first: s.1 lists the work in database semantics as found in '[1, 12, 15, 21, 23, and 29]', where [1] is Abrial's 'Data semantics' (in Data Base Management, Klimbie & Koffeman Eds., 1974) — Abrial's semantic model (binary relations between entities) is the era's leading attempt to put real-world semantics into a data model. Filed as the parallel semantic attempt: cited as literature of the semantics programme ER joins, with no apparatus taken.",
+     "source_title": "Chen, The Entity-Relationship Model — Toward a Unified View of Data (ACM TODS 1(1), March 1976) — text read this session; quotations eyeball-checked",
+     "source_url": "https://userhome.brooklyn.cuny.edu/irudowsky/CIS717.1/articles/ERM_Chen1976.pdf",
+     "type": "theory",
+     "definition": "Abrial's data semantics (1974): a semantic data model describing the real world through entities and binary relations, an early formal treatment of database semantics (the line that led to the B method's author)."
+    },
+    {
+     "name": "An extensible semantic model of data base (Hainaut & Lecharlier)",
+     "year": 1974,
+     "domain": "information modelling",
+     "lens": "L2",
+     "causal_claim": "The co-cited framework source: s.2.1's 'Extending the framework developed in [15, 25]' cites [15] Hainaut & Lecharlier (IFIP 1974) jointly with [25]. Filed as the contestable co-citation: the multilevel framework's signature apparatus is DIAM's (the 'multilevel structured description' of Senko's line), and Hainaut & Lecharlier's own semantic model is a parallel construction; the filing prices whether the joint citation carries an independent channel.",
+     "source_title": "Chen, The Entity-Relationship Model — Toward a Unified View of Data (ACM TODS 1(1), March 1976) — text read this session; quotations eyeball-checked",
+     "source_url": "https://userhome.brooklyn.cuny.edu/irudowsky/CIS717.1/articles/ERM_Chen1976.pdf",
+     "type": "theory",
+     "definition": "Hainaut & Lecharlier (1974): an extensible semantic model of databases and its data language, presented at IFIP Congress 1974 — a contemporary semantic-modelling construction."
+    },
+    {
+     "name": "Modern Applied Algebra (Birkhoff & Bartee)",
+     "year": 1970,
+     "domain": "mathematics",
+     "lens": "L19",
+     "causal_claim": "The mathematics source for the parent's central definition: s.2.2.2 defines a relationship set as 'a mathematical relation [5] among n entities', citing Birkhoff & Bartee's textbook for the relation concept. Filed as the component citation: the definition of 'relation' is mathematical background consumed inside ER's definitions — a definition supplied is not the mechanism supplied.",
+     "source_title": "Chen, The Entity-Relationship Model — Toward a Unified View of Data (ACM TODS 1(1), March 1976) — text read this session; quotations eyeball-checked",
+     "source_url": "https://userhome.brooklyn.cuny.edu/irudowsky/CIS717.1/articles/ERM_Chen1976.pdf",
+     "type": "theory",
+     "definition": "Birkhoff & Bartee, Modern Applied Algebra (1970): the textbook treatment of sets, relations, and algebraic structures for computer science."
+    },
+    {
+     "name": "Another look at data (Mealy)",
+     "year": 1967,
+     "domain": "information modelling",
+     "lens": "L4",
+     "causal_claim": "The early conceptual look at data the parent cites: Mealy's 'Another look at data' (AFIPS 1967 FJCC) [18], an early argument that data itself — its structure and independence from programs — deserved direct study; Mealy is also among those thanked in the acknowledgments. Filed as the genre's early problem statement: it prices the question (data as a subject), not ER's formalism.",
+     "source_title": "Chen, The Entity-Relationship Model — Toward a Unified View of Data (ACM TODS 1(1), March 1976) — text read this session; quotations eyeball-checked",
+     "source_url": "https://userhome.brooklyn.cuny.edu/irudowsky/CIS717.1/articles/ERM_Chen1976.pdf",
+     "type": "theory",
+     "definition": "Mealy (1967): 'Another look at data' — an early plea to study data structures and data independence as subjects in their own right, a precursor voice of the data-modelling field."
+    },
+    {
+     "name": "On the semantics of the relational model (Schmid & Swenson)",
+     "year": 1975,
+     "domain": "information modelling",
+     "lens": "L2",
+     "causal_claim": "The relational-semantics work in the parent's semantics census: cited in s.1's list ([23]) among the database-semantics literature (SIGMOD 1975). Filed as a parallel semantics attempt on the rival model: it sought the semantics ER supplies, inside the relational frame ER generalises; no apparatus descends.",
+     "source_title": "Chen, The Entity-Relationship Model — Toward a Unified View of Data (ACM TODS 1(1), March 1976) — text read this session; quotations eyeball-checked",
+     "source_url": "https://userhome.brooklyn.cuny.edu/irudowsky/CIS717.1/articles/ERM_Chen1976.pdf",
+     "type": "theory",
+     "definition": "Schmid & Swenson (1975): an analysis of the semantics of the relational model — what relational structures mean about the real world (SIGMOD 1975)."
+    },
+    {
+     "name": "Conceptual foundation of the infological approach (Sundgren)",
+     "year": 1974,
+     "domain": "information modelling",
+     "lens": "L19",
+     "causal_claim": "The conceptual-modelling foundation in the parent's semantics census: cited in s.1's list ([29]) — Sundgren's infological approach (in Data Base Management, 1974), modelling the information about a real-world system at a conceptual level distinct from its data representation. Filed as the parallel conceptual-level statement: the infological distinction is the milieu's shared idea in the same years (the ANSI/SPARC three-schema statement is its other form, tail-priced in the dry notes — Chen does not cite it); no documented taking by Chen.",
+     "source_title": "Chen, The Entity-Relationship Model — Toward a Unified View of Data (ACM TODS 1(1), March 1976) — text read this session; quotations eyeball-checked",
+     "source_url": "https://userhome.brooklyn.cuny.edu/irudowsky/CIS717.1/articles/ERM_Chen1976.pdf",
+     "type": "theory",
+     "definition": "Sundgren's infological approach (1974): a conceptual foundation for databases distinguishing the infological (real-world information) level from the datalogical (representation) level."
+    },
+    {
+     "name": "Database abstractions: aggregation and generalization (Smith & Smith)",
+     "year": 1977,
+     "domain": "information modelling",
+     "lens": "L1",
+     "causal_claim": "Filed under the BINDING carried expectation from exp-307, where this work was rejected at EXPRESS as mediated via the Entity-Relationship model with the expectation it would resurface here as a direct candidate. Filed and priced on the documents at THIS edge: Smith & Smith, 'Database abstractions: aggregation and generalization', ACM TODS 2(2), June 1977 — it POSTDATES the parent (March 1976). Aggregation and generalization are abstractions formulated FOR the ER-era data models, i.e. this work is the parent's descendant extension, not its precursor; direction is a hard veto. It is filed deliberately so the record shows the expectation was honoured and decided on the documents: resolve's year bound drops it, it receives no verdict at this parent, and the exp-307 mediated record (for the EXPRESS edge) stands exactly as recorded.",
+     "source_title": "Chen, The Entity-Relationship Model — Toward a Unified View of Data (ACM TODS 1(1), March 1976) — text read this session; quotations eyeball-checked",
+     "source_url": "https://userhome.brooklyn.cuny.edu/irudowsky/CIS717.1/articles/ERM_Chen1976.pdf",
+     "type": "theory",
+     "definition": "Smith & Smith (1977): database abstractions — aggregation (building composite objects from relationships) and generalization (class hierarchies over entity types) — formulated as extension disciplines for the data models of the ER era."
+    }
+   ],
+   "resolution": {
+    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+    "distinct": [
+     {
+      "cand_id": "data-structure-diagrams-bachman-1969",
+      "candidate": {
+       "name": "Data structure diagrams (Bachman)",
+       "year": 1969,
+       "domain": "information modelling",
+       "lens": "L1",
+       "causal_claim": "The network model's diagrammatic technique the parent modifies — filed as the ancestor modified: Chen's acknowledgment records 'This paper was motivated by a series of discussions with Charles Bachman'; s.1 takes the network model as the view that 'provides a more natural view of data by separating entities and relationships (to a certain extent)', the separation ER completes; and s.4.1 derives Bachman's data structure diagram FROM the entity-relationship diagram (Figs. 20-21, 'The disciplined data structure diagram derived from the entity-relationship diagram'), offering ER as the design tool whose output is Bachman's form. The ER diagram is Bachman's diagram technique with relationships promoted to first-class diagram objects (diamonds) — Bachman's 1965 random-access paper [2] and his 1975 trends survey [4] are tail-priced with this filing.",
+       "source_title": "Chen, The Entity-Relationship Model — Toward a Unified View of Data (ACM TODS 1(1), March 1976) — text read this session; quotations eyeball-checked",
+       "source_url": "https://userhome.brooklyn.cuny.edu/irudowsky/CIS717.1/articles/ERM_Chen1976.pdf",
+       "type": "method",
+       "definition": "Bachman's data structure diagrams (1969): the diagrammatic technique for database design in the network model — record types as boxes, owner-member relationships as arrows — the standard design notation of the CODASYL/network tradition."
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Data structure diagrams (Bachman)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "data-structures-and-accessing-in-data-base-systems-the-diam-1973",
+      "candidate": {
+       "name": "Data structures and accessing in data-base systems: the DIAM entity set model (Senko, Altman, Astrahan & Fehder)",
+       "year": 1973,
+       "domain": "information modelling",
+       "lens": "L1",
+       "causal_claim": "The framework source the parent expressly extends — filed as the ancestor extended: s.2.1 opens the model's construction with 'Extending the framework developed in [15, 25], we can identify four levels of views of data', where [25] is Senko et al.'s DIAM paper (IBM Syst. J. 12(1), 1973), whose multilevel description apparatus (cf. [24], DIAM II's 'multilevel structured description') the four-level framework continues; the entity set model [25] is one of the three models ER unifies and derives (s.4.3); and Chen's acknowledgment records indebtedness 'to E.F. Codd and M.E. Senko for their valuable comments and discussions in revising this paper'. Senko's DIAM II description-language paper [24] (1975) is tail-priced with this filing as the same line's later statement.",
+       "source_title": "Chen, The Entity-Relationship Model — Toward a Unified View of Data (ACM TODS 1(1), March 1976) — text read this session; quotations eyeball-checked",
+       "source_url": "https://userhome.brooklyn.cuny.edu/irudowsky/CIS717.1/articles/ERM_Chen1976.pdf",
+       "type": "theory",
+       "definition": "Senko et al.'s DIAM (1973): the entity set model — data described as entities (name-set/name pairs) and binary associations, organised by a multilevel structured description (the DIAM framework), IBM's semantic data model line."
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "Data structures and accessing in data-base systems: the DIAM entity set model (Senko, Altman, Astrahan & Fehder)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "relational-model-codd-1970",
+      "candidate": {
+       "name": "Relational model (Codd)",
+       "year": 1970,
+       "domain": "information modelling",
+       "lens": "L19",
+       "causal_claim": "One of the three models the parent unifies — filed as the contestable case: s.1 names the relational model [8] as achieving 'a high degree of data independence' but losing 'some important semantic information about the real world'; the ER model is 'based on set theory and relation theory', defines a relationship set as a mathematical relation among entities, and s.4.2 derives the relational view from ER. Chen's acknowledgment records indebtedness to Codd for comments and discussions. Filed to be priced: the relational model is the view ER generalises and derives — whether that is descent or definition-against is the edge's question. Codd's 1971/1974 follow-ups [9]-[11] are tail-priced with this filing.",
+       "source_title": "Chen, The Entity-Relationship Model — Toward a Unified View of Data (ACM TODS 1(1), March 1976) — text read this session; quotations eyeball-checked",
+       "source_url": "https://userhome.brooklyn.cuny.edu/irudowsky/CIS717.1/articles/ERM_Chen1976.pdf",
+       "type": "theory",
+       "definition": "Codd's relational model (1970): data as mathematical relations (tables) over domains, with data independence from access paths — the founding formalism of relational databases."
+      },
+      "members": [
+       2
+      ],
+      "member_names": [
+       "Relational model (Codd)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "codasyl-data-base-task-group-report-1971",
+      "candidate": {
+       "name": "CODASYL Data Base Task Group report",
+       "year": 1971,
+       "domain": "information modelling",
+       "lens": "L16",
+       "causal_claim": "The network model's standardisation artefact: cited as [7] among the network model's sources in s.1 ('the network model [2, 3, 7]'). Filed as the model class's institutional form: the DBTG report specifies the network DBMS architecture whose record structures are the parent's stored prior state; the channel into ER runs through Bachman's diagram technique and model, priced at the Bachman filing.",
+       "source_title": "Chen, The Entity-Relationship Model — Toward a Unified View of Data (ACM TODS 1(1), March 1976) — text read this session; quotations eyeball-checked",
+       "source_url": "https://userhome.brooklyn.cuny.edu/irudowsky/CIS717.1/articles/ERM_Chen1976.pdf",
+       "type": "method",
+       "definition": "The CODASYL Data Base Task Group report (1971): the standard specification of the network database model — record types, set types, and navigational access — implemented by the era's commercial DBMSs."
+      },
+      "members": [
+       3
+      ],
+      "member_names": [
+       "CODASYL Data Base Task Group report"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "data-semantics-abrial-1974",
+      "candidate": {
+       "name": "Data semantics (Abrial)",
+       "year": 1974,
+       "domain": "information modelling",
+       "lens": "L19",
+       "causal_claim": "The database-semantics work the parent cites first: s.1 lists the work in database semantics as found in '[1, 12, 15, 21, 23, and 29]', where [1] is Abrial's 'Data semantics' (in Data Base Management, Klimbie & Koffeman Eds., 1974) — Abrial's semantic model (binary relations between entities) is the era's leading attempt to put real-world semantics into a data model. Filed as the parallel semantic attempt: cited as literature of the semantics programme ER joins, with no apparatus taken.",
+       "source_title": "Chen, The Entity-Relationship Model — Toward a Unified View of Data (ACM TODS 1(1), March 1976) — text read this session; quotations eyeball-checked",
+       "source_url": "https://userhome.brooklyn.cuny.edu/irudowsky/CIS717.1/articles/ERM_Chen1976.pdf",
+       "type": "theory",
+       "definition": "Abrial's data semantics (1974): a semantic data model describing the real world through entities and binary relations, an early formal treatment of database semantics (the line that led to the B method's author)."
+      },
+      "members": [
+       4
+      ],
+      "member_names": [
+       "Data semantics (Abrial)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "an-extensible-semantic-model-of-data-base-hainaut-lecharlier-1974",
+      "candidate": {
+       "name": "An extensible semantic model of data base (Hainaut & Lecharlier)",
+       "year": 1974,
+       "domain": "information modelling",
+       "lens": "L2",
+       "causal_claim": "The co-cited framework source: s.2.1's 'Extending the framework developed in [15, 25]' cites [15] Hainaut & Lecharlier (IFIP 1974) jointly with [25]. Filed as the contestable co-citation: the multilevel framework's signature apparatus is DIAM's (the 'multilevel structured description' of Senko's line), and Hainaut & Lecharlier's own semantic model is a parallel construction; the filing prices whether the joint citation carries an independent channel.",
+       "source_title": "Chen, The Entity-Relationship Model — Toward a Unified View of Data (ACM TODS 1(1), March 1976) — text read this session; quotations eyeball-checked",
+       "source_url": "https://userhome.brooklyn.cuny.edu/irudowsky/CIS717.1/articles/ERM_Chen1976.pdf",
+       "type": "theory",
+       "definition": "Hainaut & Lecharlier (1974): an extensible semantic model of databases and its data language, presented at IFIP Congress 1974 — a contemporary semantic-modelling construction."
+      },
+      "members": [
+       5
+      ],
+      "member_names": [
+       "An extensible semantic model of data base (Hainaut & Lecharlier)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "modern-applied-algebra-birkhoff-bartee-1970",
+      "candidate": {
+       "name": "Modern Applied Algebra (Birkhoff & Bartee)",
+       "year": 1970,
+       "domain": "mathematics",
+       "lens": "L19",
+       "causal_claim": "The mathematics source for the parent's central definition: s.2.2.2 defines a relationship set as 'a mathematical relation [5] among n entities', citing Birkhoff & Bartee's textbook for the relation concept. Filed as the component citation: the definition of 'relation' is mathematical background consumed inside ER's definitions — a definition supplied is not the mechanism supplied.",
+       "source_title": "Chen, The Entity-Relationship Model — Toward a Unified View of Data (ACM TODS 1(1), March 1976) — text read this session; quotations eyeball-checked",
+       "source_url": "https://userhome.brooklyn.cuny.edu/irudowsky/CIS717.1/articles/ERM_Chen1976.pdf",
+       "type": "theory",
+       "definition": "Birkhoff & Bartee, Modern Applied Algebra (1970): the textbook treatment of sets, relations, and algebraic structures for computer science."
+      },
+      "members": [
+       6
+      ],
+      "member_names": [
+       "Modern Applied Algebra (Birkhoff & Bartee)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "another-look-at-data-mealy-1967",
+      "candidate": {
+       "name": "Another look at data (Mealy)",
+       "year": 1967,
+       "domain": "information modelling",
+       "lens": "L4",
+       "causal_claim": "The early conceptual look at data the parent cites: Mealy's 'Another look at data' (AFIPS 1967 FJCC) [18], an early argument that data itself — its structure and independence from programs — deserved direct study; Mealy is also among those thanked in the acknowledgments. Filed as the genre's early problem statement: it prices the question (data as a subject), not ER's formalism.",
+       "source_title": "Chen, The Entity-Relationship Model — Toward a Unified View of Data (ACM TODS 1(1), March 1976) — text read this session; quotations eyeball-checked",
+       "source_url": "https://userhome.brooklyn.cuny.edu/irudowsky/CIS717.1/articles/ERM_Chen1976.pdf",
+       "type": "theory",
+       "definition": "Mealy (1967): 'Another look at data' — an early plea to study data structures and data independence as subjects in their own right, a precursor voice of the data-modelling field."
+      },
+      "members": [
+       7
+      ],
+      "member_names": [
+       "Another look at data (Mealy)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "on-the-semantics-of-the-relational-model-schmid-swenson-1975",
+      "candidate": {
+       "name": "On the semantics of the relational model (Schmid & Swenson)",
+       "year": 1975,
+       "domain": "information modelling",
+       "lens": "L2",
+       "causal_claim": "The relational-semantics work in the parent's semantics census: cited in s.1's list ([23]) among the database-semantics literature (SIGMOD 1975). Filed as a parallel semantics attempt on the rival model: it sought the semantics ER supplies, inside the relational frame ER generalises; no apparatus descends.",
+       "source_title": "Chen, The Entity-Relationship Model — Toward a Unified View of Data (ACM TODS 1(1), March 1976) — text read this session; quotations eyeball-checked",
+       "source_url": "https://userhome.brooklyn.cuny.edu/irudowsky/CIS717.1/articles/ERM_Chen1976.pdf",
+       "type": "theory",
+       "definition": "Schmid & Swenson (1975): an analysis of the semantics of the relational model — what relational structures mean about the real world (SIGMOD 1975)."
+      },
+      "members": [
+       8
+      ],
+      "member_names": [
+       "On the semantics of the relational model (Schmid & Swenson)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "conceptual-foundation-of-the-infological-approach-sundgren-1974",
+      "candidate": {
+       "name": "Conceptual foundation of the infological approach (Sundgren)",
+       "year": 1974,
+       "domain": "information modelling",
+       "lens": "L19",
+       "causal_claim": "The conceptual-modelling foundation in the parent's semantics census: cited in s.1's list ([29]) — Sundgren's infological approach (in Data Base Management, 1974), modelling the information about a real-world system at a conceptual level distinct from its data representation. Filed as the parallel conceptual-level statement: the infological distinction is the milieu's shared idea in the same years (the ANSI/SPARC three-schema statement is its other form, tail-priced in the dry notes — Chen does not cite it); no documented taking by Chen.",
+       "source_title": "Chen, The Entity-Relationship Model — Toward a Unified View of Data (ACM TODS 1(1), March 1976) — text read this session; quotations eyeball-checked",
+       "source_url": "https://userhome.brooklyn.cuny.edu/irudowsky/CIS717.1/articles/ERM_Chen1976.pdf",
+       "type": "theory",
+       "definition": "Sundgren's infological approach (1974): a conceptual foundation for databases distinguishing the infological (real-world information) level from the datalogical (representation) level."
+      },
+      "members": [
+       9
+      ],
+      "member_names": [
+       "Conceptual foundation of the infological approach (Sundgren)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [
+     {
+      "candidate": {
+       "name": "Database abstractions: aggregation and generalization (Smith & Smith)",
+       "year": 1977,
+       "domain": "information modelling",
+       "lens": "L1",
+       "causal_claim": "Filed under the BINDING carried expectation from exp-307, where this work was rejected at EXPRESS as mediated via the Entity-Relationship model with the expectation it would resurface here as a direct candidate. Filed and priced on the documents at THIS edge: Smith & Smith, 'Database abstractions: aggregation and generalization', ACM TODS 2(2), June 1977 — it POSTDATES the parent (March 1976). Aggregation and generalization are abstractions formulated FOR the ER-era data models, i.e. this work is the parent's descendant extension, not its precursor; direction is a hard veto. It is filed deliberately so the record shows the expectation was honoured and decided on the documents: resolve's year bound drops it, it receives no verdict at this parent, and the exp-307 mediated record (for the EXPRESS edge) stands exactly as recorded.",
+       "source_title": "Chen, The Entity-Relationship Model — Toward a Unified View of Data (ACM TODS 1(1), March 1976) — text read this session; quotations eyeball-checked",
+       "source_url": "https://userhome.brooklyn.cuny.edu/irudowsky/CIS717.1/articles/ERM_Chen1976.pdf",
+       "type": "theory",
+       "definition": "Smith & Smith (1977): database abstractions — aggregation (building composite objects from relationships) and generalization (class hierarchies over entity types) — formulated as extension disciplines for the data models of the ER era."
+      },
+      "reason": "dated on/after parent year 1976"
+     }
+    ],
     "prefiltered": []
    },
    "judge_queue": [],
