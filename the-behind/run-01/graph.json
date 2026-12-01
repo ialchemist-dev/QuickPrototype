@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-01T10:59:07+00:00",
-  "expansions_done": 305,
-  "raw_candidates_seen": 10312,
+  "updated_at": "2026-12-01T11:02:16+00:00",
+  "expansions_done": 306,
+  "raw_candidates_seen": 10324,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -43095,6 +43095,31 @@
     "name": "Learning without state-estimation in partially observable Markovian decision problems (Singh, Jaakkola & Jordan)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-01T10:58:59+00:00"
+   },
+   {
+    "parent_id": "schema-for-object-oriented-xml-sox-1998-1998",
+    "name": "SGML (ISO 8879)",
+    "reason": "mediated_via: XML 1.0 (W3C Recommendation, 1998)",
+    "at": "2026-12-01T11:02:11+00:00",
+    "mediated_via": "XML 1.0 (W3C Recommendation, 1998)"
+   },
+   {
+    "parent_id": "schema-for-object-oriented-xml-sox-1998-1998",
+    "name": "Java programming language",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T11:02:11+00:00"
+   },
+   {
+    "parent_id": "schema-for-object-oriented-xml-sox-1998-1998",
+    "name": "WebSGML Adaptations (proposed TC to ISO 8879)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T11:02:11+00:00"
+   },
+   {
+    "parent_id": "schema-for-object-oriented-xml-sox-1998-1998",
+    "name": "ISO 8601 date and time representation",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T11:02:11+00:00"
    }
   ]
  },
@@ -47868,7 +47893,7 @@
    "prior_state": "Schema proposals as grammar notations without a type system.",
    "status": "provisional",
    "depth": 3,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.5,
    "sources": [
     {
@@ -56044,6 +56069,35 @@
    },
    "merged_into": null,
    "created_at": "2026-12-01T10:58:59+00:00"
+  },
+  "express-language-iso-10303-11-1994": {
+   "id": "express-language-iso-10303-11-1994",
+   "name": "EXPRESS language (ISO 10303-11)",
+   "aliases": [],
+   "year": 1994,
+   "domain": "information modelling",
+   "type": "other",
+   "definition": "EXPRESS (ISO 10303-11, 1994): the information modelling language of the STEP standard, defining entity types with typed attributes and subtype/supertype inheritance for product data.",
+   "bottleneck": "Before EXPRESS, information modelling for product data had no formal language of entity types with inheritance, because data exchange formats described files, not models.",
+   "leap": "EXPRESS (ISO 10303-11, 1994): the STEP information modelling language — entity types, typed attributes, subtype/supertype inheritance, and constraints for product data models.",
+   "prior_state": "Data exchange specified as file formats without a modelling language.",
+   "status": "provisional",
+   "depth": 4,
+   "expanded": false,
+   "priority": 5.0,
+   "sources": [
+    {
+     "title": "Schema for Object-oriented XML (W3C NOTE-SOX-19980930, submitted 15 Sept 1998) — full text read this session",
+     "url": "https://www.iso.org/standard/18325.html"
+    }
+   ],
+   "verification": {
+    "outcome": "provisional",
+    "notes": "Adversarial verification, session 148 (exp-306), parent: Schema for Object-Oriented XML (SOX, 1998). ADMITTED 5.0, NEW node. Grounding (run-01/work/grounding_s148/grounding_exp306.md): the parent NOTE was read in full this session (W3C text, clean HTML layer). The admission rests on the parent's own documentary pricing: the abstract states 'The SOX proposal is informed by the XML 1.0 specification as well as the XML-Data submission, the Document Content Description submission and the EXPRESS language reference manual [ISO-10303-11]', and the Introduction claims SOX is proposed 'not only as an XML instance replacement syntax for SGML and XML document type definitions, but a modelling language for information modeling itself' — the office EXPRESS (entity types, typed attributes, subtype/supertype inheritance) founded for product data. ATTACK 1 ('informed by' is weaker than incorporation — a reading-list courtesy): ANSWERED in part and RECORDED — Q8 is only partial for exactly this reason, and the score (5.0) is carried by the stance descent (Q2/Q5/Q6/Q10 passes), not by a false incorporation claim; the abstract's list is the document's own account of its sources, and three of its four members are schema proposals whose kinship is undisputed, which disciplines reading the fourth as courtesy. ATTACK 2 (mediation via XML-Data or DCD, the schema proposals through which STEP modelling might have reached Veo): ANSWERED — no document routes EXPRESS's influence through either proposal; the abstract's informing statement is addressed to SOX itself, and XML-Data/DCD are parallel schema proposals (both year-bound casualties at this parent), not modelling languages. ATTACK 3 (multiples: Java offered the same OO modelling stance): RECORDED — Q3 is partial; Java is priced separately and rejected (output target; the Origins narrative assigns the OO extensions to Fuchs's own invention), while EXPRESS is the modelling source the document names. DATE/DIRECTION: ISO 10303-11 (1994) < September 1998, direction correct. GAP: the EXPRESS reference manual's own text was not read in full this session; the edge rests on the parent's abstract and Introduction, the ISO listing of Part 11, and the standard characterisation of EXPRESS's entity/inheritance apparatus — no absence claim about the manual's text is made. RE-HEARING CONDITION: if the EXPRESS manual, when read, shows its apparatus to lack the subtype/supertype entity inheritance the stance-descent reading requires, or if a Veo-side document shows the abstract's informing list was a courtesy list supplied by an editor rather than the authors' account, this edge is re-heard. Outcome PROVISIONAL (text gap + condition).",
+    "at": "2026-12-01T11:02:16+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-01T11:02:11+00:00"
   }
  },
  "edges": [
@@ -112158,6 +112212,103 @@
     "counterfactual": "Remove Marbach & Tsitsiklis and the average-reward half of Theorem 1 loses its documented first discussion; the parent expressly extends this paper rather than deriving that half independently. No mediator — the parent engages it directly (its own dependence on JSJ and Cao & Chen is priced at those candidates).",
     "mediator": null,
     "evidence": "Theorem 1 remark in the paper (first discussed by Marbach and Tsitsiklis, 1998; 'We extend their results')."
+   }
+  },
+  {
+   "predecessor_id": "express-language-iso-10303-11-1994",
+   "successor_id": "schema-for-object-oriented-xml-sox-1998-1998",
+   "verdicts": {
+    "Q1": {
+     "verdict": "partial",
+     "evidence": "An XML schema language could in principle have taken its modelling stance from the OO programming languages alone; in documentary fact the parent's abstract names the EXPRESS manual among its four informing sources, and its Introduction claims the modelling-language stance EXPRESS founded.",
+     "source": "Schema for Object-oriented XML (W3C NOTE-SOX-19980930) — full text read this session (abstract, Introduction, Origins, Requirements, Appendixes B/D/G); grounding_s148/grounding_exp306.md",
+     "falsification": ""
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "Generative by the parent's own documentary pricing: the abstract states 'The SOX proposal is informed by the XML 1.0 specification as well as the XML-Data submission, the Document Content Description submission and the EXPRESS language reference manual [ISO-10303-11]', and the Introduction states SOX is proposed 'not only as an XML instance replacement syntax for SGML and XML document type definitions, but a modelling language for information modeling itself' — EXPRESS's exact office (entity types with subtype/supertype inheritance) generalised from product data to XML document design.",
+     "source": "Schema for Object-oriented XML (W3C NOTE-SOX-19980930) — full text read this session (abstract, Introduction, Origins, Requirements, Appendixes B/D/G); grounding_s148/grounding_exp306.md",
+     "falsification": "this pass dies if the abstract's informing list is shown to be decorative boilerplate (the Introduction's modelling-language claim executes the same descent)"
+    },
+    "Q3": {
+     "verdict": "partial",
+     "evidence": "The OO programming languages offered a rival modelling source, priced at the Java candidate; EXPRESS is the one the document names.",
+     "source": "Schema for Object-oriented XML (W3C NOTE-SOX-19980930) — full text read this session (abstract, Introduction, Origins, Requirements, Appendixes B/D/G); grounding_s148/grounding_exp306.md",
+     "falsification": ""
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "EXPRESS collapsed the cost of the modelling stance: a worked, standardised entity/inheritance apparatus the authors could take as reference instead of inventing one.",
+     "source": "Schema for Object-oriented XML (W3C NOTE-SOX-19980930) — full text read this session (abstract, Introduction, Origins, Requirements, Appendixes B/D/G); grounding_s148/grounding_exp306.md",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "pass",
+     "evidence": "EXPRESS made information models checkable artefacts — schemas against which data populations validate — the same office SOX's validation and automated content checking claim.",
+     "source": "Schema for Object-oriented XML (W3C NOTE-SOX-19980930) — full text read this session (abstract, Introduction, Origins, Requirements, Appendixes B/D/G); grounding_s148/grounding_exp306.md",
+     "falsification": "see Q2"
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "EXPRESS supplied the parent's modelling vocabulary — entity/type, subtype/supertype, typed attributes — in which SOX's goals are stated ('express domain abstractions and common relationships among them directly and explicitly (e.g., subtype/supertype)').",
+     "source": "Schema for Object-oriented XML (W3C NOTE-SOX-19980930) — full text read this session (abstract, Introduction, Origins, Requirements, Appendixes B/D/G); grounding_s148/grounding_exp306.md",
+     "falsification": "see Q2"
+    },
+    "Q7": {
+     "verdict": "partial",
+     "evidence": "EXPRESS models compose as reusable schemas, the reuse discipline SOX's modularity inherits in stance.",
+     "source": "Schema for Object-oriented XML (W3C NOTE-SOX-19980930) — full text read this session (abstract, Introduction, Origins, Requirements, Appendixes B/D/G); grounding_s148/grounding_exp306.md",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "Named in the abstract's informing list and in Appendix B as a full reference — more than bibliography-only, less than textual incorporation of constructs.",
+     "source": "Schema for Object-oriented XML (W3C NOTE-SOX-19980930) — full text read this session (abstract, Introduction, Origins, Requirements, Appendixes B/D/G); grounding_s148/grounding_exp306.md",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "pass",
+     "evidence": "ISO 10303-11 (1994) precedes the September 1998 submission by four years, and the abstract's informing list fixes the direction.",
+     "source": "Schema for Object-oriented XML (W3C NOTE-SOX-19980930) — full text read this session (abstract, Introduction, Origins, Requirements, Appendixes B/D/G); grounding_s148/grounding_exp306.md",
+     "falsification": "this pass dies if EXPRESS is redated after 1998"
+    },
+    "Q11": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "EXPRESS travelled as the STEP community's standard modelling language into the document-engineering milieu the Veo authors worked in.",
+     "source": "Schema for Object-oriented XML (W3C NOTE-SOX-19980930) — full text read this session (abstract, Introduction, Origins, Requirements, Appendixes B/D/G); grounding_s148/grounding_exp306.md",
+     "falsification": ""
+    }
+   },
+   "score": 5.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-01T11:02:11+00:00",
+   "leap": {
+    "prior_state": "Schema proposals as grammar notations without a type system.",
+    "jump": "SOX (September 1998) introduced and implemented the type-system features — inheritance, polymorphism, local scoping, modularity, user-defined datatypes, attribute and model groups — that Commerce One's own testimonial enumerates as found in the XML Schema Candidate Recommendation.",
+    "date": 1998
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove EXPRESS and the parent's stated stance loses its named source: SOX claims to be 'a modelling language for information modeling itself', and the only information-modelling language in its documentary record is the one its abstract names. No mediator — the abstract's informing statement is addressed to SOX itself, not routed through XML-Data or DCD (both parallel schema proposals, priced as year-bound casualties at this parent).",
+    "mediator": null,
+    "evidence": "NOTE abstract (informing list incl. [ISO-10303-11]) and Introduction (modelling-language claim); Appendix B reference to the EXPRESS language reference manual."
    }
   }
  ],
@@ -469771,6 +469922,363 @@
      "note": "gray-zone band 0.80-0.92; adjudicate SAME / DIFFERENT / SUBTYPE"
     }
    ],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "schema-for-object-oriented-xml-sox-1998-1998": {
+   "raw_candidates": [
+    {
+     "name": "EXPRESS language (ISO 10303-11)",
+     "year": 1994,
+     "domain": "information modelling",
+     "lens": "L19",
+     "causal_claim": "The cross-field import the parent's own abstract names: 'The SOX proposal is informed by the XML 1.0 specification as well as the XML-Data submission, the Document Content Description submission and the EXPRESS language reference manual [ISO-10303-11].' EXPRESS is the information-modelling language — entity types, subtype/supertype inheritance, typed attributes — whose modelling stance SOX's Introduction claims for itself ('a modelling language for information modeling itself'); SOX generalises that stance to XML syntax.",
+     "source_title": "Schema for Object-oriented XML (W3C NOTE-SOX-19980930, submitted 15 Sept 1998) — full text read this session",
+     "source_url": "https://www.iso.org/standard/18325.html",
+     "type": "other",
+     "definition": "EXPRESS (ISO 10303-11, 1994): the information modelling language of the STEP standard, defining entity types with typed attributes and subtype/supertype inheritance for product data."
+    },
+    {
+     "name": "SGML (ISO 8879)",
+     "year": 1986,
+     "domain": "software standards",
+     "lens": "L2",
+     "causal_claim": "An EXISTING node, filed as the mediated case: SOX is proposed 'as an XML instance replacement syntax for SGML and XML document type definitions', and its stored record at this parent already notes the abstract builds on XML/SGML — but a SOX document is by its own Requirement 1 a valid XML instance under an XML DTD: everything SGML supplies reaches SOX through XML 1.0, the artefact that recast SGML for the Web, not directly.",
+     "source_title": "Schema for Object-oriented XML (W3C NOTE-SOX-19980930, submitted 15 Sept 1998) — full text read this session",
+     "source_url": "https://www.iso.org/standard/16387.html",
+     "type": "other",
+     "definition": "SGML (ISO 8879, 1986): the Standard Generalized Markup Language, the meta-language for defining markup languages and document type definitions from which XML was derived."
+    },
+    {
+     "name": "Java programming language",
+     "year": 1995,
+     "domain": "software",
+     "lens": "L19",
+     "causal_claim": "The milieu case: SOX's goals name mapping into 'Java, IDL, COM, C and C++' as output targets, and the Origins narrative records a processor generating Java beans — but the same narrative states Fuchs 'invented many object-oriented extensions that make the SOX inheritance features possible' at Veo; the OO model is the era's shared milieu and SOX's output target, with no document routing SOX's type system through Java's.",
+     "source_title": "Schema for Object-oriented XML (W3C NOTE-SOX-19980930, submitted 15 Sept 1998) — full text read this session",
+     "source_url": "https://www.oracle.com/java/technologies/language-environment.html",
+     "type": "other",
+     "definition": "The Java programming language (1995): the object-oriented language of classes, inheritance and interfaces whose type model defined the era's mainstream object orientation."
+    },
+    {
+     "name": "WebSGML Adaptations (proposed TC to ISO 8879)",
+     "year": 1997,
+     "domain": "software standards",
+     "lens": "L16",
+     "causal_claim": "The bibliography case: the NOTE's Appendix B lists '[WEBSGML] Proposed TC for WebSGML Adaptations for SGML, C. F. Goldfarb, ed., 14 June 1997' — a reference-list entry with no informing statement in the abstract, origins or body; bibliography-only citation.",
+     "source_title": "Schema for Object-oriented XML (W3C NOTE-SOX-19980930, submitted 15 Sept 1998) — full text read this session",
+     "source_url": "https://www.sgmlsource.com/8879rev/n1929.htm",
+     "type": "other",
+     "definition": "WebSGML (1997): the proposed technical corrigendum adapting SGML (ISO 8879) for use on the Web, edited by Charles Goldfarb."
+    },
+    {
+     "name": "ISO 8601 date and time representation",
+     "year": 1988,
+     "domain": "standards",
+     "lens": "L1",
+     "causal_claim": "The consumed-component case: the NOTE's Appendix D states its date and time datatypes are 'derived from ISO 8601 ... and are informed by Date and time formats [DATETIME]', and Appendix C's mask tokens cite ISO 8601 clauses throughout — a component library consumed for one datatype family, priced as such.",
+     "source_title": "Schema for Object-oriented XML (W3C NOTE-SOX-19980930, submitted 15 Sept 1998) — full text read this session",
+     "source_url": "https://www.iso.org/iso-8601-date-and-time-format.html",
+     "type": "other",
+     "definition": "ISO 8601 (1988): the international standard for representation of dates and times, defining calendar date, time and duration formats."
+    },
+    {
+     "name": "XML 1.0 (W3C Recommendation)",
+     "year": 1998,
+     "domain": "software standards",
+     "lens": "L1",
+     "causal_claim": "An EXISTING node, filed deliberately for the year-bound record: the abstract's first named informing source and SOX's substrate (Requirement 1: SOX documents are valid XML instances) — dated 10 February 1998, the parent's own year. Resolve's year bound is expected to drop it; the drop is logged, never re-dated. Its edges to XSD and Namespaces stand untouched.",
+     "source_title": "Schema for Object-oriented XML (W3C NOTE-SOX-19980930, submitted 15 Sept 1998) — full text read this session",
+     "source_url": "https://www.w3.org/TR/1998/REC-xml-19980210",
+     "type": "other",
+     "definition": "XML 1.0 (W3C Recommendation, 10 February 1998): the Extensible Markup Language specification defining XML syntax, well-formedness, and document type definitions."
+    },
+    {
+     "name": "XML-Data (Microsoft et al.)",
+     "year": 1998,
+     "domain": "software standards",
+     "lens": "L2",
+     "causal_claim": "An EXISTING node, filed deliberately for the year-bound record: the abstract's second named informing source, acknowledged again in Appendix G — dated 5 January 1998, the parent's own year; expected to drop at the year bound, never re-dated. Its edge to XSD (3.5) stands untouched, and SOX's stored verification (parallel proposal, not XML-Data's descendant) stands.",
+     "source_title": "Schema for Object-oriented XML (W3C NOTE-SOX-19980930, submitted 15 Sept 1998) — full text read this session",
+     "source_url": "https://www.w3.org/TR/1998/NOTE-XML-data-0105",
+     "type": "other",
+     "definition": "XML-Data (W3C submission, 5 January 1998): the Microsoft-led proposal to use XML syntax for schemas and data, with datatypes and schema vocabulary, a precursor submission to the XML Schema work."
+    },
+    {
+     "name": "Document Content Description for XML (DCD)",
+     "year": 1998,
+     "domain": "software standards",
+     "lens": "L2",
+     "causal_claim": "Filed deliberately for the year-bound record: the abstract's third named informing source (Bray et al., 10 August 1998), acknowledged in Appendix G — the parent's own year; expected to drop at the year bound, never re-dated.",
+     "source_title": "Schema for Object-oriented XML (W3C NOTE-SOX-19980930, submitted 15 Sept 1998) — full text read this session",
+     "source_url": "https://www.w3.org/TR/NOTE-dcd",
+     "type": "other",
+     "definition": "Document Content Description (DCD, W3C submission, 10 August 1998): the Bray et al. proposal for an XML schema vocabulary with datatypes, submitted to the W3C XML activity."
+    },
+    {
+     "name": "Common Business Library (CBL, Veo Systems)",
+     "year": 1998,
+     "domain": "electronic commerce",
+     "lens": "L21",
+     "causal_claim": "Filed deliberately for the year-bound record: the parent's production ancestor per its Origins narrative — Maloney began SOX in December 1997 and in early 1998 Fuchs implemented a processor deriving DTDs, documentation and programming interfaces 'from Common Business Library schemas defined by Terry Allen', the experience from which SOX's OO extensions grew. But CBL's documented public artefact is its 14 October 1998 release (v1.1) — the parent's own year; expected to drop at the year bound, never re-dated to the internal 1997 start.",
+     "source_title": "Schema for Object-oriented XML (W3C NOTE-SOX-19980930, submitted 15 Sept 1998) — full text read this session",
+     "source_url": "https://xml.coverpages.org/veoCBL11-19981014.html",
+     "type": "other",
+     "definition": "The Common Business Library (CBL, Veo Systems, publicly released 14 October 1998): a library of XML business document components (orders, invoices, catalogues) defined by Terry Allen and colleagues at Veo Systems."
+    },
+    {
+     "name": "XSchema / Document Definition Markup Language (xml-dev)",
+     "year": 1998,
+     "domain": "software standards",
+     "lens": "L21",
+     "causal_claim": "Filed deliberately for the year-bound record: Appendix G acknowledges 'the participants of the xml-dev mailing list for their XSchema specification' — the community schema effort contemporary with SOX, dated 1998, the parent's own year; expected to drop at the year bound, never re-dated.",
+     "source_title": "Schema for Object-oriented XML (W3C NOTE-SOX-19980930, submitted 15 Sept 1998) — full text read this session",
+     "source_url": "https://www.w3.org/TR/NOTE-ddml",
+     "type": "other",
+     "definition": "XSchema (1998): the xml-dev community's XML schema proposal effort, continued as the Document Definition Markup Language (DDML) submission of January 1999."
+    },
+    {
+     "name": "Namespaces in XML (W3C Working Draft)",
+     "year": 1998,
+     "domain": "software standards",
+     "lens": "L16",
+     "causal_claim": "Filed deliberately for the year-bound record: the NOTE's references cite '[XML-Namespaces] Namespaces in XML, Tim Bray et al. W3C, 1998' — the working draft whose mechanism SOX's own namespace facility parallels; the draft is dated 1998, the parent's own year (the Recommendation followed in January 1999 and is a separate existing node); expected to drop at the year bound, never re-dated.",
+     "source_title": "Schema for Object-oriented XML (W3C NOTE-SOX-19980930, submitted 15 Sept 1998) — full text read this session",
+     "source_url": "https://www.w3.org/TR/WD-xml-names",
+     "type": "other",
+     "definition": "Namespaces in XML (W3C Working Draft, 1998): the draft specification of XML namespaces, qualifying element and attribute names with URI-identified namespaces; it became a Recommendation in January 1999."
+    },
+    {
+     "name": "Web Architecture: Extensible Languages (Berners-Lee & Connolly)",
+     "year": 1998,
+     "domain": "software standards",
+     "lens": "L19",
+     "causal_claim": "Filed deliberately for the year-bound record: the NOTE's Introduction quotes this 10 February 1998 text at length as its vision ('We plan to introduce more powerful languages for describing not only the structure of a document, but the semantics...') — dated the parent's own year; expected to drop at the year bound, never re-dated.",
+     "source_title": "Schema for Object-oriented XML (W3C NOTE-SOX-19980930, submitted 15 Sept 1998) — full text read this session",
+     "source_url": "https://www.w3.org/TR/NOTE-webarch-extlang",
+     "type": "other",
+     "definition": "Web Architecture: Extensible Languages (Berners-Lee & Connolly, W3C NOTE, 10 February 1998): the vision text proposing more powerful, semantics-bearing languages beyond DTDs for automated document processing."
+    }
+   ],
+   "resolution": {
+    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+    "distinct": [
+     {
+      "cand_id": "express-language-iso-10303-11-1994",
+      "candidate": {
+       "name": "EXPRESS language (ISO 10303-11)",
+       "year": 1994,
+       "domain": "information modelling",
+       "lens": "L19",
+       "causal_claim": "The cross-field import the parent's own abstract names: 'The SOX proposal is informed by the XML 1.0 specification as well as the XML-Data submission, the Document Content Description submission and the EXPRESS language reference manual [ISO-10303-11].' EXPRESS is the information-modelling language — entity types, subtype/supertype inheritance, typed attributes — whose modelling stance SOX's Introduction claims for itself ('a modelling language for information modeling itself'); SOX generalises that stance to XML syntax.",
+       "source_title": "Schema for Object-oriented XML (W3C NOTE-SOX-19980930, submitted 15 Sept 1998) — full text read this session",
+       "source_url": "https://www.iso.org/standard/18325.html",
+       "type": "other",
+       "definition": "EXPRESS (ISO 10303-11, 1994): the information modelling language of the STEP standard, defining entity types with typed attributes and subtype/supertype inheritance for product data."
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "EXPRESS language (ISO 10303-11)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "sgml-iso-8879-1986",
+      "candidate": {
+       "name": "SGML (ISO 8879)",
+       "year": 1986,
+       "domain": "software standards",
+       "lens": "L2",
+       "causal_claim": "An EXISTING node, filed as the mediated case: SOX is proposed 'as an XML instance replacement syntax for SGML and XML document type definitions', and its stored record at this parent already notes the abstract builds on XML/SGML — but a SOX document is by its own Requirement 1 a valid XML instance under an XML DTD: everything SGML supplies reaches SOX through XML 1.0, the artefact that recast SGML for the Web, not directly.",
+       "source_title": "Schema for Object-oriented XML (W3C NOTE-SOX-19980930, submitted 15 Sept 1998) — full text read this session",
+       "source_url": "https://www.iso.org/standard/16387.html",
+       "type": "other",
+       "definition": "SGML (ISO 8879, 1986): the Standard Generalized Markup Language, the meta-language for defining markup languages and document type definitions from which XML was derived."
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "SGML (ISO 8879)"
+      ],
+      "matched_node_id": "sgml-iso-8879-1986-1986",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "java-programming-language-1995",
+      "candidate": {
+       "name": "Java programming language",
+       "year": 1995,
+       "domain": "software",
+       "lens": "L19",
+       "causal_claim": "The milieu case: SOX's goals name mapping into 'Java, IDL, COM, C and C++' as output targets, and the Origins narrative records a processor generating Java beans — but the same narrative states Fuchs 'invented many object-oriented extensions that make the SOX inheritance features possible' at Veo; the OO model is the era's shared milieu and SOX's output target, with no document routing SOX's type system through Java's.",
+       "source_title": "Schema for Object-oriented XML (W3C NOTE-SOX-19980930, submitted 15 Sept 1998) — full text read this session",
+       "source_url": "https://www.oracle.com/java/technologies/language-environment.html",
+       "type": "other",
+       "definition": "The Java programming language (1995): the object-oriented language of classes, inheritance and interfaces whose type model defined the era's mainstream object orientation."
+      },
+      "members": [
+       2
+      ],
+      "member_names": [
+       "Java programming language"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "websgml-adaptations-proposed-tc-to-iso-8879-1997",
+      "candidate": {
+       "name": "WebSGML Adaptations (proposed TC to ISO 8879)",
+       "year": 1997,
+       "domain": "software standards",
+       "lens": "L16",
+       "causal_claim": "The bibliography case: the NOTE's Appendix B lists '[WEBSGML] Proposed TC for WebSGML Adaptations for SGML, C. F. Goldfarb, ed., 14 June 1997' — a reference-list entry with no informing statement in the abstract, origins or body; bibliography-only citation.",
+       "source_title": "Schema for Object-oriented XML (W3C NOTE-SOX-19980930, submitted 15 Sept 1998) — full text read this session",
+       "source_url": "https://www.sgmlsource.com/8879rev/n1929.htm",
+       "type": "other",
+       "definition": "WebSGML (1997): the proposed technical corrigendum adapting SGML (ISO 8879) for use on the Web, edited by Charles Goldfarb."
+      },
+      "members": [
+       3
+      ],
+      "member_names": [
+       "WebSGML Adaptations (proposed TC to ISO 8879)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "iso-8601-date-and-time-representation-1988",
+      "candidate": {
+       "name": "ISO 8601 date and time representation",
+       "year": 1988,
+       "domain": "standards",
+       "lens": "L1",
+       "causal_claim": "The consumed-component case: the NOTE's Appendix D states its date and time datatypes are 'derived from ISO 8601 ... and are informed by Date and time formats [DATETIME]', and Appendix C's mask tokens cite ISO 8601 clauses throughout — a component library consumed for one datatype family, priced as such.",
+       "source_title": "Schema for Object-oriented XML (W3C NOTE-SOX-19980930, submitted 15 Sept 1998) — full text read this session",
+       "source_url": "https://www.iso.org/iso-8601-date-and-time-format.html",
+       "type": "other",
+       "definition": "ISO 8601 (1988): the international standard for representation of dates and times, defining calendar date, time and duration formats."
+      },
+      "members": [
+       4
+      ],
+      "member_names": [
+       "ISO 8601 date and time representation"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [
+     {
+      "candidate": {
+       "name": "XML 1.0 (W3C Recommendation)",
+       "year": 1998,
+       "domain": "software standards",
+       "lens": "L1",
+       "causal_claim": "An EXISTING node, filed deliberately for the year-bound record: the abstract's first named informing source and SOX's substrate (Requirement 1: SOX documents are valid XML instances) — dated 10 February 1998, the parent's own year. Resolve's year bound is expected to drop it; the drop is logged, never re-dated. Its edges to XSD and Namespaces stand untouched.",
+       "source_title": "Schema for Object-oriented XML (W3C NOTE-SOX-19980930, submitted 15 Sept 1998) — full text read this session",
+       "source_url": "https://www.w3.org/TR/1998/REC-xml-19980210",
+       "type": "other",
+       "definition": "XML 1.0 (W3C Recommendation, 10 February 1998): the Extensible Markup Language specification defining XML syntax, well-formedness, and document type definitions."
+      },
+      "reason": "dated on/after parent year 1998"
+     },
+     {
+      "candidate": {
+       "name": "XML-Data (Microsoft et al.)",
+       "year": 1998,
+       "domain": "software standards",
+       "lens": "L2",
+       "causal_claim": "An EXISTING node, filed deliberately for the year-bound record: the abstract's second named informing source, acknowledged again in Appendix G — dated 5 January 1998, the parent's own year; expected to drop at the year bound, never re-dated. Its edge to XSD (3.5) stands untouched, and SOX's stored verification (parallel proposal, not XML-Data's descendant) stands.",
+       "source_title": "Schema for Object-oriented XML (W3C NOTE-SOX-19980930, submitted 15 Sept 1998) — full text read this session",
+       "source_url": "https://www.w3.org/TR/1998/NOTE-XML-data-0105",
+       "type": "other",
+       "definition": "XML-Data (W3C submission, 5 January 1998): the Microsoft-led proposal to use XML syntax for schemas and data, with datatypes and schema vocabulary, a precursor submission to the XML Schema work."
+      },
+      "reason": "dated on/after parent year 1998"
+     },
+     {
+      "candidate": {
+       "name": "Document Content Description for XML (DCD)",
+       "year": 1998,
+       "domain": "software standards",
+       "lens": "L2",
+       "causal_claim": "Filed deliberately for the year-bound record: the abstract's third named informing source (Bray et al., 10 August 1998), acknowledged in Appendix G — the parent's own year; expected to drop at the year bound, never re-dated.",
+       "source_title": "Schema for Object-oriented XML (W3C NOTE-SOX-19980930, submitted 15 Sept 1998) — full text read this session",
+       "source_url": "https://www.w3.org/TR/NOTE-dcd",
+       "type": "other",
+       "definition": "Document Content Description (DCD, W3C submission, 10 August 1998): the Bray et al. proposal for an XML schema vocabulary with datatypes, submitted to the W3C XML activity."
+      },
+      "reason": "dated on/after parent year 1998"
+     },
+     {
+      "candidate": {
+       "name": "Common Business Library (CBL, Veo Systems)",
+       "year": 1998,
+       "domain": "electronic commerce",
+       "lens": "L21",
+       "causal_claim": "Filed deliberately for the year-bound record: the parent's production ancestor per its Origins narrative — Maloney began SOX in December 1997 and in early 1998 Fuchs implemented a processor deriving DTDs, documentation and programming interfaces 'from Common Business Library schemas defined by Terry Allen', the experience from which SOX's OO extensions grew. But CBL's documented public artefact is its 14 October 1998 release (v1.1) — the parent's own year; expected to drop at the year bound, never re-dated to the internal 1997 start.",
+       "source_title": "Schema for Object-oriented XML (W3C NOTE-SOX-19980930, submitted 15 Sept 1998) — full text read this session",
+       "source_url": "https://xml.coverpages.org/veoCBL11-19981014.html",
+       "type": "other",
+       "definition": "The Common Business Library (CBL, Veo Systems, publicly released 14 October 1998): a library of XML business document components (orders, invoices, catalogues) defined by Terry Allen and colleagues at Veo Systems."
+      },
+      "reason": "dated on/after parent year 1998"
+     },
+     {
+      "candidate": {
+       "name": "XSchema / Document Definition Markup Language (xml-dev)",
+       "year": 1998,
+       "domain": "software standards",
+       "lens": "L21",
+       "causal_claim": "Filed deliberately for the year-bound record: Appendix G acknowledges 'the participants of the xml-dev mailing list for their XSchema specification' — the community schema effort contemporary with SOX, dated 1998, the parent's own year; expected to drop at the year bound, never re-dated.",
+       "source_title": "Schema for Object-oriented XML (W3C NOTE-SOX-19980930, submitted 15 Sept 1998) — full text read this session",
+       "source_url": "https://www.w3.org/TR/NOTE-ddml",
+       "type": "other",
+       "definition": "XSchema (1998): the xml-dev community's XML schema proposal effort, continued as the Document Definition Markup Language (DDML) submission of January 1999."
+      },
+      "reason": "dated on/after parent year 1998"
+     },
+     {
+      "candidate": {
+       "name": "Namespaces in XML (W3C Working Draft)",
+       "year": 1998,
+       "domain": "software standards",
+       "lens": "L16",
+       "causal_claim": "Filed deliberately for the year-bound record: the NOTE's references cite '[XML-Namespaces] Namespaces in XML, Tim Bray et al. W3C, 1998' — the working draft whose mechanism SOX's own namespace facility parallels; the draft is dated 1998, the parent's own year (the Recommendation followed in January 1999 and is a separate existing node); expected to drop at the year bound, never re-dated.",
+       "source_title": "Schema for Object-oriented XML (W3C NOTE-SOX-19980930, submitted 15 Sept 1998) — full text read this session",
+       "source_url": "https://www.w3.org/TR/WD-xml-names",
+       "type": "other",
+       "definition": "Namespaces in XML (W3C Working Draft, 1998): the draft specification of XML namespaces, qualifying element and attribute names with URI-identified namespaces; it became a Recommendation in January 1999."
+      },
+      "reason": "dated on/after parent year 1998"
+     },
+     {
+      "candidate": {
+       "name": "Web Architecture: Extensible Languages (Berners-Lee & Connolly)",
+       "year": 1998,
+       "domain": "software standards",
+       "lens": "L19",
+       "causal_claim": "Filed deliberately for the year-bound record: the NOTE's Introduction quotes this 10 February 1998 text at length as its vision ('We plan to introduce more powerful languages for describing not only the structure of a document, but the semantics...') — dated the parent's own year; expected to drop at the year bound, never re-dated.",
+       "source_title": "Schema for Object-oriented XML (W3C NOTE-SOX-19980930, submitted 15 Sept 1998) — full text read this session",
+       "source_url": "https://www.w3.org/TR/NOTE-webarch-extlang",
+       "type": "other",
+       "definition": "Web Architecture: Extensible Languages (Berners-Lee & Connolly, W3C NOTE, 10 February 1998): the vision text proposing more powerful, semantics-bearing languages beyond DTDs for automated document processing."
+      },
+      "reason": "dated on/after parent year 1998"
+     }
+    ],
+    "prefiltered": []
+   },
+   "judge_queue": [],
    "judgments_applied": true,
    "stage": "evaluated"
   }
