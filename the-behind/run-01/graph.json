@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-01T14:29:32+00:00",
-  "expansions_done": 338,
-  "raw_candidates_seen": 10688,
+  "updated_at": "2026-12-01T14:35:02+00:00",
+  "expansions_done": 339,
+  "raw_candidates_seen": 10696,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -45011,6 +45011,50 @@
     "name": "Xerox PARC (1970)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-01T14:29:16+00:00"
+   },
+   {
+    "parent_id": "iso-646-1972-1972",
+    "name": "ECMA-6 (1965)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T14:34:49+00:00"
+   },
+   {
+    "parent_id": "iso-646-1972-1972",
+    "name": "CCITT International Alphabet No. 5 (Recommendation V.3, 1968)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T14:34:49+00:00"
+   },
+   {
+    "parent_id": "iso-646-1972-1972",
+    "name": "International Telegraph Alphabet No. 2 (ITA2, 1932)",
+    "reason": "mediated_via: ASCII (ASA X3.4, 1963)",
+    "at": "2026-12-01T14:34:49+00:00",
+    "mediated_via": "ASCII (ASA X3.4, 1963)"
+   },
+   {
+    "parent_id": "iso-646-1972-1972",
+    "name": "FIELDATA (1957)",
+    "reason": "mediated_via: ASCII (ASA X3.4, 1963)",
+    "at": "2026-12-01T14:34:49+00:00",
+    "mediated_via": "ASCII (ASA X3.4, 1963)"
+   },
+   {
+    "parent_id": "iso-646-1972-1972",
+    "name": "EBCDIC (IBM, 1964)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T14:34:49+00:00"
+   },
+   {
+    "parent_id": "iso-646-1972-1972",
+    "name": "CCITT Working Party lowercase proposal (May 1963)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T14:34:49+00:00"
+   },
+   {
+    "parent_id": "iso-646-1972-1972",
+    "name": "Teletype Model 33 ASR (1963)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T14:34:49+00:00"
    }
   ]
  },
@@ -59131,7 +59175,7 @@
    "prior_state": "Pre-standard national and vendor 7-bit codes without a shared table structure.",
    "status": "provisional",
    "depth": 10,
-   "expanded": false,
+   "expanded": true,
    "priority": 5.5,
    "sources": [
     {
@@ -59204,6 +59248,35 @@
    },
    "merged_into": null,
    "created_at": "2026-12-01T14:29:16+00:00"
+  },
+  "ascii-asa-x3-4-1963-1963": {
+   "id": "ascii-asa-x3-4-1963-1963",
+   "name": "ASCII (ASA X3.4, 1963)",
+   "aliases": [],
+   "year": 1963,
+   "domain": "",
+   "type": "other",
+   "definition": "ASCII: the American Standard Code for Information Interchange (ASA X3.4-1963, revised 1967) - the 7-bit coded character set (95 graphic characters plus controls, collating order) developed by the ASA X3.2 subcommittee from Bob Bemer's 1961 proposal, which became the base table ISO 646 internationalized.",
+   "bottleneck": "Before ASCII (1963), machines could not interchange text reliably because every vendor and nation used its own incompatible character code.",
+   "leap": "ASCII: the first standardized 7-bit coded character set - a 95-graphic-character table with controls in collating order - that gave information interchange a common base table, later internationalized as ISO 646.",
+   "prior_state": "Vendor and national codes (BCD variants, FIELDATA, telegraph codes) with no common table or collating order.",
+   "status": "provisional",
+   "depth": 11,
+   "expanded": false,
+   "priority": 6.0,
+   "sources": [
+    {
+     "title": "ISO/IEC 646 reference history; ASCII history (ASA X3.4-1963/1967)",
+     "url": "https://en.wikipedia.org/wiki/ISO/IEC_646"
+    }
+   ],
+   "verification": {
+    "outcome": "provisional",
+    "notes": "Verifier attacks run. (1) Q1 attack: was interchange truly impossible before ASCII? Vendor codes interchanged within ecosystems (IBM's BCD line, FIELDATA within the military), so the flip is scoped to a published cross-vendor standard table - on that scoped claim no pre-1963 rival table was produced by the attack. Attack fails on the scoped claim. (2) Multiples attack on Q3 - the strongest available: ECMA TC1 pursued the same table in parallel from December 1960 and issued ECMA-6 in 1965, so the 7-bit table was institutionally ripe and reachable by a second route; priced Q3 partial at evaluation and the outcome is capped at provisional on this twinship. The claim is scoped to the documented route into THIS parent: ISO 646's history records development 'in cooperation with ASCII at least since 1964', classifies the standard as preceded by US-ASCII, and the IRV differed from ASCII at one code point (0x24) in its original form. (3) Date/direction: ASA X3.4-1963 (work from May 1961; revised 1967, priced inside the filing under own-version discipline) precedes ISO/R 646-1967 and the parent 1972 edition; TC 97 SC 2's October 1963 vote to incorporate ASCII's lowercase change into its own draft documents the flow running ASCII -> ISO draft. Correct. (4) Mediation attack: try to name M between ASCII and ISO 646 - ECMA-6 is the standing candidate and fails as a mediator: it is the equivalent twin text issued in parallel (the ISO text was also ratified AS ECMA-6), not an intermediate the ISO text passed through; the documented channel is the direct committee cooperation and the 1963 incorporation vote. No M. Attack fails. GAP stated: the ISO/R 646-1967 and ISO 646:1972 standard texts themselves were NOT read this session; pricing rests on the agreeing reference histories (cooperation since 1964, ECMA-6 equivalence, preceded-by US-ASCII, IRV difference at 0x24) plus the TC 97 SC 2 vote record as carried in the ASCII history. Re-hearing condition: if the 1972 text's own foreword/history names a different derivation for its table, this edge re-opens at that text.",
+    "at": "2026-12-01T14:35:02+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-01T14:34:49+00:00"
   }
  },
  "edges": [
@@ -119974,6 +120047,103 @@
     "counterfactual": "Remove the 1978 proposal and, on the only published history by the standard's own maintainer, the design efforts that 'evolved into the Xerox Character Code Standard' by 1980 have no documented starting act: Becker's Unicode 88 draft begins the lineage at this proposal ('In 1978, the initial proposal for a set of Universal Signs was made by Bob Belleville at Xerox PARC... Beginning in 1980, these efforts evolved into XCCS'). No other milestone sits between the proposal and the 1980 efforts - the 'many persons contributed ideas' sentence names contributors to the same effort, not an intervening artefact.",
     "mediator": null,
     "evidence": "Becker, Unicode 88 draft (1988), quoted verbatim in the Unicode mailing-list archive from unicode88.pdf; corroborated by Becker's retrospective ('Beginning in 1980, these efforts evolved into XCCS')."
+   }
+  },
+  {
+   "predecessor_id": "ascii-asa-x3-4-1963-1963",
+   "successor_id": "iso-646-1972-1972",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "ASCII made machine text interchange solvable as a standards problem: one published 7-bit table (ASA X3.4-1963) where before there were incompatible vendor codes.",
+     "source": "ISO/IEC 646 and ASCII reference histories (ECMA-6 equivalence; cooperation since 1964; TC 97 SC 2 October 1963 vote; preceded-by US-ASCII)",
+     "falsification": "This pass dies if a pre-1963 published interchange code table with comparable cross-vendor adoption is produced."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked the whole coded-character-set space: ISO 646 internationalized it, and its table survives as the base of ISO 8859 and Unicode's first 128 code points.",
+     "source": "ISO/IEC 646 and ASCII reference histories (ECMA-6 equivalence; cooperation since 1964; TC 97 SC 2 October 1963 vote; preceded-by US-ASCII)",
+     "falsification": "This pass dies if ISO 646's table is shown to derive from a non-ASCII source."
+    },
+    "Q3": {
+     "verdict": "partial",
+     "evidence": "ECMA's TC1 pursued the same table in parallel from 1960 (ECMA-6, 1965), so the 7-bit table was reachable by a second institutional route; but the documented base of the ISO text is the ASA table, priced partial.",
+     "source": "ISO/IEC 646 and ASCII reference histories (ECMA-6 equivalence; cooperation since 1964; TC 97 SC 2 October 1963 vote; preceded-by US-ASCII)",
+     "falsification": ""
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "A common table collapsed per-vendor conversion effort in principle; conversions persisted in practice for decades.",
+     "source": "ISO/IEC 646 and ASCII reference histories (ECMA-6 equivalence; cooperation since 1964; TC 97 SC 2 October 1963 vote; preceded-by US-ASCII)",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "partial",
+     "evidence": "Its collating-order design (digits, letters ordered for sorting; case differing by one bit) supplied deliberate design principles later codes reused.",
+     "source": "ISO/IEC 646 and ASCII reference histories (ECMA-6 equivalence; cooperation since 1964; TC 97 SC 2 October 1963 vote; preceded-by US-ASCII)",
+     "falsification": ""
+    },
+    "Q7": {
+     "verdict": "pass",
+     "evidence": "The paradigmatic character-code interface: a published table others - ISO first - built on without its internals.",
+     "source": "ISO/IEC 646 and ASCII reference histories (ECMA-6 equivalence; cooperation since 1964; TC 97 SC 2 October 1963 vote; preceded-by US-ASCII)",
+     "falsification": "This pass dies if ISO 646 is shown not to have taken the ASCII table as its base."
+    },
+    "Q8": {
+     "verdict": "pass",
+     "evidence": "Its reach covered data processing, telecommunications and printing worldwide, through the ISO adoption and its own US use.",
+     "source": "ISO/IEC 646 and ASCII reference histories (ECMA-6 equivalence; cooperation since 1964; TC 97 SC 2 October 1963 vote; preceded-by US-ASCII)",
+     "falsification": "This pass dies if ASCII's adoption is shown confined to US teleprinters."
+    },
+    "Q9": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "pass",
+     "evidence": "It displaced vendor codes as the default interchange table in the non-IBM world, and its US form became ISO 646's national version.",
+     "source": "ISO/IEC 646 and ASCII reference histories (ECMA-6 equivalence; cooperation since 1964; TC 97 SC 2 October 1963 vote; preceded-by US-ASCII)",
+     "falsification": "This pass dies if vendor codes are shown to have remained the interchange default after 1967."
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "Trunk node of all later character encoding: ISO 646, ISO 8859 and Unicode's base all descend from its table.",
+     "source": "ISO/IEC 646 and ASCII reference histories (ECMA-6 equivalence; cooperation since 1964; TC 97 SC 2 October 1963 vote; preceded-by US-ASCII)",
+     "falsification": "This pass dies if Unicode's first 128 code points are shown to derive from a different table."
+    },
+    "Q12": {
+     "verdict": "pass",
+     "evidence": "Its assignments were never reversed - they persist verbatim inside Unicode today.",
+     "source": "ISO/IEC 646 and ASCII reference histories (ECMA-6 equivalence; cooperation since 1964; TC 97 SC 2 October 1963 vote; preceded-by US-ASCII)",
+     "falsification": "This pass dies if the base assignments are shown revised away in successors."
+    }
+   },
+   "score": 6.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-01T14:34:49+00:00",
+   "leap": {
+    "prior_state": "Pre-standard national and vendor 7-bit codes without a shared table structure.",
+    "jump": "ISO 646: the international 7-bit coded character set - the 94-graphic-character table, control positions and national-variant framework (with the International Reference Version) that became the structural template for coded character sets, including XCCS's.",
+    "date": 1972
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove ASCII and ISO 646 has no base table to internationalize: the ISO work was 'developed in cooperation with ASCII at least since 1964', the reference classification names US-ASCII as its predecessor, ISO TC 97 SC 2 voted in October 1963 to incorporate ASCII's own pending lowercase change into its draft, and the resulting IRV differed from ASCII at a single code point (0x24). No milestone mediates - ITA2 and FIELDATA stand behind ASCII, not between ASCII and 646.",
+    "mediator": null,
+    "evidence": "ISO/IEC 646 reference history (cooperation since 1964; preceded by US-ASCII; IRV differing at 0x24); ASCII history (TC 97 SC 2 October 1963 incorporation vote)."
    }
   }
  ],
@@ -491810,6 +491980,286 @@
      "note": "gray-zone band 0.80-0.92; adjudicate SAME / DIFFERENT / SUBTYPE"
     }
    ],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "iso-646-1972-1972": {
+   "raw_candidates": [
+    {
+     "name": "ASCII (ASA X3.4, 1963)",
+     "year": 1963,
+     "type": "other",
+     "lens": "L2",
+     "causal_claim": "Ancestor modified, documented: ISO 646 was 'developed in cooperation with ASCII at least since 1964', its reference history classifies it as preceded by US-ASCII, and ISO TC 97 SC 2 voted in October 1963 to incorporate ASCII's own pending change (lowercase in sticks 6/7) into its draft standard - the ISO work took the ASA X3.4 table as its base and internationalized it: 12 national-use positions, the invariant set, and an International Reference Version that differed from ASCII at only one code point (0x24, currency sign for $) in its original form. The 1967 ASCII revision (USAS X3.4-1967) is this candidate's own later version, priced inside this filing under own-version discipline. This hearing was expressly assigned at exp-338, where ASCII had been priced inside the ISO 646 admission on XCCS's record.",
+     "definition": "ASCII: the American Standard Code for Information Interchange (ASA X3.4-1963, revised 1967) - the 7-bit coded character set (95 graphic characters plus controls, collating order) developed by the ASA X3.2 subcommittee from Bob Bemer's 1961 proposal, which became the base table ISO 646 internationalized.",
+     "evidence": "ISO/IEC 646 reference history: 'developed in cooperation with ASCII at least since 1964'; classification 'Preceded by US-ASCII'; original IRV differing from ASCII only at 0x24. ASCII history: ISO TC 97 SC 2's October 1963 vote to incorporate the lowercase change into its draft standard.",
+     "source_title": "ISO/IEC 646 reference history; ASCII history (ASA X3.4-1963/1967)",
+     "source_url": "https://en.wikipedia.org/wiki/ISO/IEC_646"
+    },
+    {
+     "name": "ECMA-6 (1965)",
+     "year": 1965,
+     "type": "other",
+     "lens": "L2",
+     "causal_claim": "The European twin: ECMA's TC1 worked on a 7-bit code from December 1960 and published ECMA-6 in 1965; ISO 646 'was also ratified by ECMA as ECMA-6' and the two texts are equivalent. But equivalence is twinship, not ancestry: the channel from the joint 1960s work into the ISO text cannot be separated into an ECMA-6 -> ISO 646 step - the same table issued by two bodies in parallel. Partial directness, fails closed.",
+     "definition": "ECMA-6 (first edition 1965): ECMA's 7-bit coded character set standard, the European counterpart text equivalent to ISO 646, from TC1 work begun December 1960.",
+     "evidence": "ISO/IEC 646 reference history: ECMA-6 first published 1965 on TC1 work since December 1960; ISO/IEC 646 equivalent to ECMA-6.",
+     "source_title": "ISO/IEC 646 reference history (ECMA-6 equivalence)",
+     "source_url": "https://en.wikipedia.org/wiki/ISO/IEC_646"
+    },
+    {
+     "name": "CCITT International Alphabet No. 5 (Recommendation V.3, 1968)",
+     "year": 1968,
+     "type": "other",
+     "lens": "L16",
+     "causal_claim": "IA5 is the CCITT's adoption of the ISO 646 table for telegraphy/data (later ITU T.50, International Reference Alphabet) - the direction runs from the ISO work (first edition 1967) into the CCITT recommendation, not the reverse. A sibling adoption of the 1967 edition cannot be an ancestor of the standard whose 1972 edition is the parent; direction is a hard veto.",
+     "definition": "CCITT International Alphabet No. 5 / Recommendation V.3 (1968; later ITU T.50 IRA): the telecommunication sector's adoption of the ISO 646 7-bit code table.",
+     "evidence": "ISO/IEC 646 reference history: the 1991 edition 'is also known as ITU T.50, International Reference Alphabet or IRA, formerly International Alphabet No. 5 (IA5)'.",
+     "source_title": "ISO/IEC 646 reference history (IA5/T.50 identity)",
+     "source_url": "https://en.wikipedia.org/wiki/ISO/IEC_646"
+    },
+    {
+     "name": "International Telegraph Alphabet No. 2 (ITA2, 1932)",
+     "year": 1932,
+     "type": "other",
+     "lens": "L2",
+     "causal_claim": "The 5-bit Baudot-Murray telegraph code is a stated predecessor of ASCII ('ASCII is the standardisation of a seven-bit teleprinter code developed in part from earlier telegraph codes'; ASCII's infobox predecessors: ITA2, FIELDATA). Whatever ITA2 contributed to the 7-bit line reached ISO 646 through ASCII, which is filed separately at this expansion - mediated via ASCII.",
+     "definition": "ITA2 (CCITT, 1932): the 5-bit Baudot-Murray international telegraph alphabet with letters/figures shift - the telegraph-code ancestor of the 7-bit codes.",
+     "evidence": "ASCII reference history: predecessors ITA2 and FIELDATA; ASCII developed in part from earlier telegraph codes.",
+     "source_title": "ASCII reference history",
+     "source_url": "https://en.wikipedia.org/wiki/Ascii"
+    },
+    {
+     "name": "FIELDATA (1957)",
+     "year": 1957,
+     "type": "other",
+     "lens": "L19",
+     "causal_claim": "The US Army Signal Corps' 6/7-bit FIELDATA code family is a stated predecessor of ASCII (infobox: preceded by ITA2, FIELDATA) and its personnel/practice fed the ASA X3.2 work. Its channel into ISO 646 runs entirely through ASCII, filed separately here - mediated via ASCII.",
+     "definition": "FIELDATA (US Army Signal Corps, from 1957): a family of 6- and 7-bit coded character sets for military information systems, a direct predecessor influence on ASCII.",
+     "evidence": "ASCII reference history: 'Preceded by ITA 2, FIELDATA'.",
+     "source_title": "ASCII reference history",
+     "source_url": "https://en.wikipedia.org/wiki/Ascii"
+    },
+    {
+     "name": "EBCDIC (IBM, 1964)",
+     "year": 1964,
+     "type": "other",
+     "lens": "L6",
+     "causal_claim": "IBM's 8-bit incumbent is the rival the ISO/ASCII line defined itself against; ISO 646's table follows the ASCII collating order and structure, not EBCDIC's BCD-derived layout. The incumbent a design departs from is a comparison baseline, not an enabler (as priced for EBCDIC at exp-338).",
+     "definition": "EBCDIC (1964): IBM's 8-bit Extended Binary Coded Decimal Interchange Code, introduced with System/360 - the dominant non-ISO character encoding of the mainframe era.",
+     "evidence": "ISO 646's table is the ASCII table internationalized (IRV differing at 1-2 points); no EBCDIC derivation is recorded in its history.",
+     "source_title": "ISO/IEC 646 reference history",
+     "source_url": "https://en.wikipedia.org/wiki/ISO/IEC_646"
+    },
+    {
+     "name": "CCITT Working Party lowercase proposal (May 1963)",
+     "year": 1963,
+     "type": "other",
+     "lens": "L1",
+     "causal_claim": "In May 1963 the CCITT Working Party on the New Telegraph Alphabet proposed assigning lowercase letters to sticks 6 and 7, a change ASCII's X3.2.4 group approved the same month and ISO TC 97 SC 2 voted to incorporate in October. A single design decision inside the ASCII/ISO co-development - a component of the leap, priced inside the ASCII filing, not a separate enabler.",
+     "definition": "The CCITT Working Party's May 1963 proposal to place the lowercase alphabet in sticks 6/7 of the draft 7-bit code - the change that gave the 7-bit table its case structure.",
+     "evidence": "ASCII history: CCITT proposal May 1963; X3.2.4 approval May 1963; ISO TC 97 SC 2 incorporation vote October 1963.",
+     "source_title": "ASCII history (1963 lowercase decisions)",
+     "source_url": "https://en.wikipedia.org/wiki/Ascii"
+    },
+    {
+     "name": "Teletype Model 33 ASR (1963)",
+     "year": 1963,
+     "type": "device",
+     "lens": "L22",
+     "causal_claim": "The Model 33, introduced contemporaneously with ASCII's 1963 publication, was the 7-bit code's flagship terminal and a demand driver for a standard teleprinter code. A terminal that consumed the code prices the problem; it supplied no part of the international table, its variant framework, or the IRV - and for the ISO edition specifically no channel is documented.",
+     "definition": "The Teletype Model 33 ASR (1963): the electromechanical teleprinter terminal whose 7-bit operation made ASCII a working code in daily use.",
+     "evidence": "ASCII history: first edition published 1963 'contemporaneously with the introduction of the Teletype Model 33'.",
+     "source_title": "ASCII history",
+     "source_url": "https://en.wikipedia.org/wiki/Ascii"
+    }
+   ],
+   "resolution": {
+    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+    "distinct": [
+     {
+      "cand_id": "ascii-asa-x3-4-1963-1963",
+      "candidate": {
+       "name": "ASCII (ASA X3.4, 1963)",
+       "year": 1963,
+       "type": "other",
+       "lens": "L2",
+       "causal_claim": "Ancestor modified, documented: ISO 646 was 'developed in cooperation with ASCII at least since 1964', its reference history classifies it as preceded by US-ASCII, and ISO TC 97 SC 2 voted in October 1963 to incorporate ASCII's own pending change (lowercase in sticks 6/7) into its draft standard - the ISO work took the ASA X3.4 table as its base and internationalized it: 12 national-use positions, the invariant set, and an International Reference Version that differed from ASCII at only one code point (0x24, currency sign for $) in its original form. The 1967 ASCII revision (USAS X3.4-1967) is this candidate's own later version, priced inside this filing under own-version discipline. This hearing was expressly assigned at exp-338, where ASCII had been priced inside the ISO 646 admission on XCCS's record.",
+       "definition": "ASCII: the American Standard Code for Information Interchange (ASA X3.4-1963, revised 1967) - the 7-bit coded character set (95 graphic characters plus controls, collating order) developed by the ASA X3.2 subcommittee from Bob Bemer's 1961 proposal, which became the base table ISO 646 internationalized.",
+       "evidence": "ISO/IEC 646 reference history: 'developed in cooperation with ASCII at least since 1964'; classification 'Preceded by US-ASCII'; original IRV differing from ASCII only at 0x24. ASCII history: ISO TC 97 SC 2's October 1963 vote to incorporate the lowercase change into its draft standard.",
+       "source_title": "ISO/IEC 646 reference history; ASCII history (ASA X3.4-1963/1967)",
+       "source_url": "https://en.wikipedia.org/wiki/ISO/IEC_646"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "ASCII (ASA X3.4, 1963)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "ecma-6-1965-1965",
+      "candidate": {
+       "name": "ECMA-6 (1965)",
+       "year": 1965,
+       "type": "other",
+       "lens": "L2",
+       "causal_claim": "The European twin: ECMA's TC1 worked on a 7-bit code from December 1960 and published ECMA-6 in 1965; ISO 646 'was also ratified by ECMA as ECMA-6' and the two texts are equivalent. But equivalence is twinship, not ancestry: the channel from the joint 1960s work into the ISO text cannot be separated into an ECMA-6 -> ISO 646 step - the same table issued by two bodies in parallel. Partial directness, fails closed.",
+       "definition": "ECMA-6 (first edition 1965): ECMA's 7-bit coded character set standard, the European counterpart text equivalent to ISO 646, from TC1 work begun December 1960.",
+       "evidence": "ISO/IEC 646 reference history: ECMA-6 first published 1965 on TC1 work since December 1960; ISO/IEC 646 equivalent to ECMA-6.",
+       "source_title": "ISO/IEC 646 reference history (ECMA-6 equivalence)",
+       "source_url": "https://en.wikipedia.org/wiki/ISO/IEC_646"
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "ECMA-6 (1965)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "ccitt-international-alphabet-no-5-recommendation-v-3-1968-1968",
+      "candidate": {
+       "name": "CCITT International Alphabet No. 5 (Recommendation V.3, 1968)",
+       "year": 1968,
+       "type": "other",
+       "lens": "L16",
+       "causal_claim": "IA5 is the CCITT's adoption of the ISO 646 table for telegraphy/data (later ITU T.50, International Reference Alphabet) - the direction runs from the ISO work (first edition 1967) into the CCITT recommendation, not the reverse. A sibling adoption of the 1967 edition cannot be an ancestor of the standard whose 1972 edition is the parent; direction is a hard veto.",
+       "definition": "CCITT International Alphabet No. 5 / Recommendation V.3 (1968; later ITU T.50 IRA): the telecommunication sector's adoption of the ISO 646 7-bit code table.",
+       "evidence": "ISO/IEC 646 reference history: the 1991 edition 'is also known as ITU T.50, International Reference Alphabet or IRA, formerly International Alphabet No. 5 (IA5)'.",
+       "source_title": "ISO/IEC 646 reference history (IA5/T.50 identity)",
+       "source_url": "https://en.wikipedia.org/wiki/ISO/IEC_646"
+      },
+      "members": [
+       2
+      ],
+      "member_names": [
+       "CCITT International Alphabet No. 5 (Recommendation V.3, 1968)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "international-telegraph-alphabet-no-2-ita2-1932-1932",
+      "candidate": {
+       "name": "International Telegraph Alphabet No. 2 (ITA2, 1932)",
+       "year": 1932,
+       "type": "other",
+       "lens": "L2",
+       "causal_claim": "The 5-bit Baudot-Murray telegraph code is a stated predecessor of ASCII ('ASCII is the standardisation of a seven-bit teleprinter code developed in part from earlier telegraph codes'; ASCII's infobox predecessors: ITA2, FIELDATA). Whatever ITA2 contributed to the 7-bit line reached ISO 646 through ASCII, which is filed separately at this expansion - mediated via ASCII.",
+       "definition": "ITA2 (CCITT, 1932): the 5-bit Baudot-Murray international telegraph alphabet with letters/figures shift - the telegraph-code ancestor of the 7-bit codes.",
+       "evidence": "ASCII reference history: predecessors ITA2 and FIELDATA; ASCII developed in part from earlier telegraph codes.",
+       "source_title": "ASCII reference history",
+       "source_url": "https://en.wikipedia.org/wiki/Ascii"
+      },
+      "members": [
+       3
+      ],
+      "member_names": [
+       "International Telegraph Alphabet No. 2 (ITA2, 1932)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "fieldata-1957-1957",
+      "candidate": {
+       "name": "FIELDATA (1957)",
+       "year": 1957,
+       "type": "other",
+       "lens": "L19",
+       "causal_claim": "The US Army Signal Corps' 6/7-bit FIELDATA code family is a stated predecessor of ASCII (infobox: preceded by ITA2, FIELDATA) and its personnel/practice fed the ASA X3.2 work. Its channel into ISO 646 runs entirely through ASCII, filed separately here - mediated via ASCII.",
+       "definition": "FIELDATA (US Army Signal Corps, from 1957): a family of 6- and 7-bit coded character sets for military information systems, a direct predecessor influence on ASCII.",
+       "evidence": "ASCII reference history: 'Preceded by ITA 2, FIELDATA'.",
+       "source_title": "ASCII reference history",
+       "source_url": "https://en.wikipedia.org/wiki/Ascii"
+      },
+      "members": [
+       4
+      ],
+      "member_names": [
+       "FIELDATA (1957)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "ebcdic-ibm-1964-1964",
+      "candidate": {
+       "name": "EBCDIC (IBM, 1964)",
+       "year": 1964,
+       "type": "other",
+       "lens": "L6",
+       "causal_claim": "IBM's 8-bit incumbent is the rival the ISO/ASCII line defined itself against; ISO 646's table follows the ASCII collating order and structure, not EBCDIC's BCD-derived layout. The incumbent a design departs from is a comparison baseline, not an enabler (as priced for EBCDIC at exp-338).",
+       "definition": "EBCDIC (1964): IBM's 8-bit Extended Binary Coded Decimal Interchange Code, introduced with System/360 - the dominant non-ISO character encoding of the mainframe era.",
+       "evidence": "ISO 646's table is the ASCII table internationalized (IRV differing at 1-2 points); no EBCDIC derivation is recorded in its history.",
+       "source_title": "ISO/IEC 646 reference history",
+       "source_url": "https://en.wikipedia.org/wiki/ISO/IEC_646"
+      },
+      "members": [
+       5
+      ],
+      "member_names": [
+       "EBCDIC (IBM, 1964)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "ccitt-working-party-lowercase-proposal-may-1963-1963",
+      "candidate": {
+       "name": "CCITT Working Party lowercase proposal (May 1963)",
+       "year": 1963,
+       "type": "other",
+       "lens": "L1",
+       "causal_claim": "In May 1963 the CCITT Working Party on the New Telegraph Alphabet proposed assigning lowercase letters to sticks 6 and 7, a change ASCII's X3.2.4 group approved the same month and ISO TC 97 SC 2 voted to incorporate in October. A single design decision inside the ASCII/ISO co-development - a component of the leap, priced inside the ASCII filing, not a separate enabler.",
+       "definition": "The CCITT Working Party's May 1963 proposal to place the lowercase alphabet in sticks 6/7 of the draft 7-bit code - the change that gave the 7-bit table its case structure.",
+       "evidence": "ASCII history: CCITT proposal May 1963; X3.2.4 approval May 1963; ISO TC 97 SC 2 incorporation vote October 1963.",
+       "source_title": "ASCII history (1963 lowercase decisions)",
+       "source_url": "https://en.wikipedia.org/wiki/Ascii"
+      },
+      "members": [
+       6
+      ],
+      "member_names": [
+       "CCITT Working Party lowercase proposal (May 1963)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "teletype-model-33-asr-1963-1963",
+      "candidate": {
+       "name": "Teletype Model 33 ASR (1963)",
+       "year": 1963,
+       "type": "device",
+       "lens": "L22",
+       "causal_claim": "The Model 33, introduced contemporaneously with ASCII's 1963 publication, was the 7-bit code's flagship terminal and a demand driver for a standard teleprinter code. A terminal that consumed the code prices the problem; it supplied no part of the international table, its variant framework, or the IRV - and for the ISO edition specifically no channel is documented.",
+       "definition": "The Teletype Model 33 ASR (1963): the electromechanical teleprinter terminal whose 7-bit operation made ASCII a working code in daily use.",
+       "evidence": "ASCII history: first edition published 1963 'contemporaneously with the introduction of the Teletype Model 33'.",
+       "source_title": "ASCII history",
+       "source_url": "https://en.wikipedia.org/wiki/Ascii"
+      },
+      "members": [
+       7
+      ],
+      "member_names": [
+       "Teletype Model 33 ASR (1963)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
    "judgments_applied": true,
    "stage": "evaluated"
   }
