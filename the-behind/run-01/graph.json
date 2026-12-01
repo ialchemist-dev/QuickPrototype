@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-01T14:35:02+00:00",
-  "expansions_done": 339,
-  "raw_candidates_seen": 10696,
+  "updated_at": "2026-12-01T14:39:20+00:00",
+  "expansions_done": 340,
+  "raw_candidates_seen": 10704,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -45055,6 +45055,39 @@
     "name": "Teletype Model 33 ASR (1963)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-01T14:34:49+00:00"
+   },
+   {
+    "parent_id": "jis-c-6226-1978-1978",
+    "name": "ISO 646 (1972)",
+    "reason": "mediated_via: ISO 2022 (1973)",
+    "at": "2026-12-01T14:39:06+00:00",
+    "mediated_via": "ISO 2022 (1973)"
+   },
+   {
+    "parent_id": "jis-c-6226-1978-1978",
+    "name": "Tōyō kanji list (1946)",
+    "reason": "mediated_via: Information Processing Society of Japan kanji candidate list (1971)",
+    "at": "2026-12-01T14:39:06+00:00",
+    "mediated_via": "Information Processing Society of Japan kanji candidate list (1971)"
+   },
+   {
+    "parent_id": "jis-c-6226-1978-1978",
+    "name": "IBM Kanji System (1971)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T14:39:06+00:00"
+   },
+   {
+    "parent_id": "jis-c-6226-1978-1978",
+    "name": "JIS C 0803 (1961)",
+    "reason": "mediated_via: JIS C 6220 (1969)",
+    "at": "2026-12-01T14:39:06+00:00",
+    "mediated_via": "JIS C 6220 (1969)"
+   },
+   {
+    "parent_id": "jis-c-6226-1978-1978",
+    "name": "Kangxi radical-stroke ordering (1716)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T14:39:06+00:00"
    }
   ]
  },
@@ -59204,7 +59237,7 @@
    "prior_state": "Vendor-specific Japanese character codes (e.g. early JEF and vendor kanji sets) with no national interchange repertoire.",
    "status": "provisional",
    "depth": 10,
-   "expanded": false,
+   "expanded": true,
    "priority": 5.0,
    "sources": [
     {
@@ -59277,6 +59310,93 @@
    },
    "merged_into": null,
    "created_at": "2026-12-01T14:34:49+00:00"
+  },
+  "iso-2022-1973-1973": {
+   "id": "iso-2022-1973-1973",
+   "name": "ISO 2022 (1973)",
+   "aliases": [],
+   "year": 1973,
+   "domain": "",
+   "type": "other",
+   "definition": "ISO 2022 (1973): the code extension techniques standard - escape sequences and G-set invocation for extending the 7-bit coded character set environment to further character sets, whose 94-position graphic-set model JIS C 6226's two-byte design follows.",
+   "bottleneck": "Before ISO 2022 (1973), the 7-bit code had no standard way to reach further character sets because no extension technique existed beyond the fixed 94-graphic table.",
+   "leap": "ISO 2022: the code extension framework - escape sequences and G-set invocation - that let the 7-bit environment address supplementary character sets, and whose 94-position graphic-set model the two-byte CJK standards were built in.",
+   "prior_state": "Fixed single-set 7-bit operation; ad-hoc shifting schemes.",
+   "status": "provisional",
+   "depth": 11,
+   "expanded": false,
+   "priority": 5.0,
+   "sources": [
+    {
+     "title": "CJK codes survey (Kyoto); Breen, Kanji and the Computer",
+     "url": "http://www.kanji.zinbun.kyoto-u.ac.jp/~wittern/mirrors/iriz/irizhtml/multling/codes.htm"
+    }
+   ],
+   "verification": {
+    "outcome": "provisional",
+    "notes": "Verifier attacks run. (1) Q1 attack: was extension truly unsolvable before 2022? Ad-hoc shift schemes existed (telegraph shifts, vendor locking shifts), so the flip is scoped to a STANDARDIZED extension technique - on that scoped claim no pre-1973 rival was produced. Attack fails on the scoped claim. (2) Multiples attack on Q3: IBM's proprietary DBCS practice shows a two-byte design was reachable outside the ISO frame, so necessity is not absolute; priced Q3 partial at evaluation and capped at provisional. The claim is scoped to this parent, whose design guideline relation to 2022-1973 is stated by the Kyoto survey in terms and whose 94-value byte model Breen describes as 'based on ISO/IEC 2022'. (3) Date/direction: ISO 2022 (1973) precedes the parent (1978); the flow runs from the international framework into the national standard developed under its guidelines. Correct. (4) Mediation attack: try to name M between 2022 and JIS C 6226 - ISO 646 is the standing candidate and fails as a mediator: 646 supplies a table, not the extension model; the 94-position graphic-set framework the parent is built in is 2022's own contribution, and the guideline statement names 2022 directly. No M. Attack fails. EDGE-SCOPED NOTE: at exp-338 ISO 2022 was rejected at XCCS on partial directness (XCCS's text names it only jointly with 646 and departs from its model); that finding is edge-scoped to XCCS and coexists with this admission, whose pricing documents (Kyoto survey, Breen) name 2022 alone as this parent's guideline. GAP stated: the JIS C 6226-1978 text itself was NOT read; if its foreword names a different design basis, this edge re-opens at that text.",
+    "at": "2026-12-01T14:39:20+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-01T14:39:06+00:00"
+  },
+  "jis-c-6220-1969-1969": {
+   "id": "jis-c-6220-1969-1969",
+   "name": "JIS C 6220 (1969)",
+   "aliases": [],
+   "year": 1969,
+   "domain": "",
+   "type": "other",
+   "definition": "JIS C 6220 (1969; later JIS X 0201): Japan's first widely used standardized coded character set - a 7/8-bit set whose first half is the Japanese ISO 646 variant and whose second half carries half-width katakana; no hiragana or kanji.",
+   "bottleneck": "Before JIS C 6220 (1969), Japanese electronic text had no standard coded character set because teleprinter and vendor codes were incompatible.",
+   "leap": "JIS C 6220: Japan's first widely used standardized coded character set - the ISO 646 national variant plus katakana - the national code line JIS C 6226 extended to kanji.",
+   "prior_state": "JIS C 0803 6-bit teleprinter codes and vendor practice.",
+   "status": "provisional",
+   "depth": 11,
+   "expanded": false,
+   "priority": 3.5,
+   "sources": [
+    {
+     "title": "JIS X 0201 history; CJK Codes - JIS (ibiblio)",
+     "url": "https://en.wikipedia.org/wiki/JIS_X_0201"
+    }
+   ],
+   "verification": {
+    "outcome": "provisional",
+    "notes": "Verifier attacks run. (1) Q1 attack: was Japanese electronic text truly without a standard before 1969? JIS C 0803 (1961) standardized a 6-bit teleprinter code, so the flip is scoped to a widely used information-interchange character set - C 0803's own record prices it as a sector teleprinter code, and C 6220's history calls it the first widely used Japanese electronic character set. Attack fails on the scoped claim. (2) Multiples attack on Q3: the parent could in principle have been drafted from the ISO texts directly, and vendor practice existed in parallel; priced Q3 partial at evaluation, capped at provisional. The scoped claim rests on the documented national sequence (C 0803 -> C 6220 -> C 6226) and the parent's rows 03-05 carrying the line's non-kanji sets in re-housed form. (3) Date/direction: C 6220 (1969) precedes the parent (1978) in the same JIS series; the flow runs predecessor standard -> successor standard. Correct. (4) Mediation attack: try to name M between C 6220 and C 6226 - ISO 646 is the standing candidate and fails as a complete mediator: 646 is C 6220's own ingredient (its first half is the Japanese variant of 646), so routing C 6220's contribution 'through' 646 reverses the containment; the kana side of C 6220 has no 646 channel at all. No M. Attack fails. GAP stated: the 1978 text was NOT read; the row-contents pricing rests on the CJK codes structural record of the X 0208 line, whose 1978 first edition is this parent - if the 1978 rows differ from the recorded structure, this edge re-opens at that text.",
+    "at": "2026-12-01T14:39:20+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-01T14:39:06+00:00"
+  },
+  "information-processing-society-of-japan-kanji-candidate-list-1971": {
+   "id": "information-processing-society-of-japan-kanji-candidate-list-1971",
+   "name": "Information Processing Society of Japan kanji candidate list (1971)",
+   "aliases": [],
+   "year": 1971,
+   "domain": "",
+   "type": "other",
+   "definition": "The Information Processing Society of Japan's 1971 list of 6,086 kanji - the candidate repertoire drawn up for the national kanji standardization work that produced JIS C 6226.",
+   "bottleneck": "Before the IPSJ kanji candidate list (1971), a national kanji standard had no agreed candidate repertoire because the official lists (1,850 tōyō kanji plus jinmeiyō additions) covered far less than common use.",
+   "leap": "The IPSJ kanji candidate list: the 6,086-kanji candidate repertoire drawn up in 1971 from which the national kanji standardization work selected the JIS C 6226 repertoires.",
+   "prior_state": "Official tōyō/jinmeiyō lists only; vendor kanji collections with no shared candidate pool.",
+   "status": "provisional",
+   "depth": 11,
+   "expanded": false,
+   "priority": 2.5,
+   "sources": [
+    {
+     "title": "Breen, Kanji and the Computer (EDRDG)",
+     "url": "https://www.edrdg.org/~jwb/paperdir/kanjicomp.html"
+    }
+   ],
+   "verification": {
+    "outcome": "provisional",
+    "notes": "Verifier attacks run. (1) Q1 attack: the evaluation claimed only a partial flip (an agreed candidate pool made selection tractable), and the attack confirms the modesty: dictionaries and vendor collections existed, so no stronger claim stands; the admission rests on Q2 generativity, not Q1. Attack lands on any stronger reading, which was not claimed. (2) Multiples attack on Q3 - the strongest available: the selection committees could have compiled a pool from the Dai Kan-Wa Jiten or vendor collections, and Breen's history does not reproduce a committee adoption record for the IPSJ list; priced Q3 partial at evaluation and the outcome is capped at provisional on exactly this evidential thinness. (3) Date/direction: the list (1971) precedes the standard (1978) and sits inside the documented 1970s selection work Breen narrates as one sequence (problem posed by the insufficient official lists -> IPSJ list of 6,086 -> the 1978 standard of 6,355 kanji). Correct on current documents. (4) Mediation attack: try to name M between the list and the standard - the tōyō/jinmeiyō official lists fail as mediators (they are priced as the list's own inputs, filed and rejected as mediated via this list at this expansion); the unnamed committee process is a framework, not a milestone. No M. Attack fails. GAP stated, the largest of this expansion: the list itself and the committee records adopting it as the working base were NOT read - pricing rests on Breen's scholarly sequence and the scale agreement (6,086 candidates; 6,355 kanji standardized). RE-HEARING CONDITION: if the committee records or the list, when obtained, show the 1978 repertoire was selected from a different pool, this edge re-opens at those documents.",
+    "at": "2026-12-01T14:39:20+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-01T14:39:06+00:00"
   }
  },
  "edges": [
@@ -120144,6 +120264,297 @@
     "counterfactual": "Remove ASCII and ISO 646 has no base table to internationalize: the ISO work was 'developed in cooperation with ASCII at least since 1964', the reference classification names US-ASCII as its predecessor, ISO TC 97 SC 2 voted in October 1963 to incorporate ASCII's own pending lowercase change into its draft, and the resulting IRV differed from ASCII at a single code point (0x24). No milestone mediates - ITA2 and FIELDATA stand behind ASCII, not between ASCII and 646.",
     "mediator": null,
     "evidence": "ISO/IEC 646 reference history (cooperation since 1964; preceded by US-ASCII; IRV differing at 0x24); ASCII history (TC 97 SC 2 October 1963 incorporation vote)."
+   }
+  },
+  {
+   "predecessor_id": "iso-2022-1973-1973",
+   "successor_id": "jis-c-6226-1978-1978",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "ISO 2022 made coded-set extension solvable in the 7-bit world - supplementary sets, including a two-byte kanji set, became designable by standard machinery.",
+     "source": "Breen, Kanji and the Computer (EDRDG); Kyoto CJK codes survey; CJK Codes - JIS (ibiblio); JIS X 0201 and IBM Kanji System reference histories",
+     "falsification": "This pass dies if a pre-1973 standardized extension technique for the 7-bit code is produced."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked the multi-set encoding space - the East Asian coded-set ecosystems (JIS, GB, KS lines) all work in its 94x94 framework.",
+     "source": "Breen, Kanji and the Computer (EDRDG); Kyoto CJK codes survey; CJK Codes - JIS (ibiblio); JIS X 0201 and IBM Kanji System reference histories",
+     "falsification": "This pass dies if the CJK standards are shown to be structured independently of 2022."
+    },
+    "Q3": {
+     "verdict": "partial",
+     "evidence": "A two-byte design could in principle have been fixed outside the ISO framework (IBM's DBCS practice shows a proprietary route), so 2022 was not the only conceivable path; for this parent the documented guideline relation is 2022 specifically, priced partial.",
+     "source": "Breen, Kanji and the Computer (EDRDG); Kyoto CJK codes survey; CJK Codes - JIS (ibiblio); JIS X 0201 and IBM Kanji System reference histories",
+     "falsification": ""
+    },
+    "Q4": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "The G-set / designated-set model supplied the field's explanatory frame for coded character set architecture - the model Breen's account shows the JIS designers reasoning in.",
+     "source": "Breen, Kanji and the Computer (EDRDG); Kyoto CJK codes survey; CJK Codes - JIS (ibiblio); JIS X 0201 and IBM Kanji System reference histories",
+     "falsification": "This pass dies if the JIS design is shown to have been reasoned in a different frame despite the guideline record."
+    },
+    "Q7": {
+     "verdict": "pass",
+     "evidence": "A published extension standard other standards - this one, on the survey's statement - were developed under directly.",
+     "source": "Breen, Kanji and the Computer (EDRDG); Kyoto CJK codes survey; CJK Codes - JIS (ibiblio); JIS X 0201 and IBM Kanji System reference histories",
+     "falsification": "This pass dies if JIS C 6226's conformity to 2022's model is shown to be retrospective description rather than design guideline."
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "Its reach covered telecommunications and East Asian computing alike.",
+     "source": "Breen, Kanji and the Computer (EDRDG); Kyoto CJK codes survey; CJK Codes - JIS (ibiblio); JIS X 0201 and IBM Kanji System reference histories",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It became the default extension frame of the ISO ecosystem, later displaced by flat universal codes.",
+     "source": "Breen, Kanji and the Computer (EDRDG); Kyoto CJK codes survey; CJK Codes - JIS (ibiblio); JIS X 0201 and IBM Kanji System reference histories",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "Trunk of the ISO encoding line and, through the 94x94 model, of the East Asian standard line this parent founds.",
+     "source": "Breen, Kanji and the Computer (EDRDG); Kyoto CJK codes survey; CJK Codes - JIS (ibiblio); JIS X 0201 and IBM Kanji System reference histories",
+     "falsification": "This pass dies if the 94x94 CJK structure is shown to predate or bypass 2022."
+    },
+    "Q12": {
+     "verdict": "pass",
+     "evidence": "Its framework persisted for decades in the ISO-2022 encoding family (ISO-2022-JP and kin) even as Unicode superseded it.",
+     "source": "Breen, Kanji and the Computer (EDRDG); Kyoto CJK codes survey; CJK Codes - JIS (ibiblio); JIS X 0201 and IBM Kanji System reference histories",
+     "falsification": "This pass dies if the 2022 framework is shown abandoned rather than carried into the encoding schemes."
+    }
+   },
+   "score": 5.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-01T14:39:06+00:00",
+   "leap": {
+    "prior_state": "Vendor-specific Japanese character codes (e.g. early JEF and vendor kanji sets) with no national interchange repertoire.",
+    "jump": "JIS C 6226: the standardized two-byte Japanese coded character set - Level-I and Level-II kanji repertoires with kana and symbols in a 94x94 structure - that became the repertoire foundation of East Asian encoding.",
+    "date": 1978
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove ISO 2022 and JIS C 6226's defining architecture has no model: the Kyoto survey states the standard 'was developed according to the guidelines laid down in the ISO standard 2022-1973', and Breen records the chosen model was 'based on ISO/IEC 2022', limiting each byte to the 94 printable values and fixing the 94x94 = 8,836 ceiling the whole design lives inside. No milestone mediates - the guideline relation is documented directly between 2022 and the 1978 standard. (Edge-scoped contrast with exp-338, where XCCS's text names 2022 only jointly with 646 while departing from its model: different child, different documents, different finding.)",
+    "mediator": null,
+    "evidence": "Kyoto CJK survey (guidelines of ISO 2022-1973); Breen (model based on ISO/IEC 2022; 94-value limit; 8,836 ceiling)."
+   }
+  },
+  {
+   "predecessor_id": "jis-c-6220-1969-1969",
+   "successor_id": "jis-c-6226-1978-1978",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "JIS C 6220 made standardized Japanese electronic text solvable at all - the first widely used national coded character set.",
+     "source": "Breen, Kanji and the Computer (EDRDG); Kyoto CJK codes survey; CJK Codes - JIS (ibiblio); JIS X 0201 and IBM Kanji System reference histories",
+     "falsification": "This pass dies if an earlier widely used Japanese standard code is produced."
+    },
+    "Q2": {
+     "verdict": "partial",
+     "evidence": "It unblocked Japanese text processing's first space (terminals, banking data communication), a bounded but real space.",
+     "source": "Breen, Kanji and the Computer (EDRDG); Kyoto CJK codes survey; CJK Codes - JIS (ibiblio); JIS X 0201 and IBM Kanji System reference histories",
+     "falsification": ""
+    },
+    "Q3": {
+     "verdict": "partial",
+     "evidence": "The parent could in principle have been designed from the ISO texts directly; the documented national line runs through C 6220, priced partial.",
+     "source": "Breen, Kanji and the Computer (EDRDG); Kyoto CJK codes survey; CJK Codes - JIS (ibiblio); JIS X 0201 and IBM Kanji System reference histories",
+     "falsification": ""
+    },
+    "Q4": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "partial",
+     "evidence": "Its two-part structure (national-variant Latin + kana) modeled how a national set extends the ISO frame.",
+     "source": "Breen, Kanji and the Computer (EDRDG); Kyoto CJK codes survey; CJK Codes - JIS (ibiblio); JIS X 0201 and IBM Kanji System reference histories",
+     "falsification": ""
+    },
+    "Q7": {
+     "verdict": "pass",
+     "evidence": "A published national standard the banking system and terminal industry built on directly.",
+     "source": "Breen, Kanji and the Computer (EDRDG); Kyoto CJK codes survey; CJK Codes - JIS (ibiblio); JIS X 0201 and IBM Kanji System reference histories",
+     "falsification": "This pass dies if C 6220 is shown to have been specified but not deployed."
+    },
+    "Q8": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced the 6-bit teleprinter codes as the national default, within its one-byte scope.",
+     "source": "Breen, Kanji and the Computer (EDRDG); Kyoto CJK codes survey; CJK Codes - JIS (ibiblio); JIS X 0201 and IBM Kanji System reference histories",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "Trunk of the Japanese standard line: C 0803 -> C 6220 -> C 6226/X 0208 is the documented national sequence.",
+     "source": "Breen, Kanji and the Computer (EDRDG); Kyoto CJK codes survey; CJK Codes - JIS (ibiblio); JIS X 0201 and IBM Kanji System reference histories",
+     "falsification": "This pass dies if the X 0208 lineage is shown to bypass C 6220."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "Its JIS-Roman half persists inside Shift JIS to this day; its kana half was rearranged by its successors.",
+     "source": "Breen, Kanji and the Computer (EDRDG); Kyoto CJK codes survey; CJK Codes - JIS (ibiblio); JIS X 0201 and IBM Kanji System reference histories",
+     "falsification": ""
+    }
+   },
+   "score": 3.5,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-01T14:39:06+00:00",
+   "leap": {
+    "prior_state": "Vendor-specific Japanese character codes (e.g. early JEF and vendor kanji sets) with no national interchange repertoire.",
+    "jump": "JIS C 6226: the standardized two-byte Japanese coded character set - Level-I and Level-II kanji repertoires with kana and symbols in a 94x94 structure - that became the repertoire foundation of East Asian encoding.",
+    "date": 1978
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove JIS C 6220 and the parent loses its non-kanji inheritance and its standards lineage: the 1978 set's rows 03-05 carry the ISO 646 alphanumerics and the hiragana/katakana sets in the national line C 6220 established (its first half is the Japanese ISO 646 variant, its second the katakana set), re-housed in the two-byte structure with the kana codes rearranged. No milestone mediates - C 6220 is the immediate predecessor standard in the same JIS series, and its documented limit (no hiragana/kanji) is the gap the parent's leap is defined against.",
+    "mediator": null,
+    "evidence": "JIS X 0201 history (C 6220, 1969; ISO 646 variant first half; no hiragana/kanji); CJK codes record (X 0208 rows 03-05 contents)."
+   }
+  },
+  {
+   "predecessor_id": "information-processing-society-of-japan-kanji-candidate-list-1971",
+   "successor_id": "jis-c-6226-1978-1978",
+   "verdicts": {
+    "Q1": {
+     "verdict": "partial",
+     "evidence": "The list made the repertoire-selection problem tractable - an agreed candidate pool - rather than making standardization solvable outright.",
+     "source": "Breen, Kanji and the Computer (EDRDG); Kyoto CJK codes survey; CJK Codes - JIS (ibiblio); JIS X 0201 and IBM Kanji System reference histories",
+     "falsification": ""
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked the whole national-kanji-standard space: with a candidate pool fixed, the two-level repertoire, the 1983 revision work and the later supplementary set all had a selection substrate.",
+     "source": "Breen, Kanji and the Computer (EDRDG); Kyoto CJK codes survey; CJK Codes - JIS (ibiblio); JIS X 0201 and IBM Kanji System reference histories",
+     "falsification": "This pass dies if the 1978 repertoire is shown to have been selected from a different documented pool."
+    },
+    "Q3": {
+     "verdict": "partial",
+     "evidence": "The committees could in principle have compiled their own pool from dictionaries; the documented pool is the IPSJ's, priced partial.",
+     "source": "Breen, Kanji and the Computer (EDRDG); Kyoto CJK codes survey; CJK Codes - JIS (ibiblio); JIS X 0201 and IBM Kanji System reference histories",
+     "falsification": ""
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "A shared pool collapsed duplicated per-vendor/per-committee collection effort.",
+     "source": "Breen, Kanji and the Computer (EDRDG); Kyoto CJK codes survey; CJK Codes - JIS (ibiblio); JIS X 0201 and IBM Kanji System reference histories",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "partial",
+     "evidence": "A usage-based candidate pool modeled repertoire selection as an empirical exercise.",
+     "source": "Breen, Kanji and the Computer (EDRDG); Kyoto CJK codes survey; CJK Codes - JIS (ibiblio); JIS X 0201 and IBM Kanji System reference histories",
+     "falsification": ""
+    },
+    "Q7": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "A fixed pool made the committees' selection iterations concrete and checkable.",
+     "source": "Breen, Kanji and the Computer (EDRDG); Kyoto CJK codes survey; CJK Codes - JIS (ibiblio); JIS X 0201 and IBM Kanji System reference histories",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "partial",
+     "evidence": "A trunk document inside the Japanese standardization story; invisible outside it.",
+     "source": "Breen, Kanji and the Computer (EDRDG); Kyoto CJK codes survey; CJK Codes - JIS (ibiblio); JIS X 0201 and IBM Kanji System reference histories",
+     "falsification": ""
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "Its selection persisted inside the standard's repertoires even as editions revised membership.",
+     "source": "Breen, Kanji and the Computer (EDRDG); Kyoto CJK codes survey; CJK Codes - JIS (ibiblio); JIS X 0201 and IBM Kanji System reference histories",
+     "falsification": ""
+    }
+   },
+   "score": 2.5,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-01T14:39:06+00:00",
+   "leap": {
+    "prior_state": "Vendor-specific Japanese character codes (e.g. early JEF and vendor kanji sets) with no national interchange repertoire.",
+    "jump": "JIS C 6226: the standardized two-byte Japanese coded character set - Level-I and Level-II kanji repertoires with kana and symbols in a 94x94 structure - that became the repertoire foundation of East Asian encoding.",
+    "date": 1978
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove the 1971 list and the committees' selection has no documented working base: Breen's history poses the problem (the established 1,850 tōyō plus jinmeiyō were far short of common use), records the IPSJ drawing up 6,086 candidates in 1971, and the standard issued in 1978 carries 6,355 kanji - a selection of exactly that scale and provenance. No other milestone sits between the list and the standard; the tōyō core reached the standard inside it (filed separately as mediated). GAP: the committee adoption record itself was not read; the directness rests on Breen's sequence and scale, and the verification record carries the re-hearing condition.",
+    "mediator": null,
+    "evidence": "Breen, Kanji and the Computer (selection problem; IPSJ 6,086 list, 1971; JIS C 6226-1978)."
    }
   }
  ],
@@ -492260,6 +492671,348 @@
     "prefiltered": []
    },
    "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "jis-c-6226-1978-1978": {
+   "raw_candidates": [
+    {
+     "name": "ISO 2022 (1973)",
+     "year": 1973,
+     "type": "other",
+     "lens": "L16",
+     "causal_claim": "The framework consumed, documented by two agreeing scholarly sources: the Kyoto CJK survey states JIS C 6226 'was developed according to the guidelines laid down in the ISO standard 2022-1973', and Breen's history records that 'a model was chosen based on ISO/IEC 2022 ... which limited each byte to the values assigned to the 94 printable ASCII characters (33 to 126)', giving the parent's defining 94x94 = 8,836 ceiling. The parent's entire code architecture - a two-byte set living inside the ISO 2022 extension framework - is 2022's model applied. (At exp-338 this same candidate was rejected at XCCS on partial directness, edge-scoped to that parent, whose text names 2022 only jointly with 646 and departs from its model; here the pricing documents name 2022 alone as the guideline - the two findings are edge-scoped and coexist.)",
+     "definition": "ISO 2022 (1973): the code extension techniques standard - escape sequences and G-set invocation for extending the 7-bit coded character set environment to further character sets, whose 94-position graphic-set model JIS C 6226's two-byte design follows.",
+     "evidence": "Kyoto CJK survey (developed per ISO 2022-1973 guidelines); Breen, Kanji and the Computer (model based on ISO/IEC 2022; 94-value byte limit; 8,836 ceiling).",
+     "source_title": "CJK codes survey (Kyoto); Breen, Kanji and the Computer",
+     "source_url": "http://www.kanji.zinbun.kyoto-u.ac.jp/~wittern/mirrors/iriz/irizhtml/multling/codes.htm"
+    },
+    {
+     "name": "JIS C 6220 (1969)",
+     "year": 1969,
+     "type": "other",
+     "lens": "L2",
+     "causal_claim": "The ancestor modified: JIS C 6220 (later JIS X 0201) was Japan's first widely used electronic character set standard - an ISO 646 variant (JIS Roman) plus katakana, with no hiragana or kanji. JIS C 6226 keeps its non-kanji side in modified, re-housed form (the 1978 set's row 03 carries the ISO 646 alphanumerics and rows 04/05 the hiragana and katakana sets) and extends the national standard line from one byte to two - the same standards series, the repertoire carried over and the kanji space added. Its documented limit (no kanji) is exactly the gap the parent's leap closes.",
+     "definition": "JIS C 6220 (1969; later JIS X 0201): Japan's first widely used standardized coded character set - a 7/8-bit set whose first half is the Japanese ISO 646 variant and whose second half carries half-width katakana; no hiragana or kanji.",
+     "evidence": "JIS X 0201 history (C 6220 published 1969; first 96 codes an ISO 646 variant; no hiragana/kanji); CJK codes structural record (X 0208 rows 03-05: ISO 646 alphanumerics, hiragana, katakana).",
+     "source_title": "JIS X 0201 history; CJK Codes - JIS (ibiblio)",
+     "source_url": "https://en.wikipedia.org/wiki/JIS_X_0201"
+    },
+    {
+     "name": "Information Processing Society of Japan kanji candidate list (1971)",
+     "year": 1971,
+     "type": "other",
+     "lens": "L8",
+     "causal_claim": "The repertoire data consumed: Breen's history records the selection problem (the established 1,850 tōyō kanji and the jinmeiyō list were far short of common use) and then: 'In 1971 the Information Processing Society of Japan drew up a list of 6,086 [kanji]' - the candidate repertoire the 1970s committees worked from, issuing in a standard of 6,355 kanji (Level-I 2,965 + Level-II 3,384 + 6). A standard repertoire cannot be fixed before its candidate list exists; the list is the selection substrate the parent consumed. GAP: the committee records showing the list's adoption as the working base were not read; pricing rests on Breen's sequence, and the verification record carries the re-hearing condition.",
+     "definition": "The Information Processing Society of Japan's 1971 list of 6,086 kanji - the candidate repertoire drawn up for the national kanji standardization work that produced JIS C 6226.",
+     "evidence": "Breen, Kanji and the Computer: tōyō (1,850) and jinmeiyō lists insufficient; IPSJ list of 6,086 drawn up in 1971; JIS C 6226-1978 issued with 94x94 structure.",
+     "source_title": "Breen, Kanji and the Computer (EDRDG)",
+     "source_url": "https://www.edrdg.org/~jwb/paperdir/kanjicomp.html"
+    },
+    {
+     "name": "ISO 646 (1972)",
+     "year": 1972,
+     "type": "other",
+     "lens": "L16",
+     "causal_claim": "LINK to existing node (exact stored name and type 'other'). ISO 646's table is genuinely present in the parent - row 03 of the 1978 set carries the ISO 646 alphanumerics - but both channels run through named intermediates: the code values available to each byte are fixed by the ISO 2022 model the parent was developed under (filed separately here), and the Japanese form of the table reached the parent through JIS C 6220, whose first half IS the Japanese national variant of ISO 646 (filed separately here). Mediated via ISO 2022 (1973).",
+     "definition": "ISO 646 (first published 1967; the 1972 edition in force for XCCS's design period): the international 7-bit coded character set for information interchange - 94 graphic characters plus controls, with national variants and an International Reference Version - whose set structure and Latin repertoire XCCS's Character Set 0 and code-space structure follow.",
+     "evidence": "CJK codes record (X 0208 row 03 = ISO 646 alphanumerics); JIS X 0201 history (C 6220's first half is the Japanese ISO 646 variant); Breen (the 94 printable values are 2022's constraint as applied).",
+     "source_title": "CJK Codes - JIS (ibiblio); JIS X 0201 history",
+     "source_url": "https://www.ibiblio.org/pub/packages/ccic/software/info/cjk-codes/JIS.html"
+    },
+    {
+     "name": "Tōyō kanji list (1946)",
+     "year": 1946,
+     "type": "other",
+     "lens": "L8",
+     "causal_claim": "The official 1,850 tōyō kanji (with the jinmeiyō additions) were 'the established' base the selection started from, per Breen - but they were known to be far short of common use, and the working candidate repertoire was the IPSJ's 1971 list of 6,086, which subsumed them. Whatever the tōyō list contributed reached the parent inside that 1971 list - mediated via the IPSJ kanji candidate list (1971).",
+     "definition": "The tōyō kanji list (1946): the Japanese government's official list of 1,850 kanji for general use - the established core repertoire from which kanji standardization work started.",
+     "evidence": "Breen: 'there were, of course, the established 1,850 tōyō kanji and the jinmeiyō kanji ... but there were many other kanji in reasonably common use. In 1971 the IPSJ drew up a list of 6,086.'",
+     "source_title": "Breen, Kanji and the Computer (EDRDG)",
+     "source_url": "https://www.edrdg.org/~jwb/paperdir/kanjicomp.html"
+    },
+    {
+     "name": "IBM Kanji System (1971)",
+     "year": 1971,
+     "type": "other",
+     "lens": "L6",
+     "causal_claim": "IBM's two-byte kanji handling (announced 1971, up to ~10,000 characters on System/360) proved industrial kanji processing before the standard existed, and its characters not in the first JIS edition later influenced vendor extensions. But for the 1978 repertoire itself no consumption channel is documented: the record shows the vendors 'developing their own Japanese processing systems independently and at the same time cooperating to establish' the standard - IBM's code was a parallel incumbent the standard displaced, and its documented influence runs to post-1978 extensions, not into the 1978 text.",
+     "definition": "The IBM Kanji System (announced 1971): IBM's two-byte Japanese processing system for System/360 (Kanji Printer 2245, Kanji Keypunch 5924, programming support), handling up to about 10,000 kanji.",
+     "evidence": "IBM Kanji System record: 1971 announcement; vendors developing independently while cooperating on the standard; IBM DBCS characters absent from JIS's first edition influenced later vendor extensions.",
+     "source_title": "IBM Kanji System (reference history)",
+     "source_url": "https://en.wikipedia.org/wiki/IBM_Kanji_System"
+    },
+    {
+     "name": "JIS C 0803 (1961)",
+     "year": 1961,
+     "type": "other",
+     "lens": "L2",
+     "causal_claim": "AIST's 6-bit teleprinter code (katakana combined) is a stated predecessor of JIS C 6220 ('Preceded by Wabun code, JIS C 0803') - the first link of the national code line. Its contribution reached the 1978 standard through C 6220, filed separately here - mediated via JIS C 6220 (1969).",
+     "definition": "JIS C 0803 (1961): the Japanese 6-bit character code standard for teleprinters (keyboard layout and codes), combining Latin and katakana - predecessor of JIS C 6220.",
+     "evidence": "JIS X 0201 history: AIST standardized the 6-bit codes as JIS C 0803-1961; X 0201's predecessors listed as Wabun code and JIS C 0803.",
+     "source_title": "JIS X 0201 history",
+     "source_url": "https://en.wikipedia.org/wiki/JIS_X_0201"
+    },
+    {
+     "name": "Kangxi radical-stroke ordering (1716)",
+     "year": 1716,
+     "type": "other",
+     "lens": "L11",
+     "causal_claim": "The parent's Level-II kanji are ordered by Kangxi radical, then stroke count (CJK codes record) - a real ordering principle inside the standard. But an arrangement scheme for one level's rows is a component of the standard's production, not the enabler of its leap: remove the Kangxi ordering and the same repertoire stands in a different order (as Level-I's on-yomi order shows). Components of a leap are not leaps.",
+     "definition": "The Kangxi Dictionary's radical-and-stroke ordering system (1716): the 214-radical classification by which kanji are arranged - used as the ordering of JIS C 6226's Level-II repertoire.",
+     "evidence": "CJK Codes - JIS: kanji level 2 (rows 48-83, 3,384 characters) 'ordered by Kangxi radical, then stroke'; level 1 ordered by on-yomi by contrast.",
+     "source_title": "CJK Codes - JIS (ibiblio)",
+     "source_url": "https://www.ibiblio.org/pub/packages/ccic/software/info/cjk-codes/JIS.html"
+    }
+   ],
+   "resolution": {
+    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+    "distinct": [
+     {
+      "cand_id": "iso-2022-1973-1973",
+      "candidate": {
+       "name": "ISO 2022 (1973)",
+       "year": 1973,
+       "type": "other",
+       "lens": "L16",
+       "causal_claim": "The framework consumed, documented by two agreeing scholarly sources: the Kyoto CJK survey states JIS C 6226 'was developed according to the guidelines laid down in the ISO standard 2022-1973', and Breen's history records that 'a model was chosen based on ISO/IEC 2022 ... which limited each byte to the values assigned to the 94 printable ASCII characters (33 to 126)', giving the parent's defining 94x94 = 8,836 ceiling. The parent's entire code architecture - a two-byte set living inside the ISO 2022 extension framework - is 2022's model applied. (At exp-338 this same candidate was rejected at XCCS on partial directness, edge-scoped to that parent, whose text names 2022 only jointly with 646 and departs from its model; here the pricing documents name 2022 alone as the guideline - the two findings are edge-scoped and coexist.)",
+       "definition": "ISO 2022 (1973): the code extension techniques standard - escape sequences and G-set invocation for extending the 7-bit coded character set environment to further character sets, whose 94-position graphic-set model JIS C 6226's two-byte design follows.",
+       "evidence": "Kyoto CJK survey (developed per ISO 2022-1973 guidelines); Breen, Kanji and the Computer (model based on ISO/IEC 2022; 94-value byte limit; 8,836 ceiling).",
+       "source_title": "CJK codes survey (Kyoto); Breen, Kanji and the Computer",
+       "source_url": "http://www.kanji.zinbun.kyoto-u.ac.jp/~wittern/mirrors/iriz/irizhtml/multling/codes.htm"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "ISO 2022 (1973)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "jis-c-6220-1969-1969",
+      "candidate": {
+       "name": "JIS C 6220 (1969)",
+       "year": 1969,
+       "type": "other",
+       "lens": "L2",
+       "causal_claim": "The ancestor modified: JIS C 6220 (later JIS X 0201) was Japan's first widely used electronic character set standard - an ISO 646 variant (JIS Roman) plus katakana, with no hiragana or kanji. JIS C 6226 keeps its non-kanji side in modified, re-housed form (the 1978 set's row 03 carries the ISO 646 alphanumerics and rows 04/05 the hiragana and katakana sets) and extends the national standard line from one byte to two - the same standards series, the repertoire carried over and the kanji space added. Its documented limit (no kanji) is exactly the gap the parent's leap closes.",
+       "definition": "JIS C 6220 (1969; later JIS X 0201): Japan's first widely used standardized coded character set - a 7/8-bit set whose first half is the Japanese ISO 646 variant and whose second half carries half-width katakana; no hiragana or kanji.",
+       "evidence": "JIS X 0201 history (C 6220 published 1969; first 96 codes an ISO 646 variant; no hiragana/kanji); CJK codes structural record (X 0208 rows 03-05: ISO 646 alphanumerics, hiragana, katakana).",
+       "source_title": "JIS X 0201 history; CJK Codes - JIS (ibiblio)",
+       "source_url": "https://en.wikipedia.org/wiki/JIS_X_0201"
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "JIS C 6220 (1969)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "information-processing-society-of-japan-kanji-candidate-list-1971",
+      "candidate": {
+       "name": "Information Processing Society of Japan kanji candidate list (1971)",
+       "year": 1971,
+       "type": "other",
+       "lens": "L8",
+       "causal_claim": "The repertoire data consumed: Breen's history records the selection problem (the established 1,850 tōyō kanji and the jinmeiyō list were far short of common use) and then: 'In 1971 the Information Processing Society of Japan drew up a list of 6,086 [kanji]' - the candidate repertoire the 1970s committees worked from, issuing in a standard of 6,355 kanji (Level-I 2,965 + Level-II 3,384 + 6). A standard repertoire cannot be fixed before its candidate list exists; the list is the selection substrate the parent consumed. GAP: the committee records showing the list's adoption as the working base were not read; pricing rests on Breen's sequence, and the verification record carries the re-hearing condition.",
+       "definition": "The Information Processing Society of Japan's 1971 list of 6,086 kanji - the candidate repertoire drawn up for the national kanji standardization work that produced JIS C 6226.",
+       "evidence": "Breen, Kanji and the Computer: tōyō (1,850) and jinmeiyō lists insufficient; IPSJ list of 6,086 drawn up in 1971; JIS C 6226-1978 issued with 94x94 structure.",
+       "source_title": "Breen, Kanji and the Computer (EDRDG)",
+       "source_url": "https://www.edrdg.org/~jwb/paperdir/kanjicomp.html"
+      },
+      "members": [
+       2
+      ],
+      "member_names": [
+       "Information Processing Society of Japan kanji candidate list (1971)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "iso-646-1972-1972",
+      "candidate": {
+       "name": "ISO 646 (1972)",
+       "year": 1972,
+       "type": "other",
+       "lens": "L16",
+       "causal_claim": "LINK to existing node (exact stored name and type 'other'). ISO 646's table is genuinely present in the parent - row 03 of the 1978 set carries the ISO 646 alphanumerics - but both channels run through named intermediates: the code values available to each byte are fixed by the ISO 2022 model the parent was developed under (filed separately here), and the Japanese form of the table reached the parent through JIS C 6220, whose first half IS the Japanese national variant of ISO 646 (filed separately here). Mediated via ISO 2022 (1973).",
+       "definition": "ISO 646 (first published 1967; the 1972 edition in force for XCCS's design period): the international 7-bit coded character set for information interchange - 94 graphic characters plus controls, with national variants and an International Reference Version - whose set structure and Latin repertoire XCCS's Character Set 0 and code-space structure follow.",
+       "evidence": "CJK codes record (X 0208 row 03 = ISO 646 alphanumerics); JIS X 0201 history (C 6220's first half is the Japanese ISO 646 variant); Breen (the 94 printable values are 2022's constraint as applied).",
+       "source_title": "CJK Codes - JIS (ibiblio); JIS X 0201 history",
+       "source_url": "https://www.ibiblio.org/pub/packages/ccic/software/info/cjk-codes/JIS.html"
+      },
+      "members": [
+       3
+      ],
+      "member_names": [
+       "ISO 646 (1972)"
+      ],
+      "matched_node_id": "iso-646-1972-1972",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "toyo-kanji-list-1946-1946",
+      "candidate": {
+       "name": "Tōyō kanji list (1946)",
+       "year": 1946,
+       "type": "other",
+       "lens": "L8",
+       "causal_claim": "The official 1,850 tōyō kanji (with the jinmeiyō additions) were 'the established' base the selection started from, per Breen - but they were known to be far short of common use, and the working candidate repertoire was the IPSJ's 1971 list of 6,086, which subsumed them. Whatever the tōyō list contributed reached the parent inside that 1971 list - mediated via the IPSJ kanji candidate list (1971).",
+       "definition": "The tōyō kanji list (1946): the Japanese government's official list of 1,850 kanji for general use - the established core repertoire from which kanji standardization work started.",
+       "evidence": "Breen: 'there were, of course, the established 1,850 tōyō kanji and the jinmeiyō kanji ... but there were many other kanji in reasonably common use. In 1971 the IPSJ drew up a list of 6,086.'",
+       "source_title": "Breen, Kanji and the Computer (EDRDG)",
+       "source_url": "https://www.edrdg.org/~jwb/paperdir/kanjicomp.html"
+      },
+      "members": [
+       4
+      ],
+      "member_names": [
+       "Tōyō kanji list (1946)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "ibm-kanji-system-1971-1971",
+      "candidate": {
+       "name": "IBM Kanji System (1971)",
+       "year": 1971,
+       "type": "other",
+       "lens": "L6",
+       "causal_claim": "IBM's two-byte kanji handling (announced 1971, up to ~10,000 characters on System/360) proved industrial kanji processing before the standard existed, and its characters not in the first JIS edition later influenced vendor extensions. But for the 1978 repertoire itself no consumption channel is documented: the record shows the vendors 'developing their own Japanese processing systems independently and at the same time cooperating to establish' the standard - IBM's code was a parallel incumbent the standard displaced, and its documented influence runs to post-1978 extensions, not into the 1978 text.",
+       "definition": "The IBM Kanji System (announced 1971): IBM's two-byte Japanese processing system for System/360 (Kanji Printer 2245, Kanji Keypunch 5924, programming support), handling up to about 10,000 kanji.",
+       "evidence": "IBM Kanji System record: 1971 announcement; vendors developing independently while cooperating on the standard; IBM DBCS characters absent from JIS's first edition influenced later vendor extensions.",
+       "source_title": "IBM Kanji System (reference history)",
+       "source_url": "https://en.wikipedia.org/wiki/IBM_Kanji_System"
+      },
+      "members": [
+       5
+      ],
+      "member_names": [
+       "IBM Kanji System (1971)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "jis-c-0803-1961-1961",
+      "candidate": {
+       "name": "JIS C 0803 (1961)",
+       "year": 1961,
+       "type": "other",
+       "lens": "L2",
+       "causal_claim": "AIST's 6-bit teleprinter code (katakana combined) is a stated predecessor of JIS C 6220 ('Preceded by Wabun code, JIS C 0803') - the first link of the national code line. Its contribution reached the 1978 standard through C 6220, filed separately here - mediated via JIS C 6220 (1969).",
+       "definition": "JIS C 0803 (1961): the Japanese 6-bit character code standard for teleprinters (keyboard layout and codes), combining Latin and katakana - predecessor of JIS C 6220.",
+       "evidence": "JIS X 0201 history: AIST standardized the 6-bit codes as JIS C 0803-1961; X 0201's predecessors listed as Wabun code and JIS C 0803.",
+       "source_title": "JIS X 0201 history",
+       "source_url": "https://en.wikipedia.org/wiki/JIS_X_0201"
+      },
+      "members": [
+       6
+      ],
+      "member_names": [
+       "JIS C 0803 (1961)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "kangxi-radical-stroke-ordering-1716-1716",
+      "candidate": {
+       "name": "Kangxi radical-stroke ordering (1716)",
+       "year": 1716,
+       "type": "other",
+       "lens": "L11",
+       "causal_claim": "The parent's Level-II kanji are ordered by Kangxi radical, then stroke count (CJK codes record) - a real ordering principle inside the standard. But an arrangement scheme for one level's rows is a component of the standard's production, not the enabler of its leap: remove the Kangxi ordering and the same repertoire stands in a different order (as Level-I's on-yomi order shows). Components of a leap are not leaps.",
+       "definition": "The Kangxi Dictionary's radical-and-stroke ordering system (1716): the 214-radical classification by which kanji are arranged - used as the ordering of JIS C 6226's Level-II repertoire.",
+       "evidence": "CJK Codes - JIS: kanji level 2 (rows 48-83, 3,384 characters) 'ordered by Kangxi radical, then stroke'; level 1 ordered by on-yomi by contrast.",
+       "source_title": "CJK Codes - JIS (ibiblio)",
+       "source_url": "https://www.ibiblio.org/pub/packages/ccic/software/info/cjk-codes/JIS.html"
+      },
+      "members": [
+       7
+      ],
+      "member_names": [
+       "Kangxi radical-stroke ordering (1716)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [
+     {
+      "pair_id": "cand-cand:1:6",
+      "kind": "cand-cand",
+      "a": {
+       "cand_index": 1,
+       "card": {
+        "name": "JIS C 6220 (1969)",
+        "aliases": [],
+        "year": 1969,
+        "domain": "",
+        "type": "other",
+        "definition": "JIS C 6220 (1969; later JIS X 0201): Japan's first widely used standardized coded character set - a 7/8-bit set whose first half is the Japanese ISO 646 variant and whose second half carries half-width katakana; no hiragana or kanji.",
+        "wikidata": null
+       }
+      },
+      "b": {
+       "cand_index": 6,
+       "card": {
+        "name": "JIS C 0803 (1961)",
+        "aliases": [],
+        "year": 1961,
+        "domain": "",
+        "type": "other",
+        "definition": "JIS C 0803 (1961): the Japanese 6-bit character code standard for teleprinters (keyboard layout and codes), combining Latin and katakana - predecessor of JIS C 6220.",
+        "wikidata": null
+       }
+      },
+      "similarity": 0.8242,
+      "note": "gray-zone band 0.80-0.92; adjudicate SAME / DIFFERENT / SUBTYPE"
+     }
+    ],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [
+    {
+     "pair_id": "cand-cand:1:6",
+     "kind": "cand-cand",
+     "a": {
+      "cand_index": 1,
+      "card": {
+       "name": "JIS C 6220 (1969)",
+       "aliases": [],
+       "year": 1969,
+       "domain": "",
+       "type": "other",
+       "definition": "JIS C 6220 (1969; later JIS X 0201): Japan's first widely used standardized coded character set - a 7/8-bit set whose first half is the Japanese ISO 646 variant and whose second half carries half-width katakana; no hiragana or kanji.",
+       "wikidata": null
+      }
+     },
+     "b": {
+      "cand_index": 6,
+      "card": {
+       "name": "JIS C 0803 (1961)",
+       "aliases": [],
+       "year": 1961,
+       "domain": "",
+       "type": "other",
+       "definition": "JIS C 0803 (1961): the Japanese 6-bit character code standard for teleprinters (keyboard layout and codes), combining Latin and katakana - predecessor of JIS C 6220.",
+       "wikidata": null
+      }
+     },
+     "similarity": 0.8242,
+     "note": "gray-zone band 0.80-0.92; adjudicate SAME / DIFFERENT / SUBTYPE"
+    }
+   ],
    "judgments_applied": true,
    "stage": "evaluated"
   }
