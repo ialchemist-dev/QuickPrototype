@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-01T13:55:53+00:00",
-  "expansions_done": 332,
-  "raw_candidates_seen": 10612,
+  "updated_at": "2026-12-01T14:01:43+00:00",
+  "expansions_done": 333,
+  "raw_candidates_seen": 10622,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -44634,6 +44634,55 @@
     "name": "TC-STAR FP6 Integrated Project (European Commission, 2004)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-01T13:55:44+00:00"
+   },
+   {
+    "parent_id": "the-unicode-standard-version-1-0-1991-1991",
+    "name": "Xerox Character Code Standard (XCCS, 1982)",
+    "reason": "mediated_via: Becker, Unicode 88 (1988)",
+    "at": "2026-12-01T14:01:35+00:00",
+    "mediated_via": "Becker, Unicode 88 (1988)"
+   },
+   {
+    "parent_id": "the-unicode-standard-version-1-0-1991-1991",
+    "name": "EACC / RLG CJK character database (ANSI Z39.64-1989)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T14:01:35+00:00"
+   },
+   {
+    "parent_id": "the-unicode-standard-version-1-0-1991-1991",
+    "name": "ASCII (1967)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T14:01:35+00:00"
+   },
+   {
+    "parent_id": "the-unicode-standard-version-1-0-1991-1991",
+    "name": "ISO/IEC 8859-1 (Latin-1, 1987)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T14:01:35+00:00"
+   },
+   {
+    "parent_id": "the-unicode-standard-version-1-0-1991-1991",
+    "name": "JIS X 0208 (1983)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T14:01:35+00:00"
+   },
+   {
+    "parent_id": "the-unicode-standard-version-1-0-1991-1991",
+    "name": "ISO/IEC 2022 code extension techniques (1982)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T14:01:35+00:00"
+   },
+   {
+    "parent_id": "the-unicode-standard-version-1-0-1991-1991",
+    "name": "ISO 646 (1973)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T14:01:35+00:00"
+   },
+   {
+    "parent_id": "the-unicode-standard-version-1-0-1991-1991",
+    "name": "DIS 10646 (ISO/IEC Draft International Standard 10646.1, 1990)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T14:01:35+00:00"
    }
   ]
  },
@@ -58464,7 +58513,7 @@
    "prior_state": "Universal-set proposals (Unicode 88; XCCS) and the ISO draft project, with no published Unicode repertoire.",
    "status": "provisional",
    "depth": 7,
-   "expanded": false,
+   "expanded": true,
    "priority": 5.0,
    "sources": [
     {
@@ -58537,6 +58586,35 @@
    },
    "merged_into": null,
    "created_at": "2026-12-01T13:55:44+00:00"
+  },
+  "becker-unicode-88-1988-1988": {
+   "id": "becker-unicode-88-1988-1988",
+   "name": "Becker, Unicode 88 (1988)",
+   "aliases": [],
+   "year": 1988,
+   "domain": "language standards",
+   "type": "other",
+   "definition": "Becker's February 1988 published proposal for a unique, universal, uniform 16-bit character encoding - the founding design document of the Unicode line.",
+   "bottleneck": "Before Unicode 88 (1988), the universal 16-bit character set was an aspiration without a worked, published proposal anyone could build a standard from.",
+   "leap": "Becker, Unicode 88 (1988): the founding proposal of the Unicode line - the published design (unique, universal, uniform; fixed-width 16-bit; character-not-glyph; Han unification) from which Version 1.0 was directly built.",
+   "prior_state": "Internal multilingual codes (XCCS) and regional standards, with no universal-set proposal.",
+   "status": "provisional",
+   "depth": 8,
+   "expanded": false,
+   "priority": 5.5,
+   "sources": [
+    {
+     "title": "Unicode Consortium, Early Years of Unicode (unicode.org)",
+     "url": "http://www.unicode.org/history/earlyyears.html"
+    }
+   ],
+   "verification": {
+    "outcome": "provisional",
+    "notes": "Verifier attacks run. (1) Multiples attack on Q3 - the strongest available: DIS 10646 was a genuine parallel universal-set project inside ISO from 1984 principles, so a published universal repertoire was not, in principle, reachable only through Unicode 88. Priced, not evaded: the parent as published is the Unicode Consortium's artefact, and the Consortium's own history marks the standard's beginning at this paper and derives its architecture from the investigations the paper published; Q3 stays partial and the outcome is provisional on this twinship. (2) Mediation attack: try to name M between Unicode 88 and Version 1.0 - the candidates are the Unicode Working Group's code-chart production (the parent's own production process, not an intermediary artefact) and Collins's 'Unicode Principles' document (the same design record in draft form, not a transformation of it). No M transforms the proposal on its way in: the 1989-91 work filled in assignments under the proposal's architecture. Attack fails. (3) Date/direction: Feb 1988 < Oct 1991; the design flows from the proposal into the standard the same authors and working group published. Direction correct. (4) Q1 attack: was a worked universal-set design truly absent before? XCCS existed - as an internal corporate standard, unpublished as a universal proposal and lacking the two defining generalizations (pure 16-bit; Han unification) that Unicode 88 proposed; the impossibility claim is scoped to a published, buildable universal design and stands. GAP stated: the Version 1.0 book's front matter was not read in full this session (out of print; online edition sampled) - pricing rests on the Consortium's maintained history/chronology, Becker's own retrospective, Appendix C and the UnicodeData reconstruction notes, which agree. RE-HEARING CONDITION: if the Version 1.0 design-principles text, read in full, shows the published architecture departing from Unicode 88's on a load-bearing point (width, character-not-glyph, unification), this edge re-opens at that text. Outcome provisional.",
+    "at": "2026-12-01T14:01:43+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-01T14:01:35+00:00"
   }
  },
  "edges": [
@@ -118337,6 +118415,103 @@
     "counterfactual": "Remove the 2004 techniques and the parent's programme collapses to the small-corpus regime it defines itself against: its sec.2 incorporates them by express statement, and its resampling algorithm is an addition TO that fast-training stack, not a replacement for it.",
     "mediator": null,
     "evidence": "Parent sec.2 express statement plus the 2004 abstract's statement of the same techniques and scale."
+   }
+  },
+  {
+   "predecessor_id": "becker-unicode-88-1988-1988",
+   "successor_id": "the-unicode-standard-version-1-0-1991-1991",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "Before Unicode 88 there was no concrete design for a publishable universal set: the Consortium history records the 1987-88 investigations deriving 'the basic architecture for Unicode' and marks the standard's beginning 'with the publication of the paper written in February of 1988 by Joe Becker, Unicode 88' - the proposal is what turned the aspiration into a buildable artefact.",
+     "source": "Documents read this session (grounding_s162/grounding_exp333.md): Unicode Consortium, 'Early Years of Unicode' and Chronology in full; Becker, Unicode 88 retrospective passages; Unicode 17.0 core spec Appendix C (session 161); UnicodeData-1.0.1 reconstruction notes",
+     "falsification": "dies if a comparably worked universal-set design is shown published before Feb 1988 and used by the working group instead"
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "The proposal unblocked the whole universal-encoding space: within three years it had a working group across Xerox/Apple/Sun/NeXT/Microsoft, a consortium, and a published standard - a space of systems, not one fix.",
+     "source": "Documents read this session (grounding_s162/grounding_exp333.md): Unicode Consortium, 'Early Years of Unicode' and Chronology in full; Becker, Unicode 88 retrospective passages; Unicode 17.0 core spec Appendix C (session 161); UnicodeData-1.0.1 reconstruction notes",
+     "falsification": "dies if the 1989-91 standardisation work is shown to have restarted from a different design"
+    },
+    "Q3": {
+     "verdict": "partial",
+     "evidence": "Multiples priced: DIS 10646 was a genuine parallel universal-set project, so a universal repertoire could in principle have arrived by the ISO path; but the parent as published is the Unicode line's artefact, whose design is this proposal's - for THIS parent the path ran through Unicode 88.",
+     "source": "Documents read this session (grounding_s162/grounding_exp333.md): Unicode Consortium, 'Early Years of Unicode' and Chronology in full; Becker, Unicode 88 retrospective passages; Unicode 17.0 core spec Appendix C (session 161); UnicodeData-1.0.1 reconstruction notes",
+     "falsification": ""
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "A single fixed-width code ended per-script code-page conversion work in principle; the cost collapse was realised by the published standard, not the proposal alone.",
+     "source": "Documents read this session (grounding_s162/grounding_exp333.md): Unicode Consortium, 'Early Years of Unicode' and Chronology in full; Becker, Unicode 88 retrospective passages; Unicode 17.0 core spec Appendix C (session 161); UnicodeData-1.0.1 reconstruction notes",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "The proposal supplied the explanatory model the standard implements: encode characters, not glyphs; one fixed 16-bit space; unify identical Han characters across national sets - the design vocabulary of every later encoding decision.",
+     "source": "Documents read this session (grounding_s162/grounding_exp333.md): Unicode Consortium, 'Early Years of Unicode' and Chronology in full; Becker, Unicode 88 retrospective passages; Unicode 17.0 core spec Appendix C (session 161); UnicodeData-1.0.1 reconstruction notes",
+     "falsification": "dies if Version 1.0's design principles are shown to differ from Unicode 88's on these three points"
+    },
+    "Q7": {
+     "verdict": "pass",
+     "evidence": "Its principles became the interface the world builds on: the published standard is the proposal's architecture with assignments filled in - 'begin at 0 and add the next character'.",
+     "source": "Documents read this session (grounding_s162/grounding_exp333.md): Unicode Consortium, 'Early Years of Unicode' and Chronology in full; Becker, Unicode 88 retrospective passages; Unicode 17.0 core spec Appendix C (session 161); UnicodeData-1.0.1 reconstruction notes",
+     "falsification": "dies if the 1.0 architecture is shown to be a different scheme merely inspired by the proposal"
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "A character-encoding design, but one whose reach (publishing, libraries, operating systems) was cross-domain from the start via the working-group companies.",
+     "source": "Documents read this session (grounding_s162/grounding_exp333.md): Unicode Consortium, 'Early Years of Unicode' and Chronology in full; Becker, Unicode 88 retrospective passages; Unicode 17.0 core spec Appendix C (session 161); UnicodeData-1.0.1 reconstruction notes",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced the internal-code starting point inside the participating companies (Apple devoted Collins full-time; TrueType decision April 1988), though the incumbent code pages remained the field default until the standard published.",
+     "source": "Documents read this session (grounding_s162/grounding_exp333.md): Unicode Consortium, 'Early Years of Unicode' and Chronology in full; Becker, Unicode 88 retrospective passages; Unicode 17.0 core spec Appendix C (session 161); UnicodeData-1.0.1 reconstruction notes",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "Trunk of the Unicode line by the Consortium's own account: the standard's beginning is marked at this paper.",
+     "source": "Documents read this session (grounding_s162/grounding_exp333.md): Unicode Consortium, 'Early Years of Unicode' and Chronology in full; Becker, Unicode 88 retrospective passages; Unicode 17.0 core spec Appendix C (session 161); UnicodeData-1.0.1 reconstruction notes",
+     "falsification": "dies if the Consortium history is shown to credit a different founding document"
+    },
+    "Q12": {
+     "verdict": "pass",
+     "evidence": "Once a published universal design existed with industry backing, the field never returned to designing new regional code pages as the way forward.",
+     "source": "Documents read this session (grounding_s162/grounding_exp333.md): Unicode Consortium, 'Early Years of Unicode' and Chronology in full; Becker, Unicode 88 retrospective passages; Unicode 17.0 core spec Appendix C (session 161); UnicodeData-1.0.1 reconstruction notes",
+     "falsification": "dies if post-1988 practice is shown to have continued primarily in new regional sets"
+    }
+   },
+   "score": 5.5,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-01T14:01:35+00:00",
+   "leap": {
+    "prior_state": "Universal-set proposals (Unicode 88; XCCS) and the ISO draft project, with no published Unicode repertoire: character encoding in practice meant incompatible national and vendor code pages (ASCII, the ISO 8859 family, Shift-JIS, GB 2312) extended by ISO 2022 escape switching, and no single published code could name the characters of the world's scripts.",
+    "jump": "The Unicode Standard, Version 1.0, Volume 1 (October 1991): the first published universal character set - a fixed-width 16-bit repertoire with assigned code values, names and properties, published by the newly incorporated Unicode Consortium - the artefact the 1993 ISO merger then aligned code-for-code.",
+    "date": 1991
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove Unicode 88 and there is no published architecture for the 1989-91 working group to turn into a repertoire: the investigations' results existed as internal studies; the proposal is the artefact that fixed the design (16-bit fixed width, unification) the parent publishes. The parent is delayed past 1991 or takes the ISO draft's different form.",
+    "mediator": null,
+    "evidence": "Consortium history: the standard's beginning is marked at this paper; the working group (Davis: 'We talked to Joe about his idea of Unicode... Lee, Joe and I started meeting regularly') built directly on it. No intermediary artefact transforms the proposal on its way into Version 1.0 - the code charts the group then produced are the parent's own contents."
    }
   }
  ],
@@ -487471,6 +487646,345 @@
      "note": "gray-zone band 0.80-0.92; adjudicate SAME / DIFFERENT / SUBTYPE"
     }
    ],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "the-unicode-standard-version-1-0-1991-1991": {
+   "raw_candidates": [
+    {
+     "name": "Becker, Unicode 88 (1988)",
+     "year": 1988,
+     "domain": "language standards",
+     "lens": "L2",
+     "type": "other",
+     "causal_claim": "The ancestor modified and incorporated: the Consortium's own history marks the beginning of the Unicode Standard 'with the publication of the paper written in February of 1988 by Joe Becker, Unicode 88' - the 1987-88 investigations (fixed-width vs mixed-width access, two-byte storage, character counts) derived the basic architecture that paper published, and the 1989-91 working group turned that published design into the Version 1.0 repertoire and book. No intermediary artefact sits between the proposal and the standard it proposed.",
+     "source_title": "Unicode Consortium, Early Years of Unicode (unicode.org)",
+     "source_url": "http://www.unicode.org/history/earlyyears.html",
+     "definition": "Becker's February 1988 published proposal for a unique, universal, uniform 16-bit character encoding - the founding design document of the Unicode line."
+    },
+    {
+     "name": "Xerox Character Code Standard (XCCS, 1982)",
+     "year": 1982,
+     "domain": "language standards",
+     "lens": "L2",
+     "type": "other",
+     "causal_claim": "DIRECT HEARING (rejected as mediated via this parent at exp-330 and exp-331; heard here on the parent's own record): Becker's own retrospective states Unicode 'arose as the result of eight years of working experience with XCCS' and 'retains the many features of XCCS whose utility have been proved over the years', with the fundamental differences (pure 16-bit codes; ideographic unification) proposed inside the 1987-88 Unicode work - i.e. XCCS's channel into Version 1.0 runs through the Unicode 88 design that generalized it. Filed so the directness question is priced on this parent's record, not assumed.",
+     "source_title": "Becker, Unicode 88 (1988; 1998 reprint retrospective), via Unicode Consortium history pages",
+     "source_url": "http://www.unicode.org/history/earlyyears.html",
+     "definition": "Xerox's internal multilingual coded character set, maintained as a corporate standard since 1982 - the production system whose proved features Becker's Unicode proposal retained and generalized."
+    },
+    {
+     "name": "EACC / RLG CJK character database (ANSI Z39.64-1989)",
+     "year": 1989,
+     "domain": "language standards",
+     "lens": "L8",
+     "type": "other",
+     "causal_claim": "DIRECT HEARING (rejected as mediated via this parent at exp-331): RLG's unified-Han bibliographic code was the working group's existence proof for Han unification (Davis: 'we could see that by using the very same unification rules... we could unify characters across the three languages'), and Apple purchased RLG's CJK database in July 1988 for study of Han unification. But the parent as published in October 1991 is Volume 1, which contains no Han repertoire - the unified Han artefact its work fed was published in Volume 2 (June 1992) via the URO. Filed to price the channel on this parent's own record.",
+     "source_title": "Unicode Consortium, Early Years of Unicode; Chronology (unicode.org)",
+     "source_url": "http://www.unicode.org/history/earlyyears.html",
+     "definition": "The Research Libraries Group's East Asian Character Code and CJK database: a unified Han bibliographic character set, standardized as ANSI Z39.64-1989."
+    },
+    {
+     "name": "ASCII (1967)",
+     "year": 1967,
+     "domain": "language standards",
+     "lens": "L1",
+     "type": "other",
+     "causal_claim": "Component incorporated, priced as at exp-330/331: Version 1.0's first 128 code values are ASCII's, identity-preserved - a repertoire component carried into the parent, not a step that made the universal-set leap possible.",
+     "source_title": "Unicode Consortium, References (ANSI X3.4 listing); Unicode 1.0 code charts",
+     "source_url": "https://www.unicode.org/references/ReferencesSSS.html",
+     "definition": "The 7-bit American standard code: the substrate character set whose assignments Unicode 1.0 preserved as its first block."
+    },
+    {
+     "name": "ISO/IEC 8859-1 (Latin-1, 1987)",
+     "year": 1987,
+     "domain": "language standards",
+     "lens": "L1",
+     "type": "other",
+     "causal_claim": "Component incorporated, priced as at exp-330/331: Version 1.0's first 256 code points were made identical to ISO 8859-1's content so Western text converted trivially - a repertoire component, the strongest artefact of the prior state, not the leap's enabler.",
+     "source_title": "Unicode history summaries; Unicode 1.0 code charts",
+     "source_url": "https://www.unicode.org/references/ReferencesSSS.html",
+     "definition": "The ISO 8-bit Latin alphabet No. 1: the Western European single-byte standard whose repertoire Unicode 1.0 reproduced in its first 256 positions."
+    },
+    {
+     "name": "JIS X 0208 (1983)",
+     "year": 1983,
+     "domain": "language standards",
+     "lens": "L8",
+     "type": "other",
+     "causal_claim": "Repertoire source standard, priced with the 8859-1 class: by the end of 1990 the mapping of existing character encoding standards into the draft repertoire was largely complete, and JIS X 0208 was one of the mapped sources - its characters entered as repertoire content, at the same component remove as the Latin-1 filing.",
+     "source_title": "Unicode Consortium, Chronology; Unicode history summaries (unicode.org)",
+     "source_url": "http://www.unicode.org/history/versionone.html",
+     "definition": "The Japanese industrial standard two-byte character set: one of the national source standards mapped into the Unicode 1.0 repertoire."
+    },
+    {
+     "name": "ISO/IEC 2022 code extension techniques (1982)",
+     "year": 1982,
+     "domain": "language standards",
+     "lens": "L6",
+     "type": "other",
+     "causal_claim": "The incumbent architecture defined against, priced as at exp-331: Unicode's fixed-width, escape-free design is a rejection of 2022-style code extension; a definition-against relation is comparison, not enablement.",
+     "source_title": "Unicode Consortium, Early Years of Unicode (unicode.org)",
+     "source_url": "http://www.unicode.org/history/earlyyears.html",
+     "definition": "The ISO escape-sequence framework for extending 7/8-bit codes: the incumbent extension architecture the Unicode design defined itself against."
+    },
+    {
+     "name": "ISO 646 (1973)",
+     "year": 1973,
+     "domain": "language standards",
+     "lens": "L1",
+     "type": "other",
+     "causal_claim": "Prior-state substrate, priced as at exp-331: the international 7-bit code beneath ASCII - background infrastructure two removes below the parent's repertoire decisions.",
+     "source_title": "Unicode Consortium, References (ISO/IEC 646 listing)",
+     "source_url": "https://www.unicode.org/references/ReferencesSSS.html",
+     "definition": "The ISO 7-bit coded character set: the international substrate of which ASCII is the US variant."
+    },
+    {
+     "name": "DIS 10646 (ISO/IEC Draft International Standard 10646.1, 1990)",
+     "year": 1990,
+     "domain": "language standards",
+     "lens": "L6",
+     "type": "other",
+     "causal_claim": "The parallel twin, defined-against: the ISO draft was the rival universal set; its first DIS ballot was defeated in June 1991 and the merger negotiations that changed both texts produced the 1993 publications, not the October 1991 Volume 1 - whose final review draft was already complete by the end of 1990. Twinship and rivalry, not a precursor channel (priced as at exp-331 from the other side).",
+     "source_title": "Unicode 17.0 core spec Appendix C; Hart (1994) merger account (read session 161)",
+     "source_url": "https://www.unicode.org/versions/Unicode17.0.0/core-spec/appendix-c/",
+     "definition": "The ISO/IEC draft universal multiple-octet coded character set: the parallel universal-set project that later merged with Unicode."
+    },
+    {
+     "name": "The Unicode Consortium (1991)",
+     "year": 1991,
+     "domain": "language standards",
+     "lens": "L21",
+     "type": "institution",
+     "causal_claim": "The parent's own maker: incorporated in California on 3 January 1991 by the working-group companies, it is the body that published Version 1.0 - the parent's production vehicle itself, priced as the maker-institution class was priced for WG2 at exp-331.",
+     "source_title": "Unicode Consortium, Chronology; Early Years of Unicode (unicode.org)",
+     "source_url": "http://www.unicode.org/history/earlyyears.html",
+     "definition": "The non-profit consortium incorporated 3 January 1991 to develop and publish the Unicode Standard."
+    }
+   ],
+   "resolution": {
+    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+    "distinct": [
+     {
+      "cand_id": "becker-unicode-88-1988-1988",
+      "candidate": {
+       "name": "Becker, Unicode 88 (1988)",
+       "year": 1988,
+       "domain": "language standards",
+       "lens": "L2",
+       "type": "other",
+       "causal_claim": "The ancestor modified and incorporated: the Consortium's own history marks the beginning of the Unicode Standard 'with the publication of the paper written in February of 1988 by Joe Becker, Unicode 88' - the 1987-88 investigations (fixed-width vs mixed-width access, two-byte storage, character counts) derived the basic architecture that paper published, and the 1989-91 working group turned that published design into the Version 1.0 repertoire and book. No intermediary artefact sits between the proposal and the standard it proposed.",
+       "source_title": "Unicode Consortium, Early Years of Unicode (unicode.org)",
+       "source_url": "http://www.unicode.org/history/earlyyears.html",
+       "definition": "Becker's February 1988 published proposal for a unique, universal, uniform 16-bit character encoding - the founding design document of the Unicode line."
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Becker, Unicode 88 (1988)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "xerox-character-code-standard-xccs-1982-1982",
+      "candidate": {
+       "name": "Xerox Character Code Standard (XCCS, 1982)",
+       "year": 1982,
+       "domain": "language standards",
+       "lens": "L2",
+       "type": "other",
+       "causal_claim": "DIRECT HEARING (rejected as mediated via this parent at exp-330 and exp-331; heard here on the parent's own record): Becker's own retrospective states Unicode 'arose as the result of eight years of working experience with XCCS' and 'retains the many features of XCCS whose utility have been proved over the years', with the fundamental differences (pure 16-bit codes; ideographic unification) proposed inside the 1987-88 Unicode work - i.e. XCCS's channel into Version 1.0 runs through the Unicode 88 design that generalized it. Filed so the directness question is priced on this parent's record, not assumed.",
+       "source_title": "Becker, Unicode 88 (1988; 1998 reprint retrospective), via Unicode Consortium history pages",
+       "source_url": "http://www.unicode.org/history/earlyyears.html",
+       "definition": "Xerox's internal multilingual coded character set, maintained as a corporate standard since 1982 - the production system whose proved features Becker's Unicode proposal retained and generalized."
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "Xerox Character Code Standard (XCCS, 1982)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "eacc-rlg-cjk-character-database-ansi-z39-64-1989-1989",
+      "candidate": {
+       "name": "EACC / RLG CJK character database (ANSI Z39.64-1989)",
+       "year": 1989,
+       "domain": "language standards",
+       "lens": "L8",
+       "type": "other",
+       "causal_claim": "DIRECT HEARING (rejected as mediated via this parent at exp-331): RLG's unified-Han bibliographic code was the working group's existence proof for Han unification (Davis: 'we could see that by using the very same unification rules... we could unify characters across the three languages'), and Apple purchased RLG's CJK database in July 1988 for study of Han unification. But the parent as published in October 1991 is Volume 1, which contains no Han repertoire - the unified Han artefact its work fed was published in Volume 2 (June 1992) via the URO. Filed to price the channel on this parent's own record.",
+       "source_title": "Unicode Consortium, Early Years of Unicode; Chronology (unicode.org)",
+       "source_url": "http://www.unicode.org/history/earlyyears.html",
+       "definition": "The Research Libraries Group's East Asian Character Code and CJK database: a unified Han bibliographic character set, standardized as ANSI Z39.64-1989."
+      },
+      "members": [
+       2
+      ],
+      "member_names": [
+       "EACC / RLG CJK character database (ANSI Z39.64-1989)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "ascii-1967-1967",
+      "candidate": {
+       "name": "ASCII (1967)",
+       "year": 1967,
+       "domain": "language standards",
+       "lens": "L1",
+       "type": "other",
+       "causal_claim": "Component incorporated, priced as at exp-330/331: Version 1.0's first 128 code values are ASCII's, identity-preserved - a repertoire component carried into the parent, not a step that made the universal-set leap possible.",
+       "source_title": "Unicode Consortium, References (ANSI X3.4 listing); Unicode 1.0 code charts",
+       "source_url": "https://www.unicode.org/references/ReferencesSSS.html",
+       "definition": "The 7-bit American standard code: the substrate character set whose assignments Unicode 1.0 preserved as its first block."
+      },
+      "members": [
+       3
+      ],
+      "member_names": [
+       "ASCII (1967)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "iso-iec-8859-1-latin-1-1987-1987",
+      "candidate": {
+       "name": "ISO/IEC 8859-1 (Latin-1, 1987)",
+       "year": 1987,
+       "domain": "language standards",
+       "lens": "L1",
+       "type": "other",
+       "causal_claim": "Component incorporated, priced as at exp-330/331: Version 1.0's first 256 code points were made identical to ISO 8859-1's content so Western text converted trivially - a repertoire component, the strongest artefact of the prior state, not the leap's enabler.",
+       "source_title": "Unicode history summaries; Unicode 1.0 code charts",
+       "source_url": "https://www.unicode.org/references/ReferencesSSS.html",
+       "definition": "The ISO 8-bit Latin alphabet No. 1: the Western European single-byte standard whose repertoire Unicode 1.0 reproduced in its first 256 positions."
+      },
+      "members": [
+       4
+      ],
+      "member_names": [
+       "ISO/IEC 8859-1 (Latin-1, 1987)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "jis-x-0208-1983-1983",
+      "candidate": {
+       "name": "JIS X 0208 (1983)",
+       "year": 1983,
+       "domain": "language standards",
+       "lens": "L8",
+       "type": "other",
+       "causal_claim": "Repertoire source standard, priced with the 8859-1 class: by the end of 1990 the mapping of existing character encoding standards into the draft repertoire was largely complete, and JIS X 0208 was one of the mapped sources - its characters entered as repertoire content, at the same component remove as the Latin-1 filing.",
+       "source_title": "Unicode Consortium, Chronology; Unicode history summaries (unicode.org)",
+       "source_url": "http://www.unicode.org/history/versionone.html",
+       "definition": "The Japanese industrial standard two-byte character set: one of the national source standards mapped into the Unicode 1.0 repertoire."
+      },
+      "members": [
+       5
+      ],
+      "member_names": [
+       "JIS X 0208 (1983)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "iso-iec-2022-code-extension-techniques-1982-1982",
+      "candidate": {
+       "name": "ISO/IEC 2022 code extension techniques (1982)",
+       "year": 1982,
+       "domain": "language standards",
+       "lens": "L6",
+       "type": "other",
+       "causal_claim": "The incumbent architecture defined against, priced as at exp-331: Unicode's fixed-width, escape-free design is a rejection of 2022-style code extension; a definition-against relation is comparison, not enablement.",
+       "source_title": "Unicode Consortium, Early Years of Unicode (unicode.org)",
+       "source_url": "http://www.unicode.org/history/earlyyears.html",
+       "definition": "The ISO escape-sequence framework for extending 7/8-bit codes: the incumbent extension architecture the Unicode design defined itself against."
+      },
+      "members": [
+       6
+      ],
+      "member_names": [
+       "ISO/IEC 2022 code extension techniques (1982)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "iso-646-1973-1973",
+      "candidate": {
+       "name": "ISO 646 (1973)",
+       "year": 1973,
+       "domain": "language standards",
+       "lens": "L1",
+       "type": "other",
+       "causal_claim": "Prior-state substrate, priced as at exp-331: the international 7-bit code beneath ASCII - background infrastructure two removes below the parent's repertoire decisions.",
+       "source_title": "Unicode Consortium, References (ISO/IEC 646 listing)",
+       "source_url": "https://www.unicode.org/references/ReferencesSSS.html",
+       "definition": "The ISO 7-bit coded character set: the international substrate of which ASCII is the US variant."
+      },
+      "members": [
+       7
+      ],
+      "member_names": [
+       "ISO 646 (1973)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "dis-10646-iso-iec-draft-international-standard-10646-1-1990-1990",
+      "candidate": {
+       "name": "DIS 10646 (ISO/IEC Draft International Standard 10646.1, 1990)",
+       "year": 1990,
+       "domain": "language standards",
+       "lens": "L6",
+       "type": "other",
+       "causal_claim": "The parallel twin, defined-against: the ISO draft was the rival universal set; its first DIS ballot was defeated in June 1991 and the merger negotiations that changed both texts produced the 1993 publications, not the October 1991 Volume 1 - whose final review draft was already complete by the end of 1990. Twinship and rivalry, not a precursor channel (priced as at exp-331 from the other side).",
+       "source_title": "Unicode 17.0 core spec Appendix C; Hart (1994) merger account (read session 161)",
+       "source_url": "https://www.unicode.org/versions/Unicode17.0.0/core-spec/appendix-c/",
+       "definition": "The ISO/IEC draft universal multiple-octet coded character set: the parallel universal-set project that later merged with Unicode."
+      },
+      "members": [
+       8
+      ],
+      "member_names": [
+       "DIS 10646 (ISO/IEC Draft International Standard 10646.1, 1990)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [
+     {
+      "candidate": {
+       "name": "The Unicode Consortium (1991)",
+       "year": 1991,
+       "domain": "language standards",
+       "lens": "L21",
+       "type": "institution",
+       "causal_claim": "The parent's own maker: incorporated in California on 3 January 1991 by the working-group companies, it is the body that published Version 1.0 - the parent's production vehicle itself, priced as the maker-institution class was priced for WG2 at exp-331.",
+       "source_title": "Unicode Consortium, Chronology; Early Years of Unicode (unicode.org)",
+       "source_url": "http://www.unicode.org/history/earlyyears.html",
+       "definition": "The non-profit consortium incorporated 3 January 1991 to develop and publish the Unicode Standard."
+      },
+      "reason": "dated on/after parent year 1991"
+     }
+    ],
+    "prefiltered": []
+   },
+   "judge_queue": [],
    "judgments_applied": true,
    "stage": "evaluated"
   }
