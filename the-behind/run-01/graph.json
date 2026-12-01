@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-01T15:14:01+00:00",
-  "expansions_done": 345,
-  "raw_candidates_seen": 10765,
+  "updated_at": "2026-12-01T15:18:21+00:00",
+  "expansions_done": 346,
+  "raw_candidates_seen": 10777,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -45405,6 +45405,77 @@
     "reason": "mediated_via: ARPA Information Processing Techniques Office (IPTO, 1962)",
     "at": "2026-12-01T15:13:50+00:00",
     "mediated_via": "ARPA Information Processing Techniques Office (IPTO, 1962)"
+   },
+   {
+    "parent_id": "data-structure-diagrams-bachman-1969",
+    "name": "MIACS (Manufacturing Information and Control System, GE, 1963)",
+    "reason": "mediated_via: Integrated Data Store (IDS, Bachman, 1964)",
+    "at": "2026-12-01T15:18:12+00:00",
+    "mediated_via": "Integrated Data Store (IDS, Bachman, 1964)"
+   },
+   {
+    "parent_id": "data-structure-diagrams-bachman-1969",
+    "name": "9PAC report generator (SHARE / Bachman, 1959)",
+    "reason": "mediated_via: Integrated Data Store (IDS, Bachman, 1964)",
+    "at": "2026-12-01T15:18:12+00:00",
+    "mediated_via": "Integrated Data Store (IDS, Bachman, 1964)"
+   },
+   {
+    "parent_id": "data-structure-diagrams-bachman-1969",
+    "name": "IBM RAMAC 305 / direct-access disk storage (1956)",
+    "reason": "mediated_via: Integrated Data Store (IDS, Bachman, 1964)",
+    "at": "2026-12-01T15:18:12+00:00",
+    "mediated_via": "Integrated Data Store (IDS, Bachman, 1964)"
+   },
+   {
+    "parent_id": "data-structure-diagrams-bachman-1969",
+    "name": "IPL — Information Processing Language (Newell, Shaw & Simon, 1956)",
+    "reason": "mediated_via: Integrated Data Store (IDS, Bachman, 1964)",
+    "at": "2026-12-01T15:18:12+00:00",
+    "mediated_via": "Integrated Data Store (IDS, Bachman, 1964)"
+   },
+   {
+    "parent_id": "data-structure-diagrams-bachman-1969",
+    "name": "COBOL data division / record descriptions (1960)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T15:18:12+00:00"
+   },
+   {
+    "parent_id": "data-structure-diagrams-bachman-1969",
+    "name": "Flow diagrams (Goldstine & von Neumann, 1947)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T15:18:12+00:00"
+   },
+   {
+    "parent_id": "data-structure-diagrams-bachman-1969",
+    "name": "Semantic networks (Quillian, 1966)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T15:18:12+00:00"
+   },
+   {
+    "parent_id": "data-structure-diagrams-bachman-1969",
+    "name": "IBM IMS (Information Management System, 1968)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T15:18:12+00:00"
+   },
+   {
+    "parent_id": "data-structure-diagrams-bachman-1969",
+    "name": "CODASYL List Processing Task Force (1965)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T15:18:12+00:00"
+   },
+   {
+    "parent_id": "data-structure-diagrams-bachman-1969",
+    "name": "GE Integrated Systems Project / total systems approach (1961)",
+    "reason": "mediated_via: Integrated Data Store (IDS, Bachman, 1964)",
+    "at": "2026-12-01T15:18:12+00:00",
+    "mediated_via": "Integrated Data Store (IDS, Bachman, 1964)"
+   },
+   {
+    "parent_id": "data-structure-diagrams-bachman-1969",
+    "name": "IDS data dictionary (Bachman, 1964)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T15:18:12+00:00"
    }
   ]
  },
@@ -58518,7 +58589,7 @@
    "prior_state": "Textual schema declarations without a design notation.",
    "status": "provisional",
    "depth": 6,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.5,
    "sources": [
     {
@@ -59908,6 +59979,35 @@
    },
    "merged_into": null,
    "created_at": "2026-12-01T15:13:50+00:00"
+  },
+  "integrated-data-store-ids-bachman-1964-1964": {
+   "id": "integrated-data-store-ids-bachman-1964-1964",
+   "name": "Integrated Data Store (IDS, Bachman, 1964)",
+   "aliases": [],
+   "year": 1964,
+   "domain": "database systems",
+   "type": "system",
+   "definition": "Bachman's Integrated Data Store (GE, designed 1962-63, released 1964 for the GE 235): the first DBMS - shared direct-access files whose record relationships ('master'/'detail', later owner/member sets) are maintained by the system as chains, the origin of the network model.",
+   "bottleneck": "Before IDS (1964), interrelated business records could not be held as one shared, system-maintained structure at all, because file systems processed each application's sequential files separately and relationships lived in application code.",
+   "leap": "IDS (1964): the first DBMS - shared direct-access files whose record relationships (master/detail, later owner/member sets) the system itself maintains as chains; the origin of the network model and the system Bachman's diagrams depict.",
+   "prior_state": "Per-application sequential tape files; report generators and generalized file maintenance (9PAC, Surge) as the state of the art.",
+   "status": "provisional",
+   "depth": 7,
+   "expanded": false,
+   "priority": 6.5,
+   "sources": [
+    {
+     "title": "Haigh, 'How Charles Bachman Invented the DBMS', Communications of the ACM (IDS and CODASYL sections)",
+     "url": "https://cacm.acm.org/opinion/how-charles-bachman-invented-the-dbms-a-foundation-of-our-digital-world/"
+    }
+   ],
+   "verification": {
+    "outcome": "provisional",
+    "notes": "Adversarial pass (session 168): (1) Q1 attack - were the diagrams really IDS's, or a free-standing 1969 invention later attached to IDS's legend? The agreeing records are specific: Haigh (CACM) places the introduction of data structure diagramming inside his IDS account ('to describe these relationships' - IDS's record sets), and the CompHist record dates the drawing practice to the MIACS/IDS design work ('the diagrams Bachman drew to picture the MIACS data structures'), with a 1962 internal GE document picturing IDS set relationships. The notation's practice predates its 1969 publication inside the IDS programme; attack fails. (2) Multiples test on Q3 - the DBTG's own design work (1967-69) was a parallel institutional source for a network design notation, so necessity was graded partial; no verified outcome on necessity grounds. (3) Date/direction: IDS functional specs Jan 1962, prototype summer 1963, release 1964 (GE 235); the diagrams paper is Summer 1969 - direction IDS -> diagrams is the programme's own internal order (system first, its notation published). (4) Mediation attack - try MIACS as M (the diagrams were first drawn for MIACS structures): MIACS is the application IDS carried, and the structures drawn are IDS record sets; the occasion does not carry the mechanism. Try the DBTG report as M: it is the same year (Oct 1969) and downstream (it drew heavily on IDS, Bachman on the committee) - direction excludes it. No M carries this edge. GAP, stated (carried from exp-310): Bachman's 1969 paper itself was NOT read in full this session or at exp-310; pricing rests on Chen 1976's documentary pricing of the diagrams (exp-310 record), the CACM and CompHist histories and the network-model record, which agree on the notation's content and IDS origin. RE-HEARING CONDITION: if the 1969 text, when read, presents the diagrams as a general graph notation owing nothing to IDS practice, or dates their introduction to the DBTG work, this edge re-opens. Outcome provisional (text gap + condition).",
+    "at": "2026-12-01T15:18:21+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-01T15:18:12+00:00"
   }
  },
  "edges": [
@@ -122133,6 +122233,103 @@
     "counterfactual": "Remove IPTO and ARC as constituted does not happen when it did: Licklider funded Engelbart's project in early 1963 and IPTO under Taylor increased funding through the 1968 demonstration. No milestone mediates - the office's grants are the channel itself.",
     "mediator": null,
     "evidence": "Remove IPTO and ARC as constituted does not happen when it did: Licklider funded Engelbart's project in early 1963 and IPTO under Taylor increased funding through the 1968 demonstration. No milestone mediates - the office's grants are the channel itself."
+   }
+  },
+  {
+   "predecessor_id": "integrated-data-store-ids-bachman-1964-1964",
+   "successor_id": "data-structure-diagrams-bachman-1969",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "Shared, system-maintained record relationships were not achievable with per-application sequential files; IDS made them the system's own job.",
+     "source": "Haigh, 'How Charles Bachman Invented the DBMS', CACM",
+     "falsification": "This pass dies if the cited record is shown not to support it for this candidate-parent pair."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "IDS unblocked the whole DBMS space - it 'became a model for the earliest definitions of database management system'.",
+     "source": "Haigh, 'How Charles Bachman Invented the DBMS', CACM",
+     "falsification": "This pass dies if the cited record is shown not to support it for this candidate-parent pair."
+    },
+    "Q3": {
+     "verdict": "partial",
+     "evidence": "The diagrams are IDS's notation, but a design notation for the network model could in principle have been published from DBTG work instead, so partial.",
+     "source": "Haigh, 'How Charles Bachman Invented the DBMS', CACM",
+     "falsification": "This partial dies if the cited record is shown not to support it for this candidate-parent pair."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "Direct access cut retrieval from batch cycles to immediate lookup, though the order-of-magnitude claim at this edge is the system's, shared with its hardware - partial.",
+     "source": "Haigh, 'How Charles Bachman Invented the DBMS', CACM",
+     "falsification": "This partial dies if the cited record is shown not to support it for this candidate-parent pair."
+    },
+    "Q5": {
+     "verdict": "partial",
+     "evidence": "The diagrams IDS spawned made structure inspectable, but measurement as such is the notation's, not the system's - partial.",
+     "source": "Haigh, 'How Charles Bachman Invented the DBMS', CACM",
+     "falsification": "This partial dies if the cited record is shown not to support it for this candidate-parent pair."
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "IDS supplied the working model - records, sets, chains - by which designers could reason deliberately instead of coding file passes.",
+     "source": "Haigh, 'How Charles Bachman Invented the DBMS', CACM",
+     "falsification": "This pass dies if the cited record is shown not to support it for this candidate-parent pair."
+    },
+    "Q7": {
+     "verdict": "pass",
+     "evidence": "Record/set structure became the interface application programmers navigated ('programmer as navigator').",
+     "source": "Haigh, 'How Charles Bachman Invented the DBMS', CACM",
+     "falsification": "This pass dies if the cited record is shown not to support it for this candidate-parent pair."
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "The DBMS concept reached every data-processing domain, though via the CODASYL line as much as IDS itself - partial.",
+     "source": "Haigh, 'How Charles Bachman Invented the DBMS', CACM",
+     "falsification": "This partial dies if the cited record is shown not to support it for this candidate-parent pair."
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "Shared direct-access data collapsed the update-and-report cycle for its users, so partial-to-pass is not claimed beyond partial.",
+     "source": "Haigh, 'How Charles Bachman Invented the DBMS', CACM",
+     "falsification": "This partial dies if the cited record is shown not to support it for this candidate-parent pair."
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "IDS displaced sequential practice at its sites but the field-wide displacement came with CODASYL products - partial.",
+     "source": "Haigh, 'How Charles Bachman Invented the DBMS', CACM",
+     "falsification": "This partial dies if the cited record is shown not to support it for this candidate-parent pair."
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "In the history that happened IDS is the trunk system of the network-model line.",
+     "source": "Haigh, 'How Charles Bachman Invented the DBMS', CACM",
+     "falsification": "This pass dies if the cited record is shown not to support it for this candidate-parent pair."
+    },
+    "Q12": {
+     "verdict": "pass",
+     "evidence": "Once a system maintained relationships itself, data processing never returned to purely per-application files.",
+     "source": "Haigh, 'How Charles Bachman Invented the DBMS', CACM",
+     "falsification": "This pass dies if the cited record is shown not to support it for this candidate-parent pair."
+    }
+   },
+   "score": 6.5,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-01T15:18:12+00:00",
+   "leap": {
+    "prior_state": "Textual schema declarations without a design notation: network-model database structures existed in IDS practice (from 1964) but were communicated as record and set declarations in text.",
+    "jump": "Bachman's data structure diagrams (1969) gave network-model database design its diagrammatic technique: record types as boxes and owner-member relationships as arrows - the design notation of the CODASYL tradition, ancestral to entity-relationship diagramming.",
+    "date": 1969
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove IDS and the 1969 paper has no subject: the diagrams were introduced to describe IDS's record-set relationships, were drawn for its structures from 1962, and depict exactly its record types and sets. No milestone mediates - IDS is the system the notation is the notation OF.",
+    "mediator": null,
+    "evidence": "Remove IDS and the 1969 paper has no subject: the diagrams were introduced to describe IDS's record-set relationships, were drawn for its structures from 1962, and depict exactly its record types and sets. No milestone mediates - IDS is the system the notation is the notation OF."
    }
   }
  ],
@@ -496760,6 +496957,442 @@
       ],
       "member_names": [
        "NASA funding of the Augmentation Research Center (1964)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "data-structure-diagrams-bachman-1969": {
+   "raw_candidates": [
+    {
+     "name": "Integrated Data Store (IDS, Bachman, 1964)",
+     "year": 1964,
+     "domain": "database systems",
+     "lens": "L2",
+     "type": "system",
+     "definition": "Bachman's Integrated Data Store (GE, designed 1962-63, released 1964 for the GE 235): the first DBMS - shared direct-access files whose record relationships ('master'/'detail', later owner/member sets) are maintained by the system as chains, the origin of the network model.",
+     "causal_claim": "The diagrams directly enabled as IDS's own design notation: Bachman introduced data structure diagramming to describe IDS's record-set relationships - the boxes are IDS record types, the arrows its owner-member sets - and the 1969 paper publishes that working notation as a general technique. Remove IDS and there is nothing for the diagrams to depict and no practice for the paper to generalize.",
+     "source_title": "Haigh, 'How Charles Bachman Invented the DBMS', Communications of the ACM (IDS and CODASYL sections)",
+     "source_url": "https://cacm.acm.org/opinion/how-charles-bachman-invented-the-dbms-a-foundation-of-our-digital-world/",
+     "evidence": "CACM: 'Bachman introduced a data structure diagramming, often called the Bachman diagram to describe these relationships' (of IDS's record sets); IDS functional specs complete Jan 1962, prototype 1963, released 1964."
+    },
+    {
+     "name": "MIACS (Manufacturing Information and Control System, GE, 1963)",
+     "year": 1963,
+     "domain": "manufacturing information systems",
+     "lens": "L4",
+     "type": "system",
+     "definition": "MIACS: GE's manufacturing information and control system for a Philadelphia plant (scheduling, ordering, inventory, parts explosion in one program), the application project inside which IDS was built.",
+     "causal_claim": "MIACS enabled the diagrams only through IDS: the diagrams were first drawn to picture MIACS's data structures, but the structures they depict are IDS's record sets - MIACS is the occasion and IDS the proximate system whose design language the 1969 paper generalizes.",
+     "source_title": "CompHist, 'Charles Bachman and the Integrated Data Store' (IDS section; Bachman's own DBTG account quoted)",
+     "source_url": "https://www.geschichte-der-informatik.de/articles/charles_bachman_and_the_integrated_data_store/",
+     "evidence": "CompHist: 'The diagrams Bachman drew to picture the MIACS data structures... are the ancestors of every entity-relationship diagram since'; 'Underneath MIACS was the piece that mattered, the Integrated Data Store.'"
+    },
+    {
+     "name": "9PAC report generator (SHARE / Bachman, 1959)",
+     "year": 1959,
+     "domain": "data processing software",
+     "lens": "L20",
+     "type": "software",
+     "definition": "9PAC: the report-generator / file-processing system Bachman worked on at Dow Chemical through IBM's SHARE user group in the late 1950s - generalized file maintenance and report generation over sequential files.",
+     "causal_claim": "9PAC enabled the diagrams only through IDS: Bachman's file-processing lineage (9PAC and the 1950s report-generator tradition) is documented as the submerged foundation IDS built on, and the diagrams belong to IDS's direct-access record-set world, not to sequential report generation.",
+     "source_title": "Haigh, 'How the Data Got Its Base', IEEE Annals of the History of Computing 31(1), 2009 (framing: DBMS foundations in Surge and 9PAC; IDS in that context)",
+     "source_url": "https://www.tomandmaria.com/tom2/Writing/HowThe%20DataGotItsBase.pdf",
+     "evidence": "Annals framing: Codasyl specifications are 'the culmination of 15 years of practice... on report generators and generalized file maintenance systems such as Surge and 9PAC', with Bachman's IDS work interpreted in that context."
+    },
+    {
+     "name": "IBM RAMAC 305 / direct-access disk storage (1956)",
+     "year": 1956,
+     "domain": "storage hardware",
+     "lens": "L10",
+     "type": "device",
+     "definition": "The IBM 305 RAMAC (1956): the first commercial disk storage - records reachable directly by address rather than sequentially on tape.",
+     "causal_claim": "RAMAC-class direct access enabled the diagrams only through IDS: IDS 'exploited the new disk drives to hold records where a program could reach any of them directly' and enforced their relationships - the owner-member structures the diagrams draw presuppose direct access, but the presupposition is IDS's design decision, one level down.",
+     "source_title": "CompHist, 'Charles Bachman and the Integrated Data Store' (IDS section; Bachman's own DBTG account quoted)",
+     "source_url": "https://www.geschichte-der-informatik.de/articles/charles_bachman_and_the_integrated_data_store/",
+     "evidence": "CompHist IDS section: 'IDS exploited the new disk drives to hold records where a program could reach any of them directly, and enforced relationships between them.'"
+    },
+    {
+     "name": "IPL — Information Processing Language (Newell, Shaw & Simon, 1956)",
+     "year": 1956,
+     "domain": "programming languages",
+     "lens": "L1",
+     "type": "method",
+     "definition": "IPL (Newell, Shaw & Simon, 1956): the list-processing language whose linked-list structures founded the list-processing tradition that CODASYL's task force took its original name from. Filed with the existing node's exact name and stored type ('method').",
+     "causal_claim": "IPL enabled the diagrams only through IDS: list processing is the tradition behind IDS's chain-implemented sets (CODASYL's group began as the List Processing Task Force 'because IDS managed relationships between records using chains of pointers') - the chains are inside IDS, and the diagrams depict IDS's sets, so IDS mediates.",
+     "source_title": "CODASYL List Processing Task Force charter record (as quoted in CACM correspondence on the network model)",
+     "source_url": "https://cacm.acm.org/opinion/dont-ignore-security-offshore-or-in-the-cloud/",
+     "evidence": "'In 1965 CODASYL formed a List Processing Task Force... the name arose because Charles Bachman's IDS system (which was the main technical input to the project) managed relationships between records using chains of pointers.'"
+    },
+    {
+     "name": "COBOL data division / record descriptions (1960)",
+     "year": 1960,
+     "domain": "programming languages",
+     "lens": "L6",
+     "type": "other",
+     "definition": "COBOL (1959-60): the business language whose DATA DIVISION described records textually, field by field - the standard textual schema practice of the CODASYL world the diagrams served.",
+     "causal_claim": "COBOL's record descriptions are the incumbent the diagrams supplement, not a source of the notation: the 1969 technique replaces textual declaration with a picture, and no diagrammatic element is documented as taken from COBOL's syntax; being defined-against is comparison, not enablement.",
+     "source_title": "Network model / CODASYL records (textual DDL tradition the diagrams served)",
+     "source_url": "https://en.wikipedia.org/wiki/Network_database_model",
+     "evidence": "Parent node record: 'schemas were written as textual record and set declarations' before the diagrams - the textual practice is the prior state, not a mechanism supplier."
+    },
+    {
+     "name": "Flow diagrams (Goldstine & von Neumann, 1947)",
+     "year": 1947,
+     "domain": "computing notation",
+     "lens": "L19",
+     "type": "other",
+     "definition": "Goldstine & von Neumann's flow diagrams (1947): the box-and-arrow notation for program logic in the 'Planning and Coding of Problems' reports - computing's founding diagrammatic technique.",
+     "causal_claim": "Flow diagrams are a generic box-and-arrow ancestry with no documented channel into Bachman's notation: the diagrams' semantics (record types and set relationships, from IDS practice) owe nothing documented to program-logic flowcharting; shared graphical form is comparison, not transmission.",
+     "source_title": "Bachman diagram record (semantics: record types / set types)",
+     "source_url": "https://en.wikipedia.org/wiki/Network_database_model",
+     "evidence": "'In a Bachman diagram, named rectangles represent record types, and arrows represent one-to-many relationship types between records (CODASYL set types)' - a data semantics, not a control-flow semantics."
+    },
+    {
+     "name": "Semantic networks (Quillian, 1966)",
+     "year": 1966,
+     "domain": "knowledge representation",
+     "lens": "L19",
+     "type": "other",
+     "definition": "Quillian's semantic networks (1966 thesis; 1968 Semantic Information Processing): nodes and labelled arcs representing word meanings - AI's contemporaneous graph notation for knowledge.",
+     "causal_claim": "Quillian's networks are a parallel graph notation in a different field (AI/psycholinguistics) with no documented contact with Bachman's GE/CODASYL design practice before 1969; two box-and-arrow notations in the same decade are comparison, not transmission.",
+     "source_title": "Data Structure Diagrams citation and IDS lineage records",
+     "source_url": "https://cacm.acm.org/opinion/how-charles-bachman-invented-the-dbms-a-foundation-of-our-digital-world/",
+     "evidence": "The diagrams' documented lineage runs GE IDS (1962-64) -> 1969 paper; no Quillian channel appears in any Bachman-side record read."
+    },
+    {
+     "name": "IBM IMS (Information Management System, 1968)",
+     "year": 1968,
+     "domain": "database systems",
+     "lens": "L6",
+     "type": "system",
+     "definition": "IBM's IMS (developed 1966-68 for Apollo, released 1968): the hierarchical DBMS - records in trees, each child with one parent.",
+     "causal_claim": "IMS is the contemporaneous hierarchical incumbent the network diagrams are compared against, not an ancestor: Bachman's diagrams were in use inside IDS from 1962-64, years before IMS's release, and the network form's point (multiple parents) is defined against the hierarchy IMS embodies. Direction and timing exclude IMS -> diagrams.",
+     "source_title": "Haigh, 'How Charles Bachman Invented the DBMS', Communications of the ACM (IDS and CODASYL sections)",
+     "source_url": "https://cacm.acm.org/opinion/how-charles-bachman-invented-the-dbms-a-foundation-of-our-digital-world/",
+     "evidence": "CACM: IDS 'was a strong product, in many respects more advanced than IBM's competing IMS that appeared several years later'; the network model 'encoded relationships... rather than the strict hierarchy enforced by... IBM's later and widely used IMS.'"
+    },
+    {
+     "name": "CODASYL List Processing Task Force (1965)",
+     "year": 1965,
+     "domain": "standards bodies",
+     "lens": "L21",
+     "type": "institution",
+     "definition": "CODASYL's List Processing Task Force (1965, renamed Data Base Task Group 1967): the committee chartered to develop COBOL extensions for processing collections of records, with IDS as its main technical input.",
+     "causal_claim": "The Task Force enabled nothing in the diagrams - the direction runs the other way: it was chartered BECAUSE of IDS ('managed relationships between records using chains of pointers'), and its reports (1969/1971) later standardized the notation's model; a child of the parent's own lineage cannot be its ancestor.",
+     "source_title": "CODASYL List Processing Task Force charter record (as quoted in CACM correspondence)",
+     "source_url": "https://cacm.acm.org/opinion/dont-ignore-security-offshore-or-in-the-cloud/",
+     "evidence": "'In 1965 CODASYL formed a List Processing Task Force... Charles Bachman's IDS system (which was the main technical input to the project) managed relationships between records using chains of pointers.'"
+    },
+    {
+     "name": "GE Integrated Systems Project / total systems approach (1961)",
+     "year": 1961,
+     "domain": "management information systems",
+     "lens": "L21",
+     "type": "institution",
+     "definition": "GE's Integrated Systems Project (from ~1961): the 'total systems approach' programme - one integrated system for a plant's scheduling, ordering and inventory - that employed Bachman and commissioned MIACS/IDS.",
+     "causal_claim": "GE's total-systems demand enabled the diagrams only through IDS: the demand priced the problem (integrated plant information) and paid for the project, but the mechanism the diagrams depict is IDS's record-set design; demand documents price the problem, they do not supply the mechanism.",
+     "source_title": "CompHist, 'Charles Bachman and the Integrated Data Store' (IDS section; Bachman's own DBTG account quoted)",
+     "source_url": "https://www.geschichte-der-informatik.de/articles/charles_bachman_and_the_integrated_data_store/",
+     "evidence": "CompHist: GE's Production Control Services group, 'run by an advocate of the total systems approach... hired Bachman to build one. Integrated Systems Project 2... produced MIACS... Underneath MIACS was the piece that mattered, the Integrated Data Store.'"
+    },
+    {
+     "name": "IDS data dictionary (Bachman, 1964)",
+     "year": 1964,
+     "domain": "database systems",
+     "lens": "L1",
+     "type": "other",
+     "definition": "IDS's data dictionary: the separate store IDS maintained tracking the record types in the system and their relationships (e.g. customers and their orders) - the system's own metadata catalogue.",
+     "causal_claim": "The data dictionary is a component of IDS, not an ancestor of the diagrams: dictionary and diagrams are two faces of the same system's metadata - one the catalogue, one the picture - and a component of the leap's host system is not a predecessor milestone of the notation.",
+     "source_title": "ACM Turing Award record for Charles W. Bachman (IDS description)",
+     "source_url": "https://amturing.acm.org/award_winners/bachman_9385610.cfm",
+     "evidence": "'IDS maintained a separate data dictionary, tracking information on the different kinds of records in the system and their relationships - for example between customers and the orders they had placed.'"
+    }
+   ],
+   "resolution": {
+    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+    "distinct": [
+     {
+      "cand_id": "integrated-data-store-ids-bachman-1964-1964",
+      "candidate": {
+       "name": "Integrated Data Store (IDS, Bachman, 1964)",
+       "year": 1964,
+       "domain": "database systems",
+       "lens": "L2",
+       "type": "system",
+       "definition": "Bachman's Integrated Data Store (GE, designed 1962-63, released 1964 for the GE 235): the first DBMS - shared direct-access files whose record relationships ('master'/'detail', later owner/member sets) are maintained by the system as chains, the origin of the network model.",
+       "causal_claim": "The diagrams directly enabled as IDS's own design notation: Bachman introduced data structure diagramming to describe IDS's record-set relationships - the boxes are IDS record types, the arrows its owner-member sets - and the 1969 paper publishes that working notation as a general technique. Remove IDS and there is nothing for the diagrams to depict and no practice for the paper to generalize.",
+       "source_title": "Haigh, 'How Charles Bachman Invented the DBMS', Communications of the ACM (IDS and CODASYL sections)",
+       "source_url": "https://cacm.acm.org/opinion/how-charles-bachman-invented-the-dbms-a-foundation-of-our-digital-world/",
+       "evidence": "CACM: 'Bachman introduced a data structure diagramming, often called the Bachman diagram to describe these relationships' (of IDS's record sets); IDS functional specs complete Jan 1962, prototype 1963, released 1964."
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Integrated Data Store (IDS, Bachman, 1964)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "miacs-manufacturing-information-and-control-system-ge-1963-1963",
+      "candidate": {
+       "name": "MIACS (Manufacturing Information and Control System, GE, 1963)",
+       "year": 1963,
+       "domain": "manufacturing information systems",
+       "lens": "L4",
+       "type": "system",
+       "definition": "MIACS: GE's manufacturing information and control system for a Philadelphia plant (scheduling, ordering, inventory, parts explosion in one program), the application project inside which IDS was built.",
+       "causal_claim": "MIACS enabled the diagrams only through IDS: the diagrams were first drawn to picture MIACS's data structures, but the structures they depict are IDS's record sets - MIACS is the occasion and IDS the proximate system whose design language the 1969 paper generalizes.",
+       "source_title": "CompHist, 'Charles Bachman and the Integrated Data Store' (IDS section; Bachman's own DBTG account quoted)",
+       "source_url": "https://www.geschichte-der-informatik.de/articles/charles_bachman_and_the_integrated_data_store/",
+       "evidence": "CompHist: 'The diagrams Bachman drew to picture the MIACS data structures... are the ancestors of every entity-relationship diagram since'; 'Underneath MIACS was the piece that mattered, the Integrated Data Store.'"
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "MIACS (Manufacturing Information and Control System, GE, 1963)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "9pac-report-generator-share-bachman-1959-1959",
+      "candidate": {
+       "name": "9PAC report generator (SHARE / Bachman, 1959)",
+       "year": 1959,
+       "domain": "data processing software",
+       "lens": "L20",
+       "type": "software",
+       "definition": "9PAC: the report-generator / file-processing system Bachman worked on at Dow Chemical through IBM's SHARE user group in the late 1950s - generalized file maintenance and report generation over sequential files.",
+       "causal_claim": "9PAC enabled the diagrams only through IDS: Bachman's file-processing lineage (9PAC and the 1950s report-generator tradition) is documented as the submerged foundation IDS built on, and the diagrams belong to IDS's direct-access record-set world, not to sequential report generation.",
+       "source_title": "Haigh, 'How the Data Got Its Base', IEEE Annals of the History of Computing 31(1), 2009 (framing: DBMS foundations in Surge and 9PAC; IDS in that context)",
+       "source_url": "https://www.tomandmaria.com/tom2/Writing/HowThe%20DataGotItsBase.pdf",
+       "evidence": "Annals framing: Codasyl specifications are 'the culmination of 15 years of practice... on report generators and generalized file maintenance systems such as Surge and 9PAC', with Bachman's IDS work interpreted in that context."
+      },
+      "members": [
+       2
+      ],
+      "member_names": [
+       "9PAC report generator (SHARE / Bachman, 1959)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "ibm-ramac-305-direct-access-disk-storage-1956-1956",
+      "candidate": {
+       "name": "IBM RAMAC 305 / direct-access disk storage (1956)",
+       "year": 1956,
+       "domain": "storage hardware",
+       "lens": "L10",
+       "type": "device",
+       "definition": "The IBM 305 RAMAC (1956): the first commercial disk storage - records reachable directly by address rather than sequentially on tape.",
+       "causal_claim": "RAMAC-class direct access enabled the diagrams only through IDS: IDS 'exploited the new disk drives to hold records where a program could reach any of them directly' and enforced their relationships - the owner-member structures the diagrams draw presuppose direct access, but the presupposition is IDS's design decision, one level down.",
+       "source_title": "CompHist, 'Charles Bachman and the Integrated Data Store' (IDS section; Bachman's own DBTG account quoted)",
+       "source_url": "https://www.geschichte-der-informatik.de/articles/charles_bachman_and_the_integrated_data_store/",
+       "evidence": "CompHist IDS section: 'IDS exploited the new disk drives to hold records where a program could reach any of them directly, and enforced relationships between them.'"
+      },
+      "members": [
+       3
+      ],
+      "member_names": [
+       "IBM RAMAC 305 / direct-access disk storage (1956)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "ipl-information-processing-language-newell-shaw-simon-1956-1956",
+      "candidate": {
+       "name": "IPL — Information Processing Language (Newell, Shaw & Simon, 1956)",
+       "year": 1956,
+       "domain": "programming languages",
+       "lens": "L1",
+       "type": "method",
+       "definition": "IPL (Newell, Shaw & Simon, 1956): the list-processing language whose linked-list structures founded the list-processing tradition that CODASYL's task force took its original name from. Filed with the existing node's exact name and stored type ('method').",
+       "causal_claim": "IPL enabled the diagrams only through IDS: list processing is the tradition behind IDS's chain-implemented sets (CODASYL's group began as the List Processing Task Force 'because IDS managed relationships between records using chains of pointers') - the chains are inside IDS, and the diagrams depict IDS's sets, so IDS mediates.",
+       "source_title": "CODASYL List Processing Task Force charter record (as quoted in CACM correspondence on the network model)",
+       "source_url": "https://cacm.acm.org/opinion/dont-ignore-security-offshore-or-in-the-cloud/",
+       "evidence": "'In 1965 CODASYL formed a List Processing Task Force... the name arose because Charles Bachman's IDS system (which was the main technical input to the project) managed relationships between records using chains of pointers.'"
+      },
+      "members": [
+       4
+      ],
+      "member_names": [
+       "IPL — Information Processing Language (Newell, Shaw & Simon, 1956)"
+      ],
+      "matched_node_id": "ipl-information-processing-language-newell-shaw-simon-1956-1956",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "cobol-data-division-record-descriptions-1960-1960",
+      "candidate": {
+       "name": "COBOL data division / record descriptions (1960)",
+       "year": 1960,
+       "domain": "programming languages",
+       "lens": "L6",
+       "type": "other",
+       "definition": "COBOL (1959-60): the business language whose DATA DIVISION described records textually, field by field - the standard textual schema practice of the CODASYL world the diagrams served.",
+       "causal_claim": "COBOL's record descriptions are the incumbent the diagrams supplement, not a source of the notation: the 1969 technique replaces textual declaration with a picture, and no diagrammatic element is documented as taken from COBOL's syntax; being defined-against is comparison, not enablement.",
+       "source_title": "Network model / CODASYL records (textual DDL tradition the diagrams served)",
+       "source_url": "https://en.wikipedia.org/wiki/Network_database_model",
+       "evidence": "Parent node record: 'schemas were written as textual record and set declarations' before the diagrams - the textual practice is the prior state, not a mechanism supplier."
+      },
+      "members": [
+       5
+      ],
+      "member_names": [
+       "COBOL data division / record descriptions (1960)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "flow-diagrams-goldstine-von-neumann-1947-1947",
+      "candidate": {
+       "name": "Flow diagrams (Goldstine & von Neumann, 1947)",
+       "year": 1947,
+       "domain": "computing notation",
+       "lens": "L19",
+       "type": "other",
+       "definition": "Goldstine & von Neumann's flow diagrams (1947): the box-and-arrow notation for program logic in the 'Planning and Coding of Problems' reports - computing's founding diagrammatic technique.",
+       "causal_claim": "Flow diagrams are a generic box-and-arrow ancestry with no documented channel into Bachman's notation: the diagrams' semantics (record types and set relationships, from IDS practice) owe nothing documented to program-logic flowcharting; shared graphical form is comparison, not transmission.",
+       "source_title": "Bachman diagram record (semantics: record types / set types)",
+       "source_url": "https://en.wikipedia.org/wiki/Network_database_model",
+       "evidence": "'In a Bachman diagram, named rectangles represent record types, and arrows represent one-to-many relationship types between records (CODASYL set types)' - a data semantics, not a control-flow semantics."
+      },
+      "members": [
+       6
+      ],
+      "member_names": [
+       "Flow diagrams (Goldstine & von Neumann, 1947)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "semantic-networks-quillian-1966-1966",
+      "candidate": {
+       "name": "Semantic networks (Quillian, 1966)",
+       "year": 1966,
+       "domain": "knowledge representation",
+       "lens": "L19",
+       "type": "other",
+       "definition": "Quillian's semantic networks (1966 thesis; 1968 Semantic Information Processing): nodes and labelled arcs representing word meanings - AI's contemporaneous graph notation for knowledge.",
+       "causal_claim": "Quillian's networks are a parallel graph notation in a different field (AI/psycholinguistics) with no documented contact with Bachman's GE/CODASYL design practice before 1969; two box-and-arrow notations in the same decade are comparison, not transmission.",
+       "source_title": "Data Structure Diagrams citation and IDS lineage records",
+       "source_url": "https://cacm.acm.org/opinion/how-charles-bachman-invented-the-dbms-a-foundation-of-our-digital-world/",
+       "evidence": "The diagrams' documented lineage runs GE IDS (1962-64) -> 1969 paper; no Quillian channel appears in any Bachman-side record read."
+      },
+      "members": [
+       7
+      ],
+      "member_names": [
+       "Semantic networks (Quillian, 1966)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "ibm-ims-information-management-system-1968-1968",
+      "candidate": {
+       "name": "IBM IMS (Information Management System, 1968)",
+       "year": 1968,
+       "domain": "database systems",
+       "lens": "L6",
+       "type": "system",
+       "definition": "IBM's IMS (developed 1966-68 for Apollo, released 1968): the hierarchical DBMS - records in trees, each child with one parent.",
+       "causal_claim": "IMS is the contemporaneous hierarchical incumbent the network diagrams are compared against, not an ancestor: Bachman's diagrams were in use inside IDS from 1962-64, years before IMS's release, and the network form's point (multiple parents) is defined against the hierarchy IMS embodies. Direction and timing exclude IMS -> diagrams.",
+       "source_title": "Haigh, 'How Charles Bachman Invented the DBMS', Communications of the ACM (IDS and CODASYL sections)",
+       "source_url": "https://cacm.acm.org/opinion/how-charles-bachman-invented-the-dbms-a-foundation-of-our-digital-world/",
+       "evidence": "CACM: IDS 'was a strong product, in many respects more advanced than IBM's competing IMS that appeared several years later'; the network model 'encoded relationships... rather than the strict hierarchy enforced by... IBM's later and widely used IMS.'"
+      },
+      "members": [
+       8
+      ],
+      "member_names": [
+       "IBM IMS (Information Management System, 1968)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "codasyl-list-processing-task-force-1965-1965",
+      "candidate": {
+       "name": "CODASYL List Processing Task Force (1965)",
+       "year": 1965,
+       "domain": "standards bodies",
+       "lens": "L21",
+       "type": "institution",
+       "definition": "CODASYL's List Processing Task Force (1965, renamed Data Base Task Group 1967): the committee chartered to develop COBOL extensions for processing collections of records, with IDS as its main technical input.",
+       "causal_claim": "The Task Force enabled nothing in the diagrams - the direction runs the other way: it was chartered BECAUSE of IDS ('managed relationships between records using chains of pointers'), and its reports (1969/1971) later standardized the notation's model; a child of the parent's own lineage cannot be its ancestor.",
+       "source_title": "CODASYL List Processing Task Force charter record (as quoted in CACM correspondence)",
+       "source_url": "https://cacm.acm.org/opinion/dont-ignore-security-offshore-or-in-the-cloud/",
+       "evidence": "'In 1965 CODASYL formed a List Processing Task Force... Charles Bachman's IDS system (which was the main technical input to the project) managed relationships between records using chains of pointers.'"
+      },
+      "members": [
+       9
+      ],
+      "member_names": [
+       "CODASYL List Processing Task Force (1965)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "ge-integrated-systems-project-total-systems-approach-1961-1961",
+      "candidate": {
+       "name": "GE Integrated Systems Project / total systems approach (1961)",
+       "year": 1961,
+       "domain": "management information systems",
+       "lens": "L21",
+       "type": "institution",
+       "definition": "GE's Integrated Systems Project (from ~1961): the 'total systems approach' programme - one integrated system for a plant's scheduling, ordering and inventory - that employed Bachman and commissioned MIACS/IDS.",
+       "causal_claim": "GE's total-systems demand enabled the diagrams only through IDS: the demand priced the problem (integrated plant information) and paid for the project, but the mechanism the diagrams depict is IDS's record-set design; demand documents price the problem, they do not supply the mechanism.",
+       "source_title": "CompHist, 'Charles Bachman and the Integrated Data Store' (IDS section; Bachman's own DBTG account quoted)",
+       "source_url": "https://www.geschichte-der-informatik.de/articles/charles_bachman_and_the_integrated_data_store/",
+       "evidence": "CompHist: GE's Production Control Services group, 'run by an advocate of the total systems approach... hired Bachman to build one. Integrated Systems Project 2... produced MIACS... Underneath MIACS was the piece that mattered, the Integrated Data Store.'"
+      },
+      "members": [
+       10
+      ],
+      "member_names": [
+       "GE Integrated Systems Project / total systems approach (1961)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "ids-data-dictionary-bachman-1964-1964",
+      "candidate": {
+       "name": "IDS data dictionary (Bachman, 1964)",
+       "year": 1964,
+       "domain": "database systems",
+       "lens": "L1",
+       "type": "other",
+       "definition": "IDS's data dictionary: the separate store IDS maintained tracking the record types in the system and their relationships (e.g. customers and their orders) - the system's own metadata catalogue.",
+       "causal_claim": "The data dictionary is a component of IDS, not an ancestor of the diagrams: dictionary and diagrams are two faces of the same system's metadata - one the catalogue, one the picture - and a component of the leap's host system is not a predecessor milestone of the notation.",
+       "source_title": "ACM Turing Award record for Charles W. Bachman (IDS description)",
+       "source_url": "https://amturing.acm.org/award_winners/bachman_9385610.cfm",
+       "evidence": "'IDS maintained a separate data dictionary, tracking information on the different kinds of records in the system and their relationships - for example between customers and the orders they had placed.'"
+      },
+      "members": [
+       11
+      ],
+      "member_names": [
+       "IDS data dictionary (Bachman, 1964)"
       ],
       "matched_node_id": null,
       "pending_judge": false
