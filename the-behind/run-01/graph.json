@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-01T09:41:40+00:00",
-  "expansions_done": 289,
-  "raw_candidates_seen": 10143,
+  "updated_at": "2026-12-01T09:45:14+00:00",
+  "expansions_done": 290,
+  "raw_candidates_seen": 10154,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -42180,6 +42180,68 @@
     "name": "Frege, Begriffsschrift (1879)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-01T09:41:36+00:00"
+   },
+   {
+    "parent_id": "gpm-strachey-1965-1965",
+    "name": "McIlroy, Macro instruction extensions of compiler languages (CACM, 1960)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T09:45:10+00:00"
+   },
+   {
+    "parent_id": "gpm-strachey-1965-1965",
+    "name": "CPL (Barron et al., 1963)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T09:45:10+00:00"
+   },
+   {
+    "parent_id": "gpm-strachey-1965-1965",
+    "name": "Eastwood & McIlroy, Macro compiler modification of SAP (1959)",
+    "reason": "mediated_via: McIlroy, Macro instruction extensions of compiler languages (CACM, 1960)",
+    "at": "2026-12-01T09:45:10+00:00",
+    "mediated_via": "McIlroy, Macro instruction extensions of compiler languages (CACM, 1960)"
+   },
+   {
+    "parent_id": "gpm-strachey-1965-1965",
+    "name": "The SAP assembler and its macro facility as the standing tradition (Bell Labs / SHARE, 1956-59)",
+    "reason": "mediated_via: Eastwood & McIlroy, Macro compiler modification of SAP (1959)",
+    "at": "2026-12-01T09:45:10+00:00",
+    "mediated_via": "Eastwood & McIlroy, Macro compiler modification of SAP (1959)"
+   },
+   {
+    "parent_id": "gpm-strachey-1965-1965",
+    "name": "Perlis's proposal that the macro language be independent of the language processed (1950s)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T09:45:10+00:00"
+   },
+   {
+    "parent_id": "gpm-strachey-1965-1965",
+    "name": "Barnet, Macro-directive approach to high speed computing (1959)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T09:45:10+00:00"
+   },
+   {
+    "parent_id": "gpm-strachey-1965-1965",
+    "name": "Strachey & Wilkes, 'Some proposals for improving the efficiency of ALGOL 60' (1961)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T09:45:10+00:00"
+   },
+   {
+    "parent_id": "gpm-strachey-1965-1965",
+    "name": "Greenwald, Handling of macro instructions (1959)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T09:45:10+00:00"
+   },
+   {
+    "parent_id": "gpm-strachey-1965-1965",
+    "name": "McIlroy's program-coupling memo (the garden-hose memo, 1964)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T09:45:10+00:00"
+   },
+   {
+    "parent_id": "gpm-strachey-1965-1965",
+    "name": "Wilkes, Wheeler & Gill, The Preparation of Programs for an Electronic Digital Computer (1951)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T09:45:10+00:00"
    }
   ]
  },
@@ -52266,7 +52328,7 @@
    "prior_state": "Hand-written per-machine compilers; macro processors too weak to carry a compiler's code generation.",
    "status": "provisional",
    "depth": 12,
-   "expanded": false,
+   "expanded": true,
    "priority": 5.0,
    "sources": [
     {
@@ -461083,6 +461145,444 @@
       }
      },
      "similarity": 0.8469,
+     "note": "gray-zone band 0.80-0.92; adjudicate SAME / DIFFERENT / SUBTYPE"
+    }
+   ],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "gpm-strachey-1965-1965": {
+   "raw_candidates": [
+    {
+     "name": "McIlroy, Macro instruction extensions of compiler languages (CACM, 1960)",
+     "year": 1960,
+     "domain": "compiler construction",
+     "lens": "L2",
+     "causal_claim": "The founding statement of the general-macro programme the parent realises: McIlroy's 1960 CACM paper showed macroinstruction compilers built from a small set of functions 'can be made extremely powerful' - conditional assembly, nested definitions, macros defining macros, parenthetical notation - making a compiler accept 'very general extensions to its ground language'. The standard histories run the lineage McIlroy 1960 -> GPM 1965 -> M6 -> m4 (GNU m4 manual history; Brown's survey lineage). Filed as the ancestor-generalised case and this expansion's most contestable filing: GPM takes the programme to its pure form (a language-independent string processor, substitution allowed anywhere, recursion and conditionals from a single stack). The verdict prices whether the documented programme descent amounts to consumption of a mechanism: no document assembled shows Strachey using McIlroy's specific construction (function-set macroinstruction compilers, parenthetical notation), GPM's stack-evaluated unrestricted substitution is a different mechanism documented as designed for the CPL compiler, and the parent paper's text was not obtained this session - the verdict is priced fail-closed on the documents with a re-hearing condition keyed to the paper's text.",
+     "source_title": "McIlroy, Macro instruction extensions of compiler languages, CACM 3(4) (1960); GNU m4 manual, History; Strachey 1965 abstract",
+     "source_url": "https://www.gnu.org/software/m4/manual/html_node/History.html",
+     "type": "method",
+     "definition": "M. Douglas McIlroy's 1960 CACM paper: macroinstruction compilers constructed from a small set of functions, with conditional assembly, nested definitions and parenthetical notation, making a compiler accept very general extensions to its ground language - the founding statement of the general-purpose macro idea."
+    },
+    {
+     "name": "CPL (Barron et al., 1963)",
+     "year": 1963,
+     "domain": "compiler construction",
+     "lens": "L4",
+     "causal_claim": "The commissioning artefact: per Richards's genealogy (the parent's stored record), Strachey designed GPM so that the CPL compiler, written in a subset of CPL, could be hand-coded as macro calls - GPM is in effect the assembly language of the abstract stack machine that compiler targeted, for EDSAC 2 and Atlas; and Part 2 of the GPM paper describes its implementation by a CPL program. Filed as the demand/commissioning case: CPL supplies the problem (one compiler, two machines), the customer, and the description language - demand documents price the problem, they don't supply the mechanism; the macrogenerator's substitution machinery is not CPL's. The CPL node's own records (admitted at BCPL 6.0 etc.) stand untouched.",
+     "source_title": "Barron et al., The main features of CPL (1963); Richards, How BCPL evolved from CPL (2011); Strachey 1965, Part 2",
+     "source_url": "https://www.cl.cam.ac.uk/~mr10/cpl2bcpl.pdf",
+     "type": "language",
+     "definition": "CPL (Combined Programming Language, Barron et al., 1963): the Cambridge/London language whose compiler project commissioned GPM - the compiler was written in a CPL subset and hand-coded as GPM macro calls forming an abstract stack machine."
+    },
+    {
+     "name": "Eastwood & McIlroy, Macro compiler modification of SAP (1959)",
+     "year": 1959,
+     "domain": "compiler construction",
+     "lens": "L1",
+     "causal_claim": "The working component the 1960 statement generalised: Eastwood & McIlroy's 1959 Bell Labs memo modified the SAP assembler with a macro compiler - cited as reference [3] in McIlroy's 1960 paper, whose general theory was drawn from this working artefact. Filed as the component-incorporated case, priced MEDIATED via the 1960 paper: whatever of the SAP macro compiler reaches any later general macro system travels through the published 1960 generalisation, its cited final link - exactly the disposition this same candidate received at the garden-hose memo's expansion (mediated via McIlroy 1960), whose record stands.",
+     "source_title": "Eastwood & McIlroy, Macro compiler modification of SAP, Bell Telephone Laboratories Computation Center (1959), cited in McIlroy 1960 [3]",
+     "source_url": "https://dl.acm.org/doi/abs/10.1145/367177.367223",
+     "type": "method",
+     "definition": "D. E. Eastwood and M. D. McIlroy's 1959 modification of the SAP assembler with a macro compiler - the working Bell Labs artefact from which McIlroy's 1960 general theory of macro extensions was drawn."
+    },
+    {
+     "name": "The SAP assembler and its macro facility as the standing tradition (Bell Labs / SHARE, 1956-59)",
+     "year": 1956,
+     "domain": "compiler construction",
+     "lens": "L3",
+     "causal_claim": "The tradition stratum beneath the 1959 papers: SAP (the SHARE Assembly Program for the IBM 70x line) and its macro facility were the standing form of assembler macros - named sequences expanded at assembly time - from which the Bell Labs work departed. Filed as the tradition case, priced MEDIATED via Eastwood & McIlroy 1959 (the chain is carried by its cited links), agreeing with this tradition's disposition at the McIlroy 1960 expansion (mediated via Eastwood & McIlroy 1959), whose record stands.",
+     "source_title": "The SAP assembler tradition (SHARE, 1956-59); priced at the McIlroy 1960 expansion, mediated via Eastwood & McIlroy 1959",
+     "source_url": "https://en.wikipedia.org/wiki/SHARE_Operating_System",
+     "type": "method",
+     "definition": "The SAP (SHARE Assembly Program) assembler and its macro facility, 1956-59: the standing assembler-macro tradition - named instruction sequences expanded at assembly time - that the Bell Labs macro work of 1959-60 generalised."
+    },
+    {
+     "name": "Perlis's proposal that the macro language be independent of the language processed (1950s)",
+     "year": 1950,
+     "domain": "compiler construction",
+     "lens": "L4",
+     "causal_claim": "The programme statement the parent's name realises: per the GNU m4 history, 'In the 1950s Alan Perlis suggested that the macro language be independent of the language being processed' - the desideratum GPM ('General Purpose Macrogenerator') embodies as a language-independent string processor. Filed as the problem-posed / programme case: a suggestion names the goal, not the mechanism, and no document routes Strachey's design through Perlis's suggestion specifically (it was in the air of the macro literature McIlroy 1960 codified). Rejected at the McIlroy 1960 edge; that record stands. Scout year 1950 marks the decade of the suggestion (no single dated artefact exists); the dating is a census convention, recorded here, not a claim about a 1950 paper.",
+     "source_title": "Perlis's 1950s suggestion, per GNU m4 manual, History; rejected at the McIlroy 1960 expansion",
+     "source_url": "https://www.gnu.org/software/m4/manual/html_node/History.html",
+     "type": "theory",
+     "definition": "Alan Perlis's 1950s proposal that a macro language should be independent of the language it processes - the programme statement of the general-purpose macro idea, realised in name and design by GPM a decade later."
+    },
+    {
+     "name": "Barnet, Macro-directive approach to high speed computing (1959)",
+     "year": 1959,
+     "domain": "compiler construction",
+     "lens": "L3",
+     "causal_claim": "An independent contemporary proposal: Barnet's 1959 MIT macro-directive approach to high-speed computing - cited as reference [1] in McIlroy's 1960 paper. Filed as the tradition/parallel case: an independent proposal in the same 1959 stratum, with no documented route to Strachey's Cambridge/Project MAC work. Its dispositions elsewhere (mediated via McIlroy 1960 at the garden-hose edge; plain rejection at the McIlroy 1960 edge) stand for their edges; here it is priced on its own documents as a parallel proposal.",
+     "source_title": "Barnet, Macro-directive approach to high speed computing, MIT Solid State Physics Research Group (1959), cited in McIlroy 1960 [1]",
+     "source_url": "https://dl.acm.org/doi/abs/10.1145/367177.367223",
+     "type": "method",
+     "definition": "M. P. Barnet's 1959 macro-directive approach to high speed computing (MIT): an independent proposal for macro directives in scientific computation, part of the 1959 stratum McIlroy's 1960 paper surveyed."
+    },
+    {
+     "name": "Greenwald, Handling of macro instructions (1959)",
+     "year": 1959,
+     "domain": "compiler construction",
+     "lens": "L3",
+     "causal_claim": "The practice note of the assembler-macro era: Greenwald's 1959 CACM note on handling macro instructions - cited as reference [4] in McIlroy's 1960 paper. Filed as the practice/tradition case: it documents the standing assembler practice the general-macro programme departed from; it supplies no part of a general string processor's mechanism. Rejected at the McIlroy 1960 edge; that record stands.",
+     "source_title": "Greenwald, Handling of macro instructions, CACM 2(11) (1959), cited in McIlroy 1960 [4]",
+     "source_url": "https://dl.acm.org/doi/abs/10.1145/367177.367223",
+     "type": "method",
+     "definition": "I. D. Greenwald's 1959 CACM note on the handling of macro instructions in assemblers - the era's practice record for assembler macros."
+    },
+    {
+     "name": "Strachey & Wilkes, 'Some proposals for improving the efficiency of ALGOL 60' (1961)",
+     "year": 1961,
+     "domain": "compiler construction",
+     "lens": "L20",
+     "causal_claim": "The parent author's own prior compiler work: Strachey & Wilkes 1961 addressed ALGOL 60 implementation efficiency at Cambridge. Filed as the creator-lineage case: a different problem (code efficiency for ALGOL) with no macro mechanism; nothing in it is consumed by a general macrogenerator's design. The node's admission at the CPL edge (3.0) stands untouched.",
+     "source_title": "Strachey & Wilkes, Some proposals for improving the efficiency of ALGOL 60 (1961)",
+     "source_url": "https://en.wikipedia.org/wiki/Christopher_Strachey",
+     "type": "method",
+     "definition": "Christopher Strachey and Maurice Wilkes's 1961 proposals for improving the efficiency of ALGOL 60 implementations - the parent author's prior compiler-construction work at Cambridge."
+    },
+    {
+     "name": "McIlroy's program-coupling memo (the garden-hose memo, 1964)",
+     "year": 1964,
+     "domain": "compiler construction",
+     "lens": "L19",
+     "causal_claim": "The McIlroy neighbourhood's second node, filed for its own edge-scoped price: McIlroy's 1964 garden-hose memo proposed coupling programs like sections of garden hose - the coupling idea that later became Unix pipes. Filed as the cross-line case: program coupling is a different mechanism from text macro generation, GPM's documented commission and design (CPL compiler, single-stack substitution) owe it nothing, and no document routes Strachey's 1965 design through a 1964 Bell Labs internal memo. The node's verified status and its edges stand untouched.",
+     "source_title": "McIlroy, program-coupling memo (1964); the node's stored record",
+     "source_url": "https://en.wikipedia.org/wiki/Douglas_McIlroy",
+     "type": "method",
+     "definition": "M. Douglas McIlroy's 1964 memo proposing that programs be coupled like sections of garden hose - the program-coupling (pipes) concept, from the same Bell Labs milieu as the 1960 macro paper but a different mechanism."
+    },
+    {
+     "name": "Wilkes, Wheeler & Gill, The Preparation of Programs for an Electronic Digital Computer (1951)",
+     "year": 1951,
+     "domain": "compiler construction",
+     "lens": "L3",
+     "causal_claim": "The Cambridge formation tradition: Wilkes, Wheeler & Gill's 1951 book codified EDSAC programming - subroutines, assembly, interpretive routines - the tradition Strachey (an EDSAC-era Cambridge figure, Wilkes's collaborator) was formed in and in which the CPL project sat. Filed as the tradition/formation case: it supplies the milieu and the assembly culture, at two removes from a 1965 string processor's mechanism.",
+     "source_title": "Wilkes, Wheeler & Gill, The Preparation of Programs for an Electronic Digital Computer (1951)",
+     "source_url": "https://en.wikipedia.org/wiki/EDSAC",
+     "type": "method",
+     "definition": "Maurice Wilkes, David Wheeler and Stanley Gill's 1951 book: the codification of EDSAC program preparation - subroutines, assembly and interpretive routines - the Cambridge programming tradition in which Strachey was formed."
+    },
+    {
+     "name": "TMG (McClure, 1965)",
+     "year": 1965,
+     "domain": "compiler construction",
+     "lens": "L6",
+     "causal_claim": "FILED FOR THE YEAR-BOUND RECORD ONLY: TMG (McClure, 1965), the contemporary compiler-compiler, is SAME-YEAR with the parent (1965), so resolve's year bound is expected to drop it on the record (filed deliberately, logged, never re-dated). No verdict is written for it at this parent; TMG's own node and edges stand untouched.",
+     "source_title": "McClure, TMG - a syntax-directed compiler writing system (1965); the node's stored record",
+     "source_url": "https://en.wikipedia.org/wiki/TMG_(language)",
+     "type": "method",
+     "definition": "Robert McClure's TMG (1965): a syntax-directed compiler-writing system - the contemporary of GPM in the compiler-construction arena, filed only to be dropped by the year bound (same year, 1965)."
+    }
+   ],
+   "resolution": {
+    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+    "distinct": [
+     {
+      "cand_id": "mcilroy-macro-instruction-extensions-of-compiler-languages-c-1960",
+      "candidate": {
+       "name": "McIlroy, Macro instruction extensions of compiler languages (CACM, 1960)",
+       "year": 1960,
+       "domain": "compiler construction",
+       "lens": "L2",
+       "causal_claim": "The founding statement of the general-macro programme the parent realises: McIlroy's 1960 CACM paper showed macroinstruction compilers built from a small set of functions 'can be made extremely powerful' - conditional assembly, nested definitions, macros defining macros, parenthetical notation - making a compiler accept 'very general extensions to its ground language'. The standard histories run the lineage McIlroy 1960 -> GPM 1965 -> M6 -> m4 (GNU m4 manual history; Brown's survey lineage). Filed as the ancestor-generalised case and this expansion's most contestable filing: GPM takes the programme to its pure form (a language-independent string processor, substitution allowed anywhere, recursion and conditionals from a single stack). The verdict prices whether the documented programme descent amounts to consumption of a mechanism: no document assembled shows Strachey using McIlroy's specific construction (function-set macroinstruction compilers, parenthetical notation), GPM's stack-evaluated unrestricted substitution is a different mechanism documented as designed for the CPL compiler, and the parent paper's text was not obtained this session - the verdict is priced fail-closed on the documents with a re-hearing condition keyed to the paper's text.",
+       "source_title": "McIlroy, Macro instruction extensions of compiler languages, CACM 3(4) (1960); GNU m4 manual, History; Strachey 1965 abstract",
+       "source_url": "https://www.gnu.org/software/m4/manual/html_node/History.html",
+       "type": "method",
+       "definition": "M. Douglas McIlroy's 1960 CACM paper: macroinstruction compilers constructed from a small set of functions, with conditional assembly, nested definitions and parenthetical notation, making a compiler accept very general extensions to its ground language - the founding statement of the general-purpose macro idea."
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "McIlroy, Macro instruction extensions of compiler languages (CACM, 1960)"
+      ],
+      "matched_node_id": "mcilroy-macro-instruction-extensions-of-compiler-languages-c-1960",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "cpl-barron-et-al-1963-1963",
+      "candidate": {
+       "name": "CPL (Barron et al., 1963)",
+       "year": 1963,
+       "domain": "compiler construction",
+       "lens": "L4",
+       "causal_claim": "The commissioning artefact: per Richards's genealogy (the parent's stored record), Strachey designed GPM so that the CPL compiler, written in a subset of CPL, could be hand-coded as macro calls - GPM is in effect the assembly language of the abstract stack machine that compiler targeted, for EDSAC 2 and Atlas; and Part 2 of the GPM paper describes its implementation by a CPL program. Filed as the demand/commissioning case: CPL supplies the problem (one compiler, two machines), the customer, and the description language - demand documents price the problem, they don't supply the mechanism; the macrogenerator's substitution machinery is not CPL's. The CPL node's own records (admitted at BCPL 6.0 etc.) stand untouched.",
+       "source_title": "Barron et al., The main features of CPL (1963); Richards, How BCPL evolved from CPL (2011); Strachey 1965, Part 2",
+       "source_url": "https://www.cl.cam.ac.uk/~mr10/cpl2bcpl.pdf",
+       "type": "language",
+       "definition": "CPL (Combined Programming Language, Barron et al., 1963): the Cambridge/London language whose compiler project commissioned GPM - the compiler was written in a CPL subset and hand-coded as GPM macro calls forming an abstract stack machine."
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "CPL (Barron et al., 1963)"
+      ],
+      "matched_node_id": "cpl-barron-et-al-1963-1963",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "eastwood-mcilroy-macro-compiler-modification-of-sap-1959-1959",
+      "candidate": {
+       "name": "Eastwood & McIlroy, Macro compiler modification of SAP (1959)",
+       "year": 1959,
+       "domain": "compiler construction",
+       "lens": "L1",
+       "causal_claim": "The working component the 1960 statement generalised: Eastwood & McIlroy's 1959 Bell Labs memo modified the SAP assembler with a macro compiler - cited as reference [3] in McIlroy's 1960 paper, whose general theory was drawn from this working artefact. Filed as the component-incorporated case, priced MEDIATED via the 1960 paper: whatever of the SAP macro compiler reaches any later general macro system travels through the published 1960 generalisation, its cited final link - exactly the disposition this same candidate received at the garden-hose memo's expansion (mediated via McIlroy 1960), whose record stands.",
+       "source_title": "Eastwood & McIlroy, Macro compiler modification of SAP, Bell Telephone Laboratories Computation Center (1959), cited in McIlroy 1960 [3]",
+       "source_url": "https://dl.acm.org/doi/abs/10.1145/367177.367223",
+       "type": "method",
+       "definition": "D. E. Eastwood and M. D. McIlroy's 1959 modification of the SAP assembler with a macro compiler - the working Bell Labs artefact from which McIlroy's 1960 general theory of macro extensions was drawn."
+      },
+      "members": [
+       2
+      ],
+      "member_names": [
+       "Eastwood & McIlroy, Macro compiler modification of SAP (1959)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "the-sap-assembler-and-its-macro-facility-as-the-standing-tra-1956",
+      "candidate": {
+       "name": "The SAP assembler and its macro facility as the standing tradition (Bell Labs / SHARE, 1956-59)",
+       "year": 1956,
+       "domain": "compiler construction",
+       "lens": "L3",
+       "causal_claim": "The tradition stratum beneath the 1959 papers: SAP (the SHARE Assembly Program for the IBM 70x line) and its macro facility were the standing form of assembler macros - named sequences expanded at assembly time - from which the Bell Labs work departed. Filed as the tradition case, priced MEDIATED via Eastwood & McIlroy 1959 (the chain is carried by its cited links), agreeing with this tradition's disposition at the McIlroy 1960 expansion (mediated via Eastwood & McIlroy 1959), whose record stands.",
+       "source_title": "The SAP assembler tradition (SHARE, 1956-59); priced at the McIlroy 1960 expansion, mediated via Eastwood & McIlroy 1959",
+       "source_url": "https://en.wikipedia.org/wiki/SHARE_Operating_System",
+       "type": "method",
+       "definition": "The SAP (SHARE Assembly Program) assembler and its macro facility, 1956-59: the standing assembler-macro tradition - named instruction sequences expanded at assembly time - that the Bell Labs macro work of 1959-60 generalised."
+      },
+      "members": [
+       3
+      ],
+      "member_names": [
+       "The SAP assembler and its macro facility as the standing tradition (Bell Labs / SHARE, 1956-59)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "perlis-s-proposal-that-the-macro-language-be-independent-of-1950",
+      "candidate": {
+       "name": "Perlis's proposal that the macro language be independent of the language processed (1950s)",
+       "year": 1950,
+       "domain": "compiler construction",
+       "lens": "L4",
+       "causal_claim": "The programme statement the parent's name realises: per the GNU m4 history, 'In the 1950s Alan Perlis suggested that the macro language be independent of the language being processed' - the desideratum GPM ('General Purpose Macrogenerator') embodies as a language-independent string processor. Filed as the problem-posed / programme case: a suggestion names the goal, not the mechanism, and no document routes Strachey's design through Perlis's suggestion specifically (it was in the air of the macro literature McIlroy 1960 codified). Rejected at the McIlroy 1960 edge; that record stands. Scout year 1950 marks the decade of the suggestion (no single dated artefact exists); the dating is a census convention, recorded here, not a claim about a 1950 paper.",
+       "source_title": "Perlis's 1950s suggestion, per GNU m4 manual, History; rejected at the McIlroy 1960 expansion",
+       "source_url": "https://www.gnu.org/software/m4/manual/html_node/History.html",
+       "type": "theory",
+       "definition": "Alan Perlis's 1950s proposal that a macro language should be independent of the language it processes - the programme statement of the general-purpose macro idea, realised in name and design by GPM a decade later."
+      },
+      "members": [
+       4
+      ],
+      "member_names": [
+       "Perlis's proposal that the macro language be independent of the language processed (1950s)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "barnet-macro-directive-approach-to-high-speed-computing-1959-1959",
+      "candidate": {
+       "name": "Barnet, Macro-directive approach to high speed computing (1959)",
+       "year": 1959,
+       "domain": "compiler construction",
+       "lens": "L3",
+       "causal_claim": "An independent contemporary proposal: Barnet's 1959 MIT macro-directive approach to high-speed computing - cited as reference [1] in McIlroy's 1960 paper. Filed as the tradition/parallel case: an independent proposal in the same 1959 stratum, with no documented route to Strachey's Cambridge/Project MAC work. Its dispositions elsewhere (mediated via McIlroy 1960 at the garden-hose edge; plain rejection at the McIlroy 1960 edge) stand for their edges; here it is priced on its own documents as a parallel proposal.",
+       "source_title": "Barnet, Macro-directive approach to high speed computing, MIT Solid State Physics Research Group (1959), cited in McIlroy 1960 [1]",
+       "source_url": "https://dl.acm.org/doi/abs/10.1145/367177.367223",
+       "type": "method",
+       "definition": "M. P. Barnet's 1959 macro-directive approach to high speed computing (MIT): an independent proposal for macro directives in scientific computation, part of the 1959 stratum McIlroy's 1960 paper surveyed."
+      },
+      "members": [
+       5
+      ],
+      "member_names": [
+       "Barnet, Macro-directive approach to high speed computing (1959)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "greenwald-handling-of-macro-instructions-1959-1959",
+      "candidate": {
+       "name": "Greenwald, Handling of macro instructions (1959)",
+       "year": 1959,
+       "domain": "compiler construction",
+       "lens": "L3",
+       "causal_claim": "The practice note of the assembler-macro era: Greenwald's 1959 CACM note on handling macro instructions - cited as reference [4] in McIlroy's 1960 paper. Filed as the practice/tradition case: it documents the standing assembler practice the general-macro programme departed from; it supplies no part of a general string processor's mechanism. Rejected at the McIlroy 1960 edge; that record stands.",
+       "source_title": "Greenwald, Handling of macro instructions, CACM 2(11) (1959), cited in McIlroy 1960 [4]",
+       "source_url": "https://dl.acm.org/doi/abs/10.1145/367177.367223",
+       "type": "method",
+       "definition": "I. D. Greenwald's 1959 CACM note on the handling of macro instructions in assemblers - the era's practice record for assembler macros."
+      },
+      "members": [
+       6
+      ],
+      "member_names": [
+       "Greenwald, Handling of macro instructions (1959)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "strachey-wilkes-some-proposals-for-improving-the-efficiency-1961",
+      "candidate": {
+       "name": "Strachey & Wilkes, 'Some proposals for improving the efficiency of ALGOL 60' (1961)",
+       "year": 1961,
+       "domain": "compiler construction",
+       "lens": "L20",
+       "causal_claim": "The parent author's own prior compiler work: Strachey & Wilkes 1961 addressed ALGOL 60 implementation efficiency at Cambridge. Filed as the creator-lineage case: a different problem (code efficiency for ALGOL) with no macro mechanism; nothing in it is consumed by a general macrogenerator's design. The node's admission at the CPL edge (3.0) stands untouched.",
+       "source_title": "Strachey & Wilkes, Some proposals for improving the efficiency of ALGOL 60 (1961)",
+       "source_url": "https://en.wikipedia.org/wiki/Christopher_Strachey",
+       "type": "method",
+       "definition": "Christopher Strachey and Maurice Wilkes's 1961 proposals for improving the efficiency of ALGOL 60 implementations - the parent author's prior compiler-construction work at Cambridge."
+      },
+      "members": [
+       7
+      ],
+      "member_names": [
+       "Strachey & Wilkes, 'Some proposals for improving the efficiency of ALGOL 60' (1961)"
+      ],
+      "matched_node_id": "strachey-wilkes-some-proposals-for-improving-the-efficiency-1961",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "mcilroy-s-program-coupling-memo-the-garden-hose-memo-1964-1964",
+      "candidate": {
+       "name": "McIlroy's program-coupling memo (the garden-hose memo, 1964)",
+       "year": 1964,
+       "domain": "compiler construction",
+       "lens": "L19",
+       "causal_claim": "The McIlroy neighbourhood's second node, filed for its own edge-scoped price: McIlroy's 1964 garden-hose memo proposed coupling programs like sections of garden hose - the coupling idea that later became Unix pipes. Filed as the cross-line case: program coupling is a different mechanism from text macro generation, GPM's documented commission and design (CPL compiler, single-stack substitution) owe it nothing, and no document routes Strachey's 1965 design through a 1964 Bell Labs internal memo. The node's verified status and its edges stand untouched.",
+       "source_title": "McIlroy, program-coupling memo (1964); the node's stored record",
+       "source_url": "https://en.wikipedia.org/wiki/Douglas_McIlroy",
+       "type": "method",
+       "definition": "M. Douglas McIlroy's 1964 memo proposing that programs be coupled like sections of garden hose - the program-coupling (pipes) concept, from the same Bell Labs milieu as the 1960 macro paper but a different mechanism."
+      },
+      "members": [
+       8
+      ],
+      "member_names": [
+       "McIlroy's program-coupling memo (the garden-hose memo, 1964)"
+      ],
+      "matched_node_id": "mcilroy-s-program-coupling-memo-the-garden-hose-memo-1964-1964",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "wilkes-wheeler-gill-the-preparation-of-programs-for-an-elect-1951",
+      "candidate": {
+       "name": "Wilkes, Wheeler & Gill, The Preparation of Programs for an Electronic Digital Computer (1951)",
+       "year": 1951,
+       "domain": "compiler construction",
+       "lens": "L3",
+       "causal_claim": "The Cambridge formation tradition: Wilkes, Wheeler & Gill's 1951 book codified EDSAC programming - subroutines, assembly, interpretive routines - the tradition Strachey (an EDSAC-era Cambridge figure, Wilkes's collaborator) was formed in and in which the CPL project sat. Filed as the tradition/formation case: it supplies the milieu and the assembly culture, at two removes from a 1965 string processor's mechanism.",
+       "source_title": "Wilkes, Wheeler & Gill, The Preparation of Programs for an Electronic Digital Computer (1951)",
+       "source_url": "https://en.wikipedia.org/wiki/EDSAC",
+       "type": "method",
+       "definition": "Maurice Wilkes, David Wheeler and Stanley Gill's 1951 book: the codification of EDSAC program preparation - subroutines, assembly and interpretive routines - the Cambridge programming tradition in which Strachey was formed."
+      },
+      "members": [
+       9
+      ],
+      "member_names": [
+       "Wilkes, Wheeler & Gill, The Preparation of Programs for an Electronic Digital Computer (1951)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [
+     {
+      "pair_id": "cand-node:7:algol-60-1960",
+      "kind": "cand-node",
+      "a": {
+       "cand_index": 7,
+       "card": {
+        "name": "Strachey & Wilkes, 'Some proposals for improving the efficiency of ALGOL 60' (1961)",
+        "aliases": [],
+        "year": 1961,
+        "domain": "compiler construction",
+        "type": "method",
+        "definition": "Christopher Strachey and Maurice Wilkes's 1961 proposals for improving the efficiency of ALGOL 60 implementations - the parent author's prior compiler-construction work at Cambridge.",
+        "wikidata": null
+       }
+      },
+      "b": {
+       "node_id": "algol-60-1960",
+       "card": {
+        "name": "ALGOL 60",
+        "aliases": [
+         "ALGOL 60 (1960)"
+        ],
+        "year": 1960,
+        "domain": "programming languages",
+        "type": "method",
+        "definition": "The algorithmic language of the 1960 Revised Report (Naur et al.), whose block structure made lexical scoping the discipline of an implemented language - the example from which, per the record, Sussman imported lexical scoping into Lisp.",
+        "wikidata": null
+       }
+      },
+      "similarity": 0.5348,
+      "note": "gray-zone band 0.80-0.92; adjudicate SAME / DIFFERENT / SUBTYPE"
+     }
+    ],
+    "auto_merges": [],
+    "dropped": [
+     {
+      "candidate": {
+       "name": "TMG (McClure, 1965)",
+       "year": 1965,
+       "domain": "compiler construction",
+       "lens": "L6",
+       "causal_claim": "FILED FOR THE YEAR-BOUND RECORD ONLY: TMG (McClure, 1965), the contemporary compiler-compiler, is SAME-YEAR with the parent (1965), so resolve's year bound is expected to drop it on the record (filed deliberately, logged, never re-dated). No verdict is written for it at this parent; TMG's own node and edges stand untouched.",
+       "source_title": "McClure, TMG - a syntax-directed compiler writing system (1965); the node's stored record",
+       "source_url": "https://en.wikipedia.org/wiki/TMG_(language)",
+       "type": "method",
+       "definition": "Robert McClure's TMG (1965): a syntax-directed compiler-writing system - the contemporary of GPM in the compiler-construction arena, filed only to be dropped by the year bound (same year, 1965)."
+      },
+      "reason": "dated on/after parent year 1965"
+     }
+    ],
+    "prefiltered": []
+   },
+   "judge_queue": [
+    {
+     "pair_id": "cand-node:7:algol-60-1960",
+     "kind": "cand-node",
+     "a": {
+      "cand_index": 7,
+      "card": {
+       "name": "Strachey & Wilkes, 'Some proposals for improving the efficiency of ALGOL 60' (1961)",
+       "aliases": [],
+       "year": 1961,
+       "domain": "compiler construction",
+       "type": "method",
+       "definition": "Christopher Strachey and Maurice Wilkes's 1961 proposals for improving the efficiency of ALGOL 60 implementations - the parent author's prior compiler-construction work at Cambridge.",
+       "wikidata": null
+      }
+     },
+     "b": {
+      "node_id": "algol-60-1960",
+      "card": {
+       "name": "ALGOL 60",
+       "aliases": [
+        "ALGOL 60 (1960)"
+       ],
+       "year": 1960,
+       "domain": "programming languages",
+       "type": "method",
+       "definition": "The algorithmic language of the 1960 Revised Report (Naur et al.), whose block structure made lexical scoping the discipline of an implemented language - the example from which, per the record, Sussman imported lexical scoping into Lisp.",
+       "wikidata": null
+      }
+     },
+     "similarity": 0.5348,
      "note": "gray-zone band 0.80-0.92; adjudicate SAME / DIFFERENT / SUBTYPE"
     }
    ],
