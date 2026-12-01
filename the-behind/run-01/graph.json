@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-01T12:51:50+00:00",
-  "expansions_done": 324,
-  "raw_candidates_seen": 10534,
+  "updated_at": "2026-12-01T13:09:39+00:00",
+  "expansions_done": 325,
+  "raw_candidates_seen": 10543,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -44231,6 +44231,49 @@
     "name": "Dietterich & Buchanan, The role of the critic in learning systems (1981)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-01T12:51:40+00:00"
+   },
+   {
+    "parent_id": "classes-versus-prototypes-in-object-oriented-languages-borni-1986",
+    "name": "Multiple inheritance in Smalltalk-80 (Borning & Ingalls, 1982)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T13:09:15+00:00"
+   },
+   {
+    "parent_id": "classes-versus-prototypes-in-object-oriented-languages-borni-1986",
+    "name": "Smalltalk-76",
+    "reason": "mediated_via: Smalltalk-80 (Goldberg & Robson)",
+    "at": "2026-12-01T13:09:15+00:00",
+    "mediated_via": "Smalltalk-80 (Goldberg & Robson)"
+   },
+   {
+    "parent_id": "classes-versus-prototypes-in-object-oriented-languages-borni-1986",
+    "name": "Simula 67",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T13:09:15+00:00"
+   },
+   {
+    "parent_id": "classes-versus-prototypes-in-object-oriented-languages-borni-1986",
+    "name": "Act 1 (Lieberman, 1981)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T13:09:15+00:00"
+   },
+   {
+    "parent_id": "classes-versus-prototypes-in-object-oriented-languages-borni-1986",
+    "name": "Programming by Rehearsal (Gould & Finzer, 1984)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T13:09:15+00:00"
+   },
+   {
+    "parent_id": "classes-versus-prototypes-in-object-oriented-languages-borni-1986",
+    "name": "Biggertalk (Gullichsen, 1985)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T13:09:15+00:00"
+   },
+   {
+    "parent_id": "classes-versus-prototypes-in-object-oriented-languages-borni-1986",
+    "name": "Fikes & Kehler, The role of frame-based reasoning in representation (1985)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T13:09:15+00:00"
    }
   ]
  },
@@ -47042,6 +47085,10 @@
     {
      "title": "ARK reference list (OpenAlex) + VPL survey + Ungar & Smith retrospective",
      "url": "https://api.openalex.org/works/doi:10.1109%2FMCG.1987.277078"
+    },
+    {
+     "title": "Borning, 'Classes Versus Prototypes in Object-Oriented Languages', Proc. ACM/IEEE Fall Joint Computer Conference, Dallas, Nov 1986, pp. 36-40 - primary text read in full this session (grounding_s158/grounding_exp325.md): abstract; secs. 1-5; acknowledgments; references [1]-[16] eyeball-checked",
+     "url": "https://constraints.cs.washington.edu/object-oriented/fjcc-86.pdf"
     }
    ],
    "verification": {
@@ -47123,7 +47170,7 @@
    "prior_state": "Class complexity as unexamined folklore inside the Smalltalk community.",
    "status": "provisional",
    "depth": 5,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.5,
    "sources": [
     {
@@ -57832,6 +57879,35 @@
    },
    "merged_into": null,
    "created_at": "2026-12-01T12:51:40+00:00"
+  },
+  "thinglab-borning-1979-1979": {
+   "id": "thinglab-borning-1979-1979",
+   "name": "ThingLab (Borning, 1979)",
+   "aliases": [],
+   "year": 1979,
+   "domain": "programming languages",
+   "type": "system",
+   "definition": "ThingLab (Borning, 1979): the constraint-oriented simulation laboratory - a Smalltalk-based system in which a model is built from objects connected by constraints (relations that must hold, maintained automatically by constraint satisfaction), Borning's Stanford PhD thesis (1979; Xerox PARC SSL-79-3) and TOPLAS paper (1981).",
+   "bottleneck": "Before ThingLab (1979), a simulation's objects could not be kept consistent by declared relations: models were procedures, and when one quantity changed, every dependent quantity had to be updated by hand-written code.",
+   "leap": "ThingLab (Borning, 1979): the constraint-oriented simulation laboratory - models built from objects connected by constraints, relations that must hold and are maintained automatically by the system's constraint satisfaction, inside a Smalltalk-based graphical environment (Stanford PhD thesis 1979; TOPLAS 1981).",
+   "prior_state": "Simulation as hand-written procedural code over Smalltalk objects, with consistency maintained manually.",
+   "status": "provisional",
+   "depth": 6,
+   "expanded": false,
+   "priority": 4.5,
+   "sources": [
+    {
+     "title": "Borning, 'Classes Versus Prototypes in Object-Oriented Languages', Proc. ACM/IEEE Fall Joint Computer Conference, Dallas, Nov 1986, pp. 36-40 - primary text read in full this session (grounding_s158/grounding_exp325.md): abstract; secs. 1-5; acknowledgments; references [1]-[16] eyeball-checked",
+     "url": "https://constraints.cs.washington.edu/object-oriented/fjcc-86.pdf"
+    }
+   ],
+   "verification": {
+    "outcome": "provisional",
+    "notes": "Admitted NEW at Borning, 'Classes Versus Prototypes in Object-Oriented Languages' (FJCC 1986) (session 158, exp-325), score 4.5, ancestor-modified, on the primary text read in full this session (grounding_s158/grounding_exp325.md). Basis: the paper's proposing section opens with an express derivation statement - 'Many of the ideas used here have arisen from the author's work on constraint-oriented languages and systems [1, 2, 3], where a constraint describes a relation that must hold' - where [1] is the ThingLab thesis (Stanford, March 1979; Xerox PARC SSL-79-3) and [2] its TOPLAS version (1981); and the paper's sec. 5 novelty accounting assigns its one claimed novelty to the transfer of exactly this apparatus: 'the idea of using constraints to establish and maintain inheritance relations does appear to be new' (the prototype idea itself being expressly conceded as not new). The descendant constraint is ThingLab's maintained relation specialized to field-names, behavior and protocol. Attacks run: (1) MULTIPLES attack - Lieberman's delegation paper (OOPSLA, Sept 1986) poses the same problem in the same year by a different mechanism: ANSWERED as a multiple on the problem, not on this channel - the parent's mechanism is constraints, not delegation, and its text assigns the constraint apparatus to [1][2]; Lieberman 1986 is in any case a same-year casualty at this parent (year bound), logged in the dry notes, never filed, never re-dated. (2) OWN-WORK attack - the candidate is the parent author's own earlier system: ANSWERED on the discrimination that ThingLab is a distinct artefact with a distinct claim (a simulation laboratory whose models are constraint networks over simulation quantities); it contains no inheritance, no prototypes-as-language-organization and no object taxonomy - the 1986 re-aiming is the parent's contribution, the ancestor-modified shape, priced in the grade. (3) MEDIATION attack - a route through Smalltalk-80 (constraints were implemented in the Smalltalk milieu; ThingLab is Smalltalk-based): FAILS as mediation - the constraint apparatus is Borning's own research programme carried by the author himself from his thesis to this paper; Smalltalk-80 is the shared substrate (admitted at this same expansion for the object model), not a conduit for the constraint idea, whose documentary channel is the sec. 2 derivation statement. (4) CONSISTENCY attack - ThingLab was rejected at the Self (1987) parent as mediated via this very paper: ANSWERED by edge-scoping and direction - at Self, the child's documents route the constraint-inheritance idea through Borning 1986 (the citable claim), so ThingLab screened behind its own descendant paper; at this parent the descent is one step and stated in the parent text itself. Both records stand. (5) DATE/DIRECTION: 1979 (thesis) and 1981 (TOPLAS) precede 1986; the flow is the author's own programme, thesis-ward to paper-ward. GAP, stated: ThingLab's thesis and TOPLAS texts were not re-read this session; the pricing rests on the parent paper's express derivation statement plus the standard, undisputed characterisation of ThingLab as a constraint-satisfaction system. Re-hearing condition for THIS edge: if the ThingLab thesis (SSL-79-3), read in full, is shown to contain no maintained-relation constraint apparatus over objects (the [1][2] systems being procedural simulation toolkits without constraint satisfaction), this edge's Q1/Q2 pricing re-opens. Edge stands, provisional.",
+    "at": "2026-12-01T13:09:39+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-01T13:09:15+00:00"
   }
  },
  "edges": [
@@ -116371,6 +116447,200 @@
     "counterfactual": "Remove BOXES and the parent loses its problem in operational form, its baseline architecture (state quantization, per-state credit assignment) and its stated design analogue (the boxes count behind the eligibility trace) - the paper spends a full section (VI) expounding the boxes system before presenting its own as that system's neuronlike implementation, and adopts its parameterization and box quantization wholesale. DISCRIMINATION from the FORTRAN-at-ALGOL shape (incumbent rejected 2.5): FORTRAN supplied no mechanism and was not re-implemented by its successor; BOXES is re-implemented section by section, its state representation is consumed verbatim in the parent's decoder, and its credit count is the named predecessor of the parent's credit mechanism. Ancestor-modified admission: the parent's leap replaces the boxes statistics with weights, traces and a TD critic - which is why the grade is 4.0, not higher. Cross-reference: BOXES's rejection at the Q-learning parent is edge-scoped (it is nowhere in that parent's derivation) and stands untouched.",
     "mediator": null,
     "evidence": "Introduction, secs. V, VI, VIII and acknowledgment of the 1983 paper (grounding_s157/grounding_exp324.md)."
+   }
+  },
+  {
+   "predecessor_id": "thinglab-borning-1979-1979",
+   "successor_id": "classes-versus-prototypes-in-object-oriented-languages-borni-1986",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "The parent's sec. 2 opens by assigning its apparatus to this source: 'Many of the ideas used here have arisen from the author's work on constraint-oriented languages and systems [1, 2, 3], where a constraint describes a relation that must hold.' The parent's impossibility - keeping a copied object's relations to its prototype maintained automatically, the group-updating role classes played - is solved in the proposal by exactly the ThingLab move: declare the relation (descendant) and let it hold. Without a prior maintained-relation apparatus there is nothing for the proposal's central mechanism to be made of.",
+     "source": "Borning, 'Classes Versus Prototypes in Object-Oriented Languages', Proc. ACM/IEEE Fall Joint Computer Conference, Nov 1986, pp. 36-40 - primary text read in full this session (grounding_s158/grounding_exp325.md): abstract; secs. 1-5; acknowledgments; references [1]-[16]",
+     "falsification": "dies if secs. [1][2]'s systems are shown to contain no maintained-relation mechanism (the thesis is the canonical constraint-satisfaction system of its era; the statement is about the author's own work and is priced as such)"
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "Generative on the paper's own novelty accounting: sec. 5 concedes 'The idea of prototypes is not new' but claims '(However, the idea of using constraints to establish and maintain inheritance relations does appear to be new.)' The new thing in the paper is the constraint transfer, and the constraint half of the transfer is this candidate.",
+     "source": "Borning, 'Classes Versus Prototypes in Object-Oriented Languages', Proc. ACM/IEEE Fall Joint Computer Conference, Nov 1986, pp. 36-40 - primary text read in full this session (grounding_s158/grounding_exp325.md): abstract; secs. 1-5; acknowledgments; references [1]-[16]",
+     "falsification": "see Q1"
+    },
+    "Q3": {
+     "verdict": "partial",
+     "evidence": "The same-year multiple exists (Lieberman's delegation, OOPSLA 1986, casualty-logged): the prototype organization had another documented route in the parent's own year, so the constraint route was not the only conceivable path to a prototype language - it is the path this paper's text documents.",
+     "source": "Borning, 'Classes Versus Prototypes in Object-Oriented Languages', Proc. ACM/IEEE Fall Joint Computer Conference, Nov 1986, pp. 36-40 - primary text read in full this session (grounding_s158/grounding_exp325.md): abstract; secs. 1-5; acknowledgments; references [1]-[16]",
+     "falsification": ""
+    },
+    "Q4": {
+     "verdict": "pass",
+     "evidence": "The candidate collapsed the design cost of the parent's mechanism: the inheritance constraints are a fixed, 'limited and straightforward to maintain' set precisely because the general machinery (what a maintained relation is, how satisfaction propagates updates) was already built and understood from ThingLab - the paper expressly notes 'a general-purpose constraint representation and satisfaction mechanism is not required', a saving only available to someone reusing the apparatus conceptually.",
+     "source": "Borning, 'Classes Versus Prototypes in Object-Oriented Languages', Proc. ACM/IEEE Fall Joint Computer Conference, Nov 1986, pp. 36-40 - primary text read in full this session (grounding_s158/grounding_exp325.md): abstract; secs. 1-5; acknowledgments; references [1]-[16]",
+     "falsification": "see Q1"
+    },
+    "Q5": {
+     "verdict": "partial",
+     "evidence": "Constraints reframed relatedness as observable, declared state: an object's relations to its prototype are explicit constraints one can inspect, rather than the hidden class-instance link - a reframing the parent's sec. 4 benefit list leans on ('sharing is regarded as simply an implementation technique').",
+     "source": "Borning, 'Classes Versus Prototypes in Object-Oriented Languages', Proc. ACM/IEEE Fall Joint Computer Conference, Nov 1986, pp. 36-40 - primary text read in full this session (grounding_s158/grounding_exp325.md): abstract; secs. 1-5; acknowledgments; references [1]-[16]",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "A complete, implemented, documented system: thesis (1979) and TOPLAS paper (1981), with the constraint model stated formally enough for the parent to specialize it into three named inheritance constraints.",
+     "source": "Borning, 'Classes Versus Prototypes in Object-Oriented Languages', Proc. ACM/IEEE Fall Joint Computer Conference, Nov 1986, pp. 36-40 - primary text read in full this session (grounding_s158/grounding_exp325.md): abstract; secs. 1-5; acknowledgments; references [1]-[16]",
+     "falsification": "see Q1"
+    },
+    "Q7": {
+     "verdict": "partial",
+     "evidence": "The constraint is an interface-like device - declare the relation once, the system maintains it - and the parent's descendant constraint inherits that shape; partial because the parent's built-in triple is a specialization, not the general mechanism offered as a reusable standard.",
+     "source": "Borning, 'Classes Versus Prototypes in Object-Oriented Languages', Proc. ACM/IEEE Fall Joint Computer Conference, Nov 1986, pp. 36-40 - primary text read in full this session (grounding_s158/grounding_exp325.md): abstract; secs. 1-5; acknowledgments; references [1]-[16]",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "pass",
+     "evidence": "Documentary pricing of the strongest kind: an express derivation statement in the proposing section itself ('have arisen from the author's work on constraint-oriented languages and systems [1, 2, 3]'), identifying the candidate references at the exact point the borrowed apparatus is introduced.",
+     "source": "Borning, 'Classes Versus Prototypes in Object-Oriented Languages', Proc. ACM/IEEE Fall Joint Computer Conference, Nov 1986, pp. 36-40 - primary text read in full this session (grounding_s158/grounding_exp325.md): abstract; secs. 1-5; acknowledgments; references [1]-[16]",
+     "falsification": "see Q1"
+    },
+    "Q9": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "partial",
+     "evidence": "The trunk of the constraint-programming line passes through ThingLab into both constraint languages and, by this paper, into object-oriented inheritance semantics.",
+     "source": "Borning, 'Classes Versus Prototypes in Object-Oriented Languages', Proc. ACM/IEEE Fall Joint Computer Conference, Nov 1986, pp. 36-40 - primary text read in full this session (grounding_s158/grounding_exp325.md): abstract; secs. 1-5; acknowledgments; references [1]-[16]",
+     "falsification": ""
+    },
+    "Q12": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 4.5,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-01T13:09:15+00:00",
+   "leap": {
+    "prior_state": "Smalltalk-80's class/metaclass mechanism as unexamined folklore: classes played their many roles without enumeration, metaclasses were the known worst barrier to learning the language, and no printed alternative organization of an object-oriented language around examples existed.",
+    "jump": "Borning (1986) enumerated the eight roles classes play in Smalltalk, diagnosed the metaclass mechanism's complexity, and proposed a prototype-based language - new objects by copying prototypes, hierarchies and automatic updating by inheritance constraints (inherits-field-names / inherits-behavior / inherits-protocol; descendant as their conjunction) - with constraints expressly carried over from his constraint-oriented systems work.",
+    "date": 1986
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove ThingLab and the parent loses its mechanism's source: the paper's self-declared novelty is the use of constraints to establish and maintain inheritance relations, and the constraint apparatus - relations that must hold, maintained automatically, applied to objects - is the author's ThingLab work, named in the first sentence of the proposing section. ANCESTOR-MODIFIED: ThingLab's constraints relate simulation quantities; the parent's relate field-names, behavior and protocol between an object and its prototype - the re-aiming is the parent's contribution, priced in the grade (4.5). CONSISTENCY: ThingLab's rejection at the Self (1987) parent was as mediated via THIS paper (Self's documents route the constraint inheritance idea through Borning 1986) - edge-scoped and untouched; here the direction is the paper's own stated descent, one step, no intermediary. GAP noted: ThingLab's thesis text was not re-read this session; pricing rests on the parent's express statement plus the standard characterisation, with a re-hearing condition recorded in the verification.",
+    "mediator": null,
+    "evidence": "Sec. 2 opening and sec. 5 of the 1986 paper; references [1][2] (grounding_s158/grounding_exp325.md)."
+   }
+  },
+  {
+   "predecessor_id": "smalltalk-80-goldberg-robson-1983",
+   "successor_id": "classes-versus-prototypes-in-object-oriented-languages-borni-1986",
+   "verdicts": {
+    "Q1": {
+     "verdict": "partial",
+     "evidence": "The candidate flipped object-orientation's availability, but the parent's impossibility is narrower: stating, in print, what classes do and how a language could do without them - and that statement required the candidate as its object, not as its solution. The flip the parent consumes is the existence of a fully documented class mechanism to anatomize and redesign; priced partial, with the consumption priced at Q2/Q8.",
+     "source": "Borning, 'Classes Versus Prototypes in Object-Oriented Languages', Proc. ACM/IEEE Fall Joint Computer Conference, Nov 1986, pp. 36-40 - primary text read in full this session (grounding_s158/grounding_exp325.md): abstract; secs. 1-5; acknowledgments; references [1]-[16]",
+     "falsification": ""
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "Generative as the substrate the parent retains entire: the proposal keeps Smalltalk-80's objects with state and behavior, message passing, method dictionaries ('similar to that in Smalltalk'), protocols, and even its browser ('much the same appearance and functionality as the browser in the current Smalltalk system'), replacing only instantiation-by-class with copying plus constraints. Remove the retained substrate and the proposal has no language left to be a variant of.",
+     "source": "Borning, 'Classes Versus Prototypes in Object-Oriented Languages', Proc. ACM/IEEE Fall Joint Computer Conference, Nov 1986, pp. 36-40 - primary text read in full this session (grounding_s158/grounding_exp325.md): abstract; secs. 1-5; acknowledgments; references [1]-[16]",
+     "falsification": "dies if the proposal is shown to be statable independently of Smalltalk-80's object model (its every section is written in that model's vocabulary, and its sec. 3 implementation is a simulation inside Smalltalk-80 itself)"
+    },
+    "Q3": {
+     "verdict": "partial",
+     "evidence": "No substitute substrate is documented: the paper's examples, mechanism and implementation are all Smalltalk-80's; partial because a prototype proposal could in principle have been written against another OO system (the Actor line existed) - but this one was not.",
+     "source": "Borning, 'Classes Versus Prototypes in Object-Oriented Languages', Proc. ACM/IEEE Fall Joint Computer Conference, Nov 1986, pp. 36-40 - primary text read in full this session (grounding_s158/grounding_exp325.md): abstract; secs. 1-5; acknowledgments; references [1]-[16]",
+     "falsification": ""
+    },
+    "Q4": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "pass",
+     "evidence": "Smalltalk-80 made the class mechanism itself observable as an object of study: because classes are objects with a documented implementation ([8] is 'The Language and its Implementation'), their eight roles could be enumerated at all - the parent's sec. 1.1 anatomy is an inspection of this artefact's documented insides.",
+     "source": "Borning, 'Classes Versus Prototypes in Object-Oriented Languages', Proc. ACM/IEEE Fall Joint Computer Conference, Nov 1986, pp. 36-40 - primary text read in full this session (grounding_s158/grounding_exp325.md): abstract; secs. 1-5; acknowledgments; references [1]-[16]",
+     "falsification": "see Q2"
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "A complete language definition plus implementation account - complete as the artefact redesigned; the parent's sec. 3.1 even retains its classes as the implementation grouping ('it is reasonable to group these together into a class').",
+     "source": "Borning, 'Classes Versus Prototypes in Object-Oriented Languages', Proc. ACM/IEEE Fall Joint Computer Conference, Nov 1986, pp. 36-40 - primary text read in full this session (grounding_s158/grounding_exp325.md): abstract; secs. 1-5; acknowledgments; references [1]-[16]",
+     "falsification": "see Q2"
+    },
+    "Q7": {
+     "verdict": "partial",
+     "evidence": "The method dictionary and protocol notions the parent reuses are interface-shaped parts of the candidate; partial because the parent modifies rather than adopts the candidate's defining interface (the class).",
+     "source": "Borning, 'Classes Versus Prototypes in Object-Oriented Languages', Proc. ACM/IEEE Fall Joint Computer Conference, Nov 1986, pp. 36-40 - primary text read in full this session (grounding_s158/grounding_exp325.md): abstract; secs. 1-5; acknowledgments; references [1]-[16]",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "pass",
+     "evidence": "Documentary pricing: the paper is an anatomy-and-redesign of this artefact - reference [8] is its subject, its sec. 1.1 enumerates this artefact's classes' roles, its sec. 3 implements the proposal inside this artefact, and its acknowledgment thanks this artefact's own laboratory (Robson, Goldberg, the System Concepts Laboratory) as the sounding board.",
+     "source": "Borning, 'Classes Versus Prototypes in Object-Oriented Languages', Proc. ACM/IEEE Fall Joint Computer Conference, Nov 1986, pp. 36-40 - primary text read in full this session (grounding_s158/grounding_exp325.md): abstract; secs. 1-5; acknowledgments; references [1]-[16]",
+     "falsification": "see Q2"
+    },
+    "Q9": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "partial",
+     "evidence": "The trunk: every later prototype language (the child Self first) descends from a redesign of this artefact's mechanism.",
+     "source": "Borning, 'Classes Versus Prototypes in Object-Oriented Languages', Proc. ACM/IEEE Fall Joint Computer Conference, Nov 1986, pp. 36-40 - primary text read in full this session (grounding_s158/grounding_exp325.md): abstract; secs. 1-5; acknowledgments; references [1]-[16]",
+     "falsification": ""
+    },
+    "Q12": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 4.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-01T13:09:15+00:00",
+   "leap": {
+    "prior_state": "Smalltalk-80's class/metaclass mechanism as unexamined folklore: classes played their many roles without enumeration, metaclasses were the known worst barrier to learning the language, and no printed alternative organization of an object-oriented language around examples existed.",
+    "jump": "Borning (1986) enumerated the eight roles classes play in Smalltalk, diagnosed the metaclass mechanism's complexity, and proposed a prototype-based language - new objects by copying prototypes, hierarchies and automatic updating by inheritance constraints (inherits-field-names / inherits-behavior / inherits-protocol; descendant as their conjunction) - with constraints expressly carried over from his constraint-oriented systems work.",
+    "date": 1986
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove Smalltalk-80 and the parent does not exist in any recognizable form: its subject (the eight roles are -80's classes' roles), its retained machinery (objects, messages, method dictionaries, protocols, browser), its implementation vehicle (sec. 3's simulation on the Smalltalk bytecode set) and its comparison baseline are all this artefact. DISCRIMINATION from the defined-against incumbent shape (FORTRAN at ALGOL, rejected): FORTRAN supplied no mechanism its successor retained; Smalltalk-80 supplies the entire retained object model and is re-implemented-from within - the parent's stance toward it is modification, the ancestor-modified shape, as with BOXES at the AHC parent (task and architecture consumed, mechanism replaced). The one mechanism replaced (instantiation via metaclasses) is exactly the parent's leap, which is why the grade is 4.0, not higher.",
+    "mediator": null,
+    "evidence": "Secs. 1, 1.1, 2, 3, 3.1 of the 1986 paper and reference [8] (grounding_s158/grounding_exp325.md)."
    }
   }
  ],
@@ -482375,6 +482645,381 @@
     "prefiltered": []
    },
    "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "classes-versus-prototypes-in-object-oriented-languages-borni-1986": {
+   "raw_candidates": [
+    {
+     "name": "ThingLab (Borning, 1979)",
+     "year": 1979,
+     "domain": "programming languages",
+     "lens": "L2",
+     "causal_claim": "The source of the parent's load-bearing mechanism, on the paper's own statement: sec. 2 opens 'Many of the ideas used here have arisen from the author's work on constraint-oriented languages and systems [1, 2, 3], where a constraint describes a relation that must hold' - references [1] (the 1979 Stanford thesis) and [2] (TOPLAS 1981) are ThingLab, Borning's constraint-oriented simulation laboratory, in which objects are related by constraints that the system maintains automatically. The 1986 paper's one self-declared novelty (sec. 5: 'the idea of using constraints to establish and maintain inheritance relations does appear to be new') is exactly the transfer of ThingLab's maintained-relation apparatus onto inheritance: the descendant constraint keeps copies consistent the way ThingLab's constraints keep a simulation consistent, and sec. 1's motivating example class (ThingLab is listed first among the prototype-using systems in sec. 5) is the author's own. Filed as the ancestor-modified case: constraints over simulation quantities, re-aimed at field-names/behavior/protocol inheritance. Cross-reference: ThingLab was rejected at the Self (1987) parent as mediated via THIS paper - edge-scoped; at this parent the paper's own text prices the descent in the reverse direction, directly.",
+     "source_title": "Borning, 'Classes Versus Prototypes in Object-Oriented Languages', Proc. ACM/IEEE Fall Joint Computer Conference, Dallas, Nov 1986, pp. 36-40 - primary text read in full this session (grounding_s158/grounding_exp325.md): abstract; secs. 1-5; acknowledgments; references [1]-[16] eyeball-checked",
+     "source_url": "https://constraints.cs.washington.edu/object-oriented/fjcc-86.pdf",
+     "type": "system",
+     "definition": "ThingLab (Borning, 1979): the constraint-oriented simulation laboratory - a Smalltalk-based system in which a model is built from objects connected by constraints (relations that must hold, maintained automatically by constraint satisfaction), Borning's Stanford PhD thesis (1979; Xerox PARC SSL-79-3) and TOPLAS paper (1981)."
+    },
+    {
+     "name": "Smalltalk-80 (Goldberg & Robson)",
+     "year": 1983,
+     "domain": "programming languages",
+     "lens": "L2",
+     "causal_claim": "The artefact the parent redesigns and consumes whole: the paper's sec. 1.1 enumeration is an anatomy of Smalltalk-80's class mechanism as documented in [8] (the eight roles are Smalltalk-80's classes' roles); the proposal retains Smalltalk-80's object model entire - objects with state and behavior, message passing, method dictionaries ('similar to that in Smalltalk'), protocols, the browser ('much the same appearance and functionality as the browser in the current Smalltalk system') - and replaces exactly one mechanism (instantiation by classes/metaclasses) with copying plus inheritance constraints. Sec. 3 implements the scheme inside Smalltalk-80 itself, simulating the new primitives on the present bytecode set, and sec. 3.1 retains classes as the implementation grouping. Filed as the ancestor-modified case: the parent is a modification of this artefact, not a contemporary of it. Type filed as 'other' to match the existing node's stored type.",
+     "source_title": "Borning, 'Classes Versus Prototypes in Object-Oriented Languages', Proc. ACM/IEEE Fall Joint Computer Conference, Dallas, Nov 1986, pp. 36-40 - primary text read in full this session (grounding_s158/grounding_exp325.md): abstract; secs. 1-5; acknowledgments; references [1]-[16] eyeball-checked",
+     "source_url": "https://constraints.cs.washington.edu/object-oriented/fjcc-86.pdf",
+     "type": "other",
+     "definition": "Smalltalk-80 (Goldberg & Robson, 1983): the Xerox PARC object-oriented language and environment as documented in 'Smalltalk-80: The Language and its Implementation' - classes and metaclasses, message passing, method dictionaries, the class hierarchy browser."
+    },
+    {
+     "name": "Multiple inheritance in Smalltalk-80 (Borning & Ingalls, 1982)",
+     "year": 1982,
+     "domain": "programming languages",
+     "lens": "L1",
+     "causal_claim": "The incorporated component: sec. 3.2 of the parent, facing the one hard sub-problem its proposal declines to solve (which method runs when several inherited methods conflict), states 'for the present the rules described in the Smalltalk multiple inheritance implementation [4] are to be used' - reference [4] is Borning & Ingalls, 'Multiple inheritance in Smalltalk-80' (AAAI 1982), the author's own earlier implementation of multiple inheritance for Smalltalk-80. Filed as the incorporation case: the question priced is whether an expressly adopted rule-set for a deferred sub-problem is the parent's enabler or a component of it.",
+     "source_title": "Borning, 'Classes Versus Prototypes in Object-Oriented Languages', Proc. ACM/IEEE Fall Joint Computer Conference, Dallas, Nov 1986, pp. 36-40 - primary text read in full this session (grounding_s158/grounding_exp325.md): abstract; secs. 1-5; acknowledgments; references [1]-[16] eyeball-checked",
+     "source_url": "https://constraints.cs.washington.edu/object-oriented/fjcc-86.pdf",
+     "type": "method",
+     "definition": "Borning & Ingalls (1982): the multiple-inheritance extension of Smalltalk-80 - its class-hierarchy rules and method-resolution choices when a class inherits conflicting methods from several superclasses (AAAI-82, pp. 234-237)."
+    },
+    {
+     "name": "Smalltalk-76",
+     "year": 1976,
+     "domain": "programming languages",
+     "lens": "L2",
+     "causal_claim": "The incumbent's ancestor: Smalltalk-76 consolidated the class/superclass mechanism (classes as objects with a single superclass chain) that Smalltalk-80 inherited and that the parent paper anatomizes. But the parent works on Smalltalk-80's mechanism exactly as documented in [8] - its examples, its metaclass form and its browser are -80's - so whatever of -76 reaches the 1986 paper reaches it inside Smalltalk-80, filed at this same expansion. Filed so the mediation is priced, not assumed. Type filed as 'system' to match the existing node's stored type.",
+     "source_title": "Borning, 'Classes Versus Prototypes in Object-Oriented Languages', Proc. ACM/IEEE Fall Joint Computer Conference, Dallas, Nov 1986, pp. 36-40 - primary text read in full this session (grounding_s158/grounding_exp325.md): abstract; secs. 1-5; acknowledgments; references [1]-[16] eyeball-checked",
+     "source_url": "https://constraints.cs.washington.edu/object-oriented/fjcc-86.pdf",
+     "type": "system",
+     "definition": "Smalltalk-76: the Xerox PARC Smalltalk revision that consolidated the class-based object model - classes as objects, single inheritance through superclass chains, everything-is-an-object uniformity - later carried into Smalltalk-80."
+    },
+    {
+     "name": "Simula 67",
+     "year": 1967,
+     "domain": "programming languages",
+     "lens": "L3",
+     "causal_claim": "The lineage root of the class concept itself: Simula 67 introduced the class as a language construct (with inheritance via class prefixing), and Smalltalk's classes descend from it historically. The parent paper, however, never cites or mentions Simula: its anatomy, its complaints and its proposal all address Smalltalk's class mechanism in Smalltalk's own terms, two decades and one full language lineage later. Filed as the deep-lineage case from the lineage-survey meta pass: the question priced is whether an uncited root ancestor, whose mechanism reaches the parent only through the Smalltalk line, can be a direct enabler of a paper that redesigns the descendant mechanism. Type filed as 'other' to match the existing node's stored type.",
+     "source_title": "Borning, 'Classes Versus Prototypes in Object-Oriented Languages', Proc. ACM/IEEE Fall Joint Computer Conference, Dallas, Nov 1986, pp. 36-40 - primary text read in full this session (grounding_s158/grounding_exp325.md): abstract; secs. 1-5; acknowledgments; references [1]-[16] eyeball-checked",
+     "source_url": "https://constraints.cs.washington.edu/object-oriented/fjcc-86.pdf",
+     "type": "other",
+     "definition": "Simula 67 (Dahl & Nygaard, 1967): the simulation language that introduced the class - objects as instances of classes with shared structure and behavior, and subclassing by class prefixing - the historical root of object-oriented programming."
+    },
+    {
+     "name": "Act 1 (Lieberman, 1981)",
+     "year": 1981,
+     "domain": "programming languages",
+     "lens": "L6",
+     "causal_claim": "The contrast class for the parent's mechanism choice: sec. 5 states 'Languages in the Actor family are general-purpose programming languages that use prototypes. Rather than inheritance, the Actor languages use a more general concept of delegation, in which any object may be delegated to handle a message for another; Lieberman [13] provides a useful and readable discussion of both prototypes and delegation.' Act 1 is Lieberman's Actor-family language artefact in the graph. The parent expressly does NOT adopt delegation - its mechanism is copying plus maintained constraints, defined against the delegation alternative. Filed as the defined-against case: a named alternative the text discriminates its own mechanism from. Type filed as 'software' to match the existing node's stored type.",
+     "source_title": "Borning, 'Classes Versus Prototypes in Object-Oriented Languages', Proc. ACM/IEEE Fall Joint Computer Conference, Dallas, Nov 1986, pp. 36-40 - primary text read in full this session (grounding_s158/grounding_exp325.md): abstract; secs. 1-5; acknowledgments; references [1]-[16] eyeball-checked",
+     "source_url": "https://constraints.cs.washington.edu/object-oriented/fjcc-86.pdf",
+     "type": "software",
+     "definition": "Act 1 (Lieberman, 1981): Henry Lieberman's Actor-family language at MIT - prototype objects and delegation, in which an object forwards messages it cannot handle to another object, the Actor line's alternative to class inheritance."
+    },
+    {
+     "name": "Programming by Rehearsal (Gould & Finzer, 1984)",
+     "year": 1984,
+     "domain": "programming languages",
+     "lens": "L23",
+     "causal_claim": "A contemporaneous exemplar, cited as evidence of the sort, not as a source: sec. 5 lists Programming by Rehearsal [9, 10] (Gould & Finzer, Xerox PARC SCL-84-1, May 1984; Byte, June 1984) among 'systems for visual or concrete programming' built in Smalltalk in which prototypes 'have often been used', because 'it is more straightforward to display them for viewing and manipulation'. The parent's design takes nothing from it that the text names - no mechanism, rule or representation is assigned to it; it is one of four exhibits for the claim that prototypes suit concrete programming. Filed as the arena/exhibit case.",
+     "source_title": "Borning, 'Classes Versus Prototypes in Object-Oriented Languages', Proc. ACM/IEEE Fall Joint Computer Conference, Dallas, Nov 1986, pp. 36-40 - primary text read in full this session (grounding_s158/grounding_exp325.md): abstract; secs. 1-5; acknowledgments; references [1]-[16] eyeball-checked",
+     "source_url": "https://constraints.cs.washington.edu/object-oriented/fjcc-86.pdf",
+     "type": "other",
+     "definition": "Programming by Rehearsal (Gould & Finzer, 1984): the Xerox PARC visual programming system in which end users assemble programs by demonstrating behavior with concrete example objects ('performers') on a stage - a Smalltalk-built system organized around manipulable exemplars rather than class definitions."
+    },
+    {
+     "name": "Biggertalk (Gullichsen, 1985)",
+     "year": 1985,
+     "domain": "programming languages",
+     "lens": "L23",
+     "causal_claim": "A one-sentence related-work mention: sec. 5 states only 'In Biggertalk [11], an object-oriented language implemented in Prolog, instances are like classes in all respects, except that they cannot be further refined' (Gullichsen, MCC STP-125-85, Nov 1985). No idea, mechanism or criticism is taken from it in the text; it is catalogued as another data point that the class/instance boundary was under pressure. Filed as the mention case.",
+     "source_title": "Borning, 'Classes Versus Prototypes in Object-Oriented Languages', Proc. ACM/IEEE Fall Joint Computer Conference, Dallas, Nov 1986, pp. 36-40 - primary text read in full this session (grounding_s158/grounding_exp325.md): abstract; secs. 1-5; acknowledgments; references [1]-[16] eyeball-checked",
+     "source_url": "https://constraints.cs.washington.edu/object-oriented/fjcc-86.pdf",
+     "type": "other",
+     "definition": "Biggertalk (Gullichsen, 1985): an object-oriented language implemented in Prolog at MCC, in which instances resemble classes in all respects except that they cannot be further refined - an early erosion of the class/instance distinction."
+    },
+    {
+     "name": "Fikes & Kehler, The role of frame-based reasoning in representation (1985)",
+     "year": 1985,
+     "domain": "artificial intelligence",
+     "lens": "L19",
+     "causal_claim": "The cross-field exhibit: sec. 5's final prototype remark - 'Finally, prototypes are often used in artificial intelligence representation languages [7] to store default or typical information' - cites Fikes & Kehler's CACM survey of frame-based reasoning (Sept 1985), in which frame systems hold prototypical descriptions with default slot values. The parent's prototypes are program objects made by copying, not knowledge-representation frames with defaults; the citation registers that the word and the typical-instance idea were current in AI, and no mechanism crosses over in the text. Filed as the cross-field arena case.",
+     "source_title": "Borning, 'Classes Versus Prototypes in Object-Oriented Languages', Proc. ACM/IEEE Fall Joint Computer Conference, Dallas, Nov 1986, pp. 36-40 - primary text read in full this session (grounding_s158/grounding_exp325.md): abstract; secs. 1-5; acknowledgments; references [1]-[16] eyeball-checked",
+     "source_url": "https://constraints.cs.washington.edu/object-oriented/fjcc-86.pdf",
+     "type": "paper",
+     "definition": "Fikes & Kehler (1985): 'The role of frame-based reasoning in representation' (CACM 28(9)) - the survey of frame-based knowledge representation, in which generic frames store prototypical, default information about classes of situations and objects."
+    }
+   ],
+   "resolution": {
+    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+    "distinct": [
+     {
+      "cand_id": "thinglab-borning-1979-1979",
+      "candidate": {
+       "name": "ThingLab (Borning, 1979)",
+       "year": 1979,
+       "domain": "programming languages",
+       "lens": "L2",
+       "causal_claim": "The source of the parent's load-bearing mechanism, on the paper's own statement: sec. 2 opens 'Many of the ideas used here have arisen from the author's work on constraint-oriented languages and systems [1, 2, 3], where a constraint describes a relation that must hold' - references [1] (the 1979 Stanford thesis) and [2] (TOPLAS 1981) are ThingLab, Borning's constraint-oriented simulation laboratory, in which objects are related by constraints that the system maintains automatically. The 1986 paper's one self-declared novelty (sec. 5: 'the idea of using constraints to establish and maintain inheritance relations does appear to be new') is exactly the transfer of ThingLab's maintained-relation apparatus onto inheritance: the descendant constraint keeps copies consistent the way ThingLab's constraints keep a simulation consistent, and sec. 1's motivating example class (ThingLab is listed first among the prototype-using systems in sec. 5) is the author's own. Filed as the ancestor-modified case: constraints over simulation quantities, re-aimed at field-names/behavior/protocol inheritance. Cross-reference: ThingLab was rejected at the Self (1987) parent as mediated via THIS paper - edge-scoped; at this parent the paper's own text prices the descent in the reverse direction, directly.",
+       "source_title": "Borning, 'Classes Versus Prototypes in Object-Oriented Languages', Proc. ACM/IEEE Fall Joint Computer Conference, Dallas, Nov 1986, pp. 36-40 - primary text read in full this session (grounding_s158/grounding_exp325.md): abstract; secs. 1-5; acknowledgments; references [1]-[16] eyeball-checked",
+       "source_url": "https://constraints.cs.washington.edu/object-oriented/fjcc-86.pdf",
+       "type": "system",
+       "definition": "ThingLab (Borning, 1979): the constraint-oriented simulation laboratory - a Smalltalk-based system in which a model is built from objects connected by constraints (relations that must hold, maintained automatically by constraint satisfaction), Borning's Stanford PhD thesis (1979; Xerox PARC SSL-79-3) and TOPLAS paper (1981)."
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "ThingLab (Borning, 1979)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "smalltalk-80-goldberg-robson-1983",
+      "candidate": {
+       "name": "Smalltalk-80 (Goldberg & Robson)",
+       "year": 1983,
+       "domain": "programming languages",
+       "lens": "L2",
+       "causal_claim": "The artefact the parent redesigns and consumes whole: the paper's sec. 1.1 enumeration is an anatomy of Smalltalk-80's class mechanism as documented in [8] (the eight roles are Smalltalk-80's classes' roles); the proposal retains Smalltalk-80's object model entire - objects with state and behavior, message passing, method dictionaries ('similar to that in Smalltalk'), protocols, the browser ('much the same appearance and functionality as the browser in the current Smalltalk system') - and replaces exactly one mechanism (instantiation by classes/metaclasses) with copying plus inheritance constraints. Sec. 3 implements the scheme inside Smalltalk-80 itself, simulating the new primitives on the present bytecode set, and sec. 3.1 retains classes as the implementation grouping. Filed as the ancestor-modified case: the parent is a modification of this artefact, not a contemporary of it. Type filed as 'other' to match the existing node's stored type.",
+       "source_title": "Borning, 'Classes Versus Prototypes in Object-Oriented Languages', Proc. ACM/IEEE Fall Joint Computer Conference, Dallas, Nov 1986, pp. 36-40 - primary text read in full this session (grounding_s158/grounding_exp325.md): abstract; secs. 1-5; acknowledgments; references [1]-[16] eyeball-checked",
+       "source_url": "https://constraints.cs.washington.edu/object-oriented/fjcc-86.pdf",
+       "type": "other",
+       "definition": "Smalltalk-80 (Goldberg & Robson, 1983): the Xerox PARC object-oriented language and environment as documented in 'Smalltalk-80: The Language and its Implementation' - classes and metaclasses, message passing, method dictionaries, the class hierarchy browser."
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "Smalltalk-80 (Goldberg & Robson)"
+      ],
+      "matched_node_id": "smalltalk-80-goldberg-robson-1983",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "multiple-inheritance-in-smalltalk-80-borning-ingalls-1982-1982",
+      "candidate": {
+       "name": "Multiple inheritance in Smalltalk-80 (Borning & Ingalls, 1982)",
+       "year": 1982,
+       "domain": "programming languages",
+       "lens": "L1",
+       "causal_claim": "The incorporated component: sec. 3.2 of the parent, facing the one hard sub-problem its proposal declines to solve (which method runs when several inherited methods conflict), states 'for the present the rules described in the Smalltalk multiple inheritance implementation [4] are to be used' - reference [4] is Borning & Ingalls, 'Multiple inheritance in Smalltalk-80' (AAAI 1982), the author's own earlier implementation of multiple inheritance for Smalltalk-80. Filed as the incorporation case: the question priced is whether an expressly adopted rule-set for a deferred sub-problem is the parent's enabler or a component of it.",
+       "source_title": "Borning, 'Classes Versus Prototypes in Object-Oriented Languages', Proc. ACM/IEEE Fall Joint Computer Conference, Dallas, Nov 1986, pp. 36-40 - primary text read in full this session (grounding_s158/grounding_exp325.md): abstract; secs. 1-5; acknowledgments; references [1]-[16] eyeball-checked",
+       "source_url": "https://constraints.cs.washington.edu/object-oriented/fjcc-86.pdf",
+       "type": "method",
+       "definition": "Borning & Ingalls (1982): the multiple-inheritance extension of Smalltalk-80 - its class-hierarchy rules and method-resolution choices when a class inherits conflicting methods from several superclasses (AAAI-82, pp. 234-237)."
+      },
+      "members": [
+       2
+      ],
+      "member_names": [
+       "Multiple inheritance in Smalltalk-80 (Borning & Ingalls, 1982)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "smalltalk-76-1976",
+      "candidate": {
+       "name": "Smalltalk-76",
+       "year": 1976,
+       "domain": "programming languages",
+       "lens": "L2",
+       "causal_claim": "The incumbent's ancestor: Smalltalk-76 consolidated the class/superclass mechanism (classes as objects with a single superclass chain) that Smalltalk-80 inherited and that the parent paper anatomizes. But the parent works on Smalltalk-80's mechanism exactly as documented in [8] - its examples, its metaclass form and its browser are -80's - so whatever of -76 reaches the 1986 paper reaches it inside Smalltalk-80, filed at this same expansion. Filed so the mediation is priced, not assumed. Type filed as 'system' to match the existing node's stored type.",
+       "source_title": "Borning, 'Classes Versus Prototypes in Object-Oriented Languages', Proc. ACM/IEEE Fall Joint Computer Conference, Dallas, Nov 1986, pp. 36-40 - primary text read in full this session (grounding_s158/grounding_exp325.md): abstract; secs. 1-5; acknowledgments; references [1]-[16] eyeball-checked",
+       "source_url": "https://constraints.cs.washington.edu/object-oriented/fjcc-86.pdf",
+       "type": "system",
+       "definition": "Smalltalk-76: the Xerox PARC Smalltalk revision that consolidated the class-based object model - classes as objects, single inheritance through superclass chains, everything-is-an-object uniformity - later carried into Smalltalk-80."
+      },
+      "members": [
+       3
+      ],
+      "member_names": [
+       "Smalltalk-76"
+      ],
+      "matched_node_id": "smalltalk-76-1976",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "simula-67-1967",
+      "candidate": {
+       "name": "Simula 67",
+       "year": 1967,
+       "domain": "programming languages",
+       "lens": "L3",
+       "causal_claim": "The lineage root of the class concept itself: Simula 67 introduced the class as a language construct (with inheritance via class prefixing), and Smalltalk's classes descend from it historically. The parent paper, however, never cites or mentions Simula: its anatomy, its complaints and its proposal all address Smalltalk's class mechanism in Smalltalk's own terms, two decades and one full language lineage later. Filed as the deep-lineage case from the lineage-survey meta pass: the question priced is whether an uncited root ancestor, whose mechanism reaches the parent only through the Smalltalk line, can be a direct enabler of a paper that redesigns the descendant mechanism. Type filed as 'other' to match the existing node's stored type.",
+       "source_title": "Borning, 'Classes Versus Prototypes in Object-Oriented Languages', Proc. ACM/IEEE Fall Joint Computer Conference, Dallas, Nov 1986, pp. 36-40 - primary text read in full this session (grounding_s158/grounding_exp325.md): abstract; secs. 1-5; acknowledgments; references [1]-[16] eyeball-checked",
+       "source_url": "https://constraints.cs.washington.edu/object-oriented/fjcc-86.pdf",
+       "type": "other",
+       "definition": "Simula 67 (Dahl & Nygaard, 1967): the simulation language that introduced the class - objects as instances of classes with shared structure and behavior, and subclassing by class prefixing - the historical root of object-oriented programming."
+      },
+      "members": [
+       4
+      ],
+      "member_names": [
+       "Simula 67"
+      ],
+      "matched_node_id": "simula-67-1967",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "act-1-lieberman-1981-1981",
+      "candidate": {
+       "name": "Act 1 (Lieberman, 1981)",
+       "year": 1981,
+       "domain": "programming languages",
+       "lens": "L6",
+       "causal_claim": "The contrast class for the parent's mechanism choice: sec. 5 states 'Languages in the Actor family are general-purpose programming languages that use prototypes. Rather than inheritance, the Actor languages use a more general concept of delegation, in which any object may be delegated to handle a message for another; Lieberman [13] provides a useful and readable discussion of both prototypes and delegation.' Act 1 is Lieberman's Actor-family language artefact in the graph. The parent expressly does NOT adopt delegation - its mechanism is copying plus maintained constraints, defined against the delegation alternative. Filed as the defined-against case: a named alternative the text discriminates its own mechanism from. Type filed as 'software' to match the existing node's stored type.",
+       "source_title": "Borning, 'Classes Versus Prototypes in Object-Oriented Languages', Proc. ACM/IEEE Fall Joint Computer Conference, Dallas, Nov 1986, pp. 36-40 - primary text read in full this session (grounding_s158/grounding_exp325.md): abstract; secs. 1-5; acknowledgments; references [1]-[16] eyeball-checked",
+       "source_url": "https://constraints.cs.washington.edu/object-oriented/fjcc-86.pdf",
+       "type": "software",
+       "definition": "Act 1 (Lieberman, 1981): Henry Lieberman's Actor-family language at MIT - prototype objects and delegation, in which an object forwards messages it cannot handle to another object, the Actor line's alternative to class inheritance."
+      },
+      "members": [
+       5
+      ],
+      "member_names": [
+       "Act 1 (Lieberman, 1981)"
+      ],
+      "matched_node_id": "act-1-lieberman-1981-1981",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "programming-by-rehearsal-gould-finzer-1984-1984",
+      "candidate": {
+       "name": "Programming by Rehearsal (Gould & Finzer, 1984)",
+       "year": 1984,
+       "domain": "programming languages",
+       "lens": "L23",
+       "causal_claim": "A contemporaneous exemplar, cited as evidence of the sort, not as a source: sec. 5 lists Programming by Rehearsal [9, 10] (Gould & Finzer, Xerox PARC SCL-84-1, May 1984; Byte, June 1984) among 'systems for visual or concrete programming' built in Smalltalk in which prototypes 'have often been used', because 'it is more straightforward to display them for viewing and manipulation'. The parent's design takes nothing from it that the text names - no mechanism, rule or representation is assigned to it; it is one of four exhibits for the claim that prototypes suit concrete programming. Filed as the arena/exhibit case.",
+       "source_title": "Borning, 'Classes Versus Prototypes in Object-Oriented Languages', Proc. ACM/IEEE Fall Joint Computer Conference, Dallas, Nov 1986, pp. 36-40 - primary text read in full this session (grounding_s158/grounding_exp325.md): abstract; secs. 1-5; acknowledgments; references [1]-[16] eyeball-checked",
+       "source_url": "https://constraints.cs.washington.edu/object-oriented/fjcc-86.pdf",
+       "type": "other",
+       "definition": "Programming by Rehearsal (Gould & Finzer, 1984): the Xerox PARC visual programming system in which end users assemble programs by demonstrating behavior with concrete example objects ('performers') on a stage - a Smalltalk-built system organized around manipulable exemplars rather than class definitions."
+      },
+      "members": [
+       6
+      ],
+      "member_names": [
+       "Programming by Rehearsal (Gould & Finzer, 1984)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "biggertalk-gullichsen-1985-1985",
+      "candidate": {
+       "name": "Biggertalk (Gullichsen, 1985)",
+       "year": 1985,
+       "domain": "programming languages",
+       "lens": "L23",
+       "causal_claim": "A one-sentence related-work mention: sec. 5 states only 'In Biggertalk [11], an object-oriented language implemented in Prolog, instances are like classes in all respects, except that they cannot be further refined' (Gullichsen, MCC STP-125-85, Nov 1985). No idea, mechanism or criticism is taken from it in the text; it is catalogued as another data point that the class/instance boundary was under pressure. Filed as the mention case.",
+       "source_title": "Borning, 'Classes Versus Prototypes in Object-Oriented Languages', Proc. ACM/IEEE Fall Joint Computer Conference, Dallas, Nov 1986, pp. 36-40 - primary text read in full this session (grounding_s158/grounding_exp325.md): abstract; secs. 1-5; acknowledgments; references [1]-[16] eyeball-checked",
+       "source_url": "https://constraints.cs.washington.edu/object-oriented/fjcc-86.pdf",
+       "type": "other",
+       "definition": "Biggertalk (Gullichsen, 1985): an object-oriented language implemented in Prolog at MCC, in which instances resemble classes in all respects except that they cannot be further refined - an early erosion of the class/instance distinction."
+      },
+      "members": [
+       7
+      ],
+      "member_names": [
+       "Biggertalk (Gullichsen, 1985)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "fikes-kehler-the-role-of-frame-based-reasoning-in-representa-1985",
+      "candidate": {
+       "name": "Fikes & Kehler, The role of frame-based reasoning in representation (1985)",
+       "year": 1985,
+       "domain": "artificial intelligence",
+       "lens": "L19",
+       "causal_claim": "The cross-field exhibit: sec. 5's final prototype remark - 'Finally, prototypes are often used in artificial intelligence representation languages [7] to store default or typical information' - cites Fikes & Kehler's CACM survey of frame-based reasoning (Sept 1985), in which frame systems hold prototypical descriptions with default slot values. The parent's prototypes are program objects made by copying, not knowledge-representation frames with defaults; the citation registers that the word and the typical-instance idea were current in AI, and no mechanism crosses over in the text. Filed as the cross-field arena case.",
+       "source_title": "Borning, 'Classes Versus Prototypes in Object-Oriented Languages', Proc. ACM/IEEE Fall Joint Computer Conference, Dallas, Nov 1986, pp. 36-40 - primary text read in full this session (grounding_s158/grounding_exp325.md): abstract; secs. 1-5; acknowledgments; references [1]-[16] eyeball-checked",
+       "source_url": "https://constraints.cs.washington.edu/object-oriented/fjcc-86.pdf",
+       "type": "paper",
+       "definition": "Fikes & Kehler (1985): 'The role of frame-based reasoning in representation' (CACM 28(9)) - the survey of frame-based knowledge representation, in which generic frames store prototypical, default information about classes of situations and objects."
+      },
+      "members": [
+       8
+      ],
+      "member_names": [
+       "Fikes & Kehler, The role of frame-based reasoning in representation (1985)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [
+     {
+      "pair_id": "cand-cand:1:3",
+      "kind": "cand-cand",
+      "a": {
+       "cand_index": 1,
+       "card": {
+        "name": "Smalltalk-80 (Goldberg & Robson)",
+        "aliases": [],
+        "year": 1983,
+        "domain": "programming languages",
+        "type": "other",
+        "definition": "Smalltalk-80 (Goldberg & Robson, 1983): the Xerox PARC object-oriented language and environment as documented in 'Smalltalk-80: The Language and its Implementation' - classes and metaclasses, message passing, method dictionaries, the class hierarchy browser.",
+        "wikidata": null
+       }
+      },
+      "b": {
+       "cand_index": 3,
+       "card": {
+        "name": "Smalltalk-76",
+        "aliases": [],
+        "year": 1976,
+        "domain": "programming languages",
+        "type": "system",
+        "definition": "Smalltalk-76: the Xerox PARC Smalltalk revision that consolidated the class-based object model - classes as objects, single inheritance through superclass chains, everything-is-an-object uniformity - later carried into Smalltalk-80.",
+        "wikidata": null
+       }
+      },
+      "similarity": 0.8372,
+      "note": "gray-zone band 0.80-0.92; adjudicate SAME / DIFFERENT / SUBTYPE"
+     }
+    ],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [
+    {
+     "pair_id": "cand-cand:1:3",
+     "kind": "cand-cand",
+     "a": {
+      "cand_index": 1,
+      "card": {
+       "name": "Smalltalk-80 (Goldberg & Robson)",
+       "aliases": [],
+       "year": 1983,
+       "domain": "programming languages",
+       "type": "other",
+       "definition": "Smalltalk-80 (Goldberg & Robson, 1983): the Xerox PARC object-oriented language and environment as documented in 'Smalltalk-80: The Language and its Implementation' - classes and metaclasses, message passing, method dictionaries, the class hierarchy browser.",
+       "wikidata": null
+      }
+     },
+     "b": {
+      "cand_index": 3,
+      "card": {
+       "name": "Smalltalk-76",
+       "aliases": [],
+       "year": 1976,
+       "domain": "programming languages",
+       "type": "system",
+       "definition": "Smalltalk-76: the Xerox PARC Smalltalk revision that consolidated the class-based object model - classes as objects, single inheritance through superclass chains, everything-is-an-object uniformity - later carried into Smalltalk-80.",
+       "wikidata": null
+      }
+     },
+     "similarity": 0.8372,
+     "note": "gray-zone band 0.80-0.92; adjudicate SAME / DIFFERENT / SUBTYPE"
+    }
+   ],
    "judgments_applied": true,
    "stage": "evaluated"
   }
