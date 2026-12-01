@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-01T12:32:08+00:00",
-  "expansions_done": 321,
-  "raw_candidates_seen": 10500,
+  "updated_at": "2026-12-01T12:35:50+00:00",
+  "expansions_done": 322,
+  "raw_candidates_seen": 10510,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -44085,6 +44085,55 @@
     "name": "LP relaxation of integer programs (Dantzig, 1947)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-01T12:32:04+00:00"
+   },
+   {
+    "parent_id": "algol-60-1960",
+    "name": "FORTRAN (Backus et al., 1957)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T12:35:46+00:00"
+   },
+   {
+    "parent_id": "algol-60-1960",
+    "name": "Lambda calculus (Church, 1936)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T12:35:46+00:00"
+   },
+   {
+    "parent_id": "algol-60-1960",
+    "name": "Post production systems (Post, 1943)",
+    "reason": "mediated_via: Backus-Naur Form (Backus, 1959)",
+    "at": "2026-12-01T12:35:46+00:00",
+    "mediated_via": "Backus-Naur Form (Backus, 1959)"
+   },
+   {
+    "parent_id": "algol-60-1960",
+    "name": "Chomsky phrase-structure grammars (Chomsky, 1956)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T12:35:46+00:00"
+   },
+   {
+    "parent_id": "algol-60-1960",
+    "name": "Rutishauser, automatic construction of computation plans (1951)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T12:35:46+00:00"
+   },
+   {
+    "parent_id": "algol-60-1960",
+    "name": "Plankalkuel (Zuse, 1945)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T12:35:46+00:00"
+   },
+   {
+    "parent_id": "algol-60-1960",
+    "name": "FLOW-MATIC (Hopper, 1955)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T12:35:46+00:00"
+   },
+   {
+    "parent_id": "algol-60-1960",
+    "name": "Samelson & Bauer, sequential formula translation (1959)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T12:35:46+00:00"
    }
   ]
  },
@@ -46593,7 +46642,7 @@
    "prior_state": "Languages with dynamic or purely stack-disciplined binding; lexical binding confined to a mathematical formalism.",
    "status": "provisional",
    "depth": 5,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.5,
    "sources": [
     {
@@ -57419,6 +57468,64 @@
    },
    "merged_into": null,
    "created_at": "2026-12-01T12:32:04+00:00"
+  },
+  "backus-naur-form-backus-1959-1959": {
+   "id": "backus-naur-form-backus-1959-1959",
+   "name": "Backus-Naur Form (Backus, 1959)",
+   "aliases": [],
+   "year": 1959,
+   "domain": "programming languages",
+   "type": "method",
+   "definition": "Backus (1959): the formal syntax notation (Backus-Naur Form) of production rules over metalinguistic variables, presented for the Zurich language and adopted - in Naur's adaptation - as the ALGOL 60 Report's definitional apparatus.",
+   "bottleneck": "Before Backus (1959), programming-language syntax could not be stated formally: definitions were prose and examples, ambiguous about what strings were programs.",
+   "leap": "Backus (1959): the formal syntax notation of production rules over metalinguistic variables (<...>::= ...), presented in 'The syntax and semantics of the proposed international algebraic language of the Zurich ACM-GAMM conference' (UNESCO, Paris 1959).",
+   "prior_state": "Syntax by prose description and example programs; no production-rule definition of any language existed.",
+   "status": "provisional",
+   "depth": 6,
+   "expanded": false,
+   "priority": 4.5,
+   "sources": [
+    {
+     "title": "Documented ALGOL design history assembled this session (grounding_s156/grounding_exp322.md): Zurich 1958 Preliminary Report (IAL/ALGOL 58); Paris 1960 meeting and the Report on the Algorithmic Language ALGOL 60 (Naur ed.); Backus (1959) UNESCO syntax paper; the standard histories of FORTRAN, Plankalkuel, FLOW-MATIC and the GAMM/Zurich tradition",
+     "url": "https://en.wikipedia.org/wiki/ALGOL_60"
+    }
+   ],
+   "verification": {
+    "outcome": "provisional",
+    "notes": "Admitted NEW at ALGOL 60 (1960) (session 156, exp-322), score 4.5, by incorporation - the strongest channel: the 1960 Report DEFINES the language's syntax in this notation (in Naur's adaptation), the first language definition given as production rules. The consumed artefact is Backus's 1959 paper, 'The syntax and semantics of the proposed international algebraic language of the Zurich ACM-GAMM conference' (UNESCO Information Processing conference, Paris 1959), which presented the notation expressly for this language family. Attacks run: (1) OWN-SUBSTANCE attack - the notation as it appears in the Report is Naur's adaptation, and Naur is the Report's editor (inside the parent's own substance): ANSWERED by the discrimination in the verdicts - the adaptation is the editor's hand on a prior, distinct, published artefact (Backus 1959); the candidate filed and admitted is Backus's notation, not Naur's editorial variant of it, and an adaptation inside the child does not make the prior publication the child's own substance. (2) COMPONENT attack - a notation is an apparatus, not the language: ANSWERED by incorporation precedent - where the parent's documented novelty includes BEING the first formally defined language, the definitional apparatus is load-bearing, not decorative; remove it and the Report reverts to prose definition like every predecessor. (3) MEDIATION attack in reverse - Post (1943) was filed at this parent and rejected as MEDIATED VIA this node (2.0): that record is consistent with this admission and assigns Post's direct hearing to THIS node's own expansion, where the taking (or independent reinvention) of Post's production form by Backus is the open question; the Chomsky line was rejected at this parent on documented independent development and is likewise a question for this node's own expansion, not a screen on this edge. (4) DATE/DIRECTION: 1959 < 1960; Backus was a Zurich delegate and the notation was written for this enterprise. GAP, stated: Backus's 1959 paper was not re-read in full this session; its existence, venue, title and role are documented in the standard histories assembled in grounding_s156/grounding_exp322.md and in the node's stored sources, and the Report's use of the notation is a positive documented fact, not an absence claim. Re-hearing condition for THIS edge: if the 1959 paper is shown not to contain the production-rule notation (e.g. if the notation is shown to originate wholly within the Report's own drafting, making it the parent's own substance), this edge re-opens. SCOPE NOTE: the exp-286 TMG edge admitted ALGOL 60 into TMG scoped to the BNF channel; this node's creation neither reopens nor alters that edge's scope. Edge stands, provisional.",
+    "at": "2026-12-01T12:35:50+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-01T12:35:46+00:00"
+  },
+  "algol-58-international-algebraic-language-1958-1958": {
+   "id": "algol-58-international-algebraic-language-1958-1958",
+   "name": "ALGOL 58 / International Algebraic Language (1958)",
+   "aliases": [],
+   "year": 1958,
+   "domain": "programming languages",
+   "type": "method",
+   "definition": "ALGOL 58 (1958): the Preliminary Report on the International Algebraic Language from the Zurich ACM-GAMM meeting - the committee draft ALGOL 60 revised, ancestor of the 1960 language.",
+   "bottleneck": "Before the Zurich meeting (1958), there was no joint European-American project for a universal algorithmic language: each side had its own proposals and no common draft existed.",
+   "leap": "ALGOL 58 (1958): the Preliminary Report on the International Algebraic Language - the joint ACM-GAMM draft fixing the enterprise, the three syntaxes (reference/publication/hardware), conditional statements and the compound statement.",
+   "prior_state": "Separate national/committee proposals for algebraic languages, unmerged.",
+   "status": "provisional",
+   "depth": 6,
+   "expanded": false,
+   "priority": 4.0,
+   "sources": [
+    {
+     "title": "Documented ALGOL design history assembled this session (grounding_s156/grounding_exp322.md): Zurich 1958 Preliminary Report (IAL/ALGOL 58); Paris 1960 meeting and the Report on the Algorithmic Language ALGOL 60 (Naur ed.); Backus (1959) UNESCO syntax paper; the standard histories of FORTRAN, Plankalkuel, FLOW-MATIC and the GAMM/Zurich tradition",
+     "url": "https://en.wikipedia.org/wiki/ALGOL_60"
+    }
+   ],
+   "verification": {
+    "outcome": "provisional",
+    "notes": "Admitted NEW at ALGOL 60 (1960) (session 156, exp-322), score 4.0, ancestor-modified, on the documented design history assembled this session (grounding_s156/grounding_exp322.md). Basis: the Zurich 1958 Preliminary Report (IAL/ALGOL 58) is the working draft the Paris 1960 meeting expressly revised into ALGOL 60 - it fixed the enterprise (a universal algorithmic language from the joint ACM-GAMM committee), the three-syntax discipline (reference/publication/hardware), conditional statements and the compound statement, and it was itself implemented (first ALGOL 58 compiler, 1958). Attacks run: (1) OWN-VERSION attack (the Khailany test) - same enterprise, successive reports: if the 1958 draft already stated the 1960 artefact, the candidate would be the milestone's own earlier statement. ANSWERED on the documented discriminations: block structure with local declarations (the seat of the parent's lexical-scoping leap), recursive procedures, call-by-name, and the formal BNF definition of syntax are ALL 1960 additions absent from the 1958 text; the draft and the language are distinct artefacts with distinct contributions - ancestor shape, not a version pair. (2) MEDIATION attack - a route through individual delegates' preparatory proposals (the GAMM and ACM committee drafts merged at Zurich): the Preliminary Report IS the merged artefact those proposals were consumed into; the proposals are its inputs, priced inside this node's own future expansion, not a screen between this node and its successor. (3) CONSISTENCY with the standing edge-scoped record: at the McCarthy ALGOL X parent, this candidate was rejected as mediated via ALGOL 60 - that record prices the channel from a CHILD's side (ALGOL X reaches the 1958 draft only through the 1960 language) and is untouched; this admission is the draft's direct hearing at its own successor, and the two records coexist under edge-scoping. (4) DATE/DIRECTION: 1958 < 1960, fixed by the meeting record (Zurich May-June 1958; Paris January 1960). GAP, stated: the 1958 Preliminary Report's full text was not re-read this session; its content is priced on the documented design history and the agreeing standard characterisations of the 1958/1960 discriminations, and NO absence claim rests on an unread line-by-line reading - the four 1960 additions are positive documented facts of the 1960 Report, not absences inferred from the 1958 text. Re-hearing condition for THIS edge: if the 1958 text, when read in full, is shown already to contain block structure with local declarations or recursive procedures (contradicting the documented discriminations), the own-version pricing collapses and this edge re-opens. Edge stands, provisional.",
+    "at": "2026-12-01T12:35:50+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-01T12:35:46+00:00"
   }
  },
  "edges": [
@@ -114989,6 +115096,200 @@
     "mediator": null,
     "evidence": "Paper sec.1 (eq.1 and the 'standard formalism' recall) and sec.2 (the transformation), read in full."
    }
+  },
+  {
+   "predecessor_id": "backus-naur-form-backus-1959-1959",
+   "successor_id": "algol-60-1960",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "The notation flips the parent's definitional impossibility: the 1960 Report DEFINES ALGOL 60's syntax in this notation (in Naur's adaptation) - the first language definition given as production rules. Remove the notation and the Report's definitional apparatus, one of the parent's documented novelties, has no form.",
+     "source": "Documented ALGOL design history assembled this session (grounding_s156/grounding_exp322.md): the Zurich 1958 Preliminary Report; the Paris 1960 meeting and the Report on the Algorithmic Language ALGOL 60; Backus (1959) UNESCO syntax paper; the standard histories",
+     "falsification": "dies if the Report is shown to define its syntax in prose with the notation as mere decoration (the documented record is the opposite: the syntax IS stated in the notation)"
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "Generative as the consumed apparatus: Backus's paper was written FOR the Zurich language - the notation was designed to state this language family's syntax, and the Paris committee adopted it for exactly that purpose.",
+     "source": "Documented ALGOL design history assembled this session (grounding_s156/grounding_exp322.md): the Zurich 1958 Preliminary Report; the Paris 1960 meeting and the Report on the Algorithmic Language ALGOL 60; Backus (1959) UNESCO syntax paper; the standard histories",
+     "falsification": "see Q1"
+    },
+    "Q3": {
+     "verdict": "partial",
+     "evidence": "No substitute formal syntax notation was on the table in January 1960 (Chomsky's formalism, filed at this parent, was an independent linguistic development, not a committee candidate); partial because the committee could in principle have fallen back to prose, as every predecessor had.",
+     "source": "Documented ALGOL design history assembled this session (grounding_s156/grounding_exp322.md): the Zurich 1958 Preliminary Report; the Paris 1960 meeting and the Report on the Algorithmic Language ALGOL 60; Backus (1959) UNESCO syntax paper; the standard histories",
+     "falsification": ""
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "The notation collapsed the cost of defining and implementing languages (a grammar a compiler-writer can work from mechanically) - an economy the parent realizes first.",
+     "source": "Documented ALGOL design history assembled this session (grounding_s156/grounding_exp322.md): the Zurich 1958 Preliminary Report; the Paris 1960 meeting and the Report on the Algorithmic Language ALGOL 60; Backus (1959) UNESCO syntax paper; the standard histories",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "pass",
+     "evidence": "It reframed a language's syntax as a mathematical object - a set of productions - the epistemic move on which all later formal language definition stands.",
+     "source": "Documented ALGOL design history assembled this session (grounding_s156/grounding_exp322.md): the Zurich 1958 Preliminary Report; the Paris 1960 meeting and the Report on the Algorithmic Language ALGOL 60; Backus (1959) UNESCO syntax paper; the standard histories",
+     "falsification": "see Q1"
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "A complete notation: metalinguistic variables, definition (::=), alternation and recursion of productions suffice to state the whole syntax, and did.",
+     "source": "Documented ALGOL design history assembled this session (grounding_s156/grounding_exp322.md): the Zurich 1958 Preliminary Report; the Paris 1960 meeting and the Report on the Algorithmic Language ALGOL 60; Backus (1959) UNESCO syntax paper; the standard histories",
+     "falsification": "see Q1"
+    },
+    "Q7": {
+     "verdict": "pass",
+     "evidence": "The notation is an interface in the strongest sense: the contract between a language's definers and its implementers, reused by essentially every later language definition.",
+     "source": "Documented ALGOL design history assembled this session (grounding_s156/grounding_exp322.md): the Zurich 1958 Preliminary Report; the Paris 1960 meeting and the Report on the Algorithmic Language ALGOL 60; Backus (1959) UNESCO syntax paper; the standard histories",
+     "falsification": "see Q1"
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "The taking is documented (Backus's 1959 paper for the Zurich language; Naur's adaptation in the Report) - partial only because the notation reaches the Report through the editor's adaptation, which is priced in the directness record.",
+     "source": "Documented ALGOL design history assembled this session (grounding_s156/grounding_exp322.md): the Zurich 1958 Preliminary Report; the Paris 1960 meeting and the Report on the Algorithmic Language ALGOL 60; Backus (1959) UNESCO syntax paper; the standard histories",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "partial",
+     "evidence": "The trunk: formal syntax definition for programming languages descends through this Report's use of the notation.",
+     "source": "Documented ALGOL design history assembled this session (grounding_s156/grounding_exp322.md): the Zurich 1958 Preliminary Report; the Paris 1960 meeting and the Report on the Algorithmic Language ALGOL 60; Backus (1959) UNESCO syntax paper; the standard histories",
+     "falsification": ""
+    },
+    "Q12": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 4.5,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-01T12:35:46+00:00",
+   "leap": {
+    "prior_state": "Languages with dynamic or purely stack-disciplined binding; lexical binding confined to a mathematical formalism (the lambda calculus); language syntax described in prose, and the 1958 draft language without block structure, recursion or a formal definition.",
+    "jump": "ALGOL 60 (1960): the Paris committee's redesign of the 1958 draft made block structure and lexical scope the discipline of a real, implemented language - blocks with their own declarations, recursive procedures, call-by-name and call-by-value - and defined the language's syntax in a formal notation (BNF), the first language definition so given.",
+    "date": 1960
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove Backus's notation and the 1960 Report loses its definitional apparatus: the syntax would revert to the prose of every predecessor. MEDIATION/OWN-SUBSTANCE attack run and answered: Naur's adaptation of the notation is inside the Report itself (the node's own substance - the editor's hand), so the adaptation is not an intermediate artefact between the notation and the parent; the consumed artefact is Backus's 1959 paper, a distinct prior publication written for this language. Incorporation - the strongest channel: the Report incorporates the notation as the very form of its definition.",
+    "mediator": null,
+    "evidence": "Backus (1959) and the Report's documented use of the notation (grounding_s156/grounding_exp322.md). Scope note: the exp-286 TMG edge admitted ALGOL 60 into TMG scoped to this same BNF channel; that edge's scope is untouched by this admission, which gives the channel its own node."
+   }
+  },
+  {
+   "predecessor_id": "algol-58-international-algebraic-language-1958-1958",
+   "successor_id": "algol-60-1960",
+   "verdicts": {
+    "Q1": {
+     "verdict": "partial",
+     "evidence": "The 1958 draft flipped the enterprise's possibility (a single committee language existed to revise), but the parent's specific impossibilities - no implemented lexical scoping, no formal language definition - are flipped by the 1960 additions (block structure with declarations, recursion, BNF definition), not by the draft, which lacked all of them.",
+     "source": "Documented ALGOL design history assembled this session (grounding_s156/grounding_exp322.md): the Zurich 1958 Preliminary Report; the Paris 1960 meeting and the Report on the Algorithmic Language ALGOL 60; Backus (1959) UNESCO syntax paper; the standard histories",
+     "falsification": ""
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "Generative as the working basis the Paris meeting expressly took up: the 1960 Report is documented as the refinement/redesign of the Zurich draft by (largely) the same enterprise - the draft supplied the language's skeleton (statement forms, expressions, the compound statement, the three-syntax discipline) that the 1960 text retains and completes. The parent generalizes and completes the draft; a draft the parent completes can carry the relation.",
+     "source": "Documented ALGOL design history assembled this session (grounding_s156/grounding_exp322.md): the Zurich 1958 Preliminary Report; the Paris 1960 meeting and the Report on the Algorithmic Language ALGOL 60; Backus (1959) UNESCO syntax paper; the standard histories",
+     "falsification": "dies if the 1960 Report is shown to have been written de novo without the 1958 draft as its basis (the documented record is the opposite: Paris refined Zurich)"
+    },
+    "Q3": {
+     "verdict": "partial",
+     "evidence": "No substitute draft existed: the joint enterprise had exactly one working text in January 1960.",
+     "source": "Documented ALGOL design history assembled this session (grounding_s156/grounding_exp322.md): the Zurich 1958 Preliminary Report; the Paris 1960 meeting and the Report on the Algorithmic Language ALGOL 60; Backus (1959) UNESCO syntax paper; the standard histories",
+     "falsification": ""
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "The draft collapsed the cost of the 1960 work to revision rather than invention; the decisive economies (implementable scope, formal definition) are 1960's.",
+     "source": "Documented ALGOL design history assembled this session (grounding_s156/grounding_exp322.md): the Zurich 1958 Preliminary Report; the Paris 1960 meeting and the Report on the Algorithmic Language ALGOL 60; Backus (1959) UNESCO syntax paper; the standard histories",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "partial",
+     "evidence": "The draft made 'one universal algorithmic language, defined by an international committee' a real epistemic object - the programme the 1960 Report fulfils.",
+     "source": "Documented ALGOL design history assembled this session (grounding_s156/grounding_exp322.md): the Zurich 1958 Preliminary Report; the Paris 1960 meeting and the Report on the Algorithmic Language ALGOL 60; Backus (1959) UNESCO syntax paper; the standard histories",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "A complete preliminary language definition - complete as a draft: implementable (the first ALGOL 58 compiler was built in 1958) and expressly the basis for revision.",
+     "source": "Documented ALGOL design history assembled this session (grounding_s156/grounding_exp322.md): the Zurich 1958 Preliminary Report; the Paris 1960 meeting and the Report on the Algorithmic Language ALGOL 60; Backus (1959) UNESCO syntax paper; the standard histories",
+     "falsification": "see Q2"
+    },
+    "Q7": {
+     "verdict": "partial",
+     "evidence": "Its three-syntax discipline (reference/publication/hardware) is the interface convention the 1960 Report inherits.",
+     "source": "Documented ALGOL design history assembled this session (grounding_s156/grounding_exp322.md): the Zurich 1958 Preliminary Report; the Paris 1960 meeting and the Report on the Algorithmic Language ALGOL 60; Backus (1959) UNESCO syntax paper; the standard histories",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "pass",
+     "evidence": "Documentary pricing of the strongest committee kind: the 1960 meeting's own record is a revision of the 1958 Preliminary Report, and the standard histories name ALGOL 58 as ALGOL 60's direct ancestor.",
+     "source": "Documented ALGOL design history assembled this session (grounding_s156/grounding_exp322.md): the Zurich 1958 Preliminary Report; the Paris 1960 meeting and the Report on the Algorithmic Language ALGOL 60; Backus (1959) UNESCO syntax paper; the standard histories",
+     "falsification": "see Q2"
+    },
+    "Q9": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "partial",
+     "evidence": "The trunk: the whole ALGOL line descends through the 1958 draft into the 1960 language.",
+     "source": "Documented ALGOL design history assembled this session (grounding_s156/grounding_exp322.md): the Zurich 1958 Preliminary Report; the Paris 1960 meeting and the Report on the Algorithmic Language ALGOL 60; Backus (1959) UNESCO syntax paper; the standard histories",
+     "falsification": ""
+    },
+    "Q12": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 4.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-01T12:35:46+00:00",
+   "leap": {
+    "prior_state": "Languages with dynamic or purely stack-disciplined binding; lexical binding confined to a mathematical formalism (the lambda calculus); language syntax described in prose, and the 1958 draft language without block structure, recursion or a formal definition.",
+    "jump": "ALGOL 60 (1960): the Paris committee's redesign of the 1958 draft made block structure and lexical scope the discipline of a real, implemented language - blocks with their own declarations, recursive procedures, call-by-name and call-by-value - and defined the language's syntax in a formal notation (BNF), the first language definition so given.",
+    "date": 1960
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove the 1958 draft and the Paris meeting has no working text, no agreed skeleton and no enterprise: the 1960 language is its completion. OWN-VERSION attack run and answered on the documents (the Khailany test): the candidate would collapse into the parent if the draft already stated the parent's artefact - it does not: block structure with local declarations, recursion, call-by-name and the formal BNF definition are all documented 1960 additions, and the 1958 text is a distinct, separately implemented artefact (its own compiler, 1958). Ancestor-modified admission: the draft is consumed and substantially redesigned, not merely re-issued.",
+    "mediator": null,
+    "evidence": "Zurich/Paris meeting record as assembled in grounding_s156/grounding_exp322.md. Cross-reference: at the McCarthy ALGOL X parent this candidate was rejected as mediated via ALGOL 60 - edge-scoped and consistent: from the child's side the channel runs through the 1960 language; this is the draft's direct hearing at its own successor."
+   }
   }
  ],
  "merge_log": [
@@ -116515,6 +116816,18 @@
     "cosine": 0.752
    },
    "reason": "Same artefact: Mikolov et al. (2010) recurrent neural network language model - candidate and existing node describe the same next-word-prediction RNNLM paper."
+  },
+  {
+   "at": "2026-12-01T12:34:18+00:00",
+   "from_id": "cand:Lambda calculus (Church, 1936)",
+   "into_id": "lambda-calculus-1936",
+   "signals": [
+    "judge"
+   ],
+   "scores": {
+    "cosine": 0.8677
+   },
+   "reason": "The candidate 'Lambda calculus (Church, 1936)' and the existing node 'Lambda calculus' (1936) are the same artefact: Church's formal system of function abstraction and application, mature form 1936. The candidate's card adds only the parent-specific framing (lexical scoping's pre-ALGOL home, per the parent's stored prior_state); name, year, author and definition coincide. SAME - the candidate links to the existing node."
   }
  ],
  "expansions": {
@@ -479470,6 +479783,414 @@
     "prefiltered": []
    },
    "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "algol-60-1960": {
+   "raw_candidates": [
+    {
+     "name": "ALGOL 58 / International Algebraic Language (1958)",
+     "year": 1958,
+     "domain": "programming languages",
+     "lens": "L17",
+     "causal_claim": "The direct predecessor artefact the Paris meeting revised: the Zurich 1958 Preliminary Report (IAL, renamed ALGOL 58) is the draft the 1960 committee took as its working basis - it already fixed the enterprise (a universal algorithmic language), the reference/publication/hardware syntaxes and the compound statement, but it had no block structure with local declarations, no recursion, no call-by-name and no formal syntax definition; the 1960 Report supplied all four. Filed as the ancestor case, with the own-version discrimination (1958 draft vs the substantially redesigned 1960 language) priced in the verdicts.",
+     "source_title": "Documented ALGOL design history assembled this session (grounding_s156/grounding_exp322.md): Zurich 1958 Preliminary Report (IAL/ALGOL 58); Paris 1960 meeting and the Report on the Algorithmic Language ALGOL 60 (Naur ed.); Backus (1959) UNESCO syntax paper; the standard histories of FORTRAN, Plankalkuel, FLOW-MATIC and the GAMM/Zurich tradition",
+     "source_url": "https://en.wikipedia.org/wiki/ALGOL_60",
+     "type": "method",
+     "definition": "ALGOL 58 (1958): the Preliminary Report on the International Algebraic Language from the Zurich ACM-GAMM meeting - the committee draft ALGOL 60 revised, ancestor of the 1960 language."
+    },
+    {
+     "name": "Backus-Naur Form (Backus, 1959)",
+     "year": 1959,
+     "domain": "programming languages",
+     "lens": "L1",
+     "causal_claim": "The definitional apparatus the Report incorporates: Backus's 1959 UNESCO paper ('The syntax and semantics of the proposed international algebraic language of the Zurich ACM-GAMM conference') presented the formal notation in which the emerging language's syntax could be stated as production rules; Naur adapted and simplified that notation to define ALGOL 60's syntax in the 1960 Report - the first language definition given in such a form. Filed as the incorporation case. Naur's own adaptation is inside the Report (the node's own substance); the consumed artefact is Backus's 1959 notation.",
+     "source_title": "Documented ALGOL design history assembled this session (grounding_s156/grounding_exp322.md): Zurich 1958 Preliminary Report (IAL/ALGOL 58); Paris 1960 meeting and the Report on the Algorithmic Language ALGOL 60 (Naur ed.); Backus (1959) UNESCO syntax paper; the standard histories of FORTRAN, Plankalkuel, FLOW-MATIC and the GAMM/Zurich tradition",
+     "source_url": "https://en.wikipedia.org/wiki/ALGOL_60",
+     "type": "method",
+     "definition": "Backus (1959): the formal syntax notation (Backus-Naur Form) of production rules over metalinguistic variables, presented for the Zurich language and adopted - in Naur's adaptation - as the ALGOL 60 Report's definitional apparatus."
+    },
+    {
+     "name": "FORTRAN (Backus et al., 1957)",
+     "year": 1957,
+     "domain": "programming languages",
+     "lens": "L6",
+     "causal_claim": "The incumbent the enterprise defined itself against: the standard histories record ALGOL was designed to avoid some of the perceived problems with FORTRAN (the node's own stored source line), and Backus - FORTRAN's leader - brought the incumbent's lessons to the committee. Filed as the incumbent/foil case: FORTRAN supplied the problem (a machine-oriented, block-less, recursion-less formula translator) and the chief designer's experience, not the mechanisms (block structure, recursion, formal definition) that are the parent's leap.",
+     "source_title": "Documented ALGOL design history assembled this session (grounding_s156/grounding_exp322.md): Zurich 1958 Preliminary Report (IAL/ALGOL 58); Paris 1960 meeting and the Report on the Algorithmic Language ALGOL 60 (Naur ed.); Backus (1959) UNESCO syntax paper; the standard histories of FORTRAN, Plankalkuel, FLOW-MATIC and the GAMM/Zurich tradition",
+     "source_url": "https://en.wikipedia.org/wiki/ALGOL_60",
+     "type": "method",
+     "definition": "FORTRAN (1957): IBM's Formula Translating System (Backus et al.) - the first widely used high-level language and the incumbent the ALGOL enterprise was designed to improve on."
+    },
+    {
+     "name": "Lambda calculus (Church, 1936)",
+     "year": 1936,
+     "domain": "mathematics",
+     "lens": "L2",
+     "causal_claim": "The parent's stored prior_state names this artefact in person: before ALGOL 60, 'lexical scoping existed in the lambda calculus but in no working programming language' - lexical binding was confined to this mathematical formalism. Filed as the prior-state-in-person case (the exp-284 Schoenberg shape): the formalism is where the parent's key discipline already existed mathematically; the question priced is whether a documented channel runs from Church's calculus into the 1960 committee's block structure, or whether it stands as the state jumped from. Landin's ALGOL-lambda correspondence (1965) postdates the node - direction - and is a locus, not a channel.",
+     "source_title": "Documented ALGOL design history assembled this session (grounding_s156/grounding_exp322.md): Zurich 1958 Preliminary Report (IAL/ALGOL 58); Paris 1960 meeting and the Report on the Algorithmic Language ALGOL 60 (Naur ed.); Backus (1959) UNESCO syntax paper; the standard histories of FORTRAN, Plankalkuel, FLOW-MATIC and the GAMM/Zurich tradition",
+     "source_url": "https://en.wikipedia.org/wiki/ALGOL_60",
+     "type": "theory",
+     "definition": "Church (1936): the lambda calculus - the mathematical formalism in which lexical (bound-variable) scoping existed before any implemented language, per the parent's stored prior_state."
+    },
+    {
+     "name": "Post production systems (Post, 1943)",
+     "year": 1943,
+     "domain": "mathematics",
+     "lens": "L3",
+     "causal_claim": "The formal ancestor of the notation the Report consumes: BNF's production rules instantiate the production-system formalism Post published in 1943, as the standard histories of the notation record. Filed so the chain is priced: whatever reaches ALGOL 60 of Post's formalism reaches it inside Backus's 1959 notation (filed at L1) - the mediation question is the verdict's.",
+     "source_title": "Documented ALGOL design history assembled this session (grounding_s156/grounding_exp322.md): Zurich 1958 Preliminary Report (IAL/ALGOL 58); Paris 1960 meeting and the Report on the Algorithmic Language ALGOL 60 (Naur ed.); Backus (1959) UNESCO syntax paper; the standard histories of FORTRAN, Plankalkuel, FLOW-MATIC and the GAMM/Zurich tradition",
+     "source_url": "https://en.wikipedia.org/wiki/ALGOL_60",
+     "type": "theory",
+     "definition": "Post (1943): production systems - formal string-rewriting systems of productions, the formalism Backus's 1959 syntax notation instantiates."
+    },
+    {
+     "name": "Chomsky phrase-structure grammars (Chomsky, 1956)",
+     "year": 1956,
+     "domain": "mathematics",
+     "lens": "L23",
+     "causal_claim": "The parallel formalism: Chomsky's 'Three models for the description of language' (1956) and Syntactic Structures (1957) developed phrase-structure grammars in the same years as BNF, and the two were later recognised as equivalent for the context-free fragment. Filed as the independence case: the histories document independent development - Backus's notation was not derived from Chomsky's linguistics - so the channel fails on documented independence, not on absence of resemblance.",
+     "source_title": "Documented ALGOL design history assembled this session (grounding_s156/grounding_exp322.md): Zurich 1958 Preliminary Report (IAL/ALGOL 58); Paris 1960 meeting and the Report on the Algorithmic Language ALGOL 60 (Naur ed.); Backus (1959) UNESCO syntax paper; the standard histories of FORTRAN, Plankalkuel, FLOW-MATIC and the GAMM/Zurich tradition",
+     "source_url": "https://en.wikipedia.org/wiki/ALGOL_60",
+     "type": "theory",
+     "definition": "Chomsky (1956): phrase-structure grammars from 'Three models for the description of language' - the independently developed formalism later recognised as equivalent to BNF for context-free syntax."
+    },
+    {
+     "name": "Rutishauser, automatic construction of computation plans (1951)",
+     "year": 1951,
+     "domain": "programming languages",
+     "lens": "L20",
+     "causal_claim": "The Zurich tradition's founding text, carried by a delegate in person: Rutishauser's 'Automatische Rechenplanfertigung bei programmgesteuerten Rechenmaschinen' (1951/52) is a founding document of automatic programming and formula translation from ETH Zurich, and Rutishauser sat on the GAMM side at Zurich 1958. Filed as the creator-lineage/tradition case: the GAMM side's decade of formula-translation work is the European root of the enterprise, priced against the 1960 Report's specific mechanisms, none of which is Rutishauser's 1951 apparatus.",
+     "source_title": "Documented ALGOL design history assembled this session (grounding_s156/grounding_exp322.md): Zurich 1958 Preliminary Report (IAL/ALGOL 58); Paris 1960 meeting and the Report on the Algorithmic Language ALGOL 60 (Naur ed.); Backus (1959) UNESCO syntax paper; the standard histories of FORTRAN, Plankalkuel, FLOW-MATIC and the GAMM/Zurich tradition",
+     "source_url": "https://en.wikipedia.org/wiki/ALGOL_60",
+     "type": "method",
+     "definition": "Rutishauser (1951): 'Automatische Rechenplanfertigung' - the ETH Zurich founding text of automatic programming/formula translation, the GAMM tradition its author carried into the Zurich 1958 meeting."
+    },
+    {
+     "name": "Plankalkuel (Zuse, 1945)",
+     "year": 1945,
+     "domain": "programming languages",
+     "lens": "L23",
+     "causal_claim": "The independent anticipation: Zuse's Plankalkuel (designed 1942-45) is the earliest high-level language design, with structured data and conditional statements - but it remained unpublished until 1972, Zuse took no part in the ALGOL work, and no transmission to the committees is documented. Filed as the independence case: an anticipation without a channel - documented non-transmission defeats an edge.",
+     "source_title": "Documented ALGOL design history assembled this session (grounding_s156/grounding_exp322.md): Zurich 1958 Preliminary Report (IAL/ALGOL 58); Paris 1960 meeting and the Report on the Algorithmic Language ALGOL 60 (Naur ed.); Backus (1959) UNESCO syntax paper; the standard histories of FORTRAN, Plankalkuel, FLOW-MATIC and the GAMM/Zurich tradition",
+     "source_url": "https://en.wikipedia.org/wiki/ALGOL_60",
+     "type": "method",
+     "definition": "Zuse (1945): Plankalkuel - the earliest designed high-level programming language, unpublished until 1972 and unknown to the ALGOL committees."
+    },
+    {
+     "name": "FLOW-MATIC (Hopper, 1955)",
+     "year": 1955,
+     "domain": "programming languages",
+     "lens": "L12",
+     "causal_claim": "The American preparatory pool: FLOW-MATIC (Hopper, Remington Rand UNIVAC, 1955) was among the existing languages the ACM side surveyed in preparing the joint enterprise - an English-like data-processing language whose concerns (business data processing) went to COBOL's line, not to ALGOL's algorithmic notation. Filed as the arena/preparatory case.",
+     "source_title": "Documented ALGOL design history assembled this session (grounding_s156/grounding_exp322.md): Zurich 1958 Preliminary Report (IAL/ALGOL 58); Paris 1960 meeting and the Report on the Algorithmic Language ALGOL 60 (Naur ed.); Backus (1959) UNESCO syntax paper; the standard histories of FORTRAN, Plankalkuel, FLOW-MATIC and the GAMM/Zurich tradition",
+     "source_url": "https://en.wikipedia.org/wiki/ALGOL_60",
+     "type": "method",
+     "definition": "FLOW-MATIC (1955): Hopper's English-like data-processing language for UNIVAC - part of the American preparatory pool for the 1958 joint language enterprise."
+    },
+    {
+     "name": "Samelson & Bauer, sequential formula translation (1959)",
+     "year": 1959,
+     "domain": "programming languages",
+     "lens": "L9",
+     "causal_claim": "Compiler machinery by two delegates, contemporaneous with the design: Samelson & Bauer's 'Sequentielle Formeluebersetzung' (1959) gave the stack (cellar) method for translating arithmetic formulas - the translation technique the first ALGOL compilers used. Filed as the implementation-machinery case: it answers how ALGOL expressions could be compiled, not what the language is; the parent's leap is the language's definition (block structure, scope, formal syntax), which the 1959 paper presupposes rather than supplies.",
+     "source_title": "Documented ALGOL design history assembled this session (grounding_s156/grounding_exp322.md): Zurich 1958 Preliminary Report (IAL/ALGOL 58); Paris 1960 meeting and the Report on the Algorithmic Language ALGOL 60 (Naur ed.); Backus (1959) UNESCO syntax paper; the standard histories of FORTRAN, Plankalkuel, FLOW-MATIC and the GAMM/Zurich tradition",
+     "source_url": "https://en.wikipedia.org/wiki/ALGOL_60",
+     "type": "method",
+     "definition": "Samelson & Bauer (1959): sequential formula translation - the stack method for compiling arithmetic expressions, the translation machinery of the first ALGOL compilers, by two Zurich delegates."
+    }
+   ],
+   "resolution": {
+    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+    "distinct": [
+     {
+      "cand_id": "algol-58-international-algebraic-language-1958-1958",
+      "candidate": {
+       "name": "ALGOL 58 / International Algebraic Language (1958)",
+       "year": 1958,
+       "domain": "programming languages",
+       "lens": "L17",
+       "causal_claim": "The direct predecessor artefact the Paris meeting revised: the Zurich 1958 Preliminary Report (IAL, renamed ALGOL 58) is the draft the 1960 committee took as its working basis - it already fixed the enterprise (a universal algorithmic language), the reference/publication/hardware syntaxes and the compound statement, but it had no block structure with local declarations, no recursion, no call-by-name and no formal syntax definition; the 1960 Report supplied all four. Filed as the ancestor case, with the own-version discrimination (1958 draft vs the substantially redesigned 1960 language) priced in the verdicts.",
+       "source_title": "Documented ALGOL design history assembled this session (grounding_s156/grounding_exp322.md): Zurich 1958 Preliminary Report (IAL/ALGOL 58); Paris 1960 meeting and the Report on the Algorithmic Language ALGOL 60 (Naur ed.); Backus (1959) UNESCO syntax paper; the standard histories of FORTRAN, Plankalkuel, FLOW-MATIC and the GAMM/Zurich tradition",
+       "source_url": "https://en.wikipedia.org/wiki/ALGOL_60",
+       "type": "method",
+       "definition": "ALGOL 58 (1958): the Preliminary Report on the International Algebraic Language from the Zurich ACM-GAMM meeting - the committee draft ALGOL 60 revised, ancestor of the 1960 language."
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "ALGOL 58 / International Algebraic Language (1958)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "backus-naur-form-backus-1959-1959",
+      "candidate": {
+       "name": "Backus-Naur Form (Backus, 1959)",
+       "year": 1959,
+       "domain": "programming languages",
+       "lens": "L1",
+       "causal_claim": "The definitional apparatus the Report incorporates: Backus's 1959 UNESCO paper ('The syntax and semantics of the proposed international algebraic language of the Zurich ACM-GAMM conference') presented the formal notation in which the emerging language's syntax could be stated as production rules; Naur adapted and simplified that notation to define ALGOL 60's syntax in the 1960 Report - the first language definition given in such a form. Filed as the incorporation case. Naur's own adaptation is inside the Report (the node's own substance); the consumed artefact is Backus's 1959 notation.",
+       "source_title": "Documented ALGOL design history assembled this session (grounding_s156/grounding_exp322.md): Zurich 1958 Preliminary Report (IAL/ALGOL 58); Paris 1960 meeting and the Report on the Algorithmic Language ALGOL 60 (Naur ed.); Backus (1959) UNESCO syntax paper; the standard histories of FORTRAN, Plankalkuel, FLOW-MATIC and the GAMM/Zurich tradition",
+       "source_url": "https://en.wikipedia.org/wiki/ALGOL_60",
+       "type": "method",
+       "definition": "Backus (1959): the formal syntax notation (Backus-Naur Form) of production rules over metalinguistic variables, presented for the Zurich language and adopted - in Naur's adaptation - as the ALGOL 60 Report's definitional apparatus."
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "Backus-Naur Form (Backus, 1959)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "fortran-backus-et-al-1957-1957",
+      "candidate": {
+       "name": "FORTRAN (Backus et al., 1957)",
+       "year": 1957,
+       "domain": "programming languages",
+       "lens": "L6",
+       "causal_claim": "The incumbent the enterprise defined itself against: the standard histories record ALGOL was designed to avoid some of the perceived problems with FORTRAN (the node's own stored source line), and Backus - FORTRAN's leader - brought the incumbent's lessons to the committee. Filed as the incumbent/foil case: FORTRAN supplied the problem (a machine-oriented, block-less, recursion-less formula translator) and the chief designer's experience, not the mechanisms (block structure, recursion, formal definition) that are the parent's leap.",
+       "source_title": "Documented ALGOL design history assembled this session (grounding_s156/grounding_exp322.md): Zurich 1958 Preliminary Report (IAL/ALGOL 58); Paris 1960 meeting and the Report on the Algorithmic Language ALGOL 60 (Naur ed.); Backus (1959) UNESCO syntax paper; the standard histories of FORTRAN, Plankalkuel, FLOW-MATIC and the GAMM/Zurich tradition",
+       "source_url": "https://en.wikipedia.org/wiki/ALGOL_60",
+       "type": "method",
+       "definition": "FORTRAN (1957): IBM's Formula Translating System (Backus et al.) - the first widely used high-level language and the incumbent the ALGOL enterprise was designed to improve on."
+      },
+      "members": [
+       2
+      ],
+      "member_names": [
+       "FORTRAN (Backus et al., 1957)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "lambda-calculus-church-1936-1936",
+      "candidate": {
+       "name": "Lambda calculus (Church, 1936)",
+       "year": 1936,
+       "domain": "mathematics",
+       "lens": "L2",
+       "causal_claim": "The parent's stored prior_state names this artefact in person: before ALGOL 60, 'lexical scoping existed in the lambda calculus but in no working programming language' - lexical binding was confined to this mathematical formalism. Filed as the prior-state-in-person case (the exp-284 Schoenberg shape): the formalism is where the parent's key discipline already existed mathematically; the question priced is whether a documented channel runs from Church's calculus into the 1960 committee's block structure, or whether it stands as the state jumped from. Landin's ALGOL-lambda correspondence (1965) postdates the node - direction - and is a locus, not a channel.",
+       "source_title": "Documented ALGOL design history assembled this session (grounding_s156/grounding_exp322.md): Zurich 1958 Preliminary Report (IAL/ALGOL 58); Paris 1960 meeting and the Report on the Algorithmic Language ALGOL 60 (Naur ed.); Backus (1959) UNESCO syntax paper; the standard histories of FORTRAN, Plankalkuel, FLOW-MATIC and the GAMM/Zurich tradition",
+       "source_url": "https://en.wikipedia.org/wiki/ALGOL_60",
+       "type": "theory",
+       "definition": "Church (1936): the lambda calculus - the mathematical formalism in which lexical (bound-variable) scoping existed before any implemented language, per the parent's stored prior_state."
+      },
+      "members": [
+       3
+      ],
+      "member_names": [
+       "Lambda calculus (Church, 1936)"
+      ],
+      "matched_node_id": "lambda-calculus-1936",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "post-production-systems-post-1943-1943",
+      "candidate": {
+       "name": "Post production systems (Post, 1943)",
+       "year": 1943,
+       "domain": "mathematics",
+       "lens": "L3",
+       "causal_claim": "The formal ancestor of the notation the Report consumes: BNF's production rules instantiate the production-system formalism Post published in 1943, as the standard histories of the notation record. Filed so the chain is priced: whatever reaches ALGOL 60 of Post's formalism reaches it inside Backus's 1959 notation (filed at L1) - the mediation question is the verdict's.",
+       "source_title": "Documented ALGOL design history assembled this session (grounding_s156/grounding_exp322.md): Zurich 1958 Preliminary Report (IAL/ALGOL 58); Paris 1960 meeting and the Report on the Algorithmic Language ALGOL 60 (Naur ed.); Backus (1959) UNESCO syntax paper; the standard histories of FORTRAN, Plankalkuel, FLOW-MATIC and the GAMM/Zurich tradition",
+       "source_url": "https://en.wikipedia.org/wiki/ALGOL_60",
+       "type": "theory",
+       "definition": "Post (1943): production systems - formal string-rewriting systems of productions, the formalism Backus's 1959 syntax notation instantiates."
+      },
+      "members": [
+       4
+      ],
+      "member_names": [
+       "Post production systems (Post, 1943)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "chomsky-phrase-structure-grammars-chomsky-1956-1956",
+      "candidate": {
+       "name": "Chomsky phrase-structure grammars (Chomsky, 1956)",
+       "year": 1956,
+       "domain": "mathematics",
+       "lens": "L23",
+       "causal_claim": "The parallel formalism: Chomsky's 'Three models for the description of language' (1956) and Syntactic Structures (1957) developed phrase-structure grammars in the same years as BNF, and the two were later recognised as equivalent for the context-free fragment. Filed as the independence case: the histories document independent development - Backus's notation was not derived from Chomsky's linguistics - so the channel fails on documented independence, not on absence of resemblance.",
+       "source_title": "Documented ALGOL design history assembled this session (grounding_s156/grounding_exp322.md): Zurich 1958 Preliminary Report (IAL/ALGOL 58); Paris 1960 meeting and the Report on the Algorithmic Language ALGOL 60 (Naur ed.); Backus (1959) UNESCO syntax paper; the standard histories of FORTRAN, Plankalkuel, FLOW-MATIC and the GAMM/Zurich tradition",
+       "source_url": "https://en.wikipedia.org/wiki/ALGOL_60",
+       "type": "theory",
+       "definition": "Chomsky (1956): phrase-structure grammars from 'Three models for the description of language' - the independently developed formalism later recognised as equivalent to BNF for context-free syntax."
+      },
+      "members": [
+       5
+      ],
+      "member_names": [
+       "Chomsky phrase-structure grammars (Chomsky, 1956)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "rutishauser-automatic-construction-of-computation-plans-1951-1951",
+      "candidate": {
+       "name": "Rutishauser, automatic construction of computation plans (1951)",
+       "year": 1951,
+       "domain": "programming languages",
+       "lens": "L20",
+       "causal_claim": "The Zurich tradition's founding text, carried by a delegate in person: Rutishauser's 'Automatische Rechenplanfertigung bei programmgesteuerten Rechenmaschinen' (1951/52) is a founding document of automatic programming and formula translation from ETH Zurich, and Rutishauser sat on the GAMM side at Zurich 1958. Filed as the creator-lineage/tradition case: the GAMM side's decade of formula-translation work is the European root of the enterprise, priced against the 1960 Report's specific mechanisms, none of which is Rutishauser's 1951 apparatus.",
+       "source_title": "Documented ALGOL design history assembled this session (grounding_s156/grounding_exp322.md): Zurich 1958 Preliminary Report (IAL/ALGOL 58); Paris 1960 meeting and the Report on the Algorithmic Language ALGOL 60 (Naur ed.); Backus (1959) UNESCO syntax paper; the standard histories of FORTRAN, Plankalkuel, FLOW-MATIC and the GAMM/Zurich tradition",
+       "source_url": "https://en.wikipedia.org/wiki/ALGOL_60",
+       "type": "method",
+       "definition": "Rutishauser (1951): 'Automatische Rechenplanfertigung' - the ETH Zurich founding text of automatic programming/formula translation, the GAMM tradition its author carried into the Zurich 1958 meeting."
+      },
+      "members": [
+       6
+      ],
+      "member_names": [
+       "Rutishauser, automatic construction of computation plans (1951)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "plankalkuel-zuse-1945-1945",
+      "candidate": {
+       "name": "Plankalkuel (Zuse, 1945)",
+       "year": 1945,
+       "domain": "programming languages",
+       "lens": "L23",
+       "causal_claim": "The independent anticipation: Zuse's Plankalkuel (designed 1942-45) is the earliest high-level language design, with structured data and conditional statements - but it remained unpublished until 1972, Zuse took no part in the ALGOL work, and no transmission to the committees is documented. Filed as the independence case: an anticipation without a channel - documented non-transmission defeats an edge.",
+       "source_title": "Documented ALGOL design history assembled this session (grounding_s156/grounding_exp322.md): Zurich 1958 Preliminary Report (IAL/ALGOL 58); Paris 1960 meeting and the Report on the Algorithmic Language ALGOL 60 (Naur ed.); Backus (1959) UNESCO syntax paper; the standard histories of FORTRAN, Plankalkuel, FLOW-MATIC and the GAMM/Zurich tradition",
+       "source_url": "https://en.wikipedia.org/wiki/ALGOL_60",
+       "type": "method",
+       "definition": "Zuse (1945): Plankalkuel - the earliest designed high-level programming language, unpublished until 1972 and unknown to the ALGOL committees."
+      },
+      "members": [
+       7
+      ],
+      "member_names": [
+       "Plankalkuel (Zuse, 1945)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "flow-matic-hopper-1955-1955",
+      "candidate": {
+       "name": "FLOW-MATIC (Hopper, 1955)",
+       "year": 1955,
+       "domain": "programming languages",
+       "lens": "L12",
+       "causal_claim": "The American preparatory pool: FLOW-MATIC (Hopper, Remington Rand UNIVAC, 1955) was among the existing languages the ACM side surveyed in preparing the joint enterprise - an English-like data-processing language whose concerns (business data processing) went to COBOL's line, not to ALGOL's algorithmic notation. Filed as the arena/preparatory case.",
+       "source_title": "Documented ALGOL design history assembled this session (grounding_s156/grounding_exp322.md): Zurich 1958 Preliminary Report (IAL/ALGOL 58); Paris 1960 meeting and the Report on the Algorithmic Language ALGOL 60 (Naur ed.); Backus (1959) UNESCO syntax paper; the standard histories of FORTRAN, Plankalkuel, FLOW-MATIC and the GAMM/Zurich tradition",
+       "source_url": "https://en.wikipedia.org/wiki/ALGOL_60",
+       "type": "method",
+       "definition": "FLOW-MATIC (1955): Hopper's English-like data-processing language for UNIVAC - part of the American preparatory pool for the 1958 joint language enterprise."
+      },
+      "members": [
+       8
+      ],
+      "member_names": [
+       "FLOW-MATIC (Hopper, 1955)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "samelson-bauer-sequential-formula-translation-1959-1959",
+      "candidate": {
+       "name": "Samelson & Bauer, sequential formula translation (1959)",
+       "year": 1959,
+       "domain": "programming languages",
+       "lens": "L9",
+       "causal_claim": "Compiler machinery by two delegates, contemporaneous with the design: Samelson & Bauer's 'Sequentielle Formeluebersetzung' (1959) gave the stack (cellar) method for translating arithmetic formulas - the translation technique the first ALGOL compilers used. Filed as the implementation-machinery case: it answers how ALGOL expressions could be compiled, not what the language is; the parent's leap is the language's definition (block structure, scope, formal syntax), which the 1959 paper presupposes rather than supplies.",
+       "source_title": "Documented ALGOL design history assembled this session (grounding_s156/grounding_exp322.md): Zurich 1958 Preliminary Report (IAL/ALGOL 58); Paris 1960 meeting and the Report on the Algorithmic Language ALGOL 60 (Naur ed.); Backus (1959) UNESCO syntax paper; the standard histories of FORTRAN, Plankalkuel, FLOW-MATIC and the GAMM/Zurich tradition",
+       "source_url": "https://en.wikipedia.org/wiki/ALGOL_60",
+       "type": "method",
+       "definition": "Samelson & Bauer (1959): sequential formula translation - the stack method for compiling arithmetic expressions, the translation machinery of the first ALGOL compilers, by two Zurich delegates."
+      },
+      "members": [
+       9
+      ],
+      "member_names": [
+       "Samelson & Bauer, sequential formula translation (1959)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [
+     {
+      "pair_id": "cand-node:3:lambda-calculus-1936",
+      "kind": "cand-node",
+      "a": {
+       "cand_index": 3,
+       "card": {
+        "name": "Lambda calculus (Church, 1936)",
+        "aliases": [],
+        "year": 1936,
+        "domain": "mathematics",
+        "type": "theory",
+        "definition": "Church (1936): the lambda calculus - the mathematical formalism in which lexical (bound-variable) scoping existed before any implemented language, per the parent's stored prior_state.",
+        "wikidata": null
+       }
+      },
+      "b": {
+       "node_id": "lambda-calculus-1936",
+       "card": {
+        "name": "Lambda calculus",
+        "aliases": [],
+        "year": 1936,
+        "domain": "mathematical logic",
+        "type": "theory",
+        "definition": "Alonzo Church's formal system (mature form 1936) of function abstraction and application, whose binding and substitution rules define what a lexically-scoped first-class function is.",
+        "wikidata": null
+       }
+      },
+      "similarity": 0.8677,
+      "note": "gray-zone band 0.80-0.92; adjudicate SAME / DIFFERENT / SUBTYPE"
+     }
+    ],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [
+    {
+     "pair_id": "cand-node:3:lambda-calculus-1936",
+     "kind": "cand-node",
+     "a": {
+      "cand_index": 3,
+      "card": {
+       "name": "Lambda calculus (Church, 1936)",
+       "aliases": [],
+       "year": 1936,
+       "domain": "mathematics",
+       "type": "theory",
+       "definition": "Church (1936): the lambda calculus - the mathematical formalism in which lexical (bound-variable) scoping existed before any implemented language, per the parent's stored prior_state.",
+       "wikidata": null
+      }
+     },
+     "b": {
+      "node_id": "lambda-calculus-1936",
+      "card": {
+       "name": "Lambda calculus",
+       "aliases": [],
+       "year": 1936,
+       "domain": "mathematical logic",
+       "type": "theory",
+       "definition": "Alonzo Church's formal system (mature form 1936) of function abstraction and application, whose binding and substitution rules define what a lexically-scoped first-class function is.",
+       "wikidata": null
+      }
+     },
+     "similarity": 0.8677,
+     "note": "gray-zone band 0.80-0.92; adjudicate SAME / DIFFERENT / SUBTYPE"
+    }
+   ],
    "judgments_applied": true,
    "stage": "evaluated"
   }
