@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-01T12:07:31+00:00",
-  "expansions_done": 316,
-  "raw_candidates_seen": 10450,
+  "updated_at": "2026-12-01T12:12:52+00:00",
+  "expansions_done": 317,
+  "raw_candidates_seen": 10463,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -43815,6 +43815,78 @@
     "name": "Reinforcement learning for POMDPs with explicit belief states (Parr & Russell, 1995)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-01T12:07:29+00:00"
+   },
+   {
+    "parent_id": "mujoco-todorov-erez-tassa-2012",
+    "name": "Implicit nonlinear complementarity: a new approach to contact dynamics (Todorov, 2010)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T12:12:38+00:00"
+   },
+   {
+    "parent_id": "mujoco-todorov-erez-tassa-2012",
+    "name": "Stochastic complementarity for local control of discontinuous dynamics (Tassa & Todorov, 2010)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T12:12:38+00:00"
+   },
+   {
+    "parent_id": "mujoco-todorov-erez-tassa-2012",
+    "name": "Rigid Body Dynamics Algorithms (Featherstone, 2008)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T12:12:38+00:00"
+   },
+   {
+    "parent_id": "mujoco-todorov-erez-tassa-2012",
+    "name": "An implicit time-stepping scheme for rigid-body dynamics with inelastic collisions and Coulomb friction (Stewart & Trinkle, 1996)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T12:12:38+00:00"
+   },
+   {
+    "parent_id": "mujoco-todorov-erez-tassa-2012",
+    "name": "Open Dynamics Engine (Smith, 2001)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T12:12:38+00:00"
+   },
+   {
+    "parent_id": "mujoco-todorov-erez-tassa-2012",
+    "name": "Bullet Physics (Coumans, 2006)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T12:12:38+00:00"
+   },
+   {
+    "parent_id": "mujoco-todorov-erez-tassa-2012",
+    "name": "A robust and tractable contact model for dynamic robotics simulation (Drumwright & Shell, 2009)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T12:12:38+00:00"
+   },
+   {
+    "parent_id": "mujoco-todorov-erez-tassa-2012",
+    "name": "Modeling contact friction and joint friction using the principle of maximum dissipation (Drumwright & Shell, 2010)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T12:12:38+00:00"
+   },
+   {
+    "parent_id": "mujoco-todorov-erez-tassa-2012",
+    "name": "Staggered projections for frictional contact in multibody systems (Kaufman et al., 2008)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T12:12:38+00:00"
+   },
+   {
+    "parent_id": "mujoco-todorov-erez-tassa-2012",
+    "name": "Optimizing walking controllers for uncertain inputs and environments (de Lasa, Wang & Hertzmann, 2010)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T12:12:38+00:00"
+   },
+   {
+    "parent_id": "mujoco-todorov-erez-tassa-2012",
+    "name": "Evolving virtual creatures (Sims, 1994)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T12:12:38+00:00"
+   },
+   {
+    "parent_id": "mujoco-todorov-erez-tassa-2012",
+    "name": "XML 1.0 (W3C Recommendation, 1998)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T12:12:38+00:00"
    }
   ]
  },
@@ -46831,7 +46903,7 @@
    "prior_state": "Per-laboratory simulators and spring-damper contact models.",
    "status": "provisional",
    "depth": 4,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.5,
    "sources": [
     {
@@ -57029,6 +57101,35 @@
    },
    "merged_into": null,
    "created_at": "2026-12-01T12:07:29+00:00"
+  },
+  "a-convex-smooth-and-invertible-contact-model-for-trajectory-2011": {
+   "id": "a-convex-smooth-and-invertible-contact-model-for-trajectory-2011",
+   "name": "A convex, smooth and invertible contact model for trajectory optimization (Todorov, 2011)",
+   "aliases": [],
+   "year": 2011,
+   "domain": "artificial intelligence",
+   "type": "method",
+   "definition": "Todorov (ICRA 2011): a contact model formulated as a convex optimization problem (minimize kinetic energy in contact space subject to friction-cone constraints, with a soft non-penetration cost) whose solution is smooth in the state and analytically invertible - the contact formulation MuJoCo's convex solver implements.",
+   "bottleneck": "Before Todorov (2011), contact dynamics for trajectory optimization had no formulation that was simultaneously convex, smooth and invertible: LCP contacts were non-smooth and non-invertible, and spring-dampers were inaccurate.",
+   "leap": "Todorov (ICRA 2011): contact as a convex optimization problem - minimize kinetic energy in contact space subject to friction-cone constraints with a soft non-penetration cost - whose solution is smooth and analytically invertible.",
+   "prior_state": "LCP and spring-damper contact models.",
+   "status": "provisional",
+   "depth": 5,
+   "expanded": false,
+   "priority": 4.0,
+   "sources": [
+    {
+     "title": "Todorov, Erez & Tassa, 'MuJoCo: A physics engine for model-based control', IROS 2012 - primary text read in full this session (grounding_s154/grounding_exp317.md)",
+     "url": "https://raw.githubusercontent.com/adam-maj/robotics/main/3-control/3-simulation/1-mujoco/1-mujoco.pdf"
+    }
+   ],
+   "verification": {
+    "outcome": "provisional",
+    "notes": "Admitted NEW at MuJoCo (2012) (session 154, exp-317), score 4.0, on the child's own documentary pricing. Attacks run: (1) OWN-LINE attack - the candidate is the parent's first author's own prior paper, so is this own-version discipline (a milestone cannot be its own ancestor)? ANSWERED: own-version discipline prices an earlier STATEMENT OF THE SAME ARTEFACT (cf. Russell ECML 1997 at exp-316; Khailany at exp-314); this is a different artefact - a contact formulation with its own venue, theorem content and name - which the engine paper implements as one named component among several (secs.II.C-E describe three solvers from three sources). Incorporation of a distinct prior formulation is the strongest channel, not a version relation. (2) COMPONENT attack - one solver among three is a component, and components are not leaps (the ground on which the sibling [11] was rejected at this same parent): ANSWERED by the discrimination in the verdicts - this formulation is not priced as a solver but as the source of the engine's defining property: sec.II.G states the convex solver 'in particular is invertible [12]', and invertibility is what makes the parent's headline feature (inverse dynamics well-defined even in the presence of contacts and equality constraints) definable at all; the sibling solvers carry no such property claim in the parent's text. (3) MULTIPLE attack - Drumwright & Shell's maximum-dissipation line reached a related formulation: RECORDED - the parent itself states the relation was independent ('developed independently'), so the multiple caps Q3 at partial and was rejected at this parent on documented non-transmission; it does not mediate or erase this channel. (4) DATE/DIRECTION: the ICRA 2011 paper precedes the IROS 2012 engine paper; direction per the child's 'based on [12]' statements. GAP: none material - both texts (parent and, via the parent's secs.II.D/II.G rehearsal plus its published record, the candidate's formulation as stated in its own title and abstract record) were priced on documents read this session; no absence claim is made about any text. Re-hearing condition: if the MuJoCo engine's convex solver is shown (e.g. from the engine's source or the 2014 MuJoCo contact paper) not to implement this 2011 formulation - e.g. if the implemented solver is the Drumwright & Shell model - this edge's Q2/Q8 pricing is re-opened. Edge stands, provisional.",
+    "at": "2026-12-01T12:12:52+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-01T12:12:38+00:00"
   }
  },
  "edges": [
@@ -114113,6 +114214,103 @@
     "counterfactual": "Remove the structural-estimation literature and the parent's sec.2 loses the only documented prior form of its problem: Russell presents IRL as the computer-science re-posing of exactly this econometric task, names no intervening milestone between Rust (1994) and his abstract, and frames his open problems as the computational residue of that literature. The channel is the literature as its survey states it - direct. Directness passes.",
     "mediator": null,
     "evidence": "Parent abstract and sec.2 (structural estimation named twice; 'many of the basic results carry over'), read in full this session."
+   }
+  },
+  {
+   "predecessor_id": "a-convex-smooth-and-invertible-contact-model-for-trajectory-2011",
+   "successor_id": "mujoco-todorov-erez-tassa-2012",
+   "verdicts": {
+    "Q1": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "Generative as the formulation the parent incorporates: sec.II.D states the engine's convex solver is 'based on [12]', and sec.II.G prices the property the engine's headline rests on - 'The convex contact solver in particular is invertible [12]' - invertibility being what makes MuJoCo's inverse dynamics (its stated unique feature, well-defined even with contacts) definable. Incorporation is the strongest channel: the model is not cited as background but implemented as the engine's central contact solver.",
+     "source": "Todorov, Erez & Tassa, 'MuJoCo: A physics engine for model-based control', IROS 2012 - primary text read in full this session; grounding_s154/grounding_exp317.md",
+     "falsification": "dies if the MuJoCo convex solver is shown not to implement this paper's formulation"
+    },
+    "Q3": {
+     "verdict": "partial",
+     "evidence": "The Drumwright & Shell line is the independent multiple (filed at its own filings); the parent records it 'was developed independently', so the multiple caps but does not erase this channel.",
+     "source": "Todorov, Erez & Tassa, 'MuJoCo: A physics engine for model-based control', IROS 2012 - primary text read in full this session; grounding_s154/grounding_exp317.md",
+     "falsification": ""
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "It collapses the cost of contact evaluation for optimization (smooth, efficiently solvable convex problem), though the engine's headline speed figure is the whole system's.",
+     "source": "Todorov, Erez & Tassa, 'MuJoCo: A physics engine for model-based control', IROS 2012 - primary text read in full this session; grounding_s154/grounding_exp317.md",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "partial",
+     "evidence": "It makes contact dynamics an object trajectory optimization can invert and differentiate through - the epistemic move the engine's control applications rest on.",
+     "source": "Todorov, Erez & Tassa, 'MuJoCo: A physics engine for model-based control', IROS 2012 - primary text read in full this session; grounding_s154/grounding_exp317.md",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "A complete worked formulation: the convex problem (6) in the parent's numbering, its solvers, and the inversion construction - a machinery, not a posing.",
+     "source": "Todorov, Erez & Tassa, 'MuJoCo: A physics engine for model-based control', IROS 2012 - primary text read in full this session; grounding_s154/grounding_exp317.md",
+     "falsification": "see Q2"
+    },
+    "Q7": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "pass",
+     "evidence": "Documentary pricing of the strongest kind: two express 'based on [12]' / 'invertible [12]' statements in the parent's own text, by the same author, one year before the engine paper.",
+     "source": "Todorov, Erez & Tassa, 'MuJoCo: A physics engine for model-based control', IROS 2012 - primary text read in full this session; grounding_s154/grounding_exp317.md",
+     "falsification": "see Q2"
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "It reframes contact for the parent: contacts become a convex program inside the dynamics step rather than a complementarity problem to be solved exactly.",
+     "source": "Todorov, Erez & Tassa, 'MuJoCo: A physics engine for model-based control', IROS 2012 - primary text read in full this session; grounding_s154/grounding_exp317.md",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "2011 precedes the 2012 engine paper.",
+     "source": "Todorov, Erez & Tassa, 'MuJoCo: A physics engine for model-based control', IROS 2012 - primary text read in full this session; grounding_s154/grounding_exp317.md",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q12": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 4.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-01T12:12:38+00:00",
+   "leap": {
+    "prior_state": "Per-laboratory simulators and spring-damper contact models.",
+    "jump": "Todorov, Erez and Tassa (IROS 2012) built MuJoCo: a physics engine tailored to model-based control, with smooth velocity-stepping contact dynamics in generalized coordinates and dynamics evaluations fast enough (about 400,000 per second for an 18-dof humanoid on 12 cores) to feed sampling-based policy search.",
+    "date": 2012
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove this formulation and the parent loses the solver its sec.II.D implements and the invertibility its sec.II.G names as the basis of its unique inverse-dynamics feature; the parent names no intervening milestone between the 2011 model and the 2012 engine - the author implements his own formulation directly. Directness passes.",
+    "mediator": null,
+    "evidence": "Parent secs.II.D and II.G (express 'based on [12]' and 'invertible [12]' statements), read in full this session."
    }
   }
  ],
@@ -476657,6 +476855,513 @@
     "prefiltered": []
    },
    "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "mujoco-todorov-erez-tassa-2012": {
+   "raw_candidates": [
+    {
+     "name": "A convex, smooth and invertible contact model for trajectory optimization (Todorov, 2011)",
+     "year": 2011,
+     "domain": "artificial intelligence",
+     "lens": "L1",
+     "causal_claim": "The parent's sec.II.D states its convex contact solver is 'based on [12]' - this paper - and sec.II.G prices its defining property: 'The convex contact solver in particular is invertible [12]', which is what makes MuJoCo's headline inverse dynamics (well-defined even in the presence of contacts) definable at all. Filed as the incorporation case: the engine's central new contact formulation is this paper's model, taken into the engine by its own author.",
+     "source_title": "Todorov, Erez & Tassa, 'MuJoCo: A physics engine for model-based control', IROS 2012 - primary text read in full this session (grounding_s154/grounding_exp317.md)",
+     "source_url": "https://raw.githubusercontent.com/adam-maj/robotics/main/3-control/3-simulation/1-mujoco/1-mujoco.pdf",
+     "type": "method",
+     "definition": "Todorov (ICRA 2011): a contact model formulated as a convex optimization problem (minimize kinetic energy in contact space subject to friction-cone constraints, with a soft non-penetration cost) whose solution is smooth in the state and analytically invertible - the contact formulation MuJoCo's convex solver implements."
+    },
+    {
+     "name": "Implicit nonlinear complementarity: a new approach to contact dynamics (Todorov, 2010)",
+     "year": 2010,
+     "domain": "artificial intelligence",
+     "lens": "L5",
+     "causal_claim": "The parent's sec.II.C states its most accurate solver 'is based on [11]' - this paper. Filed as the component-solver case: one of the engine's three contact solvers, priced against the parent's stored leap (the engine as a whole, whose inverse-dynamics uniqueness runs through the convex solver [12], not this one).",
+     "source_title": "Todorov, Erez & Tassa, 'MuJoCo: A physics engine for model-based control', IROS 2012 - primary text read in full this session (grounding_s154/grounding_exp317.md)",
+     "source_url": "https://raw.githubusercontent.com/adam-maj/robotics/main/3-control/3-simulation/1-mujoco/1-mujoco.pdf",
+     "type": "method",
+     "definition": "Todorov (ICRA 2010): an implicit nonlinear complementarity formulation of contact dynamics, solved exactly (when the residual vanishes) by a non-smooth Newton method over a hybrid force/velocity variable - the basis of MuJoCo's implicit complementarity solver."
+    },
+    {
+     "name": "Stochastic complementarity for local control of discontinuous dynamics (Tassa & Todorov, 2010)",
+     "year": 2010,
+     "domain": "artificial intelligence",
+     "lens": "L5",
+     "causal_claim": "Named in the parent's intro as the third of the contact formulations implemented in MuJoCo ('We developed several new formulations of the physics of contact [11], [12], [10]'). Filed with the component case: a sibling formulation of the creator line, not one of the three solvers the paper's sec.II describes as implemented.",
+     "source_title": "Todorov, Erez & Tassa, 'MuJoCo: A physics engine for model-based control', IROS 2012 - primary text read in full this session (grounding_s154/grounding_exp317.md)",
+     "source_url": "https://raw.githubusercontent.com/adam-maj/robotics/main/3-control/3-simulation/1-mujoco/1-mujoco.pdf",
+     "type": "method",
+     "definition": "Tassa & Todorov (RSS 2010): a stochastic complementarity formulation for local control of systems with discontinuous (contact) dynamics - one of the Todorov line's contact formulations the MuJoCo paper names as implemented in the engine."
+    },
+    {
+     "name": "Rigid Body Dynamics Algorithms (Featherstone, 2008)",
+     "year": 2008,
+     "domain": "artificial intelligence",
+     "lens": "L2",
+     "causal_claim": "The parent prices smooth multi-joint dynamics as settled by this book: 'simulation of smooth multi-joint dynamics where the book has basically been written [4]', and sec.II: 'Steps 1, 2 are standard [4]' (CRB inertia computation, RNE bias forces). Filed as the presupposed-foundation case: the standard machinery the engine builds on, supplying no part of its contact leap.",
+     "source_title": "Todorov, Erez & Tassa, 'MuJoCo: A physics engine for model-based control', IROS 2012 - primary text read in full this session (grounding_s154/grounding_exp317.md)",
+     "source_url": "https://raw.githubusercontent.com/adam-maj/robotics/main/3-control/3-simulation/1-mujoco/1-mujoco.pdf",
+     "type": "other",
+     "definition": "Featherstone (2008), Rigid Body Dynamics Algorithms: the standard reference for articulated-body dynamics in generalized coordinates - the composite rigid body and recursive Newton-Euler algorithms MuJoCo's smooth-dynamics steps implement."
+    },
+    {
+     "name": "An implicit time-stepping scheme for rigid-body dynamics with inelastic collisions and Coulomb friction (Stewart & Trinkle, 1996)",
+     "year": 1996,
+     "domain": "artificial intelligence",
+     "lens": "L2",
+     "causal_claim": "The parent adopts its discrete-time frame from this paper: hard contacts require 'a discrete-time velocity-based formulation [8] which is now standard in gaming engines'. Filed as the framework-presupposition case: the velocity-stepping/LCP frame is the given formulation the engine's new solvers improve on, not a mechanism the engine takes from it beyond the frame itself.",
+     "source_title": "Todorov, Erez & Tassa, 'MuJoCo: A physics engine for model-based control', IROS 2012 - primary text read in full this session (grounding_s154/grounding_exp317.md)",
+     "source_url": "https://raw.githubusercontent.com/adam-maj/robotics/main/3-control/3-simulation/1-mujoco/1-mujoco.pdf",
+     "type": "method",
+     "definition": "Stewart & Trinkle (1996): implicit (velocity-stepping) time integration for rigid-body dynamics with inelastic collisions and Coulomb friction, formulated as a linear complementarity problem - the standard discrete-time contact frame MuJoCo adopts and departs from."
+    },
+    {
+     "name": "Open Dynamics Engine (Smith, 2001)",
+     "year": 2001,
+     "domain": "artificial intelligence",
+     "lens": "L16",
+     "causal_claim": "The parent's named incumbent and foil: the intro recounts building on ODE and being 'quickly disappointed', prices ODE at real-time-only in this context (via de Lasa et al. [5]) against MuJoCo's ~5000x real-time, and faults its overcomplete Cartesian coordinates. Filed as the defined-against incumbent case: the engine MuJoCo replaces supplies no mechanism to it.",
+     "source_title": "Todorov, Erez & Tassa, 'MuJoCo: A physics engine for model-based control', IROS 2012 - primary text read in full this session (grounding_s154/grounding_exp317.md)",
+     "source_url": "https://raw.githubusercontent.com/adam-maj/robotics/main/3-control/3-simulation/1-mujoco/1-mujoco.pdf",
+     "type": "platform",
+     "definition": "The Open Dynamics Engine (ODE), Russell Smith's open-source rigid-body physics engine (developed from 2001): Cartesian-coordinate dynamics with numerically enforced joint constraints and LCP contact solving - the incumbent engine the MuJoCo paper defines itself against."
+    },
+    {
+     "name": "Bullet Physics (Coumans, 2006)",
+     "year": 2006,
+     "domain": "artificial intelligence",
+     "lens": "L16",
+     "causal_claim": "Named in the parent's intro only as a member of the faulted class: 'other game-oriented engines (such as NVIDIA PhysX and Bullet Physics) represent the system state in overcomplete Cartesian coordinates'. Filed with the defined-against class: a co-named incumbent, no mechanism taken.",
+     "source_title": "Todorov, Erez & Tassa, 'MuJoCo: A physics engine for model-based control', IROS 2012 - primary text read in full this session (grounding_s154/grounding_exp317.md)",
+     "source_url": "https://raw.githubusercontent.com/adam-maj/robotics/main/3-control/3-simulation/1-mujoco/1-mujoco.pdf",
+     "type": "platform",
+     "definition": "Bullet Physics (Erwin Coumans, open-sourced in the mid-2000s): a game-oriented rigid-body physics engine in Cartesian coordinates - named by the MuJoCo paper among the engines whose representation it rejects."
+    },
+    {
+     "name": "A robust and tractable contact model for dynamic robotics simulation (Drumwright & Shell, 2009)",
+     "year": 2009,
+     "domain": "artificial intelligence",
+     "lens": "L23",
+     "causal_claim": "The parent's sec.II.D records the relation expressly: its convex formulation [12] 'turns out to be related to [2] even though it was developed independently'. Filed as the independent-multiple case: documented independence/non-transmission defeats an edge; the multiple is priced here so the record shows it was weighed.",
+     "source_title": "Todorov, Erez & Tassa, 'MuJoCo: A physics engine for model-based control', IROS 2012 - primary text read in full this session (grounding_s154/grounding_exp317.md)",
+     "source_url": "https://raw.githubusercontent.com/adam-maj/robotics/main/3-control/3-simulation/1-mujoco/1-mujoco.pdf",
+     "type": "method",
+     "definition": "Drumwright & Shell (2009): a robust, tractable contact model for dynamic robotics simulation based on the principle of maximum dissipation - developed independently of, and related to, the convex contact model MuJoCo implements."
+    },
+    {
+     "name": "Modeling contact friction and joint friction using the principle of maximum dissipation (Drumwright & Shell, 2010)",
+     "year": 2010,
+     "domain": "artificial intelligence",
+     "lens": "L23",
+     "causal_claim": "The parent's sec.V prices its convex solver's expected accuracy by this study: it 'should have similar accuracy to the one studied in [1], which produced results indistinguishable from LCP solvers but much faster'. Filed as the comparison case: a study the parent compares its solver's accuracy to supplies no mechanism - a comparison citation, from the same independent line as [2].",
+     "source_title": "Todorov, Erez & Tassa, 'MuJoCo: A physics engine for model-based control', IROS 2012 - primary text read in full this session (grounding_s154/grounding_exp317.md)",
+     "source_url": "https://raw.githubusercontent.com/adam-maj/robotics/main/3-control/3-simulation/1-mujoco/1-mujoco.pdf",
+     "type": "method",
+     "definition": "Drumwright & Shell (2010): contact and joint friction modeling via the principle of maximum dissipation, shown to match LCP solvers' results at much lower cost - the accuracy comparison point the MuJoCo paper cites for its convex solver."
+    },
+    {
+     "name": "Staggered projections for frictional contact in multibody systems (Kaufman et al., 2008)",
+     "year": 2008,
+     "domain": "artificial intelligence",
+     "lens": "L23",
+     "causal_claim": "Cited in the parent's sec.II.B for the hardness context of the LCP route: the friction-cone problem 'is generally NP-hard [6]'. Filed as the context case: a citation that prices the difficulty of the approach the engine avoids is a problem-pricing document, not a mechanism source.",
+     "source_title": "Todorov, Erez & Tassa, 'MuJoCo: A physics engine for model-based control', IROS 2012 - primary text read in full this session (grounding_s154/grounding_exp317.md)",
+     "source_url": "https://raw.githubusercontent.com/adam-maj/robotics/main/3-control/3-simulation/1-mujoco/1-mujoco.pdf",
+     "type": "method",
+     "definition": "Kaufman, Sueda, James & Pai (SIGGRAPH Asia 2008): staggered projections for frictional contact in multibody systems - cited by the MuJoCo paper in its account of why the LCP formulation of contact is hard."
+    },
+    {
+     "name": "Optimizing walking controllers for uncertain inputs and environments (de Lasa, Wang & Hertzmann, 2010)",
+     "year": 2010,
+     "domain": "artificial intelligence",
+     "lens": "L16",
+     "causal_claim": "The parent's speed foil: ODE 'when used in a similar context [5]' runs merely in real-time and needs sub-millisecond steps for stable locomotion, against MuJoCo's 15ms steps. Filed as the foil case: the exhibit that prices the incumbent's inadequacy is a demand/comparison document for the parent's speed claim, not an enabler of the engine.",
+     "source_title": "Todorov, Erez & Tassa, 'MuJoCo: A physics engine for model-based control', IROS 2012 - primary text read in full this session (grounding_s154/grounding_exp317.md)",
+     "source_url": "https://raw.githubusercontent.com/adam-maj/robotics/main/3-control/3-simulation/1-mujoco/1-mujoco.pdf",
+     "type": "method",
+     "definition": "de Lasa, Wang & Hertzmann (ACM TOG 2010): optimizing walking controllers under uncertain inputs and environments, simulated in ODE - the MuJoCo paper's exhibit for ODE's speed and time-step limits in a control context."
+    },
+    {
+     "name": "Evolving virtual creatures (Sims, 1994)",
+     "year": 1994,
+     "domain": "artificial intelligence",
+     "lens": "L15",
+     "causal_claim": "Cited for one warning: 'As Sims [7] pointed out, if the physics engine allows cheating the optimization algorithm will find a way to exploit it'. Filed as the motivation case: the observation that commissions the parent's accuracy requirement is a problem-poser, not a mechanism the engine takes.",
+     "source_title": "Todorov, Erez & Tassa, 'MuJoCo: A physics engine for model-based control', IROS 2012 - primary text read in full this session (grounding_s154/grounding_exp317.md)",
+     "source_url": "https://raw.githubusercontent.com/adam-maj/robotics/main/3-control/3-simulation/1-mujoco/1-mujoco.pdf",
+     "type": "other",
+     "definition": "Sims (SIGGRAPH 1994), Evolving Virtual Creatures: evolved virtual creatures in a simulated physical environment - cited by the MuJoCo paper for the observation that optimization exploits inaccuracies in a physics engine."
+    },
+    {
+     "name": "XML 1.0 (W3C Recommendation, 1998)",
+     "year": 1998,
+     "domain": "artificial intelligence",
+     "lens": "L11",
+     "causal_claim": "Existing node. The parent's models are specified in MJCF, 'an XML file format' (sec.III), or via a C++ API. Filed as the format-container case: the model file's syntax substrate is a container the engine reads, not a dynamics mechanism.",
+     "source_title": "Todorov, Erez & Tassa, 'MuJoCo: A physics engine for model-based control', IROS 2012 - primary text read in full this session (grounding_s154/grounding_exp317.md)",
+     "source_url": "https://raw.githubusercontent.com/adam-maj/robotics/main/3-control/3-simulation/1-mujoco/1-mujoco.pdf",
+     "type": "other",
+     "definition": "XML 1.0 (W3C Recommendation, 1998): the extensible markup language - the format family of MuJoCo's MJCF model files."
+    }
+   ],
+   "resolution": {
+    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+    "distinct": [
+     {
+      "cand_id": "a-convex-smooth-and-invertible-contact-model-for-trajectory-2011",
+      "candidate": {
+       "name": "A convex, smooth and invertible contact model for trajectory optimization (Todorov, 2011)",
+       "year": 2011,
+       "domain": "artificial intelligence",
+       "lens": "L1",
+       "causal_claim": "The parent's sec.II.D states its convex contact solver is 'based on [12]' - this paper - and sec.II.G prices its defining property: 'The convex contact solver in particular is invertible [12]', which is what makes MuJoCo's headline inverse dynamics (well-defined even in the presence of contacts) definable at all. Filed as the incorporation case: the engine's central new contact formulation is this paper's model, taken into the engine by its own author.",
+       "source_title": "Todorov, Erez & Tassa, 'MuJoCo: A physics engine for model-based control', IROS 2012 - primary text read in full this session (grounding_s154/grounding_exp317.md)",
+       "source_url": "https://raw.githubusercontent.com/adam-maj/robotics/main/3-control/3-simulation/1-mujoco/1-mujoco.pdf",
+       "type": "method",
+       "definition": "Todorov (ICRA 2011): a contact model formulated as a convex optimization problem (minimize kinetic energy in contact space subject to friction-cone constraints, with a soft non-penetration cost) whose solution is smooth in the state and analytically invertible - the contact formulation MuJoCo's convex solver implements."
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "A convex, smooth and invertible contact model for trajectory optimization (Todorov, 2011)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "implicit-nonlinear-complementarity-a-new-approach-to-contact-2010",
+      "candidate": {
+       "name": "Implicit nonlinear complementarity: a new approach to contact dynamics (Todorov, 2010)",
+       "year": 2010,
+       "domain": "artificial intelligence",
+       "lens": "L5",
+       "causal_claim": "The parent's sec.II.C states its most accurate solver 'is based on [11]' - this paper. Filed as the component-solver case: one of the engine's three contact solvers, priced against the parent's stored leap (the engine as a whole, whose inverse-dynamics uniqueness runs through the convex solver [12], not this one).",
+       "source_title": "Todorov, Erez & Tassa, 'MuJoCo: A physics engine for model-based control', IROS 2012 - primary text read in full this session (grounding_s154/grounding_exp317.md)",
+       "source_url": "https://raw.githubusercontent.com/adam-maj/robotics/main/3-control/3-simulation/1-mujoco/1-mujoco.pdf",
+       "type": "method",
+       "definition": "Todorov (ICRA 2010): an implicit nonlinear complementarity formulation of contact dynamics, solved exactly (when the residual vanishes) by a non-smooth Newton method over a hybrid force/velocity variable - the basis of MuJoCo's implicit complementarity solver."
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "Implicit nonlinear complementarity: a new approach to contact dynamics (Todorov, 2010)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "stochastic-complementarity-for-local-control-of-discontinuou-2010",
+      "candidate": {
+       "name": "Stochastic complementarity for local control of discontinuous dynamics (Tassa & Todorov, 2010)",
+       "year": 2010,
+       "domain": "artificial intelligence",
+       "lens": "L5",
+       "causal_claim": "Named in the parent's intro as the third of the contact formulations implemented in MuJoCo ('We developed several new formulations of the physics of contact [11], [12], [10]'). Filed with the component case: a sibling formulation of the creator line, not one of the three solvers the paper's sec.II describes as implemented.",
+       "source_title": "Todorov, Erez & Tassa, 'MuJoCo: A physics engine for model-based control', IROS 2012 - primary text read in full this session (grounding_s154/grounding_exp317.md)",
+       "source_url": "https://raw.githubusercontent.com/adam-maj/robotics/main/3-control/3-simulation/1-mujoco/1-mujoco.pdf",
+       "type": "method",
+       "definition": "Tassa & Todorov (RSS 2010): a stochastic complementarity formulation for local control of systems with discontinuous (contact) dynamics - one of the Todorov line's contact formulations the MuJoCo paper names as implemented in the engine."
+      },
+      "members": [
+       2
+      ],
+      "member_names": [
+       "Stochastic complementarity for local control of discontinuous dynamics (Tassa & Todorov, 2010)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "rigid-body-dynamics-algorithms-featherstone-2008-2008",
+      "candidate": {
+       "name": "Rigid Body Dynamics Algorithms (Featherstone, 2008)",
+       "year": 2008,
+       "domain": "artificial intelligence",
+       "lens": "L2",
+       "causal_claim": "The parent prices smooth multi-joint dynamics as settled by this book: 'simulation of smooth multi-joint dynamics where the book has basically been written [4]', and sec.II: 'Steps 1, 2 are standard [4]' (CRB inertia computation, RNE bias forces). Filed as the presupposed-foundation case: the standard machinery the engine builds on, supplying no part of its contact leap.",
+       "source_title": "Todorov, Erez & Tassa, 'MuJoCo: A physics engine for model-based control', IROS 2012 - primary text read in full this session (grounding_s154/grounding_exp317.md)",
+       "source_url": "https://raw.githubusercontent.com/adam-maj/robotics/main/3-control/3-simulation/1-mujoco/1-mujoco.pdf",
+       "type": "other",
+       "definition": "Featherstone (2008), Rigid Body Dynamics Algorithms: the standard reference for articulated-body dynamics in generalized coordinates - the composite rigid body and recursive Newton-Euler algorithms MuJoCo's smooth-dynamics steps implement."
+      },
+      "members": [
+       3
+      ],
+      "member_names": [
+       "Rigid Body Dynamics Algorithms (Featherstone, 2008)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "an-implicit-time-stepping-scheme-for-rigid-body-dynamics-wit-1996",
+      "candidate": {
+       "name": "An implicit time-stepping scheme for rigid-body dynamics with inelastic collisions and Coulomb friction (Stewart & Trinkle, 1996)",
+       "year": 1996,
+       "domain": "artificial intelligence",
+       "lens": "L2",
+       "causal_claim": "The parent adopts its discrete-time frame from this paper: hard contacts require 'a discrete-time velocity-based formulation [8] which is now standard in gaming engines'. Filed as the framework-presupposition case: the velocity-stepping/LCP frame is the given formulation the engine's new solvers improve on, not a mechanism the engine takes from it beyond the frame itself.",
+       "source_title": "Todorov, Erez & Tassa, 'MuJoCo: A physics engine for model-based control', IROS 2012 - primary text read in full this session (grounding_s154/grounding_exp317.md)",
+       "source_url": "https://raw.githubusercontent.com/adam-maj/robotics/main/3-control/3-simulation/1-mujoco/1-mujoco.pdf",
+       "type": "method",
+       "definition": "Stewart & Trinkle (1996): implicit (velocity-stepping) time integration for rigid-body dynamics with inelastic collisions and Coulomb friction, formulated as a linear complementarity problem - the standard discrete-time contact frame MuJoCo adopts and departs from."
+      },
+      "members": [
+       4
+      ],
+      "member_names": [
+       "An implicit time-stepping scheme for rigid-body dynamics with inelastic collisions and Coulomb friction (Stewart & Trinkle, 1996)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "open-dynamics-engine-smith-2001-2001",
+      "candidate": {
+       "name": "Open Dynamics Engine (Smith, 2001)",
+       "year": 2001,
+       "domain": "artificial intelligence",
+       "lens": "L16",
+       "causal_claim": "The parent's named incumbent and foil: the intro recounts building on ODE and being 'quickly disappointed', prices ODE at real-time-only in this context (via de Lasa et al. [5]) against MuJoCo's ~5000x real-time, and faults its overcomplete Cartesian coordinates. Filed as the defined-against incumbent case: the engine MuJoCo replaces supplies no mechanism to it.",
+       "source_title": "Todorov, Erez & Tassa, 'MuJoCo: A physics engine for model-based control', IROS 2012 - primary text read in full this session (grounding_s154/grounding_exp317.md)",
+       "source_url": "https://raw.githubusercontent.com/adam-maj/robotics/main/3-control/3-simulation/1-mujoco/1-mujoco.pdf",
+       "type": "platform",
+       "definition": "The Open Dynamics Engine (ODE), Russell Smith's open-source rigid-body physics engine (developed from 2001): Cartesian-coordinate dynamics with numerically enforced joint constraints and LCP contact solving - the incumbent engine the MuJoCo paper defines itself against."
+      },
+      "members": [
+       5
+      ],
+      "member_names": [
+       "Open Dynamics Engine (Smith, 2001)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "bullet-physics-coumans-2006-2006",
+      "candidate": {
+       "name": "Bullet Physics (Coumans, 2006)",
+       "year": 2006,
+       "domain": "artificial intelligence",
+       "lens": "L16",
+       "causal_claim": "Named in the parent's intro only as a member of the faulted class: 'other game-oriented engines (such as NVIDIA PhysX and Bullet Physics) represent the system state in overcomplete Cartesian coordinates'. Filed with the defined-against class: a co-named incumbent, no mechanism taken.",
+       "source_title": "Todorov, Erez & Tassa, 'MuJoCo: A physics engine for model-based control', IROS 2012 - primary text read in full this session (grounding_s154/grounding_exp317.md)",
+       "source_url": "https://raw.githubusercontent.com/adam-maj/robotics/main/3-control/3-simulation/1-mujoco/1-mujoco.pdf",
+       "type": "platform",
+       "definition": "Bullet Physics (Erwin Coumans, open-sourced in the mid-2000s): a game-oriented rigid-body physics engine in Cartesian coordinates - named by the MuJoCo paper among the engines whose representation it rejects."
+      },
+      "members": [
+       6
+      ],
+      "member_names": [
+       "Bullet Physics (Coumans, 2006)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "a-robust-and-tractable-contact-model-for-dynamic-robotics-si-2009",
+      "candidate": {
+       "name": "A robust and tractable contact model for dynamic robotics simulation (Drumwright & Shell, 2009)",
+       "year": 2009,
+       "domain": "artificial intelligence",
+       "lens": "L23",
+       "causal_claim": "The parent's sec.II.D records the relation expressly: its convex formulation [12] 'turns out to be related to [2] even though it was developed independently'. Filed as the independent-multiple case: documented independence/non-transmission defeats an edge; the multiple is priced here so the record shows it was weighed.",
+       "source_title": "Todorov, Erez & Tassa, 'MuJoCo: A physics engine for model-based control', IROS 2012 - primary text read in full this session (grounding_s154/grounding_exp317.md)",
+       "source_url": "https://raw.githubusercontent.com/adam-maj/robotics/main/3-control/3-simulation/1-mujoco/1-mujoco.pdf",
+       "type": "method",
+       "definition": "Drumwright & Shell (2009): a robust, tractable contact model for dynamic robotics simulation based on the principle of maximum dissipation - developed independently of, and related to, the convex contact model MuJoCo implements."
+      },
+      "members": [
+       7
+      ],
+      "member_names": [
+       "A robust and tractable contact model for dynamic robotics simulation (Drumwright & Shell, 2009)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "modeling-contact-friction-and-joint-friction-using-the-princ-2010",
+      "candidate": {
+       "name": "Modeling contact friction and joint friction using the principle of maximum dissipation (Drumwright & Shell, 2010)",
+       "year": 2010,
+       "domain": "artificial intelligence",
+       "lens": "L23",
+       "causal_claim": "The parent's sec.V prices its convex solver's expected accuracy by this study: it 'should have similar accuracy to the one studied in [1], which produced results indistinguishable from LCP solvers but much faster'. Filed as the comparison case: a study the parent compares its solver's accuracy to supplies no mechanism - a comparison citation, from the same independent line as [2].",
+       "source_title": "Todorov, Erez & Tassa, 'MuJoCo: A physics engine for model-based control', IROS 2012 - primary text read in full this session (grounding_s154/grounding_exp317.md)",
+       "source_url": "https://raw.githubusercontent.com/adam-maj/robotics/main/3-control/3-simulation/1-mujoco/1-mujoco.pdf",
+       "type": "method",
+       "definition": "Drumwright & Shell (2010): contact and joint friction modeling via the principle of maximum dissipation, shown to match LCP solvers' results at much lower cost - the accuracy comparison point the MuJoCo paper cites for its convex solver."
+      },
+      "members": [
+       8
+      ],
+      "member_names": [
+       "Modeling contact friction and joint friction using the principle of maximum dissipation (Drumwright & Shell, 2010)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "staggered-projections-for-frictional-contact-in-multibody-sy-2008",
+      "candidate": {
+       "name": "Staggered projections for frictional contact in multibody systems (Kaufman et al., 2008)",
+       "year": 2008,
+       "domain": "artificial intelligence",
+       "lens": "L23",
+       "causal_claim": "Cited in the parent's sec.II.B for the hardness context of the LCP route: the friction-cone problem 'is generally NP-hard [6]'. Filed as the context case: a citation that prices the difficulty of the approach the engine avoids is a problem-pricing document, not a mechanism source.",
+       "source_title": "Todorov, Erez & Tassa, 'MuJoCo: A physics engine for model-based control', IROS 2012 - primary text read in full this session (grounding_s154/grounding_exp317.md)",
+       "source_url": "https://raw.githubusercontent.com/adam-maj/robotics/main/3-control/3-simulation/1-mujoco/1-mujoco.pdf",
+       "type": "method",
+       "definition": "Kaufman, Sueda, James & Pai (SIGGRAPH Asia 2008): staggered projections for frictional contact in multibody systems - cited by the MuJoCo paper in its account of why the LCP formulation of contact is hard."
+      },
+      "members": [
+       9
+      ],
+      "member_names": [
+       "Staggered projections for frictional contact in multibody systems (Kaufman et al., 2008)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "optimizing-walking-controllers-for-uncertain-inputs-and-envi-2010",
+      "candidate": {
+       "name": "Optimizing walking controllers for uncertain inputs and environments (de Lasa, Wang & Hertzmann, 2010)",
+       "year": 2010,
+       "domain": "artificial intelligence",
+       "lens": "L16",
+       "causal_claim": "The parent's speed foil: ODE 'when used in a similar context [5]' runs merely in real-time and needs sub-millisecond steps for stable locomotion, against MuJoCo's 15ms steps. Filed as the foil case: the exhibit that prices the incumbent's inadequacy is a demand/comparison document for the parent's speed claim, not an enabler of the engine.",
+       "source_title": "Todorov, Erez & Tassa, 'MuJoCo: A physics engine for model-based control', IROS 2012 - primary text read in full this session (grounding_s154/grounding_exp317.md)",
+       "source_url": "https://raw.githubusercontent.com/adam-maj/robotics/main/3-control/3-simulation/1-mujoco/1-mujoco.pdf",
+       "type": "method",
+       "definition": "de Lasa, Wang & Hertzmann (ACM TOG 2010): optimizing walking controllers under uncertain inputs and environments, simulated in ODE - the MuJoCo paper's exhibit for ODE's speed and time-step limits in a control context."
+      },
+      "members": [
+       10
+      ],
+      "member_names": [
+       "Optimizing walking controllers for uncertain inputs and environments (de Lasa, Wang & Hertzmann, 2010)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "evolving-virtual-creatures-sims-1994-1994",
+      "candidate": {
+       "name": "Evolving virtual creatures (Sims, 1994)",
+       "year": 1994,
+       "domain": "artificial intelligence",
+       "lens": "L15",
+       "causal_claim": "Cited for one warning: 'As Sims [7] pointed out, if the physics engine allows cheating the optimization algorithm will find a way to exploit it'. Filed as the motivation case: the observation that commissions the parent's accuracy requirement is a problem-poser, not a mechanism the engine takes.",
+       "source_title": "Todorov, Erez & Tassa, 'MuJoCo: A physics engine for model-based control', IROS 2012 - primary text read in full this session (grounding_s154/grounding_exp317.md)",
+       "source_url": "https://raw.githubusercontent.com/adam-maj/robotics/main/3-control/3-simulation/1-mujoco/1-mujoco.pdf",
+       "type": "other",
+       "definition": "Sims (SIGGRAPH 1994), Evolving Virtual Creatures: evolved virtual creatures in a simulated physical environment - cited by the MuJoCo paper for the observation that optimization exploits inaccuracies in a physics engine."
+      },
+      "members": [
+       11
+      ],
+      "member_names": [
+       "Evolving virtual creatures (Sims, 1994)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "xml-1-0-w3c-recommendation-1998-1998",
+      "candidate": {
+       "name": "XML 1.0 (W3C Recommendation, 1998)",
+       "year": 1998,
+       "domain": "artificial intelligence",
+       "lens": "L11",
+       "causal_claim": "Existing node. The parent's models are specified in MJCF, 'an XML file format' (sec.III), or via a C++ API. Filed as the format-container case: the model file's syntax substrate is a container the engine reads, not a dynamics mechanism.",
+       "source_title": "Todorov, Erez & Tassa, 'MuJoCo: A physics engine for model-based control', IROS 2012 - primary text read in full this session (grounding_s154/grounding_exp317.md)",
+       "source_url": "https://raw.githubusercontent.com/adam-maj/robotics/main/3-control/3-simulation/1-mujoco/1-mujoco.pdf",
+       "type": "other",
+       "definition": "XML 1.0 (W3C Recommendation, 1998): the extensible markup language - the format family of MuJoCo's MJCF model files."
+      },
+      "members": [
+       12
+      ],
+      "member_names": [
+       "XML 1.0 (W3C Recommendation, 1998)"
+      ],
+      "matched_node_id": "xml-1-0-w3c-recommendation-1998-1998",
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [
+     {
+      "pair_id": "cand-node:4:scheme-1975",
+      "kind": "cand-node",
+      "a": {
+       "cand_index": 4,
+       "card": {
+        "name": "An implicit time-stepping scheme for rigid-body dynamics with inelastic collisions and Coulomb friction (Stewart & Trinkle, 1996)",
+        "aliases": [],
+        "year": 1996,
+        "domain": "artificial intelligence",
+        "type": "method",
+        "definition": "Stewart & Trinkle (1996): implicit (velocity-stepping) time integration for rigid-body dynamics with inelastic collisions and Coulomb friction, formulated as a linear complementarity problem - the standard discrete-time contact frame MuJoCo adopts and departs from.",
+        "wikidata": null
+       }
+      },
+      "b": {
+       "node_id": "scheme-1975",
+       "card": {
+        "name": "Scheme",
+        "aliases": [],
+        "year": 1975,
+        "domain": "programming languages",
+        "type": "other",
+        "definition": "Sussman and Steele's minimalist Lisp dialect (MIT AI Memo 349, 1975), the first Lisp with lexical scoping and first-class closures as the language's foundation.",
+        "wikidata": null
+       }
+      },
+      "similarity": 0.1477,
+      "note": "gray-zone band 0.80-0.92; adjudicate SAME / DIFFERENT / SUBTYPE"
+     }
+    ],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [
+    {
+     "pair_id": "cand-node:4:scheme-1975",
+     "kind": "cand-node",
+     "a": {
+      "cand_index": 4,
+      "card": {
+       "name": "An implicit time-stepping scheme for rigid-body dynamics with inelastic collisions and Coulomb friction (Stewart & Trinkle, 1996)",
+       "aliases": [],
+       "year": 1996,
+       "domain": "artificial intelligence",
+       "type": "method",
+       "definition": "Stewart & Trinkle (1996): implicit (velocity-stepping) time integration for rigid-body dynamics with inelastic collisions and Coulomb friction, formulated as a linear complementarity problem - the standard discrete-time contact frame MuJoCo adopts and departs from.",
+       "wikidata": null
+      }
+     },
+     "b": {
+      "node_id": "scheme-1975",
+      "card": {
+       "name": "Scheme",
+       "aliases": [],
+       "year": 1975,
+       "domain": "programming languages",
+       "type": "other",
+       "definition": "Sussman and Steele's minimalist Lisp dialect (MIT AI Memo 349, 1975), the first Lisp with lexical scoping and first-class closures as the language's foundation.",
+       "wikidata": null
+      }
+     },
+     "similarity": 0.1477,
+     "note": "gray-zone band 0.80-0.92; adjudicate SAME / DIFFERENT / SUBTYPE"
+    }
+   ],
    "judgments_applied": true,
    "stage": "evaluated"
   }
