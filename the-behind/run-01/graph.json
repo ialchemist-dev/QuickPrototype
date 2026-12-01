@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-01T10:43:18+00:00",
-  "expansions_done": 302,
-  "raw_candidates_seen": 10271,
+  "updated_at": "2026-12-01T10:48:54+00:00",
+  "expansions_done": 303,
+  "raw_candidates_seen": 10284,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -42894,6 +42894,74 @@
     "name": "Dojo Toolkit (2005)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-01T10:43:16+00:00"
+   },
+   {
+    "parent_id": "sparse-transformer-2019",
+    "name": "Bahdanau attention",
+    "reason": "mediated_via: Transformer architecture",
+    "at": "2026-12-01T10:48:49+00:00",
+    "mediated_via": "Transformer architecture"
+   },
+   {
+    "parent_id": "sparse-transformer-2019",
+    "name": "Generative pretraining (GPT-1)",
+    "reason": "mediated_via: Transformer architecture",
+    "at": "2026-12-01T10:48:49+00:00",
+    "mediated_via": "Transformer architecture"
+   },
+   {
+    "parent_id": "sparse-transformer-2019",
+    "name": "Local attention in the Image Transformer (Parmar et al., 2018)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T10:48:49+00:00"
+   },
+   {
+    "parent_id": "sparse-transformer-2019",
+    "name": "Gradient checkpointing (Chen et al., 2016)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T10:48:49+00:00"
+   },
+   {
+    "parent_id": "sparse-transformer-2019",
+    "name": "WaveNet (van den Oord et al., 2016)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T10:48:49+00:00"
+   },
+   {
+    "parent_id": "sparse-transformer-2019",
+    "name": "GPU kernels for block-sparse weights (Gray, Radford & Kingma, 2017)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T10:48:49+00:00"
+   },
+   {
+    "parent_id": "sparse-transformer-2019",
+    "name": "Residual networks (ResNet, He et al., 2015)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T10:48:49+00:00"
+   },
+   {
+    "parent_id": "sparse-transformer-2019",
+    "name": "End-to-End Memory Networks (Sukhbaatar et al., 2015)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T10:48:49+00:00"
+   },
+   {
+    "parent_id": "sparse-transformer-2019",
+    "name": "From Softmax to Sparsemax (Martins & Astudillo, 2016)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T10:48:49+00:00"
+   },
+   {
+    "parent_id": "sparse-transformer-2019",
+    "name": "Monotonic Chunkwise Attention (Chiu & Raffel, 2017)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T10:48:49+00:00"
+   },
+   {
+    "parent_id": "sparse-transformer-2019",
+    "name": "Enwik8 dataset (Hutter Prize corpus)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T10:48:49+00:00"
    }
   ]
  },
@@ -43011,6 +43079,10 @@
     {
      "title": "Vaswani et al., 'Attention is all you need', NeurIPS 2017; Devlin, Chang, Lee & Toutanova, 'BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding', arXiv:1810.04805 (2018)",
      "url": "https://ar5iv.labs.arxiv.org/html/1810.04805"
+    },
+    {
+     "title": "Child, Gray, Radford & Sutskever, Generating Long Sequences with Sparse Transformers, arXiv:1904.10509 (2019); Vaswani et al., Attention Is All You Need (2017) — existing graph node",
+     "url": "https://ar5iv.labs.arxiv.org/html/1904.10509"
     }
    ],
    "verification": {
@@ -43480,7 +43552,7 @@
    "prior_state": "Dense attention only; long contexts prohibitively expensive in compute and memory.",
    "status": "provisional",
    "depth": 2,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.5,
    "sources": [
     {
@@ -111402,6 +111474,103 @@
     "counterfactual": "Remove RFC 4627's JSON and the proposal does not exist in any form: there is no data language to describe and no language to describe it in. No mediator is named or needed — the consumption is the artefact itself, twice over.",
     "mediator": null,
     "evidence": "The descendant drafts (same author) define the schema media type over RFC 4627's format; the project's history dates the proposal 15 months after the RFC."
+   }
+  },
+  {
+   "predecessor_id": "transformer-architecture-2017",
+   "successor_id": "sparse-transformer-2019",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "Without the Transformer's self-attention operation there is nothing to factorize: the parent's Background defines its contribution as a replacement connectivity pattern S inside the Transformer's own Attend(X,S) operation, keeping its scaled dot-product form verbatim (paper sec.3-4).",
+     "source": "Child, Gray, Radford & Sutskever, Generating Long Sequences with Sparse Transformers, arXiv:1904.10509 (2019), full text read this session; the parent's stored record and GPT-3 edge record; grounding_s147/grounding_exp303.md",
+     "falsification": "this pass dies if the parent's operation is shown to be definable independently of the 2017 architecture (its own equations are the Transformer's)"
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "Generative by constitution: multi-head self-attention over the whole sequence is the design space the factorization explores - the strided and fixed patterns are choices of the Transformer's connectivity sets, and the constant-step path property the parent preserves is the Transformer's own property.",
+     "source": "Child, Gray, Radford & Sutskever, Generating Long Sequences with Sparse Transformers, arXiv:1904.10509 (2019), full text read this session; the parent's stored record and GPT-3 edge record; grounding_s147/grounding_exp303.md",
+     "falsification": "see Q1"
+    },
+    "Q3": {
+     "verdict": "partial",
+     "evidence": "No substitute architecture plays this role for THIS parent - an RNN or CNN factorization would be a different paper - but sparse variants of other architectures were conceivable, so necessity is not absolute.",
+     "source": "Child, Gray, Radford & Sutskever, Generating Long Sequences with Sparse Transformers, arXiv:1904.10509 (2019), full text read this session; the parent's stored record and GPT-3 edge record; grounding_s147/grounding_exp303.md",
+     "falsification": ""
+    },
+    "Q4": {
+     "verdict": "pass",
+     "evidence": "The Transformer collapsed the cost of modelling long-range dependencies to a constant number of sequential steps; the parent inherits and extends exactly that economy.",
+     "source": "Child, Gray, Radford & Sutskever, Generating Long Sequences with Sparse Transformers, arXiv:1904.10509 (2019), full text read this session; the parent's stored record and GPT-3 edge record; grounding_s147/grounding_exp303.md",
+     "falsification": "cost collapse is the 2017 paper's own headline result"
+    },
+    "Q5": {
+     "verdict": "pass",
+     "evidence": "Self-attention made 'which positions does this output depend on' an explicit, inspectable matrix - the parent's Fig.2 method (reading learned patterns, then factorizing them) is only possible because the architecture exposes its connectivity.",
+     "source": "Child, Gray, Radford & Sutskever, Generating Long Sequences with Sparse Transformers, arXiv:1904.10509 (2019), full text read this session; the parent's stored record and GPT-3 edge record; grounding_s147/grounding_exp303.md",
+     "falsification": "see Q1"
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "The Transformer supplied the explanatory vocabulary (query/key/value, heads, connectivity) in which the factorization is stated - the parent's sec.4 formalism is written entirely in it.",
+     "source": "Child, Gray, Radford & Sutskever, Generating Long Sequences with Sparse Transformers, arXiv:1904.10509 (2019), full text read this session; the parent's stored record and GPT-3 edge record; grounding_s147/grounding_exp303.md",
+     "falsification": "see Q2"
+    },
+    "Q7": {
+     "verdict": "pass",
+     "evidence": "Attention heads compose: the parent's factorization is literally a composition of the architecture's heads across steps, preserving all-pairs reachability in p+1 steps.",
+     "source": "Child, Gray, Radford & Sutskever, Generating Long Sequences with Sparse Transformers, arXiv:1904.10509 (2019), full text read this session; the parent's stored record and GPT-3 edge record; grounding_s147/grounding_exp303.md",
+     "falsification": "this pass dies if the composed heads are shown not to be the 2017 multi-head mechanism"
+    },
+    "Q8": {
+     "verdict": "pass",
+     "evidence": "Incorporation is the strongest channel and it is structural: the parent is the Transformer with its connectivity sets restricted - same operation, same blocks, same training form, one component redefined.",
+     "source": "Child, Gray, Radford & Sutskever, Generating Long Sequences with Sparse Transformers, arXiv:1904.10509 (2019), full text read this session; the parent's stored record and GPT-3 edge record; grounding_s147/grounding_exp303.md",
+     "falsification": "see Q1"
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "The parent consumes the architecture as a specification and re-implements it with new kernels, rather than running the 2017 code.",
+     "source": "Child, Gray, Radford & Sutskever, Generating Long Sequences with Sparse Transformers, arXiv:1904.10509 (2019), full text read this session; the parent's stored record and GPT-3 edge record; grounding_s147/grounding_exp303.md",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "pass",
+     "evidence": "Timing is documentary: 2017 architecture, 2019 factorization, 2020 GPT-3 adoption of its patterns (the child's stored record).",
+     "source": "Child, Gray, Radford & Sutskever, Generating Long Sequences with Sparse Transformers, arXiv:1904.10509 (2019), full text read this session; the parent's stored record and GPT-3 edge record; grounding_s147/grounding_exp303.md",
+     "falsification": "this pass dies if the factorization is redated before 2017"
+    },
+    "Q11": {
+     "verdict": "partial",
+     "evidence": "The 2017 paper's austerity (attention only, no recurrence) is inherited as the parent's own single-architecture-for-all-modalities stance, at one remove.",
+     "source": "Child, Gray, Radford & Sutskever, Generating Long Sequences with Sparse Transformers, arXiv:1904.10509 (2019), full text read this session; the parent's stored record and GPT-3 edge record; grounding_s147/grounding_exp303.md",
+     "falsification": ""
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "The Transformer travelled with the field's wholesale adoption 2017-19; the parent rides that distribution.",
+     "source": "Child, Gray, Radford & Sutskever, Generating Long Sequences with Sparse Transformers, arXiv:1904.10509 (2019), full text read this session; the parent's stored record and GPT-3 edge record; grounding_s147/grounding_exp303.md",
+     "falsification": ""
+    }
+   },
+   "score": 7.5,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-01T10:48:49+00:00",
+   "leap": {
+    "prior_state": "Dense attention only; long contexts prohibitively expensive in compute and memory.",
+    "jump": "Child et al. (2019) factorized attention into strided and local patterns (O(n sqrt n)), making long-sequence Transformer training practical - GPT-3 adopted its alternating dense and locally banded sparse attention patterns.",
+    "date": 2019
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove the Transformer and the parent does not exist in any form: there is no attention matrix to factorize and no architecture whose patterns GPT-3 could adopt. No mediator is named or needed - the parent is this artefact, modified.",
+    "mediator": null,
+    "evidence": "Paper secs.3-4 define the parent as the Transformer's operation with restricted connectivity; GPT-3's stored record names the debt."
    }
   }
  ],
@@ -467280,6 +467449,444 @@
     "judge_queue": [],
     "auto_merges": [],
     "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "sparse-transformer-2019": {
+   "raw_candidates": [
+    {
+     "name": "Transformer architecture",
+     "year": 2017,
+     "domain": "artificial intelligence",
+     "lens": "L1",
+     "causal_claim": "An EXISTING node, filed as the LINK candidate at full strength: the parent IS a modification of this artefact — its Background section defines factorized self-attention as a replacement connectivity pattern inside the Transformer's attention operation, keeping its scaled dot-product form, multi-head structure and constant-step dependency paths. GPT-3's stored edge already prices the parent as the Transformer's modification layer.",
+     "source_title": "Child, Gray, Radford & Sutskever, Generating Long Sequences with Sparse Transformers, arXiv:1904.10509 (2019); Vaswani et al., Attention Is All You Need (2017) — existing graph node",
+     "source_url": "https://ar5iv.labs.arxiv.org/html/1904.10509",
+     "type": "method",
+     "definition": "Sequence architecture based entirely on self-attention (Vaswani et al., 2017), replacing recurrence and enabling large-scale parallel training."
+    },
+    {
+     "name": "Bahdanau attention",
+     "year": 2014,
+     "domain": "artificial intelligence",
+     "lens": "L3",
+     "causal_claim": "An EXISTING node, filed for the mediation pricing: attention itself originates here, but any channel to the 2019 parent runs inside the Transformer (2017), the artefact that turned Bahdanau's alignment mechanism into the self-attention operation the parent factorizes — the mediation chain is carried by its cited final link (Bahdanau's 7.5 edge into the Transformer stands).",
+     "source_title": "Bahdanau et al. (2014) — existing graph node; Child, Gray, Radford & Sutskever, Generating Long Sequences with Sparse Transformers, arXiv:1904.10509 (2019)",
+     "source_url": "https://ar5iv.labs.arxiv.org/html/1904.10509",
+     "type": "method",
+     "definition": "Mechanism (Bahdanau et al., 2014) letting a decoder attend over encoder states in neural MT."
+    },
+    {
+     "name": "WaveNet (van den Oord et al., 2016)",
+     "year": 2016,
+     "domain": "artificial intelligence",
+     "lens": "L19",
+     "causal_claim": "The paper's introduction credits WaveNet's dilated convolutions with letting CNNs model long-range dependencies in a logarithmic number of layers — the receptive-field-expansion idea the strided pattern resembles. Filed as the cross-architecture import case: the parent's patterns are derived from learned attention patterns (its Fig.2), not from dilation, and no document routes the factorization through WaveNet.",
+     "source_title": "van den Oord et al., WaveNet (2016), as cited in Child, Gray, Radford & Sutskever, Generating Long Sequences with Sparse Transformers, arXiv:1904.10509 (2019) Introduction",
+     "source_url": "https://ar5iv.labs.arxiv.org/html/1904.10509",
+     "type": "method",
+     "definition": "WaveNet (2016): autoregressive audio model whose dilated causal convolutions expand the receptive field exponentially with depth."
+    },
+    {
+     "name": "Local attention in the Image Transformer (Parmar et al., 2018)",
+     "year": 2018,
+     "domain": "artificial intelligence",
+     "lens": "L1",
+     "causal_claim": "The paper's Related Work names Parmar et al. 2018 as using 'blocks of local attention to apply Transformers to images' — the local component of the parent's factorization exists here in shipped form a year earlier. Filed at a premium as the component case: local blocks alone give no global path; the parent's leap is the factorization (local + strided/fixed heads composed so every position reaches every earlier position in p+1 steps), which Parmar does not pose.",
+     "source_title": "Parmar et al., Image Transformer (2018), as cited in Child, Gray, Radford & Sutskever, Generating Long Sequences with Sparse Transformers, arXiv:1904.10509 (2019) sec.2",
+     "source_url": "https://ar5iv.labs.arxiv.org/html/1904.10509",
+     "type": "method",
+     "definition": "Image Transformer (Parmar et al., 2018): Transformer for image generation restricted to blocks of local attention to make attention tractable at image scale."
+    },
+    {
+     "name": "Transformer-XL (Dai et al., 2019)",
+     "year": 2019,
+     "domain": "artificial intelligence",
+     "lens": "L2",
+     "causal_claim": "Filed deliberately for the year-bound record: the paper's Related Work cites Dai et al.'s state-reuse memory for long-term dependencies — a rival 2019 answer to the same long-sequence problem, dated the parent's own year. Resolve's year bound is expected to drop it; the drop is logged, never re-dated.",
+     "source_title": "Dai et al., Transformer-XL (2019), as cited in Child, Gray, Radford & Sutskever, Generating Long Sequences with Sparse Transformers, arXiv:1904.10509 (2019) sec.2",
+     "source_url": "https://ar5iv.labs.arxiv.org/html/1904.10509",
+     "type": "method",
+     "definition": "Transformer-XL (Dai et al., 2019): segment-level recurrence with state reuse and relative positional encoding for long-context language modelling."
+    },
+    {
+     "name": "Gradient checkpointing (Chen et al., 2016)",
+     "year": 2016,
+     "domain": "machine learning systems",
+     "lens": "L13",
+     "causal_claim": "Expressly consumed in the parent's production record: its Fig.4 diagram marks tensors 'checkpointed (Chen et al., 2016)' and its text states gradient checkpointing is 'particularly effective for self-attention layers when long sequences are processed' — the recomputation half of the abstract's package. Filed at a premium as the auxiliary-technique case: checkpointing saves memory for ANY deep net and supplies no part of the factorization, the parent's leap.",
+     "source_title": "Chen et al., Training Deep Nets with Sublinear Memory Cost (2016), as cited in Child, Gray, Radford & Sutskever, Generating Long Sequences with Sparse Transformers, arXiv:1904.10509 (2019) Fig.4 and sec.5",
+     "source_url": "https://ar5iv.labs.arxiv.org/html/1904.10509",
+     "type": "method",
+     "definition": "Gradient checkpointing (Chen et al., 2016): trade compute for memory by storing only selected activations and recomputing the rest in the backward pass."
+    },
+    {
+     "name": "GPU kernels for block-sparse weights (Gray, Radford & Kingma, 2017)",
+     "year": 2017,
+     "domain": "machine learning systems",
+     "lens": "L13",
+     "causal_claim": "Precursor tooling by the parent's own second author: Gray et al. 2017 shipped GPU kernels making block-sparse weight matrices fast — the block-sparsity-on-GPU craft the parent's kernels draw on as milieu. Filed as the tooling case: the parent's sec.5.5 kernels are its own implementation ('in order to ease experimentation, we implemented a set of GPU kernels'), for attention patterns, not weights.",
+     "source_title": "Gray, Radford & Kingma, GPU Kernels for Block-Sparse Weights (2017)",
+     "source_url": "https://openai.com/index/gpu-kernels-for-block-sparse-weights/",
+     "type": "software",
+     "definition": "Block-sparse GPU kernels (Gray et al., 2017): CUDA kernels that make block-sparse weight matrices practical for training pruned/sparse networks on GPUs."
+    },
+    {
+     "name": "Generative pretraining (GPT-1)",
+     "year": 2018,
+     "domain": "artificial intelligence",
+     "lens": "L2",
+     "causal_claim": "An EXISTING node: the paper's Background states the decoder-only Transformer choice is 'as demonstrated by (Radford et al., 2018)' — GPT-1 is the worked instance of the architecture in the parent's own lab. Filed for the mediation pricing: GPT-1's channel to the parent is its demonstration OF the Transformer; the artefact consumed is the architecture, priced at L1.",
+     "source_title": "Radford et al. (2018) — existing graph node (generative-pretraining-gpt-1-2018); Child, Gray, Radford & Sutskever, Generating Long Sequences with Sparse Transformers, arXiv:1904.10509 (2019) sec.3",
+     "source_url": "https://ar5iv.labs.arxiv.org/html/1904.10509",
+     "type": "method",
+     "definition": "Generative pretraining (GPT-1, Radford et al., 2018): decoder-only Transformer language model pretrained generatively, then fine-tuned per task."
+    },
+    {
+     "name": "Residual networks (ResNet, He et al., 2015)",
+     "year": 2015,
+     "domain": "artificial intelligence",
+     "lens": "L13",
+     "causal_claim": "The parent restructures the residual block and rescales initialization to train hundreds of layers — work done inside the residual framework ResNet founded. Filed as the framework case: framework presupposition — a generic training scaffold consumed by every deep network of the era supplies no part of the factorization.",
+     "source_title": "He et al., Deep Residual Learning (2015)",
+     "source_url": "https://arxiv.org/abs/1512.03385",
+     "type": "method",
+     "definition": "ResNet (He et al., 2015): residual skip connections making very deep convolutional networks trainable."
+    },
+    {
+     "name": "From Softmax to Sparsemax (Martins & Astudillo, 2016)",
+     "year": 2016,
+     "domain": "artificial intelligence",
+     "lens": "L19",
+     "causal_claim": "The other 'sparse attention' of the era: sparsemax produces sparse attention DISTRIBUTIONS (exact zeros) over a fully computed score vector. Filed as the namesake/comparison case: it reduces no computation — every score is still computed — where the parent's sparsity is in the connectivity pattern itself.",
+     "source_title": "Martins & Astudillo, From Softmax to Sparsemax (ICML 2016)",
+     "source_url": "https://arxiv.org/abs/1602.02068",
+     "type": "method",
+     "definition": "Sparsemax (Martins & Astudillo, 2016): a softmax alternative yielding sparse probability distributions, used for interpretable attention weights."
+    },
+    {
+     "name": "End-to-End Memory Networks (Sukhbaatar et al., 2015)",
+     "year": 2015,
+     "domain": "artificial intelligence",
+     "lens": "L3",
+     "causal_claim": "Named in the paper's Related Work among multi-hop attention works: attention applied in several hops over a memory. Filed as the lineage case: multi-hop access over an external memory is a different mechanism from factorizing one self-attention matrix, and no document routes the parent through it.",
+     "source_title": "Sukhbaatar et al. (2015), as cited in Child, Gray, Radford & Sutskever, Generating Long Sequences with Sparse Transformers, arXiv:1904.10509 (2019) sec.2",
+     "source_url": "https://ar5iv.labs.arxiv.org/html/1904.10509",
+     "type": "method",
+     "definition": "End-to-End Memory Networks (Sukhbaatar et al., 2015): differentiable multi-hop attention over an external memory for question answering."
+    },
+    {
+     "name": "Monotonic Chunkwise Attention (Chiu & Raffel, 2017)",
+     "year": 2017,
+     "domain": "artificial intelligence",
+     "lens": "L2",
+     "causal_claim": "Named in the paper's Related Work as efficiency-of-attention work 'based off chunking': attention restricted by monotonic chunks for speech recognition. Filed as the efficiency-lineage case: chunking for online ASR decoding poses neither factorization nor global-path connectivity, and no route into the parent is documented beyond the survey sentence.",
+     "source_title": "Chiu & Raffel (2017), as cited in Child, Gray, Radford & Sutskever, Generating Long Sequences with Sparse Transformers, arXiv:1904.10509 (2019) sec.2",
+     "source_url": "https://ar5iv.labs.arxiv.org/html/1904.10509",
+     "type": "method",
+     "definition": "Monotonic Chunkwise Attention (Chiu & Raffel, 2017): online attention that processes the input in monotonic chunks for speech recognition."
+    },
+    {
+     "name": "Enwik8 dataset (Hutter Prize corpus)",
+     "year": 2006,
+     "domain": "data",
+     "lens": "L8",
+     "causal_claim": "The parent's headline text benchmark (0.99 bits/byte state of the art): the corpus its leap was registered on. Filed as the data/benchmark case: a registration corpus consumed identically by every density model of the era supplies no mechanism.",
+     "source_title": "Hutter Prize / enwik8 corpus (2006); results in Child, Gray, Radford & Sutskever, Generating Long Sequences with Sparse Transformers, arXiv:1904.10509 (2019)",
+     "source_url": "https://ar5iv.labs.arxiv.org/html/1904.10509",
+     "type": "other",
+     "definition": "Enwik8 (2006): the 100MB Wikipedia XML corpus of the Hutter Prize, the standard byte-level language-modelling benchmark."
+    }
+   ],
+   "resolution": {
+    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+    "distinct": [
+     {
+      "cand_id": "transformer-architecture-2017",
+      "candidate": {
+       "name": "Transformer architecture",
+       "year": 2017,
+       "domain": "artificial intelligence",
+       "lens": "L1",
+       "causal_claim": "An EXISTING node, filed as the LINK candidate at full strength: the parent IS a modification of this artefact — its Background section defines factorized self-attention as a replacement connectivity pattern inside the Transformer's attention operation, keeping its scaled dot-product form, multi-head structure and constant-step dependency paths. GPT-3's stored edge already prices the parent as the Transformer's modification layer.",
+       "source_title": "Child, Gray, Radford & Sutskever, Generating Long Sequences with Sparse Transformers, arXiv:1904.10509 (2019); Vaswani et al., Attention Is All You Need (2017) — existing graph node",
+       "source_url": "https://ar5iv.labs.arxiv.org/html/1904.10509",
+       "type": "method",
+       "definition": "Sequence architecture based entirely on self-attention (Vaswani et al., 2017), replacing recurrence and enabling large-scale parallel training."
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Transformer architecture"
+      ],
+      "matched_node_id": "transformer-architecture-2017",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "bahdanau-attention-2014",
+      "candidate": {
+       "name": "Bahdanau attention",
+       "year": 2014,
+       "domain": "artificial intelligence",
+       "lens": "L3",
+       "causal_claim": "An EXISTING node, filed for the mediation pricing: attention itself originates here, but any channel to the 2019 parent runs inside the Transformer (2017), the artefact that turned Bahdanau's alignment mechanism into the self-attention operation the parent factorizes — the mediation chain is carried by its cited final link (Bahdanau's 7.5 edge into the Transformer stands).",
+       "source_title": "Bahdanau et al. (2014) — existing graph node; Child, Gray, Radford & Sutskever, Generating Long Sequences with Sparse Transformers, arXiv:1904.10509 (2019)",
+       "source_url": "https://ar5iv.labs.arxiv.org/html/1904.10509",
+       "type": "method",
+       "definition": "Mechanism (Bahdanau et al., 2014) letting a decoder attend over encoder states in neural MT."
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "Bahdanau attention"
+      ],
+      "matched_node_id": "bahdanau-attention-2014",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "wavenet-van-den-oord-et-al-2016-2016",
+      "candidate": {
+       "name": "WaveNet (van den Oord et al., 2016)",
+       "year": 2016,
+       "domain": "artificial intelligence",
+       "lens": "L19",
+       "causal_claim": "The paper's introduction credits WaveNet's dilated convolutions with letting CNNs model long-range dependencies in a logarithmic number of layers — the receptive-field-expansion idea the strided pattern resembles. Filed as the cross-architecture import case: the parent's patterns are derived from learned attention patterns (its Fig.2), not from dilation, and no document routes the factorization through WaveNet.",
+       "source_title": "van den Oord et al., WaveNet (2016), as cited in Child, Gray, Radford & Sutskever, Generating Long Sequences with Sparse Transformers, arXiv:1904.10509 (2019) Introduction",
+       "source_url": "https://ar5iv.labs.arxiv.org/html/1904.10509",
+       "type": "method",
+       "definition": "WaveNet (2016): autoregressive audio model whose dilated causal convolutions expand the receptive field exponentially with depth."
+      },
+      "members": [
+       2
+      ],
+      "member_names": [
+       "WaveNet (van den Oord et al., 2016)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "local-attention-in-the-image-transformer-parmar-et-al-2018-2018",
+      "candidate": {
+       "name": "Local attention in the Image Transformer (Parmar et al., 2018)",
+       "year": 2018,
+       "domain": "artificial intelligence",
+       "lens": "L1",
+       "causal_claim": "The paper's Related Work names Parmar et al. 2018 as using 'blocks of local attention to apply Transformers to images' — the local component of the parent's factorization exists here in shipped form a year earlier. Filed at a premium as the component case: local blocks alone give no global path; the parent's leap is the factorization (local + strided/fixed heads composed so every position reaches every earlier position in p+1 steps), which Parmar does not pose.",
+       "source_title": "Parmar et al., Image Transformer (2018), as cited in Child, Gray, Radford & Sutskever, Generating Long Sequences with Sparse Transformers, arXiv:1904.10509 (2019) sec.2",
+       "source_url": "https://ar5iv.labs.arxiv.org/html/1904.10509",
+       "type": "method",
+       "definition": "Image Transformer (Parmar et al., 2018): Transformer for image generation restricted to blocks of local attention to make attention tractable at image scale."
+      },
+      "members": [
+       3
+      ],
+      "member_names": [
+       "Local attention in the Image Transformer (Parmar et al., 2018)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "gradient-checkpointing-chen-et-al-2016-2016",
+      "candidate": {
+       "name": "Gradient checkpointing (Chen et al., 2016)",
+       "year": 2016,
+       "domain": "machine learning systems",
+       "lens": "L13",
+       "causal_claim": "Expressly consumed in the parent's production record: its Fig.4 diagram marks tensors 'checkpointed (Chen et al., 2016)' and its text states gradient checkpointing is 'particularly effective for self-attention layers when long sequences are processed' — the recomputation half of the abstract's package. Filed at a premium as the auxiliary-technique case: checkpointing saves memory for ANY deep net and supplies no part of the factorization, the parent's leap.",
+       "source_title": "Chen et al., Training Deep Nets with Sublinear Memory Cost (2016), as cited in Child, Gray, Radford & Sutskever, Generating Long Sequences with Sparse Transformers, arXiv:1904.10509 (2019) Fig.4 and sec.5",
+       "source_url": "https://ar5iv.labs.arxiv.org/html/1904.10509",
+       "type": "method",
+       "definition": "Gradient checkpointing (Chen et al., 2016): trade compute for memory by storing only selected activations and recomputing the rest in the backward pass."
+      },
+      "members": [
+       5
+      ],
+      "member_names": [
+       "Gradient checkpointing (Chen et al., 2016)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "gpu-kernels-for-block-sparse-weights-gray-radford-kingma-201-2017",
+      "candidate": {
+       "name": "GPU kernels for block-sparse weights (Gray, Radford & Kingma, 2017)",
+       "year": 2017,
+       "domain": "machine learning systems",
+       "lens": "L13",
+       "causal_claim": "Precursor tooling by the parent's own second author: Gray et al. 2017 shipped GPU kernels making block-sparse weight matrices fast — the block-sparsity-on-GPU craft the parent's kernels draw on as milieu. Filed as the tooling case: the parent's sec.5.5 kernels are its own implementation ('in order to ease experimentation, we implemented a set of GPU kernels'), for attention patterns, not weights.",
+       "source_title": "Gray, Radford & Kingma, GPU Kernels for Block-Sparse Weights (2017)",
+       "source_url": "https://openai.com/index/gpu-kernels-for-block-sparse-weights/",
+       "type": "software",
+       "definition": "Block-sparse GPU kernels (Gray et al., 2017): CUDA kernels that make block-sparse weight matrices practical for training pruned/sparse networks on GPUs."
+      },
+      "members": [
+       6
+      ],
+      "member_names": [
+       "GPU kernels for block-sparse weights (Gray, Radford & Kingma, 2017)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "generative-pretraining-gpt-1-2018",
+      "candidate": {
+       "name": "Generative pretraining (GPT-1)",
+       "year": 2018,
+       "domain": "artificial intelligence",
+       "lens": "L2",
+       "causal_claim": "An EXISTING node: the paper's Background states the decoder-only Transformer choice is 'as demonstrated by (Radford et al., 2018)' — GPT-1 is the worked instance of the architecture in the parent's own lab. Filed for the mediation pricing: GPT-1's channel to the parent is its demonstration OF the Transformer; the artefact consumed is the architecture, priced at L1.",
+       "source_title": "Radford et al. (2018) — existing graph node (generative-pretraining-gpt-1-2018); Child, Gray, Radford & Sutskever, Generating Long Sequences with Sparse Transformers, arXiv:1904.10509 (2019) sec.3",
+       "source_url": "https://ar5iv.labs.arxiv.org/html/1904.10509",
+       "type": "method",
+       "definition": "Generative pretraining (GPT-1, Radford et al., 2018): decoder-only Transformer language model pretrained generatively, then fine-tuned per task."
+      },
+      "members": [
+       7
+      ],
+      "member_names": [
+       "Generative pretraining (GPT-1)"
+      ],
+      "matched_node_id": "generative-pretraining-gpt-1-2018",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "residual-networks-resnet-he-et-al-2015-2015",
+      "candidate": {
+       "name": "Residual networks (ResNet, He et al., 2015)",
+       "year": 2015,
+       "domain": "artificial intelligence",
+       "lens": "L13",
+       "causal_claim": "The parent restructures the residual block and rescales initialization to train hundreds of layers — work done inside the residual framework ResNet founded. Filed as the framework case: framework presupposition — a generic training scaffold consumed by every deep network of the era supplies no part of the factorization.",
+       "source_title": "He et al., Deep Residual Learning (2015)",
+       "source_url": "https://arxiv.org/abs/1512.03385",
+       "type": "method",
+       "definition": "ResNet (He et al., 2015): residual skip connections making very deep convolutional networks trainable."
+      },
+      "members": [
+       8
+      ],
+      "member_names": [
+       "Residual networks (ResNet, He et al., 2015)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "from-softmax-to-sparsemax-martins-astudillo-2016-2016",
+      "candidate": {
+       "name": "From Softmax to Sparsemax (Martins & Astudillo, 2016)",
+       "year": 2016,
+       "domain": "artificial intelligence",
+       "lens": "L19",
+       "causal_claim": "The other 'sparse attention' of the era: sparsemax produces sparse attention DISTRIBUTIONS (exact zeros) over a fully computed score vector. Filed as the namesake/comparison case: it reduces no computation — every score is still computed — where the parent's sparsity is in the connectivity pattern itself.",
+       "source_title": "Martins & Astudillo, From Softmax to Sparsemax (ICML 2016)",
+       "source_url": "https://arxiv.org/abs/1602.02068",
+       "type": "method",
+       "definition": "Sparsemax (Martins & Astudillo, 2016): a softmax alternative yielding sparse probability distributions, used for interpretable attention weights."
+      },
+      "members": [
+       9
+      ],
+      "member_names": [
+       "From Softmax to Sparsemax (Martins & Astudillo, 2016)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "end-to-end-memory-networks-sukhbaatar-et-al-2015-2015",
+      "candidate": {
+       "name": "End-to-End Memory Networks (Sukhbaatar et al., 2015)",
+       "year": 2015,
+       "domain": "artificial intelligence",
+       "lens": "L3",
+       "causal_claim": "Named in the paper's Related Work among multi-hop attention works: attention applied in several hops over a memory. Filed as the lineage case: multi-hop access over an external memory is a different mechanism from factorizing one self-attention matrix, and no document routes the parent through it.",
+       "source_title": "Sukhbaatar et al. (2015), as cited in Child, Gray, Radford & Sutskever, Generating Long Sequences with Sparse Transformers, arXiv:1904.10509 (2019) sec.2",
+       "source_url": "https://ar5iv.labs.arxiv.org/html/1904.10509",
+       "type": "method",
+       "definition": "End-to-End Memory Networks (Sukhbaatar et al., 2015): differentiable multi-hop attention over an external memory for question answering."
+      },
+      "members": [
+       10
+      ],
+      "member_names": [
+       "End-to-End Memory Networks (Sukhbaatar et al., 2015)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "monotonic-chunkwise-attention-chiu-raffel-2017-2017",
+      "candidate": {
+       "name": "Monotonic Chunkwise Attention (Chiu & Raffel, 2017)",
+       "year": 2017,
+       "domain": "artificial intelligence",
+       "lens": "L2",
+       "causal_claim": "Named in the paper's Related Work as efficiency-of-attention work 'based off chunking': attention restricted by monotonic chunks for speech recognition. Filed as the efficiency-lineage case: chunking for online ASR decoding poses neither factorization nor global-path connectivity, and no route into the parent is documented beyond the survey sentence.",
+       "source_title": "Chiu & Raffel (2017), as cited in Child, Gray, Radford & Sutskever, Generating Long Sequences with Sparse Transformers, arXiv:1904.10509 (2019) sec.2",
+       "source_url": "https://ar5iv.labs.arxiv.org/html/1904.10509",
+       "type": "method",
+       "definition": "Monotonic Chunkwise Attention (Chiu & Raffel, 2017): online attention that processes the input in monotonic chunks for speech recognition."
+      },
+      "members": [
+       11
+      ],
+      "member_names": [
+       "Monotonic Chunkwise Attention (Chiu & Raffel, 2017)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "enwik8-dataset-hutter-prize-corpus-2006",
+      "candidate": {
+       "name": "Enwik8 dataset (Hutter Prize corpus)",
+       "year": 2006,
+       "domain": "data",
+       "lens": "L8",
+       "causal_claim": "The parent's headline text benchmark (0.99 bits/byte state of the art): the corpus its leap was registered on. Filed as the data/benchmark case: a registration corpus consumed identically by every density model of the era supplies no mechanism.",
+       "source_title": "Hutter Prize / enwik8 corpus (2006); results in Child, Gray, Radford & Sutskever, Generating Long Sequences with Sparse Transformers, arXiv:1904.10509 (2019)",
+       "source_url": "https://ar5iv.labs.arxiv.org/html/1904.10509",
+       "type": "other",
+       "definition": "Enwik8 (2006): the 100MB Wikipedia XML corpus of the Hutter Prize, the standard byte-level language-modelling benchmark."
+      },
+      "members": [
+       12
+      ],
+      "member_names": [
+       "Enwik8 dataset (Hutter Prize corpus)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [
+     {
+      "candidate": {
+       "name": "Transformer-XL (Dai et al., 2019)",
+       "year": 2019,
+       "domain": "artificial intelligence",
+       "lens": "L2",
+       "causal_claim": "Filed deliberately for the year-bound record: the paper's Related Work cites Dai et al.'s state-reuse memory for long-term dependencies — a rival 2019 answer to the same long-sequence problem, dated the parent's own year. Resolve's year bound is expected to drop it; the drop is logged, never re-dated.",
+       "source_title": "Dai et al., Transformer-XL (2019), as cited in Child, Gray, Radford & Sutskever, Generating Long Sequences with Sparse Transformers, arXiv:1904.10509 (2019) sec.2",
+       "source_url": "https://ar5iv.labs.arxiv.org/html/1904.10509",
+       "type": "method",
+       "definition": "Transformer-XL (Dai et al., 2019): segment-level recurrence with state reuse and relative positional encoding for long-context language modelling."
+      },
+      "reason": "dated on/after parent year 2019"
+     }
+    ],
     "prefiltered": []
    },
    "judge_queue": [],
