@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-01T14:07:20+00:00",
-  "expansions_done": 334,
-  "raw_candidates_seen": 10633,
+  "updated_at": "2026-12-01T14:12:43+00:00",
+  "expansions_done": 335,
+  "raw_candidates_seen": 10645,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -44734,6 +44734,67 @@
     "reason": "mediated_via: Engelbart's oN-Line System (NLS) and the 1968 demonstration",
     "at": "2026-12-01T14:07:04+00:00",
     "mediated_via": "Engelbart's oN-Line System (NLS) and the 1968 demonstration"
+   },
+   {
+    "parent_id": "becker-unicode-88-1988-1988",
+    "name": "Xerox Star workstation (1981)",
+    "reason": "mediated_via: Xerox Character Code Standard (XCCS, 1982)",
+    "at": "2026-12-01T14:12:34+00:00",
+    "mediated_via": "Xerox Character Code Standard (XCCS, 1982)"
+   },
+   {
+    "parent_id": "becker-unicode-88-1988-1988",
+    "name": "ISO/IEC JTC 1/SC 2/WG 2 (1984)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T14:12:34+00:00"
+   },
+   {
+    "parent_id": "becker-unicode-88-1988-1988",
+    "name": "Xerox Han cross-reference database (1986)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T14:12:34+00:00"
+   },
+   {
+    "parent_id": "becker-unicode-88-1988-1988",
+    "name": "ASCII (1967)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T14:12:34+00:00"
+   },
+   {
+    "parent_id": "becker-unicode-88-1988-1988",
+    "name": "ISO/IEC 8859-1 (Latin-1, 1987)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T14:12:34+00:00"
+   },
+   {
+    "parent_id": "becker-unicode-88-1988-1988",
+    "name": "JIS X 0208 (1983)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T14:12:34+00:00"
+   },
+   {
+    "parent_id": "becker-unicode-88-1988-1988",
+    "name": "Shift JIS (1982)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T14:12:34+00:00"
+   },
+   {
+    "parent_id": "becker-unicode-88-1988-1988",
+    "name": "ISO/IEC 2022 code extension techniques (1982)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T14:12:34+00:00"
+   },
+   {
+    "parent_id": "becker-unicode-88-1988-1988",
+    "name": "ISO 646 (1973)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T14:12:34+00:00"
+   },
+   {
+    "parent_id": "becker-unicode-88-1988-1988",
+    "name": "Apple KanjiTalk (1985)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T14:12:34+00:00"
    }
   ]
  },
@@ -58651,7 +58712,7 @@
    "prior_state": "Internal multilingual codes (XCCS) and regional standards, with no universal-set proposal.",
    "status": "provisional",
    "depth": 8,
-   "expanded": false,
+   "expanded": true,
    "priority": 5.5,
    "sources": [
     {
@@ -58753,6 +58814,35 @@
    },
    "merged_into": null,
    "created_at": "2026-12-01T14:07:04+00:00"
+  },
+  "xerox-character-code-standard-xccs-1982-1982": {
+   "id": "xerox-character-code-standard-xccs-1982-1982",
+   "name": "Xerox Character Code Standard (XCCS, 1982)",
+   "aliases": [],
+   "year": 1982,
+   "domain": "language standards",
+   "type": "other",
+   "definition": "Xerox's internal multilingual character code standard (maintained since 1982, from work begun 1980) - the working universal-encoding prototype from which Becker's Unicode 88 design was directly generalized.",
+   "bottleneck": "Before XCCS (1982), Xerox's multilingual products had no unified internal character code - each product and region carried its own encoding, and no working prototype of a universal encoding existed to generalize from.",
+   "leap": "Xerox Character Code Standard (XCCS, 1982): Xerox's internal multilingual encoding, maintained since 1982 - the working prototype of a universal character set whose proved features Becker's Unicode 88 retained wholesale and whose two limits (variable width; un-unified Han) the 1988 design generalized away.",
+   "prior_state": "Xerox product-specific and regional encodings, with no unified internal multilingual code.",
+   "status": "provisional",
+   "depth": 9,
+   "expanded": false,
+   "priority": 5.0,
+   "sources": [
+    {
+     "title": "Unicode Consortium, Early Years of Unicode (unicode.org)",
+     "url": "http://www.unicode.org/history/earlyyears.html"
+    }
+   ],
+   "verification": {
+    "outcome": "provisional",
+    "notes": "Verifier attacks run. (1) Multiples attack on Q3 - the strongest available: the ISO 10646 project (WG 2, from 1984, with 1984 principles directed at a two-byte international set) was a genuine parallel universal-set path, so a universal encoding was not reachable only through XCCS; priced at Q3 partial and the outcome capped at provisional on this twinship. The claim is scoped: XCCS is the documented route to THIS design - Becker's retrospective states Unicode 'arose as the result of eight years of working experience with XCCS' and 'retains the many features of XCCS whose utility have been proved', and Whistler records the early Unicoders 'mined XCCS 2.0 heavily' and 'always regarded it as the prototype for a universal encoding'. (2) Mediation attack: try to name M between XCCS and Unicode 88 - the candidates are the Xerox Star (the line BEFORE XCCS, not between it and the paper), Opstad's September 1987 evaluation (an assessment OF XCCS experience, an input inside the design step, not an artefact transforming XCCS), and Collins's 'Unicode Principles' (the same design record in draft form). No M transforms XCCS on its way in: the paper's two generalizations (Fenwick/Opstad's pure 16-bit; Collins's ideographic unification) are proposals made inside the design step itself. Attack fails. (3) Date/direction: XCCS maintained since 1982 (work from 1980) < Feb 1988; the retained-features flow runs from the internal standard into the published proposal by its own author. Direction correct. (4) Q1 attack: was a worked universal design truly impossible without XCCS? The ISO project had principles but no working repertoire in production use; XCCS was the only universal encoding with eight years of shipped-product experience behind it, which is exactly what the retrospective prices. Attack fails at the scoped claim. GAP stated: the Unicode 88 draft itself was read via its published abstract and Becker's 1998 retrospective introduction, not line-by-line; pricing rests on the retrospective, the Consortium's maintained Early Years history and Chronology, and Whistler's participant history, which agree. RE-HEARING CONDITION: if the 1988 draft text, read in full, shows its architecture deriving from a source other than XCCS experience on a load-bearing point, this edge re-opens at that text. Outcome provisional.",
+    "at": "2026-12-01T14:12:43+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-01T14:12:34+00:00"
   }
  },
  "edges": [
@@ -118941,6 +119031,103 @@
     "counterfactual": "Remove BCC's failure and its team's availability, and PARC opens in July 1970 with a charter and a director but without the intact systems team that constituted CSL; the laboratory that actually existed - the one whose conjunction this node's own record describes - does not form on that schedule or in that shape.",
     "mediator": null,
     "evidence": "Spectrum (1985): nine of fewer than 20 starters from BCC; Taylor's attempt to buy BCC 'as a way of starting up PARC'; the November 1970 wholesale hiring of Lampson, Thacker, Deutsch. Wholesale consumption of a team by the founding is the institution-class channel this run has priced as direct (cf. the parent's own admission: a laboratory that CARRIES the artefact)."
+   }
+  },
+  {
+   "predecessor_id": "xerox-character-code-standard-xccs-1982-1982",
+   "successor_id": "becker-unicode-88-1988-1988",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "Becker's retrospective: 'Unicode arose as the result of eight years of working experience with XCCS... Unicode retains the many features of XCCS whose utility have been proved over the years' - the published universal design was reachable only from a working internal prototype whose features could be retained; Whistler adds the early Unicoders 'mined XCCS 2.0 heavily' and 'always regarded it as the prototype for a universal encoding'.",
+     "source": "Documents read this session (grounding_s163/grounding_exp335.md): Unicode Consortium, Early Years of Unicode in full; Consortium Chronology 1986-1988; Becker's 1998 retrospective on Unicode 88/XCCS; Whistler's mailing-list history answers",
+     "falsification": "dies if the 1988 draft, read in full, is shown to derive its architecture from a source other than XCCS experience"
+    },
+    "Q2": {
+     "verdict": "partial",
+     "evidence": "Generative through the parent: XCCS's repertoire and practice seeded the line that became the universal standard; its own reach was one corporation's product line.",
+     "source": "Documents read this session (grounding_s163/grounding_exp335.md): Unicode Consortium, Early Years of Unicode in full; Consortium Chronology 1986-1988; Becker's 1998 retrospective on Unicode 88/XCCS; Whistler's mailing-list history answers",
+     "falsification": ""
+    },
+    "Q3": {
+     "verdict": "partial",
+     "evidence": "Multiplicity priced: the ISO 10646 project was a genuine parallel universal-set path, so XCCS was not the only conceivable route to some universal set; it was the documented route to THIS design, whose retained features are XCCS's.",
+     "source": "Documents read this session (grounding_s163/grounding_exp335.md): Unicode Consortium, Early Years of Unicode in full; Consortium Chronology 1986-1988; Becker's 1998 retrospective on Unicode 88/XCCS; Whistler's mailing-list history answers",
+     "falsification": ""
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "Eight years of production use collapsed the design risk: the 1987-88 investigations could evaluate proved features instead of speculating - a real but unquantified saving.",
+     "source": "Documents read this session (grounding_s163/grounding_exp335.md): Unicode Consortium, Early Years of Unicode in full; Consortium Chronology 1986-1988; Becker's 1998 retrospective on Unicode 88/XCCS; Whistler's mailing-list history answers",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "Opstad's Sept 1987 evaluation - seven years of XCCS compression experience shows fixed-width preferable to variable - is an explicit design model extracted from XCCS practice and carried into the parent's central decision.",
+     "source": "Documents read this session (grounding_s163/grounding_exp335.md): Unicode Consortium, Early Years of Unicode in full; Consortium Chronology 1986-1988; Becker's 1998 retrospective on Unicode 88/XCCS; Whistler's mailing-list history answers",
+     "falsification": "dies if the fixed-width decision is shown to rest on the 1988 investigations alone, with the XCCS evaluation playing no part"
+    },
+    "Q7": {
+     "verdict": "pass",
+     "evidence": "XCCS was a maintained corporate standard with a defined repertoire (XCCS 2.0 (1980) already spanning Latin, Greek, Cyrillic, Arabic, Hebrew, Devanagari, kana, Hangul jamo and kanji, per Whistler) - an interface Xerox products already built on, and the repertoire base the Unicode drafts mined.",
+     "source": "Documents read this session (grounding_s163/grounding_exp335.md): Unicode Consortium, Early Years of Unicode in full; Consortium Chronology 1986-1988; Becker's 1998 retrospective on Unicode 88/XCCS; Whistler's mailing-list history answers",
+     "falsification": "dies if XCCS is shown to have been an unmaintained sketch rather than a standard products shipped against"
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "Its reach ran across Xerox's international product line (Star and successors, 27 languages) - beyond any single product, though inside one corporation.",
+     "source": "Documents read this session (grounding_s163/grounding_exp335.md): Unicode Consortium, Early Years of Unicode in full; Consortium Chronology 1986-1988; Becker's 1998 retrospective on Unicode 88/XCCS; Whistler's mailing-list history answers",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "Inside Xerox it displaced product-specific codes as the internal default; outside Xerox it had no standing - displacement is scoped to the corporation.",
+     "source": "Documents read this session (grounding_s163/grounding_exp335.md): Unicode Consortium, Early Years of Unicode in full; Consortium Chronology 1986-1988; Becker's 1998 retrospective on Unicode 88/XCCS; Whistler's mailing-list history answers",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "On the author's own account and Whistler's, XCCS is the trunk the Unicode line grew from: the standard the parent generalizes, not a side experiment.",
+     "source": "Documents read this session (grounding_s163/grounding_exp335.md): Unicode Consortium, Early Years of Unicode in full; Consortium Chronology 1986-1988; Becker's 1998 retrospective on Unicode 88/XCCS; Whistler's mailing-list history answers",
+     "falsification": "dies if a competing internal code is shown to have been the actual base of the 1988 drafts"
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "Its proved features persist inside Unicode's design, but XCCS itself was superseded by its generalization - the baseline it set survives only through the parent.",
+     "source": "Documents read this session (grounding_s163/grounding_exp335.md): Unicode Consortium, Early Years of Unicode in full; Consortium Chronology 1986-1988; Becker's 1998 retrospective on Unicode 88/XCCS; Whistler's mailing-list history answers",
+     "falsification": ""
+    }
+   },
+   "score": 5.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-01T14:12:34+00:00",
+   "leap": {
+    "prior_state": "Internal multilingual codes (XCCS, maintained inside Xerox since 1982) and regional standards (Latin-1, JIS, GB, Shift JIS) plus the ISO 10646 draft project, with no published, worked proposal for a universal character set anyone could build a standard from.",
+    "jump": "Becker, Unicode 88 (Feb 1988): the founding published design of the Unicode line - unique, universal, uniform; fixed-width 16-bit; character-not-glyph; Han unification - the architecture from which Version 1.0 was directly built.",
+    "date": 1988
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove XCCS and the 1988 paper has no proved feature set to retain, no repertoire to mine and no fixed-width evaluation to rest on: Becker's own account makes Unicode the result of eight years of XCCS experience, with the paper's novelty confined to two generalizations (pure 16-bit; unification) proposed inside that design step.",
+    "mediator": null,
+    "evidence": "Becker retrospective (1998 reprint introduction); Whistler: mined heavily, regarded as the prototype. The Fenwick/Opstad and Collins proposals are contributions inside the design step, not intermediary artefacts between XCCS and the paper."
    }
   }
  ],
@@ -488790,6 +488977,411 @@
     "judge_queue": [],
     "auto_merges": [],
     "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "becker-unicode-88-1988-1988": {
+   "raw_candidates": [
+    {
+     "name": "Xerox Character Code Standard (XCCS, 1982)",
+     "year": 1982,
+     "domain": "language standards",
+     "lens": "L2",
+     "type": "other",
+     "causal_claim": "DIRECT HEARING (assigned at exp-333, where it was rejected as mediated via this parent). Becker's own retrospective prices the channel: 'Unicode arose as the result of eight years of working experience with XCCS. Its fundamental differences from XCCS were proposed by Peter Fenwick and Dave Opstad (pure 16-bit codes), and by Lee Collins (ideographic character unification). Unicode retains the many features of XCCS whose utility have been proved over the years.' Whistler: the early Unicoders 'mined XCCS 2.0 heavily' and 'always regarded it as the prototype for a universal encoding'. Opstad's Sept 1987 evaluation (seven years of XCCS compression experience shows fixed-width preferable) is an input priced inside this filing. No artefact between XCCS and the 1988 paper transforms it: the two generalizations are proposals made inside the design step itself.",
+     "source_title": "Unicode Consortium, Early Years of Unicode (unicode.org)",
+     "source_url": "http://www.unicode.org/history/earlyyears.html",
+     "definition": "Xerox's internal multilingual character code standard (maintained since 1982, from work begun 1980) - the working universal-encoding prototype from which Becker's Unicode 88 design was directly generalized."
+    },
+    {
+     "name": "Xerox Star workstation (1981)",
+     "year": 1981,
+     "domain": "language standards",
+     "lens": "L3",
+     "type": "system",
+     "causal_claim": "Early Years names the Star as an antecedent: 'Other antecedents to Unicode are found in the Star workstation introduced by Xerox in 1980' (shipped 1981), whose multilingual text work Becker led. But the Star's encoding line reached Unicode 88 as XCCS - Becker: 'Beginning in 1980, these efforts evolved into the Xerox Character Code Standard' - so its channel is carried by the standard it evolved into.",
+     "source_title": "Unicode Consortium, Early Years of Unicode (unicode.org)",
+     "source_url": "http://www.unicode.org/history/earlyyears.html",
+     "definition": "Xerox's 1981 office workstation, the first commercial system with a graphical interface and multilingual text support - the product line whose character encoding evolved into XCCS."
+    },
+    {
+     "name": "ISO/IEC JTC 1/SC 2/WG 2 (1984)",
+     "year": 1984,
+     "domain": "language standards",
+     "lens": "L21",
+     "type": "institution",
+     "causal_claim": "The ISO working group whose sole project was the multi-octet universal set (10646); its 1984 principles were 'directed to' a two-byte international set (N1436, quoted in Early Years). A parallel project, not a supplier: Whistler records discontent with the early 10646 draft architecture as part of the impetus for Unicode, and Becker presented Unicode 88 TO WG2 in September 1988 - the direction of the documented presentation runs from the parent toward the group.",
+     "source_title": "Unicode Consortium, Early Years of Unicode (unicode.org)",
+     "source_url": "http://www.unicode.org/history/earlyyears.html",
+     "definition": "The ISO working group (established ~1984) charged with the multi-octet Universal Coded Character Set project that became ISO/IEC 10646."
+    },
+    {
+     "name": "Xerox Han cross-reference database (1986)",
+     "year": 1986,
+     "domain": "language standards",
+     "lens": "L8",
+     "type": "other",
+     "causal_claim": "At Xerox, Liao, Ng, Opstad and Collins built a database mapping relationships between identical Japanese (JIS) and Chinese characters for building extended-Chinese fonts (1986-87); Early Years: 'This opens the discussion of Han unification' (Mader's writeup). It is the working tool behind Collins's unification proposal in the parent - a component of the design work, never a published encoding anyone could build a standard from.",
+     "source_title": "Unicode Consortium, Early Years of Unicode (unicode.org)",
+     "source_url": "http://www.unicode.org/history/earlyyears.html",
+     "definition": "Xerox's internal 1986-87 database of Japanese/Chinese character correspondences, built for font construction - the working artefact from which the first Han-unification discussion opened."
+    },
+    {
+     "name": "EACC / RLG CJK character database (ANSI Z39.64-1989)",
+     "year": 1989,
+     "domain": "language standards",
+     "lens": "L8",
+     "type": "other",
+     "causal_claim": "Filed at its standard's date (1989) exactly as at exp-333, so resolve's year bound drops it for this 1988 parent - logged, never re-dated. Its existence-proof role for Han unification (Davis: EACC showed unification possible using JIS's rules) was priced at exp-333 for Version 1.0; for the 1988 paper the documented RLG channel is the Feb 1987 Fenwick/RLG discussion, priced inside the Han cross-reference filing.",
+     "source_title": "Unicode Consortium, Early Years of Unicode (unicode.org)",
+     "source_url": "http://www.unicode.org/history/earlyyears.html",
+     "definition": "The Research Libraries Group's East Asian Character Code for bibliographic records (ANSI/NISO Z39.64-1989) - a unified Han code for library cataloguing."
+    },
+    {
+     "name": "ASCII (1967)",
+     "year": 1967,
+     "domain": "language standards",
+     "lens": "L2",
+     "type": "other",
+     "causal_claim": "The parent's own framing is 'wide-body ASCII stretched to 16 bits' (Unicode 88 abstract) - ASCII is the prior-state base the design generalizes, presupposed by the proposal rather than consumed as a mechanism: the paper's first 128 assignments being ASCII's is a Version 1.0 repertoire fact, not a channel into the 1988 design step.",
+     "source_title": "Unicode Consortium, Early Years of Unicode (unicode.org)",
+     "source_url": "http://www.unicode.org/history/earlyyears.html",
+     "definition": "The 7-bit American Standard Code for Information Interchange (1963, revised 1967) - the single-byte encoding that was the era's default text code."
+    },
+    {
+     "name": "ISO/IEC 8859-1 (Latin-1, 1987)",
+     "year": 1987,
+     "domain": "language standards",
+     "lens": "L2",
+     "type": "other",
+     "causal_claim": "The leading regional 8-bit standard of the parent's immediate prior state. No channel from Latin-1 into the 1988 design is documented in the histories read; its repertoire identity with Unicode's first 256 code points is a Version 1.0 (1991) fact, after the parent.",
+     "source_title": "Unicode Consortium, Early Years of Unicode (unicode.org)",
+     "source_url": "http://www.unicode.org/history/earlyyears.html",
+     "definition": "ISO's 8-bit Latin alphabet No. 1 (1987) - the Western European regional encoding that became the first 256 code points' source in later Unicode versions."
+    },
+    {
+     "name": "JIS X 0208 (1983)",
+     "year": 1983,
+     "domain": "language standards",
+     "lens": "L2",
+     "type": "other",
+     "causal_claim": "Early Years names 'aspects of the two-byte standards found in the Far East' as antecedents, and Davis records that unification used 'the very same unification rules that the Japanese used for JIS'. JIS is a source standard whose rules are referenced inside the unification proposal; the proposal's repertoire work postdates the parent, and no JIS artefact is consumed by the 1988 design step itself.",
+     "source_title": "Unicode Consortium, Early Years of Unicode (unicode.org)",
+     "source_url": "http://www.unicode.org/history/earlyyears.html",
+     "definition": "Japan's two-byte coded character set standard (1978, revised 1983) - the kanji repertoire and unification practice the Unicode designers referenced for Han unification."
+    },
+    {
+     "name": "Shift JIS (1982)",
+     "year": 1982,
+     "domain": "language standards",
+     "lens": "L4",
+     "type": "other",
+     "causal_claim": "The mixed single/double-byte encoding whose defects are the parent's documented problem-poser: Davis's KanjiTalk work found Shift-JIS 'a uniform two-byte standard. We were so, so wrong. You needed a mixture of single and double bytes' - the failure that prices the problem (fixed-width as the answer), while supplying no part of the fixed-width mechanism.",
+     "source_title": "Unicode Consortium, Early Years of Unicode (unicode.org)",
+     "source_url": "http://www.unicode.org/history/earlyyears.html",
+     "definition": "Microsoft/ASCII Corporation's 1982 mixed-width Japanese encoding - the variable-length design whose ambiguity the Unicode fixed-width proposal defined itself against."
+    },
+    {
+     "name": "ISO/IEC 2022 code extension techniques (1982)",
+     "year": 1982,
+     "domain": "language standards",
+     "lens": "L2",
+     "type": "other",
+     "causal_claim": "The escape-sequence code-extension architecture of the prior state - the framework the parent's uniform fixed-width design presupposes as its foil and departs from; no 2022 mechanism is carried into the 1988 design.",
+     "source_title": "ISO/IEC 2022 (1982)",
+     "source_url": "http://www.unicode.org/history/earlyyears.html",
+     "definition": "ISO's code-extension techniques (1982) for switching among 7/8-bit character sets with escape sequences - the incumbent extension architecture of the pre-Unicode era."
+    },
+    {
+     "name": "ISO 646 (1973)",
+     "year": 1973,
+     "domain": "language standards",
+     "lens": "L2",
+     "type": "other",
+     "causal_claim": "The 7-bit coded character set framework (national variants of ASCII's layout) - deep prior state for the whole line, presupposed by every candidate here; no specific channel into the 1988 design step is documented.",
+     "source_title": "ISO 646 (1973)",
+     "source_url": "http://www.unicode.org/history/earlyyears.html",
+     "definition": "ISO's 7-bit coded character set (1973), the international reference version framework behind ASCII and its national variants."
+    },
+    {
+     "name": "Apple KanjiTalk (1985)",
+     "year": 1985,
+     "domain": "language standards",
+     "lens": "L3",
+     "type": "system",
+     "causal_claim": "Davis's 1985 Kanji Macintosh system - the experience that 'first struck' him with the need for Unicode. Its channel into the 1988 paper is its co-author joining Becker and Collins's investigations (creator lineage); as an artefact it supplied the problem (Shift-JIS's mixed widths), priced in the Shift JIS filing, not a design mechanism.",
+     "source_title": "Unicode Consortium, Early Years of Unicode (unicode.org)",
+     "source_url": "http://www.unicode.org/history/earlyyears.html",
+     "definition": "Apple's 1985 Japanese Macintosh system (KanjiTalk), co-authored by Mark Davis - the product whose Shift-JIS struggles motivated his universal-set work."
+    }
+   ],
+   "resolution": {
+    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+    "distinct": [
+     {
+      "cand_id": "xerox-character-code-standard-xccs-1982-1982",
+      "candidate": {
+       "name": "Xerox Character Code Standard (XCCS, 1982)",
+       "year": 1982,
+       "domain": "language standards",
+       "lens": "L2",
+       "type": "other",
+       "causal_claim": "DIRECT HEARING (assigned at exp-333, where it was rejected as mediated via this parent). Becker's own retrospective prices the channel: 'Unicode arose as the result of eight years of working experience with XCCS. Its fundamental differences from XCCS were proposed by Peter Fenwick and Dave Opstad (pure 16-bit codes), and by Lee Collins (ideographic character unification). Unicode retains the many features of XCCS whose utility have been proved over the years.' Whistler: the early Unicoders 'mined XCCS 2.0 heavily' and 'always regarded it as the prototype for a universal encoding'. Opstad's Sept 1987 evaluation (seven years of XCCS compression experience shows fixed-width preferable) is an input priced inside this filing. No artefact between XCCS and the 1988 paper transforms it: the two generalizations are proposals made inside the design step itself.",
+       "source_title": "Unicode Consortium, Early Years of Unicode (unicode.org)",
+       "source_url": "http://www.unicode.org/history/earlyyears.html",
+       "definition": "Xerox's internal multilingual character code standard (maintained since 1982, from work begun 1980) - the working universal-encoding prototype from which Becker's Unicode 88 design was directly generalized."
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Xerox Character Code Standard (XCCS, 1982)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "xerox-star-workstation-1981-1981",
+      "candidate": {
+       "name": "Xerox Star workstation (1981)",
+       "year": 1981,
+       "domain": "language standards",
+       "lens": "L3",
+       "type": "system",
+       "causal_claim": "Early Years names the Star as an antecedent: 'Other antecedents to Unicode are found in the Star workstation introduced by Xerox in 1980' (shipped 1981), whose multilingual text work Becker led. But the Star's encoding line reached Unicode 88 as XCCS - Becker: 'Beginning in 1980, these efforts evolved into the Xerox Character Code Standard' - so its channel is carried by the standard it evolved into.",
+       "source_title": "Unicode Consortium, Early Years of Unicode (unicode.org)",
+       "source_url": "http://www.unicode.org/history/earlyyears.html",
+       "definition": "Xerox's 1981 office workstation, the first commercial system with a graphical interface and multilingual text support - the product line whose character encoding evolved into XCCS."
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "Xerox Star workstation (1981)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "iso-iec-jtc-1-sc-2-wg-2-1984-1984",
+      "candidate": {
+       "name": "ISO/IEC JTC 1/SC 2/WG 2 (1984)",
+       "year": 1984,
+       "domain": "language standards",
+       "lens": "L21",
+       "type": "institution",
+       "causal_claim": "The ISO working group whose sole project was the multi-octet universal set (10646); its 1984 principles were 'directed to' a two-byte international set (N1436, quoted in Early Years). A parallel project, not a supplier: Whistler records discontent with the early 10646 draft architecture as part of the impetus for Unicode, and Becker presented Unicode 88 TO WG2 in September 1988 - the direction of the documented presentation runs from the parent toward the group.",
+       "source_title": "Unicode Consortium, Early Years of Unicode (unicode.org)",
+       "source_url": "http://www.unicode.org/history/earlyyears.html",
+       "definition": "The ISO working group (established ~1984) charged with the multi-octet Universal Coded Character Set project that became ISO/IEC 10646."
+      },
+      "members": [
+       2
+      ],
+      "member_names": [
+       "ISO/IEC JTC 1/SC 2/WG 2 (1984)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "xerox-han-cross-reference-database-1986-1986",
+      "candidate": {
+       "name": "Xerox Han cross-reference database (1986)",
+       "year": 1986,
+       "domain": "language standards",
+       "lens": "L8",
+       "type": "other",
+       "causal_claim": "At Xerox, Liao, Ng, Opstad and Collins built a database mapping relationships between identical Japanese (JIS) and Chinese characters for building extended-Chinese fonts (1986-87); Early Years: 'This opens the discussion of Han unification' (Mader's writeup). It is the working tool behind Collins's unification proposal in the parent - a component of the design work, never a published encoding anyone could build a standard from.",
+       "source_title": "Unicode Consortium, Early Years of Unicode (unicode.org)",
+       "source_url": "http://www.unicode.org/history/earlyyears.html",
+       "definition": "Xerox's internal 1986-87 database of Japanese/Chinese character correspondences, built for font construction - the working artefact from which the first Han-unification discussion opened."
+      },
+      "members": [
+       3
+      ],
+      "member_names": [
+       "Xerox Han cross-reference database (1986)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "ascii-1967-1967",
+      "candidate": {
+       "name": "ASCII (1967)",
+       "year": 1967,
+       "domain": "language standards",
+       "lens": "L2",
+       "type": "other",
+       "causal_claim": "The parent's own framing is 'wide-body ASCII stretched to 16 bits' (Unicode 88 abstract) - ASCII is the prior-state base the design generalizes, presupposed by the proposal rather than consumed as a mechanism: the paper's first 128 assignments being ASCII's is a Version 1.0 repertoire fact, not a channel into the 1988 design step.",
+       "source_title": "Unicode Consortium, Early Years of Unicode (unicode.org)",
+       "source_url": "http://www.unicode.org/history/earlyyears.html",
+       "definition": "The 7-bit American Standard Code for Information Interchange (1963, revised 1967) - the single-byte encoding that was the era's default text code."
+      },
+      "members": [
+       5
+      ],
+      "member_names": [
+       "ASCII (1967)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "iso-iec-8859-1-latin-1-1987-1987",
+      "candidate": {
+       "name": "ISO/IEC 8859-1 (Latin-1, 1987)",
+       "year": 1987,
+       "domain": "language standards",
+       "lens": "L2",
+       "type": "other",
+       "causal_claim": "The leading regional 8-bit standard of the parent's immediate prior state. No channel from Latin-1 into the 1988 design is documented in the histories read; its repertoire identity with Unicode's first 256 code points is a Version 1.0 (1991) fact, after the parent.",
+       "source_title": "Unicode Consortium, Early Years of Unicode (unicode.org)",
+       "source_url": "http://www.unicode.org/history/earlyyears.html",
+       "definition": "ISO's 8-bit Latin alphabet No. 1 (1987) - the Western European regional encoding that became the first 256 code points' source in later Unicode versions."
+      },
+      "members": [
+       6
+      ],
+      "member_names": [
+       "ISO/IEC 8859-1 (Latin-1, 1987)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "jis-x-0208-1983-1983",
+      "candidate": {
+       "name": "JIS X 0208 (1983)",
+       "year": 1983,
+       "domain": "language standards",
+       "lens": "L2",
+       "type": "other",
+       "causal_claim": "Early Years names 'aspects of the two-byte standards found in the Far East' as antecedents, and Davis records that unification used 'the very same unification rules that the Japanese used for JIS'. JIS is a source standard whose rules are referenced inside the unification proposal; the proposal's repertoire work postdates the parent, and no JIS artefact is consumed by the 1988 design step itself.",
+       "source_title": "Unicode Consortium, Early Years of Unicode (unicode.org)",
+       "source_url": "http://www.unicode.org/history/earlyyears.html",
+       "definition": "Japan's two-byte coded character set standard (1978, revised 1983) - the kanji repertoire and unification practice the Unicode designers referenced for Han unification."
+      },
+      "members": [
+       7
+      ],
+      "member_names": [
+       "JIS X 0208 (1983)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "shift-jis-1982-1982",
+      "candidate": {
+       "name": "Shift JIS (1982)",
+       "year": 1982,
+       "domain": "language standards",
+       "lens": "L4",
+       "type": "other",
+       "causal_claim": "The mixed single/double-byte encoding whose defects are the parent's documented problem-poser: Davis's KanjiTalk work found Shift-JIS 'a uniform two-byte standard. We were so, so wrong. You needed a mixture of single and double bytes' - the failure that prices the problem (fixed-width as the answer), while supplying no part of the fixed-width mechanism.",
+       "source_title": "Unicode Consortium, Early Years of Unicode (unicode.org)",
+       "source_url": "http://www.unicode.org/history/earlyyears.html",
+       "definition": "Microsoft/ASCII Corporation's 1982 mixed-width Japanese encoding - the variable-length design whose ambiguity the Unicode fixed-width proposal defined itself against."
+      },
+      "members": [
+       8
+      ],
+      "member_names": [
+       "Shift JIS (1982)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "iso-iec-2022-code-extension-techniques-1982-1982",
+      "candidate": {
+       "name": "ISO/IEC 2022 code extension techniques (1982)",
+       "year": 1982,
+       "domain": "language standards",
+       "lens": "L2",
+       "type": "other",
+       "causal_claim": "The escape-sequence code-extension architecture of the prior state - the framework the parent's uniform fixed-width design presupposes as its foil and departs from; no 2022 mechanism is carried into the 1988 design.",
+       "source_title": "ISO/IEC 2022 (1982)",
+       "source_url": "http://www.unicode.org/history/earlyyears.html",
+       "definition": "ISO's code-extension techniques (1982) for switching among 7/8-bit character sets with escape sequences - the incumbent extension architecture of the pre-Unicode era."
+      },
+      "members": [
+       9
+      ],
+      "member_names": [
+       "ISO/IEC 2022 code extension techniques (1982)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "iso-646-1973-1973",
+      "candidate": {
+       "name": "ISO 646 (1973)",
+       "year": 1973,
+       "domain": "language standards",
+       "lens": "L2",
+       "type": "other",
+       "causal_claim": "The 7-bit coded character set framework (national variants of ASCII's layout) - deep prior state for the whole line, presupposed by every candidate here; no specific channel into the 1988 design step is documented.",
+       "source_title": "ISO 646 (1973)",
+       "source_url": "http://www.unicode.org/history/earlyyears.html",
+       "definition": "ISO's 7-bit coded character set (1973), the international reference version framework behind ASCII and its national variants."
+      },
+      "members": [
+       10
+      ],
+      "member_names": [
+       "ISO 646 (1973)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "apple-kanjitalk-1985-1985",
+      "candidate": {
+       "name": "Apple KanjiTalk (1985)",
+       "year": 1985,
+       "domain": "language standards",
+       "lens": "L3",
+       "type": "system",
+       "causal_claim": "Davis's 1985 Kanji Macintosh system - the experience that 'first struck' him with the need for Unicode. Its channel into the 1988 paper is its co-author joining Becker and Collins's investigations (creator lineage); as an artefact it supplied the problem (Shift-JIS's mixed widths), priced in the Shift JIS filing, not a design mechanism.",
+       "source_title": "Unicode Consortium, Early Years of Unicode (unicode.org)",
+       "source_url": "http://www.unicode.org/history/earlyyears.html",
+       "definition": "Apple's 1985 Japanese Macintosh system (KanjiTalk), co-authored by Mark Davis - the product whose Shift-JIS struggles motivated his universal-set work."
+      },
+      "members": [
+       11
+      ],
+      "member_names": [
+       "Apple KanjiTalk (1985)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [
+     {
+      "candidate": {
+       "name": "EACC / RLG CJK character database (ANSI Z39.64-1989)",
+       "year": 1989,
+       "domain": "language standards",
+       "lens": "L8",
+       "type": "other",
+       "causal_claim": "Filed at its standard's date (1989) exactly as at exp-333, so resolve's year bound drops it for this 1988 parent - logged, never re-dated. Its existence-proof role for Han unification (Davis: EACC showed unification possible using JIS's rules) was priced at exp-333 for Version 1.0; for the 1988 paper the documented RLG channel is the Feb 1987 Fenwick/RLG discussion, priced inside the Han cross-reference filing.",
+       "source_title": "Unicode Consortium, Early Years of Unicode (unicode.org)",
+       "source_url": "http://www.unicode.org/history/earlyyears.html",
+       "definition": "The Research Libraries Group's East Asian Character Code for bibliographic records (ANSI/NISO Z39.64-1989) - a unified Han code for library cataloguing."
+      },
+      "reason": "dated on/after parent year 1988"
+     }
+    ],
     "prefiltered": []
    },
    "judge_queue": [],
