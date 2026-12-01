@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-01T12:16:34+00:00",
-  "expansions_done": 318,
-  "raw_candidates_seen": 10473,
+  "updated_at": "2026-12-01T12:21:57+00:00",
+  "expansions_done": 319,
+  "raw_candidates_seen": 10480,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -43941,6 +43941,48 @@
     "name": "Asynchronous stochastic approximation and Q-learning (Tsitsiklis, 1994)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-01T12:16:24+00:00"
+   },
+   {
+    "parent_id": "semi-supervised-sequence-learning-2015",
+    "name": "Sequence to sequence learning with neural networks (Sutskever, Vinyals & Le, 2014)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T12:21:51+00:00"
+   },
+   {
+    "parent_id": "semi-supervised-sequence-learning-2015",
+    "name": "Recurrent neural network based language model (Mikolov et al., 2010)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T12:21:51+00:00"
+   },
+   {
+    "parent_id": "semi-supervised-sequence-learning-2015",
+    "name": "Long short-term memory (Hochreiter & Schmidhuber, 1997)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T12:21:51+00:00"
+   },
+   {
+    "parent_id": "semi-supervised-sequence-learning-2015",
+    "name": "Distributed representations of sentences and documents (Le & Mikolov, 2014)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T12:21:51+00:00"
+   },
+   {
+    "parent_id": "semi-supervised-sequence-learning-2015",
+    "name": "A framework for learning predictive structures from multiple tasks and unlabeled data (Ando & Zhang, 2005)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T12:21:51+00:00"
+   },
+   {
+    "parent_id": "semi-supervised-sequence-learning-2015",
+    "name": "Convolutional neural networks for sentence classification (Kim, 2014)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T12:21:51+00:00"
+   },
+   {
+    "parent_id": "semi-supervised-sequence-learning-2015",
+    "name": "Learning word vectors for sentiment analysis (Maas et al., 2011)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T12:21:51+00:00"
    }
   ]
  },
@@ -44444,7 +44486,7 @@
    "prior_state": "Supervised training from scratch; unlabeled text used at most to initialize word embeddings.",
    "status": "provisional",
    "depth": 4,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.5,
    "sources": [
     {
@@ -115994,6 +116036,30 @@
     "cosine": 0.5858
    },
    "reason": "Same artefact: both cards are Bahdanau et al. 2014, neural machine translation by jointly learning to align and translate (attention); the candidate's longer name is the paper's full title."
+  },
+  {
+   "at": "2026-12-01T12:20:50+00:00",
+   "from_id": "cand:Sequence to sequence learning with neural networks (Sutskever, Vinyals & Le, 2014)",
+   "into_id": "sequence-to-sequence-learning-2014",
+   "signals": [
+    "judge"
+   ],
+   "scores": {
+    "cosine": 0.8066
+   },
+   "reason": "Same artefact: Sutskever, Vinyals & Le (NeurIPS 2014) seq2seq paper - candidate card and existing node card name the same authors, year, venue and encoder-decoder LSTM framework."
+  },
+  {
+   "at": "2026-12-01T12:20:50+00:00",
+   "from_id": "cand:Recurrent neural network based language model (Mikolov et al., 2010)",
+   "into_id": "recurrent-neural-network-language-model-mikolov-2010",
+   "signals": [
+    "judge"
+   ],
+   "scores": {
+    "cosine": 0.752
+   },
+   "reason": "Same artefact: Mikolov et al. (2010) recurrent neural network language model - candidate and existing node describe the same next-word-prediction RNNLM paper."
   }
  ],
  "expansions": {
@@ -477888,6 +477954,375 @@
     "prefiltered": []
    },
    "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "semi-supervised-sequence-learning-2015": {
+   "raw_candidates": [
+    {
+     "name": "Sequence to sequence learning with neural networks (Sutskever, Vinyals & Le, 2014)",
+     "year": 2014,
+     "domain": "artificial intelligence",
+     "lens": "L1",
+     "causal_claim": "The parent's sec.2 express inspiration statement: 'Our approach to sequence autoencoding is inspired by the work in sequence to sequence learning (also known as seq2seq) by Sutskever et al. [31]' - the sequence autoencoder replaces seq2seq's output sequence with the input sequence and shares encoder/decoder weights. Filed as the express-inspiration case, priced against the parent's leap (the pretrain-then-fine-tune recipe, which seq2seq does not contain: it is a supervised translation architecture).",
+     "source_title": "Dai & Le, 'Semi-supervised Sequence Learning', NeurIPS 2015 (arXiv:1511.01432) - primary text read in full this session (grounding_s155/grounding_exp319.md)",
+     "source_url": "https://arxiv.org/abs/1511.01432",
+     "type": "method",
+     "definition": "Sutskever, Vinyals & Le (NeurIPS 2014): encoder-decoder LSTM sequence transduction, the architecture the parent's sequence autoencoder is expressly inspired by and modifies."
+    },
+    {
+     "name": "Recurrent neural network based language model (Mikolov et al., 2010)",
+     "year": 2010,
+     "domain": "artificial intelligence",
+     "lens": "L1",
+     "causal_claim": "The parent's first pretraining approach IS this artefact's objective, cited [23]: 'we can use a next step prediction model, i.e., a recurrent language model in NLP, as an unsupervised method' and the abstract calls it 'a conventional language model'. Filed as the consumed-objective case: the objective is consumed whole as step one, but the candidate contains no pretrain-then-fine-tune recipe - it trains language models as ends in themselves.",
+     "source_title": "Dai & Le, 'Semi-supervised Sequence Learning', NeurIPS 2015 (arXiv:1511.01432) - primary text read in full this session (grounding_s155/grounding_exp319.md)",
+     "source_url": "https://arxiv.org/abs/1511.01432",
+     "type": "method",
+     "definition": "Mikolov et al. (INTERSPEECH 2010): the recurrent neural network language model - the conventional LM objective the parent uses as its first pretraining step."
+    },
+    {
+     "name": "Long short-term memory (Hochreiter & Schmidhuber, 1997)",
+     "year": 1997,
+     "domain": "artificial intelligence",
+     "lens": "L5",
+     "causal_claim": "Cited [9] as the substrate the whole paper trains: 'long short term memory recurrent networks after being pretrained ... are more stable and generalize better'. Filed as the component-substrate case: the parent's contribution is a training recipe FOR this architecture, not the architecture.",
+     "source_title": "Dai & Le, 'Semi-supervised Sequence Learning', NeurIPS 2015 (arXiv:1511.01432) - primary text read in full this session (grounding_s155/grounding_exp319.md)",
+     "source_url": "https://arxiv.org/abs/1511.01432",
+     "type": "method",
+     "definition": "Hochreiter & Schmidhuber (Neural Computation 1997): the LSTM architecture - the substrate whose supervised training the parent's pretraining recipe stabilizes."
+    },
+    {
+     "name": "Distributed representations of sentences and documents (Le & Mikolov, 2014)",
+     "year": 2014,
+     "domain": "artificial intelligence",
+     "lens": "L16",
+     "causal_claim": "The incumbent the parent defines itself against, cited [18]: 'our semi-supervised approach ... has some advantages over other unsupervised sequence learning methods, e.g., Paragraph Vectors [18], because it can allow for easy fine-tuning'. Filed as the defined-against foil: Paragraph Vectors learn fixed document vectors with no fine-tuning of a sequence model - the parent's stated point of departure, not its supplier.",
+     "source_title": "Dai & Le, 'Semi-supervised Sequence Learning', NeurIPS 2015 (arXiv:1511.01432) - primary text read in full this session (grounding_s155/grounding_exp319.md)",
+     "source_url": "https://arxiv.org/abs/1511.01432",
+     "type": "method",
+     "definition": "Le & Mikolov (ICML 2014): Paragraph Vectors (Doc2Vec) - unsupervised document representations, the foil the parent expressly distinguishes itself from on fine-tuning."
+    },
+    {
+     "name": "A framework for learning predictive structures from multiple tasks and unlabeled data (Ando & Zhang, 2005)",
+     "year": 2005,
+     "domain": "artificial intelligence",
+     "lens": "L2",
+     "causal_claim": "Cited [1] for the paper's framing thesis: 'We believe our semi-supervised approach (as also argued by [1]) has some advantages...'. Filed as the thesis-citation case: a general multi-task/unlabeled-data learning framework whose argument the parent endorses, priced against the specific LSTM pretraining recipe it does not contain.",
+     "source_title": "Dai & Le, 'Semi-supervised Sequence Learning', NeurIPS 2015 (arXiv:1511.01432) - primary text read in full this session (grounding_s155/grounding_exp319.md)",
+     "source_url": "https://arxiv.org/abs/1511.01432",
+     "type": "theory",
+     "definition": "Ando & Zhang (JMLR 2005): a framework for learning predictive structures from multiple tasks and unlabeled data - the semi-supervised thesis the parent cites as argued precedent."
+    },
+    {
+     "name": "Convolutional neural networks for sentence classification (Kim, 2014)",
+     "year": 2014,
+     "domain": "artificial intelligence",
+     "lens": "L16",
+     "causal_claim": "Cited [12] among the supervised text-classification incumbents the parent's pretrained LSTMs are benchmarked against ('LSTMs are able to match or surpass previously reported results'). Filed as the incumbent-baseline case: a comparison target, not a channel.",
+     "source_title": "Dai & Le, 'Semi-supervised Sequence Learning', NeurIPS 2015 (arXiv:1511.01432) - primary text read in full this session (grounding_s155/grounding_exp319.md)",
+     "source_url": "https://arxiv.org/abs/1511.01432",
+     "type": "method",
+     "definition": "Kim (EMNLP 2014): CNN sentence classification - a supervised incumbent baseline in the parent's comparison set."
+    },
+    {
+     "name": "Learning word vectors for sentiment analysis (Maas et al., 2011)",
+     "year": 2011,
+     "domain": "artificial intelligence",
+     "lens": "L8",
+     "causal_claim": "Cited [21] as the source of the IMDB dataset, the parent's headline sentiment task, and itself the era's word-vector-from-unlabeled-data method for sentiment. Filed as the data-source case: the dataset is consumed as an evaluation locus; its vector-learning method is the prior-state practice (embeddings only) the parent's stored record names, not the recipe.",
+     "source_title": "Dai & Le, 'Semi-supervised Sequence Learning', NeurIPS 2015 (arXiv:1511.01432) - primary text read in full this session (grounding_s155/grounding_exp319.md)",
+     "source_url": "https://arxiv.org/abs/1511.01432",
+     "type": "other",
+     "definition": "Maas et al. (ACL 2011): the IMDB sentiment dataset and word vectors learned for sentiment analysis - the parent's headline evaluation source."
+    }
+   ],
+   "resolution": {
+    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+    "distinct": [
+     {
+      "cand_id": "sequence-to-sequence-learning-with-neural-networks-sutskever-2014",
+      "candidate": {
+       "name": "Sequence to sequence learning with neural networks (Sutskever, Vinyals & Le, 2014)",
+       "year": 2014,
+       "domain": "artificial intelligence",
+       "lens": "L1",
+       "causal_claim": "The parent's sec.2 express inspiration statement: 'Our approach to sequence autoencoding is inspired by the work in sequence to sequence learning (also known as seq2seq) by Sutskever et al. [31]' - the sequence autoencoder replaces seq2seq's output sequence with the input sequence and shares encoder/decoder weights. Filed as the express-inspiration case, priced against the parent's leap (the pretrain-then-fine-tune recipe, which seq2seq does not contain: it is a supervised translation architecture).",
+       "source_title": "Dai & Le, 'Semi-supervised Sequence Learning', NeurIPS 2015 (arXiv:1511.01432) - primary text read in full this session (grounding_s155/grounding_exp319.md)",
+       "source_url": "https://arxiv.org/abs/1511.01432",
+       "type": "method",
+       "definition": "Sutskever, Vinyals & Le (NeurIPS 2014): encoder-decoder LSTM sequence transduction, the architecture the parent's sequence autoencoder is expressly inspired by and modifies."
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Sequence to sequence learning with neural networks (Sutskever, Vinyals & Le, 2014)"
+      ],
+      "matched_node_id": "sequence-to-sequence-learning-2014",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "recurrent-neural-network-based-language-model-mikolov-et-al-2010",
+      "candidate": {
+       "name": "Recurrent neural network based language model (Mikolov et al., 2010)",
+       "year": 2010,
+       "domain": "artificial intelligence",
+       "lens": "L1",
+       "causal_claim": "The parent's first pretraining approach IS this artefact's objective, cited [23]: 'we can use a next step prediction model, i.e., a recurrent language model in NLP, as an unsupervised method' and the abstract calls it 'a conventional language model'. Filed as the consumed-objective case: the objective is consumed whole as step one, but the candidate contains no pretrain-then-fine-tune recipe - it trains language models as ends in themselves.",
+       "source_title": "Dai & Le, 'Semi-supervised Sequence Learning', NeurIPS 2015 (arXiv:1511.01432) - primary text read in full this session (grounding_s155/grounding_exp319.md)",
+       "source_url": "https://arxiv.org/abs/1511.01432",
+       "type": "method",
+       "definition": "Mikolov et al. (INTERSPEECH 2010): the recurrent neural network language model - the conventional LM objective the parent uses as its first pretraining step."
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "Recurrent neural network based language model (Mikolov et al., 2010)"
+      ],
+      "matched_node_id": "recurrent-neural-network-language-model-mikolov-2010",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "long-short-term-memory-hochreiter-schmidhuber-1997-1997",
+      "candidate": {
+       "name": "Long short-term memory (Hochreiter & Schmidhuber, 1997)",
+       "year": 1997,
+       "domain": "artificial intelligence",
+       "lens": "L5",
+       "causal_claim": "Cited [9] as the substrate the whole paper trains: 'long short term memory recurrent networks after being pretrained ... are more stable and generalize better'. Filed as the component-substrate case: the parent's contribution is a training recipe FOR this architecture, not the architecture.",
+       "source_title": "Dai & Le, 'Semi-supervised Sequence Learning', NeurIPS 2015 (arXiv:1511.01432) - primary text read in full this session (grounding_s155/grounding_exp319.md)",
+       "source_url": "https://arxiv.org/abs/1511.01432",
+       "type": "method",
+       "definition": "Hochreiter & Schmidhuber (Neural Computation 1997): the LSTM architecture - the substrate whose supervised training the parent's pretraining recipe stabilizes."
+      },
+      "members": [
+       2
+      ],
+      "member_names": [
+       "Long short-term memory (Hochreiter & Schmidhuber, 1997)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "distributed-representations-of-sentences-and-documents-le-mi-2014",
+      "candidate": {
+       "name": "Distributed representations of sentences and documents (Le & Mikolov, 2014)",
+       "year": 2014,
+       "domain": "artificial intelligence",
+       "lens": "L16",
+       "causal_claim": "The incumbent the parent defines itself against, cited [18]: 'our semi-supervised approach ... has some advantages over other unsupervised sequence learning methods, e.g., Paragraph Vectors [18], because it can allow for easy fine-tuning'. Filed as the defined-against foil: Paragraph Vectors learn fixed document vectors with no fine-tuning of a sequence model - the parent's stated point of departure, not its supplier.",
+       "source_title": "Dai & Le, 'Semi-supervised Sequence Learning', NeurIPS 2015 (arXiv:1511.01432) - primary text read in full this session (grounding_s155/grounding_exp319.md)",
+       "source_url": "https://arxiv.org/abs/1511.01432",
+       "type": "method",
+       "definition": "Le & Mikolov (ICML 2014): Paragraph Vectors (Doc2Vec) - unsupervised document representations, the foil the parent expressly distinguishes itself from on fine-tuning."
+      },
+      "members": [
+       3
+      ],
+      "member_names": [
+       "Distributed representations of sentences and documents (Le & Mikolov, 2014)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "a-framework-for-learning-predictive-structures-from-multiple-2005",
+      "candidate": {
+       "name": "A framework for learning predictive structures from multiple tasks and unlabeled data (Ando & Zhang, 2005)",
+       "year": 2005,
+       "domain": "artificial intelligence",
+       "lens": "L2",
+       "causal_claim": "Cited [1] for the paper's framing thesis: 'We believe our semi-supervised approach (as also argued by [1]) has some advantages...'. Filed as the thesis-citation case: a general multi-task/unlabeled-data learning framework whose argument the parent endorses, priced against the specific LSTM pretraining recipe it does not contain.",
+       "source_title": "Dai & Le, 'Semi-supervised Sequence Learning', NeurIPS 2015 (arXiv:1511.01432) - primary text read in full this session (grounding_s155/grounding_exp319.md)",
+       "source_url": "https://arxiv.org/abs/1511.01432",
+       "type": "theory",
+       "definition": "Ando & Zhang (JMLR 2005): a framework for learning predictive structures from multiple tasks and unlabeled data - the semi-supervised thesis the parent cites as argued precedent."
+      },
+      "members": [
+       4
+      ],
+      "member_names": [
+       "A framework for learning predictive structures from multiple tasks and unlabeled data (Ando & Zhang, 2005)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "convolutional-neural-networks-for-sentence-classification-ki-2014",
+      "candidate": {
+       "name": "Convolutional neural networks for sentence classification (Kim, 2014)",
+       "year": 2014,
+       "domain": "artificial intelligence",
+       "lens": "L16",
+       "causal_claim": "Cited [12] among the supervised text-classification incumbents the parent's pretrained LSTMs are benchmarked against ('LSTMs are able to match or surpass previously reported results'). Filed as the incumbent-baseline case: a comparison target, not a channel.",
+       "source_title": "Dai & Le, 'Semi-supervised Sequence Learning', NeurIPS 2015 (arXiv:1511.01432) - primary text read in full this session (grounding_s155/grounding_exp319.md)",
+       "source_url": "https://arxiv.org/abs/1511.01432",
+       "type": "method",
+       "definition": "Kim (EMNLP 2014): CNN sentence classification - a supervised incumbent baseline in the parent's comparison set."
+      },
+      "members": [
+       5
+      ],
+      "member_names": [
+       "Convolutional neural networks for sentence classification (Kim, 2014)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "learning-word-vectors-for-sentiment-analysis-maas-et-al-2011-2011",
+      "candidate": {
+       "name": "Learning word vectors for sentiment analysis (Maas et al., 2011)",
+       "year": 2011,
+       "domain": "artificial intelligence",
+       "lens": "L8",
+       "causal_claim": "Cited [21] as the source of the IMDB dataset, the parent's headline sentiment task, and itself the era's word-vector-from-unlabeled-data method for sentiment. Filed as the data-source case: the dataset is consumed as an evaluation locus; its vector-learning method is the prior-state practice (embeddings only) the parent's stored record names, not the recipe.",
+       "source_title": "Dai & Le, 'Semi-supervised Sequence Learning', NeurIPS 2015 (arXiv:1511.01432) - primary text read in full this session (grounding_s155/grounding_exp319.md)",
+       "source_url": "https://arxiv.org/abs/1511.01432",
+       "type": "other",
+       "definition": "Maas et al. (ACL 2011): the IMDB sentiment dataset and word vectors learned for sentiment analysis - the parent's headline evaluation source."
+      },
+      "members": [
+       6
+      ],
+      "member_names": [
+       "Learning word vectors for sentiment analysis (Maas et al., 2011)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [
+     {
+      "pair_id": "cand-node:0:sequence-to-sequence-learning-2014",
+      "kind": "cand-node",
+      "a": {
+       "cand_index": 0,
+       "card": {
+        "name": "Sequence to sequence learning with neural networks (Sutskever, Vinyals & Le, 2014)",
+        "aliases": [],
+        "year": 2014,
+        "domain": "artificial intelligence",
+        "type": "method",
+        "definition": "Sutskever, Vinyals & Le (NeurIPS 2014): encoder-decoder LSTM sequence transduction, the architecture the parent's sequence autoencoder is expressly inspired by and modifies.",
+        "wikidata": null
+       }
+      },
+      "b": {
+       "node_id": "sequence-to-sequence-learning-2014",
+       "card": {
+        "name": "Sequence-to-sequence learning",
+        "aliases": [],
+        "year": 2014,
+        "domain": "artificial intelligence",
+        "type": "method",
+        "definition": "Framework (Sutskever et al., 2014) mapping sequences to sequences with LSTM encoder-decoders.",
+        "wikidata": null
+       }
+      },
+      "similarity": 0.8066,
+      "note": "gray-zone band 0.80-0.92; adjudicate SAME / DIFFERENT / SUBTYPE"
+     },
+     {
+      "pair_id": "cand-node:1:recurrent-neural-network-language-model-mikolov-2010",
+      "kind": "cand-node",
+      "a": {
+       "cand_index": 1,
+       "card": {
+        "name": "Recurrent neural network based language model (Mikolov et al., 2010)",
+        "aliases": [],
+        "year": 2010,
+        "domain": "artificial intelligence",
+        "type": "method",
+        "definition": "Mikolov et al. (INTERSPEECH 2010): the recurrent neural network language model - the conventional LM objective the parent uses as its first pretraining step.",
+        "wikidata": null
+       }
+      },
+      "b": {
+       "node_id": "recurrent-neural-network-language-model-mikolov-2010",
+       "card": {
+        "name": "Recurrent neural network language model (Mikolov)",
+        "aliases": [],
+        "year": 2010,
+        "domain": "artificial intelligence",
+        "type": "method",
+        "definition": "A recurrent network trained to predict the next word from the previous words (Mikolov et al., 2010), which made variable-length conditional text generation a trainable objective.",
+        "wikidata": null
+       }
+      },
+      "similarity": 0.752,
+      "note": "gray-zone band 0.80-0.92; adjudicate SAME / DIFFERENT / SUBTYPE"
+     }
+    ],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [
+    {
+     "pair_id": "cand-node:0:sequence-to-sequence-learning-2014",
+     "kind": "cand-node",
+     "a": {
+      "cand_index": 0,
+      "card": {
+       "name": "Sequence to sequence learning with neural networks (Sutskever, Vinyals & Le, 2014)",
+       "aliases": [],
+       "year": 2014,
+       "domain": "artificial intelligence",
+       "type": "method",
+       "definition": "Sutskever, Vinyals & Le (NeurIPS 2014): encoder-decoder LSTM sequence transduction, the architecture the parent's sequence autoencoder is expressly inspired by and modifies.",
+       "wikidata": null
+      }
+     },
+     "b": {
+      "node_id": "sequence-to-sequence-learning-2014",
+      "card": {
+       "name": "Sequence-to-sequence learning",
+       "aliases": [],
+       "year": 2014,
+       "domain": "artificial intelligence",
+       "type": "method",
+       "definition": "Framework (Sutskever et al., 2014) mapping sequences to sequences with LSTM encoder-decoders.",
+       "wikidata": null
+      }
+     },
+     "similarity": 0.8066,
+     "note": "gray-zone band 0.80-0.92; adjudicate SAME / DIFFERENT / SUBTYPE"
+    },
+    {
+     "pair_id": "cand-node:1:recurrent-neural-network-language-model-mikolov-2010",
+     "kind": "cand-node",
+     "a": {
+      "cand_index": 1,
+      "card": {
+       "name": "Recurrent neural network based language model (Mikolov et al., 2010)",
+       "aliases": [],
+       "year": 2010,
+       "domain": "artificial intelligence",
+       "type": "method",
+       "definition": "Mikolov et al. (INTERSPEECH 2010): the recurrent neural network language model - the conventional LM objective the parent uses as its first pretraining step.",
+       "wikidata": null
+      }
+     },
+     "b": {
+      "node_id": "recurrent-neural-network-language-model-mikolov-2010",
+      "card": {
+       "name": "Recurrent neural network language model (Mikolov)",
+       "aliases": [],
+       "year": 2010,
+       "domain": "artificial intelligence",
+       "type": "method",
+       "definition": "A recurrent network trained to predict the next word from the previous words (Mikolov et al., 2010), which made variable-length conditional text generation a trainable objective.",
+       "wikidata": null
+      }
+     },
+     "similarity": 0.752,
+     "note": "gray-zone band 0.80-0.92; adjudicate SAME / DIFFERENT / SUBTYPE"
+    }
+   ],
    "judgments_applied": true,
    "stage": "evaluated"
   }
