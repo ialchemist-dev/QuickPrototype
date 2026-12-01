@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-01T12:12:52+00:00",
-  "expansions_done": 317,
-  "raw_candidates_seen": 10463,
+  "updated_at": "2026-12-01T12:16:34+00:00",
+  "expansions_done": 318,
+  "raw_candidates_seen": 10473,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -43887,6 +43887,60 @@
     "name": "XML 1.0 (W3C Recommendation, 1998)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-01T12:12:38+00:00"
+   },
+   {
+    "parent_id": "reinforcement-learning-algorithms-for-partially-observable-m-1995",
+    "name": "On the convergence of stochastic iterative dynamic programming algorithms (Jaakkola, Jordan & Singh, 1994)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T12:16:24+00:00"
+   },
+   {
+    "parent_id": "reinforcement-learning-algorithms-for-partially-observable-m-1995",
+    "name": "A survey of partially observable Markov decision processes (Monahan, 1982)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T12:16:24+00:00"
+   },
+   {
+    "parent_id": "reinforcement-learning-algorithms-for-partially-observable-m-1995",
+    "name": "Dynamic Programming: Deterministic and Stochastic Models (Bertsekas, 1987)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T12:16:24+00:00"
+   },
+   {
+    "parent_id": "reinforcement-learning-algorithms-for-partially-observable-m-1995",
+    "name": "A reinforcement learning method for maximizing undiscounted rewards (Schwartz, 1993)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T12:16:24+00:00"
+   },
+   {
+    "parent_id": "reinforcement-learning-algorithms-for-partially-observable-m-1995",
+    "name": "Monte-Carlo matrix inversion and reinforcement learning (Barto & Duff, 1994)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T12:16:24+00:00"
+   },
+   {
+    "parent_id": "reinforcement-learning-algorithms-for-partially-observable-m-1995",
+    "name": "TD(lambda) temporal-difference learning (Sutton, 1988)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T12:16:24+00:00"
+   },
+   {
+    "parent_id": "reinforcement-learning-algorithms-for-partially-observable-m-1995",
+    "name": "Q-learning (Watkins, 1989)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T12:16:24+00:00"
+   },
+   {
+    "parent_id": "reinforcement-learning-algorithms-for-partially-observable-m-1995",
+    "name": "The convergence of TD(lambda) for general lambda (Dayan, 1992)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T12:16:24+00:00"
+   },
+   {
+    "parent_id": "reinforcement-learning-algorithms-for-partially-observable-m-1995",
+    "name": "Asynchronous stochastic approximation and Q-learning (Tsitsiklis, 1994)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T12:16:24+00:00"
    }
   ]
  },
@@ -56796,7 +56850,7 @@
    "prior_state": "Policy-gradient estimation without any proved special case or value-function expression.",
    "status": "provisional",
    "depth": 4,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.5,
    "sources": [
     {
@@ -57130,6 +57184,35 @@
    },
    "merged_into": null,
    "created_at": "2026-12-01T12:12:38+00:00"
+  },
+  "learning-without-state-estimation-in-partially-observable-ma-1994": {
+   "id": "learning-without-state-estimation-in-partially-observable-ma-1994",
+   "name": "Learning without state-estimation in partially observable Markovian decision processes (Singh, Jaakkola & Jordan, 1994)",
+   "aliases": [],
+   "year": 1994,
+   "domain": "artificial intelligence",
+   "type": "method",
+   "definition": "Singh, Jaakkola & Jordan (ICML 1994): learning in POMDPs without state estimation - negative results for conventional discounted RL applied to POMDPs, the stochastic-policy framework, and values assigned to observations without the Markov assumption; the companion paper whose framework the 1995 algorithm paper builds on.",
+   "bottleneck": "Before Singh, Jaakkola & Jordan (1994), learning in POMDPs had no framework that avoided state estimation: the only route was belief-state dynamic programming, computationally infeasible except for small state spaces, and whether conventional RL could work at all without the Markov property was uncharacterised.",
+   "leap": "Singh, Jaakkola & Jordan (ICML 1994): learning without state estimation in POMDPs - negative results for conventional discounted RL under partial observability, the stochastic-policy framework, and values assigned to observations without the Markov assumption.",
+   "prior_state": "Belief-state DP as the only POMDP route; unexamined Markov assumptions.",
+   "status": "provisional",
+   "depth": 5,
+   "expanded": false,
+   "priority": 4.0,
+   "sources": [
+    {
+     "title": "Jaakkola, Singh & Jordan, 'Reinforcement Learning Algorithm for Partially Observable Markov Decision Problems', Advances in NIPS 7 (1995) - primary text read in full this session (grounding_s154/grounding_exp318.md)",
+     "url": "https://proceedings.neurips.cc/paper_files/paper/1994/file/1c1d4df596d01da60385f0bb17a4a9e0-Paper.pdf"
+    }
+   ],
+   "verification": {
+    "outcome": "provisional",
+    "notes": "Admitted NEW at JSJ (1995) (session 154, exp-318), score 4.0, on documentary pricing from BOTH texts, each read in full this session. Attacks run: (1) OWN-VERSION attack - same authors, one year earlier, companion paper: is this the parent's own earlier statement, priced inside the milestone under own-version discipline (cf. Russell ECML 1997 at exp-316)? ANSWERED: the two papers are distinct artefacts with distinct contributions - the 1994 paper proves negative results and defines the framework (values for observations, the stochastic policy space); the 1995 paper supplies a new algorithm (recursive Monte-Carlo evaluation plus the Policy Improvement Theorem) that the 1994 text itself announces as a SEPARATE subsequent paper ('In a subsequent paper, we present a new Monte Carlo algorithm... as defined in this paper'). A framework paper and the algorithm paper that consumes it are ancestor and descendant, not versions of one artefact; the 1994 paper is likewise not a component of the 1995 proof but the source of the space, premise and exhibits the algorithm runs on. (2) DEFINITION attack - a definition supplied is not the mechanism supplied (the ground on which Monahan 1982 was rejected at this same parent): ANSWERED by the discrimination in the verdicts - what is taken is not merely a definition but a worked framework: proved negative results for the incumbent approach, the demonstration that stochastic policies can dominate deterministic ones (the parent's stated reason for searching that space), and the observation-value construction V(m) generalizes; and the standing exception applies - a definition/framework the parent generalizes can carry the relation. (3) MEDIATION attack - a channel through Sutton's RL line or through the Markov-case algorithms was tried: the parent routes none of its framework material through them; its three deferrals name this paper directly, and its failure exhibits are this paper's results, not a retelling through an intermediary. (4) DATE/DIRECTION: ICML 1994 precedes the NIPS 7 paper (1995 proceedings); direction per both texts (the candidate announces the parent as its sequel; the parent defers to the candidate). GAP: none material - the candidate's full text was obtained and read this session (including its sec.6 announcement), and the parent's full text likewise; no absence claim rests on an unread text. This session's reading also discharges the standing gap on the PARENT node's own record (exp-305: JSJ's text unread) and tests its re-hearing condition: NOT triggered - Theorem 1 (sec.4) is the value-function-expressed improvement result the child (Sutton et al. 2000) describes. Re-hearing condition for THIS edge: if Singh et al. (1994) is shown not to define the stochastic policy space or observation values in the form the parent uses (e.g. if its framework is confined to a different observation model), this edge's Q2 pricing is re-opened. Edge stands, provisional.",
+    "at": "2026-12-01T12:16:34+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-01T12:16:24+00:00"
   }
  },
  "edges": [
@@ -114311,6 +114394,103 @@
     "counterfactual": "Remove this formulation and the parent loses the solver its sec.II.D implements and the invertibility its sec.II.G names as the basis of its unique inverse-dynamics feature; the parent names no intervening milestone between the 2011 model and the 2012 engine - the author implements his own formulation directly. Directness passes.",
     "mediator": null,
     "evidence": "Parent secs.II.D and II.G (express 'based on [12]' and 'invertible [12]' statements), read in full this session."
+   }
+  },
+  {
+   "predecessor_id": "learning-without-state-estimation-in-partially-observable-ma-1994",
+   "successor_id": "reinforcement-learning-algorithms-for-partially-observable-m-1995",
+   "verdicts": {
+    "Q1": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "Generative as the framework the parent's algorithm searches: the parent defers to this paper for its approach's core material (sec.1: the approach 'works directly in the space of (stochastic) control policies. (See Singh, et al., 1994, for additional material on stochastic policies.)'), takes its load-bearing premise from it (sec.2: 'As discussed in Singh et al. (1994), stochastic policies can yield considerably higher expected rewards than deterministic policies in the case of POMDP's'), and the candidate's own text announces the parent as its sequel ('In a subsequent paper, we present a new Monte Carlo algorithm for solving average payoff POMDPs that can do an efficient search of the infinite stochastic policy space (Jaakkola, Singh, and Jordan, 1994) as defined in this paper') - the policy space and the observation-value framework are defined there and consumed here. A definition the parent generalizes can carry the relation; here the parent also takes the framework's premise and its failure exhibits.",
+     "source": "Jaakkola, Singh & Jordan, 'Reinforcement Learning Algorithm for Partially Observable Markov Decision Problems', Advances in NIPS 7 (1995) - primary text read in full this session; grounding_s154/grounding_exp318.md",
+     "falsification": "dies if Singh et al. (1994) does not in fact define the stochastic-policy space and observation values the parent uses"
+    },
+    "Q3": {
+     "verdict": "partial",
+     "evidence": "The belief-state DP route is the priced alternative, rejected in both texts as intractable; no second framework for state-estimation-free POMDP learning is documented.",
+     "source": "Jaakkola, Singh & Jordan, 'Reinforcement Learning Algorithm for Partially Observable Markov Decision Problems', Advances in NIPS 7 (1995) - primary text read in full this session; grounding_s154/grounding_exp318.md",
+     "falsification": ""
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "It collapsed the problem's cost conceptually - no belief-state estimation or continuous-space DP - though the parent's tractability is the algorithm's own contribution.",
+     "source": "Jaakkola, Singh & Jordan, 'Reinforcement Learning Algorithm for Partially Observable Markov Decision Problems', Advances in NIPS 7 (1995) - primary text read in full this session; grounding_s154/grounding_exp318.md",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "pass",
+     "evidence": "It makes the observation (message), not the hidden state, the object values attach to - the epistemic move the parent's entire construction (V(m), Q(m,a)) inherits.",
+     "source": "Jaakkola, Singh & Jordan, 'Reinforcement Learning Algorithm for Partially Observable Markov Decision Problems', Advances in NIPS 7 (1995) - primary text read in full this session; grounding_s154/grounding_exp318.md",
+     "falsification": "see Q2"
+    },
+    "Q6": {
+     "verdict": "partial",
+     "evidence": "A complete framework with proved negative results and the value-assignment construction - the algorithm itself is the parent's, which is exactly the ancestor shape.",
+     "source": "Jaakkola, Singh & Jordan, 'Reinforcement Learning Algorithm for Partially Observable Markov Decision Problems', Advances in NIPS 7 (1995) - primary text read in full this session; grounding_s154/grounding_exp318.md",
+     "falsification": ""
+    },
+    "Q7": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "pass",
+     "evidence": "Documentary pricing of the strongest kind available between companion papers: three deferrals in the parent's text plus the candidate's own forward announcement of the parent as its sequel.",
+     "source": "Jaakkola, Singh & Jordan, 'Reinforcement Learning Algorithm for Partially Observable Markov Decision Problems', Advances in NIPS 7 (1995) - primary text read in full this session; grounding_s154/grounding_exp318.md",
+     "falsification": "see Q2"
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "It reframes the parent's question: from 'estimate the state, then plan' to 'search the stochastic policy space directly'.",
+     "source": "Jaakkola, Singh & Jordan, 'Reinforcement Learning Algorithm for Partially Observable Markov Decision Problems', Advances in NIPS 7 (1995) - primary text read in full this session; grounding_s154/grounding_exp318.md",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "1994 precedes 1995.",
+     "source": "Jaakkola, Singh & Jordan, 'Reinforcement Learning Algorithm for Partially Observable Markov Decision Problems', Advances in NIPS 7 (1995) - primary text read in full this session; grounding_s154/grounding_exp318.md",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q12": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 4.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-01T12:16:24+00:00",
+   "leap": {
+    "prior_state": "Policy-gradient estimation without any proved special case or value-function expression.",
+    "jump": "Jaakkola, Singh & Jordan (1995) proved a policy-gradient result for the tabular POMDP special case of function approximation, expressing the gradient via the state-value function.",
+    "date": 1995
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove this framework and the parent loses the space its algorithm searches, the premise that makes the search worthwhile, and the failure exhibits that commission it; the parent names no intervening milestone between the 1994 framework and its 1995 algorithm - the sequel relation is stated in both texts. Directness passes.",
+    "mediator": null,
+    "evidence": "Parent secs.1-2 deferrals and the candidate's closing announcement, both read in full this session."
    }
   }
  ],
@@ -477362,6 +477542,352 @@
      "note": "gray-zone band 0.80-0.92; adjudicate SAME / DIFFERENT / SUBTYPE"
     }
    ],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "reinforcement-learning-algorithms-for-partially-observable-m-1995": {
+   "raw_candidates": [
+    {
+     "name": "Learning without state-estimation in partially observable Markovian decision processes (Singh, Jaakkola & Jordan, 1994)",
+     "year": 1994,
+     "domain": "artificial intelligence",
+     "lens": "L1",
+     "causal_claim": "The parent's companion and framework source, deferred to three times: sec.1 sends the reader to it for the failure exhibits ('examples can be found where current algorithms cease to perform well (Singh, Jaakkola, & Jordan, 1994)') and for the approach's core material ('works directly in the space of (stochastic) control policies. (See Singh, et al., 1994, for additional material on stochastic policies.)'), and sec.2 takes its load-bearing premise from it ('As discussed in Singh et al. (1994), stochastic policies can yield considerably higher expected rewards than deterministic policies in the case of POMDP's'). Its own closing section announces the sequel: 'In a subsequent paper, we present a new Monte Carlo algorithm for solving average payoff POMDPs that can do an efficient search of the infinite stochastic policy space (Jaakkola, Singh, and Jordan, 1994) as defined in this paper' - the framework (values for observations without the Markov assumption) is defined there, the algorithm is supplied here. Filed as the ancestor case.",
+     "source_title": "Jaakkola, Singh & Jordan, 'Reinforcement Learning Algorithm for Partially Observable Markov Decision Problems', Advances in NIPS 7 (1995) - primary text read in full this session (grounding_s154/grounding_exp318.md)",
+     "source_url": "https://proceedings.neurips.cc/paper_files/paper/1994/file/1c1d4df596d01da60385f0bb17a4a9e0-Paper.pdf",
+     "type": "method",
+     "definition": "Singh, Jaakkola & Jordan (ICML 1994): learning in POMDPs without state estimation - negative results for conventional discounted RL applied to POMDPs, the stochastic-policy framework, and values assigned to observations without the Markov assumption; the companion paper whose framework the 1995 algorithm paper builds on."
+    },
+    {
+     "name": "On the convergence of stochastic iterative dynamic programming algorithms (Jaakkola, Jordan & Singh, 1994)",
+     "year": 1994,
+     "domain": "artificial intelligence",
+     "lens": "L5",
+     "causal_claim": "Cited in the parent's sec.1 among the ties that made RL theoretically analysable: 'Ties to the theory of dynamic programming (DP) and the theory of stochastic approximation have been exploited, providing tools that have allowed these algorithms to be analyzed theoretically (Dayan, 1992; Tsitsiklis, 1994; Jaakkola, Jordan, & Singh, 1994; Watkins & Dayan, 1992)'. Filed as the analysis-machinery case: convergence theory for the Markov-case iterative DP algorithms, priced against the parent's POMDP algorithm leap.",
+     "source_title": "Jaakkola, Singh & Jordan, 'Reinforcement Learning Algorithm for Partially Observable Markov Decision Problems', Advances in NIPS 7 (1995) - primary text read in full this session (grounding_s154/grounding_exp318.md)",
+     "source_url": "https://proceedings.neurips.cc/paper_files/paper/1994/file/1c1d4df596d01da60385f0bb17a4a9e0-Paper.pdf",
+     "type": "theory",
+     "definition": "Jaakkola, Jordan & Singh (Neural Computation 1994): convergence analysis of stochastic iterative dynamic programming algorithms - the stochastic-approximation foundations for analysing Markov-case RL algorithms, by the parent's own authors."
+    },
+    {
+     "name": "A survey of partially observable Markov decision processes (Monahan, 1982)",
+     "year": 1982,
+     "domain": "artificial intelligence",
+     "lens": "L3",
+     "causal_claim": "The parent's only citation for its problem class: 'The analog of the HMM for control problems is the partially observable Markov decision process (POMDP; see e.g., Monahan, 1982)'. Filed as the definition case: a survey that names and collects the problem class is a conduit for the definition, not a supplier of the parent's mechanism (a definition supplied is not the mechanism supplied).",
+     "source_title": "Jaakkola, Singh & Jordan, 'Reinforcement Learning Algorithm for Partially Observable Markov Decision Problems', Advances in NIPS 7 (1995) - primary text read in full this session (grounding_s154/grounding_exp318.md)",
+     "source_url": "https://proceedings.neurips.cc/paper_files/paper/1994/file/1c1d4df596d01da60385f0bb17a4a9e0-Paper.pdf",
+     "type": "other",
+     "definition": "Monahan (Management Science 1982): a survey of partially observable Markov decision processes - the reference the parent cites for the POMDP problem class itself."
+    },
+    {
+     "name": "Dynamic Programming: Deterministic and Stochastic Models (Bertsekas, 1987)",
+     "year": 1987,
+     "domain": "artificial intelligence",
+     "lens": "L2",
+     "causal_claim": "Cited at the parent's two formal anchor points: the time-average reward measure ('the total accrued reward per number of steps taken (Bertsekas, 1987; Schwartz, 1993)') and the MDP value function the paper generalizes ('In the Markov case the value function can be written as (cf. Bertsekas, 1987)'). Filed as the presupposed-foundation case: the textbook statement of the MDP formalism the parent takes as given and generalizes from.",
+     "source_title": "Jaakkola, Singh & Jordan, 'Reinforcement Learning Algorithm for Partially Observable Markov Decision Problems', Advances in NIPS 7 (1995) - primary text read in full this session (grounding_s154/grounding_exp318.md)",
+     "source_url": "https://proceedings.neurips.cc/paper_files/paper/1994/file/1c1d4df596d01da60385f0bb17a4a9e0-Paper.pdf",
+     "type": "other",
+     "definition": "Bertsekas (1987), Dynamic Programming: Deterministic and Stochastic Models: the textbook synthesis of dynamic programming - the MDP value-function and average-reward formalism the parent presupposes."
+    },
+    {
+     "name": "A reinforcement learning method for maximizing undiscounted rewards (Schwartz, 1993)",
+     "year": 1993,
+     "domain": "artificial intelligence",
+     "lens": "L5",
+     "causal_claim": "Co-cited with Bertsekas (1987) for the parent's performance measure: the time-average (undiscounted) reward criterion. Filed as the criterion case: Schwartz's R-learning supplies the average-reward objective for the Markov case; a criterion carried fails where a complete load-bearing theorem passes, and here the criterion is co-sourced and presupposed rather than incorporated.",
+     "source_title": "Jaakkola, Singh & Jordan, 'Reinforcement Learning Algorithm for Partially Observable Markov Decision Problems', Advances in NIPS 7 (1995) - primary text read in full this session (grounding_s154/grounding_exp318.md)",
+     "source_url": "https://proceedings.neurips.cc/paper_files/paper/1994/file/1c1d4df596d01da60385f0bb17a4a9e0-Paper.pdf",
+     "type": "method",
+     "definition": "Schwartz (ICML 1993): R-learning, a reinforcement learning method for maximizing undiscounted (average) rewards in MDPs - co-cited by the parent for its time-average performance measure."
+    },
+    {
+     "name": "Monte-Carlo matrix inversion and reinforcement learning (Barto & Duff, 1994)",
+     "year": 1994,
+     "domain": "artificial intelligence",
+     "lens": "L5",
+     "causal_claim": "The parent's sec.3 opens its method section with the review citation: 'Advantages of Monte-Carlo methods for policy evaluation in MDP's have been reviewed recently (Barto and Duff, 1994)'. Filed as the conduit case: a review of Monte-Carlo advantages for the Markov case is the literature's summary, not the source of the parent's own recursive Monte-Carlo construction for messages.",
+     "source_title": "Jaakkola, Singh & Jordan, 'Reinforcement Learning Algorithm for Partially Observable Markov Decision Problems', Advances in NIPS 7 (1995) - primary text read in full this session (grounding_s154/grounding_exp318.md)",
+     "source_url": "https://proceedings.neurips.cc/paper_files/paper/1994/file/1c1d4df596d01da60385f0bb17a4a9e0-Paper.pdf",
+     "type": "method",
+     "definition": "Barto & Duff (NIPS 1994): Monte-Carlo matrix inversion and reinforcement learning - the recent review of Monte-Carlo policy-evaluation advantages for MDPs that the parent cites at the head of its method section."
+    },
+    {
+     "name": "TD(lambda) temporal-difference learning (Sutton, 1988)",
+     "year": 1988,
+     "domain": "artificial intelligence",
+     "lens": "L5",
+     "causal_claim": "Existing node. Named in the parent's sec.1 as a founding MDP algorithm ('the TD(lambda) algorithm of Sutton, 1988') and in its analysis-ties sentence via Dayan (1992). Filed as the forward-line premise case: the Markov-case machinery whose setting the parent expressly leaves ('if the Markov assumption is removed... current algorithms cease to perform well').",
+     "source_title": "Jaakkola, Singh & Jordan, 'Reinforcement Learning Algorithm for Partially Observable Markov Decision Problems', Advances in NIPS 7 (1995) - primary text read in full this session (grounding_s154/grounding_exp318.md)",
+     "source_url": "https://proceedings.neurips.cc/paper_files/paper/1994/file/1c1d4df596d01da60385f0bb17a4a9e0-Paper.pdf",
+     "type": "method",
+     "definition": "TD(lambda) (Sutton, 1988): temporal-difference learning with eligibility traces for Markov prediction and control - named by JSJ (1995) among the MDP algorithms its POMDP approach departs from."
+    },
+    {
+     "name": "Q-learning (Watkins, 1989)",
+     "year": 1989,
+     "domain": "artificial intelligence",
+     "lens": "L5",
+     "causal_claim": "Existing node. Named in the parent's sec.1 ('the Q-learning algorithm of Watkins, 1989') and its reference list (Watkins 1989 thesis; Watkins & Dayan 1992). Filed with the forward-line premise case: Q-learning is the Markov-case control algorithm whose failure mode under partial observability (priced via Singh et al. 1994) commissions the parent's approach.",
+     "source_title": "Jaakkola, Singh & Jordan, 'Reinforcement Learning Algorithm for Partially Observable Markov Decision Problems', Advances in NIPS 7 (1995) - primary text read in full this session (grounding_s154/grounding_exp318.md)",
+     "source_url": "https://proceedings.neurips.cc/paper_files/paper/1994/file/1c1d4df596d01da60385f0bb17a4a9e0-Paper.pdf",
+     "type": "method",
+     "definition": "Q-learning (Watkins, 1989): model-free Markov-case control learning of Q(s,a) - named by JSJ (1995) among the algorithms that cease to perform well when the Markov assumption is removed."
+    },
+    {
+     "name": "The convergence of TD(lambda) for general lambda (Dayan, 1992)",
+     "year": 1992,
+     "domain": "artificial intelligence",
+     "lens": "L5",
+     "causal_claim": "First citation of the parent's analysis-ties sentence (Dayan, 1992; Tsitsiklis, 1994; Jaakkola, Jordan & Singh, 1994; Watkins & Dayan, 1992). Filed as the analysis-machinery case: a convergence proof for the Markov-case TD line is part of the theoretical milieu the parent's intro credits, supplying no part of its POMDP construction.",
+     "source_title": "Jaakkola, Singh & Jordan, 'Reinforcement Learning Algorithm for Partially Observable Markov Decision Problems', Advances in NIPS 7 (1995) - primary text read in full this session (grounding_s154/grounding_exp318.md)",
+     "source_url": "https://proceedings.neurips.cc/paper_files/paper/1994/file/1c1d4df596d01da60385f0bb17a4a9e0-Paper.pdf",
+     "type": "theory",
+     "definition": "Dayan (Machine Learning 1992): the convergence of TD(lambda) for general lambda - the proof that made temporal-difference learning theoretically analysable in the Markov case."
+    },
+    {
+     "name": "Asynchronous stochastic approximation and Q-learning (Tsitsiklis, 1994)",
+     "year": 1994,
+     "domain": "artificial intelligence",
+     "lens": "L5",
+     "causal_claim": "Cited in the parent's analysis-ties sentence for the stochastic-approximation tools behind RL analysis. Filed with the analysis-machinery case: asynchronous stochastic-approximation convergence is the general theory milieu, not a mechanism of the parent's message-level Monte-Carlo evaluation or its improvement theorem.",
+     "source_title": "Jaakkola, Singh & Jordan, 'Reinforcement Learning Algorithm for Partially Observable Markov Decision Problems', Advances in NIPS 7 (1995) - primary text read in full this session (grounding_s154/grounding_exp318.md)",
+     "source_url": "https://proceedings.neurips.cc/paper_files/paper/1994/file/1c1d4df596d01da60385f0bb17a4a9e0-Paper.pdf",
+     "type": "theory",
+     "definition": "Tsitsiklis (Machine Learning 1994): asynchronous stochastic approximation and Q-learning - the convergence theory for stochastic-approximation-based RL in the Markov case."
+    }
+   ],
+   "resolution": {
+    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+    "distinct": [
+     {
+      "cand_id": "learning-without-state-estimation-in-partially-observable-ma-1994",
+      "candidate": {
+       "name": "Learning without state-estimation in partially observable Markovian decision processes (Singh, Jaakkola & Jordan, 1994)",
+       "year": 1994,
+       "domain": "artificial intelligence",
+       "lens": "L1",
+       "causal_claim": "The parent's companion and framework source, deferred to three times: sec.1 sends the reader to it for the failure exhibits ('examples can be found where current algorithms cease to perform well (Singh, Jaakkola, & Jordan, 1994)') and for the approach's core material ('works directly in the space of (stochastic) control policies. (See Singh, et al., 1994, for additional material on stochastic policies.)'), and sec.2 takes its load-bearing premise from it ('As discussed in Singh et al. (1994), stochastic policies can yield considerably higher expected rewards than deterministic policies in the case of POMDP's'). Its own closing section announces the sequel: 'In a subsequent paper, we present a new Monte Carlo algorithm for solving average payoff POMDPs that can do an efficient search of the infinite stochastic policy space (Jaakkola, Singh, and Jordan, 1994) as defined in this paper' - the framework (values for observations without the Markov assumption) is defined there, the algorithm is supplied here. Filed as the ancestor case.",
+       "source_title": "Jaakkola, Singh & Jordan, 'Reinforcement Learning Algorithm for Partially Observable Markov Decision Problems', Advances in NIPS 7 (1995) - primary text read in full this session (grounding_s154/grounding_exp318.md)",
+       "source_url": "https://proceedings.neurips.cc/paper_files/paper/1994/file/1c1d4df596d01da60385f0bb17a4a9e0-Paper.pdf",
+       "type": "method",
+       "definition": "Singh, Jaakkola & Jordan (ICML 1994): learning in POMDPs without state estimation - negative results for conventional discounted RL applied to POMDPs, the stochastic-policy framework, and values assigned to observations without the Markov assumption; the companion paper whose framework the 1995 algorithm paper builds on."
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Learning without state-estimation in partially observable Markovian decision processes (Singh, Jaakkola & Jordan, 1994)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "on-the-convergence-of-stochastic-iterative-dynamic-programmi-1994",
+      "candidate": {
+       "name": "On the convergence of stochastic iterative dynamic programming algorithms (Jaakkola, Jordan & Singh, 1994)",
+       "year": 1994,
+       "domain": "artificial intelligence",
+       "lens": "L5",
+       "causal_claim": "Cited in the parent's sec.1 among the ties that made RL theoretically analysable: 'Ties to the theory of dynamic programming (DP) and the theory of stochastic approximation have been exploited, providing tools that have allowed these algorithms to be analyzed theoretically (Dayan, 1992; Tsitsiklis, 1994; Jaakkola, Jordan, & Singh, 1994; Watkins & Dayan, 1992)'. Filed as the analysis-machinery case: convergence theory for the Markov-case iterative DP algorithms, priced against the parent's POMDP algorithm leap.",
+       "source_title": "Jaakkola, Singh & Jordan, 'Reinforcement Learning Algorithm for Partially Observable Markov Decision Problems', Advances in NIPS 7 (1995) - primary text read in full this session (grounding_s154/grounding_exp318.md)",
+       "source_url": "https://proceedings.neurips.cc/paper_files/paper/1994/file/1c1d4df596d01da60385f0bb17a4a9e0-Paper.pdf",
+       "type": "theory",
+       "definition": "Jaakkola, Jordan & Singh (Neural Computation 1994): convergence analysis of stochastic iterative dynamic programming algorithms - the stochastic-approximation foundations for analysing Markov-case RL algorithms, by the parent's own authors."
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "On the convergence of stochastic iterative dynamic programming algorithms (Jaakkola, Jordan & Singh, 1994)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "a-survey-of-partially-observable-markov-decision-processes-m-1982",
+      "candidate": {
+       "name": "A survey of partially observable Markov decision processes (Monahan, 1982)",
+       "year": 1982,
+       "domain": "artificial intelligence",
+       "lens": "L3",
+       "causal_claim": "The parent's only citation for its problem class: 'The analog of the HMM for control problems is the partially observable Markov decision process (POMDP; see e.g., Monahan, 1982)'. Filed as the definition case: a survey that names and collects the problem class is a conduit for the definition, not a supplier of the parent's mechanism (a definition supplied is not the mechanism supplied).",
+       "source_title": "Jaakkola, Singh & Jordan, 'Reinforcement Learning Algorithm for Partially Observable Markov Decision Problems', Advances in NIPS 7 (1995) - primary text read in full this session (grounding_s154/grounding_exp318.md)",
+       "source_url": "https://proceedings.neurips.cc/paper_files/paper/1994/file/1c1d4df596d01da60385f0bb17a4a9e0-Paper.pdf",
+       "type": "other",
+       "definition": "Monahan (Management Science 1982): a survey of partially observable Markov decision processes - the reference the parent cites for the POMDP problem class itself."
+      },
+      "members": [
+       2
+      ],
+      "member_names": [
+       "A survey of partially observable Markov decision processes (Monahan, 1982)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "dynamic-programming-deterministic-and-stochastic-models-bert-1987",
+      "candidate": {
+       "name": "Dynamic Programming: Deterministic and Stochastic Models (Bertsekas, 1987)",
+       "year": 1987,
+       "domain": "artificial intelligence",
+       "lens": "L2",
+       "causal_claim": "Cited at the parent's two formal anchor points: the time-average reward measure ('the total accrued reward per number of steps taken (Bertsekas, 1987; Schwartz, 1993)') and the MDP value function the paper generalizes ('In the Markov case the value function can be written as (cf. Bertsekas, 1987)'). Filed as the presupposed-foundation case: the textbook statement of the MDP formalism the parent takes as given and generalizes from.",
+       "source_title": "Jaakkola, Singh & Jordan, 'Reinforcement Learning Algorithm for Partially Observable Markov Decision Problems', Advances in NIPS 7 (1995) - primary text read in full this session (grounding_s154/grounding_exp318.md)",
+       "source_url": "https://proceedings.neurips.cc/paper_files/paper/1994/file/1c1d4df596d01da60385f0bb17a4a9e0-Paper.pdf",
+       "type": "other",
+       "definition": "Bertsekas (1987), Dynamic Programming: Deterministic and Stochastic Models: the textbook synthesis of dynamic programming - the MDP value-function and average-reward formalism the parent presupposes."
+      },
+      "members": [
+       3
+      ],
+      "member_names": [
+       "Dynamic Programming: Deterministic and Stochastic Models (Bertsekas, 1987)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "a-reinforcement-learning-method-for-maximizing-undiscounted-1993",
+      "candidate": {
+       "name": "A reinforcement learning method for maximizing undiscounted rewards (Schwartz, 1993)",
+       "year": 1993,
+       "domain": "artificial intelligence",
+       "lens": "L5",
+       "causal_claim": "Co-cited with Bertsekas (1987) for the parent's performance measure: the time-average (undiscounted) reward criterion. Filed as the criterion case: Schwartz's R-learning supplies the average-reward objective for the Markov case; a criterion carried fails where a complete load-bearing theorem passes, and here the criterion is co-sourced and presupposed rather than incorporated.",
+       "source_title": "Jaakkola, Singh & Jordan, 'Reinforcement Learning Algorithm for Partially Observable Markov Decision Problems', Advances in NIPS 7 (1995) - primary text read in full this session (grounding_s154/grounding_exp318.md)",
+       "source_url": "https://proceedings.neurips.cc/paper_files/paper/1994/file/1c1d4df596d01da60385f0bb17a4a9e0-Paper.pdf",
+       "type": "method",
+       "definition": "Schwartz (ICML 1993): R-learning, a reinforcement learning method for maximizing undiscounted (average) rewards in MDPs - co-cited by the parent for its time-average performance measure."
+      },
+      "members": [
+       4
+      ],
+      "member_names": [
+       "A reinforcement learning method for maximizing undiscounted rewards (Schwartz, 1993)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "monte-carlo-matrix-inversion-and-reinforcement-learning-bart-1994",
+      "candidate": {
+       "name": "Monte-Carlo matrix inversion and reinforcement learning (Barto & Duff, 1994)",
+       "year": 1994,
+       "domain": "artificial intelligence",
+       "lens": "L5",
+       "causal_claim": "The parent's sec.3 opens its method section with the review citation: 'Advantages of Monte-Carlo methods for policy evaluation in MDP's have been reviewed recently (Barto and Duff, 1994)'. Filed as the conduit case: a review of Monte-Carlo advantages for the Markov case is the literature's summary, not the source of the parent's own recursive Monte-Carlo construction for messages.",
+       "source_title": "Jaakkola, Singh & Jordan, 'Reinforcement Learning Algorithm for Partially Observable Markov Decision Problems', Advances in NIPS 7 (1995) - primary text read in full this session (grounding_s154/grounding_exp318.md)",
+       "source_url": "https://proceedings.neurips.cc/paper_files/paper/1994/file/1c1d4df596d01da60385f0bb17a4a9e0-Paper.pdf",
+       "type": "method",
+       "definition": "Barto & Duff (NIPS 1994): Monte-Carlo matrix inversion and reinforcement learning - the recent review of Monte-Carlo policy-evaluation advantages for MDPs that the parent cites at the head of its method section."
+      },
+      "members": [
+       5
+      ],
+      "member_names": [
+       "Monte-Carlo matrix inversion and reinforcement learning (Barto & Duff, 1994)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "td-lambda-temporal-difference-learning-sutton-1988-1988",
+      "candidate": {
+       "name": "TD(lambda) temporal-difference learning (Sutton, 1988)",
+       "year": 1988,
+       "domain": "artificial intelligence",
+       "lens": "L5",
+       "causal_claim": "Existing node. Named in the parent's sec.1 as a founding MDP algorithm ('the TD(lambda) algorithm of Sutton, 1988') and in its analysis-ties sentence via Dayan (1992). Filed as the forward-line premise case: the Markov-case machinery whose setting the parent expressly leaves ('if the Markov assumption is removed... current algorithms cease to perform well').",
+       "source_title": "Jaakkola, Singh & Jordan, 'Reinforcement Learning Algorithm for Partially Observable Markov Decision Problems', Advances in NIPS 7 (1995) - primary text read in full this session (grounding_s154/grounding_exp318.md)",
+       "source_url": "https://proceedings.neurips.cc/paper_files/paper/1994/file/1c1d4df596d01da60385f0bb17a4a9e0-Paper.pdf",
+       "type": "method",
+       "definition": "TD(lambda) (Sutton, 1988): temporal-difference learning with eligibility traces for Markov prediction and control - named by JSJ (1995) among the MDP algorithms its POMDP approach departs from."
+      },
+      "members": [
+       6
+      ],
+      "member_names": [
+       "TD(lambda) temporal-difference learning (Sutton, 1988)"
+      ],
+      "matched_node_id": "td-lambda-temporal-difference-learning-sutton-1988-1988",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "q-learning-watkins-1989-1989",
+      "candidate": {
+       "name": "Q-learning (Watkins, 1989)",
+       "year": 1989,
+       "domain": "artificial intelligence",
+       "lens": "L5",
+       "causal_claim": "Existing node. Named in the parent's sec.1 ('the Q-learning algorithm of Watkins, 1989') and its reference list (Watkins 1989 thesis; Watkins & Dayan 1992). Filed with the forward-line premise case: Q-learning is the Markov-case control algorithm whose failure mode under partial observability (priced via Singh et al. 1994) commissions the parent's approach.",
+       "source_title": "Jaakkola, Singh & Jordan, 'Reinforcement Learning Algorithm for Partially Observable Markov Decision Problems', Advances in NIPS 7 (1995) - primary text read in full this session (grounding_s154/grounding_exp318.md)",
+       "source_url": "https://proceedings.neurips.cc/paper_files/paper/1994/file/1c1d4df596d01da60385f0bb17a4a9e0-Paper.pdf",
+       "type": "method",
+       "definition": "Q-learning (Watkins, 1989): model-free Markov-case control learning of Q(s,a) - named by JSJ (1995) among the algorithms that cease to perform well when the Markov assumption is removed."
+      },
+      "members": [
+       7
+      ],
+      "member_names": [
+       "Q-learning (Watkins, 1989)"
+      ],
+      "matched_node_id": "q-learning-watkins-1989-1989",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "the-convergence-of-td-lambda-for-general-lambda-dayan-1992-1992",
+      "candidate": {
+       "name": "The convergence of TD(lambda) for general lambda (Dayan, 1992)",
+       "year": 1992,
+       "domain": "artificial intelligence",
+       "lens": "L5",
+       "causal_claim": "First citation of the parent's analysis-ties sentence (Dayan, 1992; Tsitsiklis, 1994; Jaakkola, Jordan & Singh, 1994; Watkins & Dayan, 1992). Filed as the analysis-machinery case: a convergence proof for the Markov-case TD line is part of the theoretical milieu the parent's intro credits, supplying no part of its POMDP construction.",
+       "source_title": "Jaakkola, Singh & Jordan, 'Reinforcement Learning Algorithm for Partially Observable Markov Decision Problems', Advances in NIPS 7 (1995) - primary text read in full this session (grounding_s154/grounding_exp318.md)",
+       "source_url": "https://proceedings.neurips.cc/paper_files/paper/1994/file/1c1d4df596d01da60385f0bb17a4a9e0-Paper.pdf",
+       "type": "theory",
+       "definition": "Dayan (Machine Learning 1992): the convergence of TD(lambda) for general lambda - the proof that made temporal-difference learning theoretically analysable in the Markov case."
+      },
+      "members": [
+       8
+      ],
+      "member_names": [
+       "The convergence of TD(lambda) for general lambda (Dayan, 1992)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "asynchronous-stochastic-approximation-and-q-learning-tsitsik-1994",
+      "candidate": {
+       "name": "Asynchronous stochastic approximation and Q-learning (Tsitsiklis, 1994)",
+       "year": 1994,
+       "domain": "artificial intelligence",
+       "lens": "L5",
+       "causal_claim": "Cited in the parent's analysis-ties sentence for the stochastic-approximation tools behind RL analysis. Filed with the analysis-machinery case: asynchronous stochastic-approximation convergence is the general theory milieu, not a mechanism of the parent's message-level Monte-Carlo evaluation or its improvement theorem.",
+       "source_title": "Jaakkola, Singh & Jordan, 'Reinforcement Learning Algorithm for Partially Observable Markov Decision Problems', Advances in NIPS 7 (1995) - primary text read in full this session (grounding_s154/grounding_exp318.md)",
+       "source_url": "https://proceedings.neurips.cc/paper_files/paper/1994/file/1c1d4df596d01da60385f0bb17a4a9e0-Paper.pdf",
+       "type": "theory",
+       "definition": "Tsitsiklis (Machine Learning 1994): asynchronous stochastic approximation and Q-learning - the convergence theory for stochastic-approximation-based RL in the Markov case."
+      },
+      "members": [
+       9
+      ],
+      "member_names": [
+       "Asynchronous stochastic approximation and Q-learning (Tsitsiklis, 1994)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
    "judgments_applied": true,
    "stage": "evaluated"
   }
