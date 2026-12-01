@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-01T15:25:42+00:00",
-  "expansions_done": 347,
-  "raw_candidates_seen": 10791,
+  "updated_at": "2026-12-01T15:31:09+00:00",
+  "expansions_done": 348,
+  "raw_candidates_seen": 10800,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -45552,6 +45552,50 @@
     "name": "CODASYL (1959)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-01T15:25:25+00:00"
+   },
+   {
+    "parent_id": "berkeley-timesharing-system-project-genie-1965-1965",
+    "name": "Licklider, Man-Computer Symbiosis (1960)",
+    "reason": "mediated_via: ARPA Information Processing Techniques Office (IPTO, 1962)",
+    "at": "2026-12-01T15:30:56+00:00",
+    "mediated_via": "ARPA Information Processing Techniques Office (IPTO, 1962)"
+   },
+   {
+    "parent_id": "berkeley-timesharing-system-project-genie-1965-1965",
+    "name": "Project MAC (MIT, 1963)",
+    "reason": "mediated_via: Compatible Time-Sharing System (CTSS, MIT, 1961)",
+    "at": "2026-12-01T15:30:56+00:00",
+    "mediated_via": "Compatible Time-Sharing System (CTSS, MIT, 1961)"
+   },
+   {
+    "parent_id": "berkeley-timesharing-system-project-genie-1965-1965",
+    "name": "Atlas Supervisor and one-level storage (Manchester, 1962)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T15:30:56+00:00"
+   },
+   {
+    "parent_id": "berkeley-timesharing-system-project-genie-1965-1965",
+    "name": "SDS 930 computer (1964)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T15:30:56+00:00"
+   },
+   {
+    "parent_id": "berkeley-timesharing-system-project-genie-1965-1965",
+    "name": "Dartmouth Time-Sharing System (DTSS, 1964)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T15:30:56+00:00"
+   },
+   {
+    "parent_id": "berkeley-timesharing-system-project-genie-1965-1965",
+    "name": "JOSS (RAND, 1963)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T15:30:56+00:00"
+   },
+   {
+    "parent_id": "berkeley-timesharing-system-project-genie-1965-1965",
+    "name": "Burroughs B5000 (1961)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T15:30:56+00:00"
    }
   ]
  },
@@ -59520,6 +59564,10 @@
     {
      "title": "Augmentation Research Center history (ARC founding and IPTO funding record)",
      "url": "https://en.wikipedia.org/wiki/Augmentation_Research_Center"
+    },
+    {
+     "title": "Lampson, Lichtenberger & Pirtle, 'A User Machine in a Time-Sharing System', Proceedings of the IEEE 54(12), Dec 1966 (ARPA Contract SD-155 footnote)",
+     "url": "https://www.academia.edu/41012933/A_user_machine_in_a_time_sharing_system"
     }
    ],
    "verification": {
@@ -60011,7 +60059,7 @@
    "prior_state": "Single-user batch or teletype timesharing experiments (CTSS) without the 940's protection hardware/software combination.",
    "status": "provisional",
    "depth": 8,
-   "expanded": false,
+   "expanded": true,
    "priority": 6.0,
    "sources": [
     {
@@ -60142,6 +60190,35 @@
    },
    "merged_into": null,
    "created_at": "2026-12-01T15:25:25+00:00"
+  },
+  "compatible-time-sharing-system-ctss-mit-1961-1961": {
+   "id": "compatible-time-sharing-system-ctss-mit-1961-1961",
+   "name": "Compatible Time-Sharing System (CTSS, MIT, 1961)",
+   "aliases": [],
+   "year": 1961,
+   "domain": "operating systems",
+   "type": "system",
+   "definition": "CTSS: MIT's Compatible Time-Sharing System (Corbato and team, first demonstrated 1961, in service on the IBM 709/7094 and then Project MAC's machine) - the first widely used timesharing system, with swapped processes, terminal users and a shared file system.",
+   "bottleneck": "Before CTSS (1961), one computer could not serve many users interactively at once at all, because operating systems ran one batch job at a time and no working system swapped processes among terminal users against shared files.",
+   "leap": "CTSS (1961): the first widely used timesharing system - swapped processes, many simultaneous terminal users, a shared file system - the working model of interactive computing that every later timesharing system, BTS included, started from.",
+   "prior_state": "Batch processing: one job at a time, results returned hours later; interaction limited to operator consoles.",
+   "status": "provisional",
+   "depth": 9,
+   "expanded": false,
+   "priority": 5.5,
+   "sources": [
+    {
+     "title": "Project Genie (funding by Licklider/IPTO; 'a smaller counterpart to MIT's Project MAC')",
+     "url": "https://en.wikipedia.org/wiki/Project_Genie"
+    }
+   ],
+   "verification": {
+    "outcome": "provisional",
+    "notes": "Adversarial pass (session 169): (1) Q1 attack - was interactive multi-user access truly impossible before CTSS, or merely unattempted? CTSS was itself the flip (graded partial at this edge because the flip is the candidate's own, exercised one level down); the attack confirms the partial and finds no earlier working system serving many terminal users against shared files. (2) Multiples test on Q3 - timesharing ideas were in the air (Straus/Corcoran-era proposals, Atlas and DTSS in parallel), so necessity was graded partial; no verified outcome on necessity grounds. (3) Date/direction: CTSS first demonstrated November 1961, in service at MIT and from 1963 on Project MAC's machine; Project Genie began 1964 explicitly as MAC's smaller counterpart - direction CTSS -> BTS is the documented programme relation, and BTS's from-scratch implementation (1964-67) postdates it. (4) Mediation attack - try Project MAC as M (CTSS reached Berkeley only as MAC's system): MAC is the institution, CTSS the mechanism; the counterpart framing names both, but what BTS re-implemented is the system - its processes, terminal discipline and shared files - not MAC's organisation, and the evaluation already records MAC separately as mediated via CTSS, the consistent direction. Try IPTO as M (both centres were IPTO-funded, so the model travelled through the office): IPTO funded both, but funding is not the carrier of CTSS's technical content - the model was published, demonstrated and known as MIT's working system years before Genie's design work, and IPTO carries its own separate institutional edge into BTS at this same expansion (edge-scoped records coexist). No M carries this edge. GAP, stated: the Berkeley team's design debt to CTSS rests on the programme-level record (Genie as MAC's counterpart; CTSS named in BTS's own comparison class; Lampson et al. situating their user machine against the earlier time-sharing literature) rather than on a Berkeley text enumerating what was taken from CTSS; the 1966 paper was read in an OCR scan and no absence claim is drawn from the scan. RE-HEARING CONDITION: if a primary Genie document (proposal, design memo, or the team's earlier hardware paper) shows the Berkeley design was fixed independently of the MIT model - e.g. drafted before any CTSS knowledge at Berkeley - this edge re-opens at that document. Outcome provisional (record gap + condition).",
+    "at": "2026-12-01T15:31:09+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-01T15:30:56+00:00"
   }
  },
  "edges": [
@@ -122658,6 +122735,200 @@
     "counterfactual": "Remove 9PAC from Bachman's own history and IDS loses its documented design ancestry: Bachman worked on 9PAC's design in 1957 and later included some of its general concepts in the more generalized idea behind IDS, and Haigh documents that IDS built on the file-management and report-generation systems of this tradition. The carrier is Bachman himself, present from 1957 - no milestone mediates between a designer's own earlier system and his next one; MIACS (1963) is the later occasion, not the carrier of concepts Bachman had held since 1957.",
     "mediator": null,
     "evidence": "9PAC record: 'Charles Bachman worked on its design in 1957... he later included some of its general concepts into the more generalized idea of navigational databases'; Haigh CACM: 'I have documented many ways in which IDS built on earlier file management and report generation systems.'"
+   }
+  },
+  {
+   "predecessor_id": "compatible-time-sharing-system-ctss-mit-1961-1961",
+   "successor_id": "berkeley-timesharing-system-project-genie-1965-1965",
+   "verdicts": {
+    "Q1": {
+     "verdict": "partial",
+     "evidence": "Timesharing itself was CTSS's own impossibility flip; at this edge CTSS supplies the working model rather than re-flipping the problem, so partial.",
+     "source": "Berkeley Timesharing System record (history and comparison class)",
+     "falsification": "This verdict dies if the cited record is shown not to support it for this candidate-parent pair."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "CTSS unblocked the whole space of interactive multi-user computing - the space BTS, and after it the commercial timesharing industry, entered; without the demonstrated model the space does not exist to be cheapened.",
+     "source": "Berkeley Timesharing System record (history and comparison class)",
+     "falsification": "This verdict dies if the cited record is shown not to support it for this candidate-parent pair."
+    },
+    "Q3": {
+     "verdict": "partial",
+     "evidence": "BTS was written from scratch and its hardware ideas are its own, so a Berkeley team might in principle have designed a timesharing system without CTSS - but the historical record frames Genie against MAC/CTSS from the start, so partial.",
+     "source": "Project Genie record (IPTO funding; 'smaller counterpart to Project MAC')",
+     "falsification": "This verdict dies if the cited record is shown not to support it for this candidate-parent pair."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "CTSS did not itself collapse the cost of timesharing - it ran on a large expensive machine, which is precisely the limit BTS attacked - so partial.",
+     "source": "Berkeley Timesharing System record (history and comparison class)",
+     "falsification": "This verdict dies if the cited record is shown not to support it for this candidate-parent pair."
+    },
+    "Q5": {
+     "verdict": "fail",
+     "evidence": "CTSS supplied no measurement instrument or metric.",
+     "source": "Berkeley Timesharing System record (history and comparison class)",
+     "falsification": "This verdict dies if the cited record is shown not to support it for this candidate-parent pair."
+    },
+    "Q6": {
+     "verdict": "partial",
+     "evidence": "The timesharing model - processes, terminals, shared files under a supervisor - is the explanatory design BTS's Monitor embodies, so partial.",
+     "source": "Lampson, Lichtenberger & Pirtle, 'A User Machine in a Time-Sharing System', Proc. IEEE 54(12), Dec 1966",
+     "falsification": "This verdict dies if the cited record is shown not to support it for this candidate-parent pair."
+    },
+    "Q7": {
+     "verdict": "partial",
+     "evidence": "CTSS's conventions (supervisor services, terminal discipline, shared files) formed the interface vocabulary later systems answered, so partial.",
+     "source": "Berkeley Timesharing System record (history and comparison class)",
+     "falsification": "This verdict dies if the cited record is shown not to support it for this candidate-parent pair."
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "Timesharing's reach across all computing is CTSS's lineage generally; at this edge the reach into Berkeley is the documented counterpart relation, so partial.",
+     "source": "Project Genie record (IPTO funding; 'smaller counterpart to Project MAC')",
+     "falsification": "This verdict dies if the cited record is shown not to support it for this candidate-parent pair."
+    },
+    "Q9": {
+     "verdict": "pass",
+     "evidence": "CTSS created the seconds-fast interactive feedback loop - the collapse from batch turnaround to terminal response that BTS inherited as its defining experience.",
+     "source": "Berkeley Timesharing System record (history and comparison class)",
+     "falsification": "This verdict dies if the cited record is shown not to support it for this candidate-parent pair."
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "CTSS displaced batch as the reference at its centre but not yet as the industry default; the commercial displacement is BTS's own downstream story, so partial.",
+     "source": "CHM Timesharing / Remote Processing oral history session (2009)",
+     "falsification": "This verdict dies if the cited record is shown not to support it for this candidate-parent pair."
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "In the history that happened CTSS is the trunk system of the timesharing line: MAC's system, Genie's counterpart reference, and the ancestor every survey starts from.",
+     "source": "CHM Timesharing / Remote Processing oral history session (2009)",
+     "falsification": "This verdict dies if the cited record is shown not to support it for this candidate-parent pair."
+    },
+    "Q12": {
+     "verdict": "pass",
+     "evidence": "Once timesharing was demonstrated working, interactive access was a permanent expectation; no later system returned to pure batch as its model.",
+     "source": "Berkeley Timesharing System record (history and comparison class)",
+     "falsification": "This verdict dies if the cited record is shown not to support it for this candidate-parent pair."
+    }
+   },
+   "score": 5.5,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-01T15:30:56+00:00",
+   "leap": {
+    "prior_state": "Timesharing existed only on large expensive machines (the Atlas Supervisor at Manchester, CTSS at MIT, DTSS at Dartmouth) or as limited experiments; commercial machines lacked the paging and protection hardware for safe interactive multi-user work, and no commercial system allowed general-purpose programming by its users.",
+    "jump": "BTS (1965): Project Genie turned a modest SDS 930 into the SDS 940 by adding user/system modes, protected memory and paging, and wrote a from-scratch timesharing system with processes and interactive subsystems - the first commercial timesharing system allowing general-purpose programming, machine language included.",
+    "date": 1965
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove CTSS and Genie's brief loses its object: the project was ARPA's smaller counterpart to Project MAC, whose running system was CTSS, and CTSS was the demonstrated model of what a timesharing system is - the thing BTS re-implemented from scratch, cheaply, with hardware protection. No milestone sits between the reference system and the project briefed as its counterpart; Project MAC is the institutional frame, CTSS is the technical content that frame carried.",
+    "mediator": null,
+    "evidence": "Project Genie record: Genie 'was a smaller counterpart to Massachusetts Institute of Technology's Project MAC'; BTS record names CTSS in the pioneering class BTS re-implemented at small-machine cost; Lampson et al. (1966) situate the Berkeley user machine against the cited earlier time-sharing systems."
+   }
+  },
+  {
+   "predecessor_id": "arpa-information-processing-techniques-office-ipto-1962-1962",
+   "successor_id": "berkeley-timesharing-system-project-genie-1965-1965",
+   "verdicts": {
+    "Q1": {
+     "verdict": "partial",
+     "evidence": "IPTO made funded interactive-computing projects possible as a class, but the specific technical impossibility was removed by the systems it funded, so partial at this edge.",
+     "source": "Project Genie record (IPTO funding; 'smaller counterpart to Project MAC')",
+     "falsification": "This verdict dies if the cited record is shown not to support it for this candidate-parent pair."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "IPTO's programme unblocked the whole interactive-computing space of the decade - MAC, Genie, ARC and the graphics/networking lines all run through the same office's brief.",
+     "source": "Project Genie record (IPTO funding; 'smaller counterpart to Project MAC')",
+     "falsification": "This verdict dies if the cited record is shown not to support it for this candidate-parent pair."
+    },
+    "Q3": {
+     "verdict": "partial",
+     "evidence": "As it happened Genie's money was IPTO's, on a named contract; another patron is conceivable in principle, so partial.",
+     "source": "Lampson, Lichtenberger & Pirtle, 'A User Machine in a Time-Sharing System', Proc. IEEE 54(12), Dec 1966",
+     "falsification": "This verdict dies if the cited record is shown not to support it for this candidate-parent pair."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "A standing programme collapsed the cost and delay of attempting such a project at all - a small Berkeley team could be mounted in a year - so partial.",
+     "source": "Project Genie record (IPTO funding; 'smaller counterpart to Project MAC')",
+     "falsification": "This verdict dies if the cited record is shown not to support it for this candidate-parent pair."
+    },
+    "Q5": {
+     "verdict": "fail",
+     "evidence": "IPTO supplied no metric or instrument.",
+     "source": "Project Genie record (IPTO funding; 'smaller counterpart to Project MAC')",
+     "falsification": "This verdict dies if the cited record is shown not to support it for this candidate-parent pair."
+    },
+    "Q6": {
+     "verdict": "partial",
+     "evidence": "The office carried an explicit explanatory doctrine - Licklider's interactive-computing model - into its funding decisions, so partial.",
+     "source": "Project Genie record (IPTO funding; 'smaller counterpart to Project MAC')",
+     "falsification": "This verdict dies if the cited record is shown not to support it for this candidate-parent pair."
+    },
+    "Q7": {
+     "verdict": "fail",
+     "evidence": "IPTO created no technical interface BTS was built on.",
+     "source": "Project Genie record (IPTO funding; 'smaller counterpart to Project MAC')",
+     "falsification": "This verdict dies if the cited record is shown not to support it for this candidate-parent pair."
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "IPTO's portfolio reached across computing's subfields, so partial.",
+     "source": "Project Genie record (IPTO funding; 'smaller counterpart to Project MAC')",
+     "falsification": "This verdict dies if the cited record is shown not to support it for this candidate-parent pair."
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "Programme funding shortened the attempt cycle for the centres it backed, so partial.",
+     "source": "Project Genie record (IPTO funding; 'smaller counterpart to Project MAC')",
+     "falsification": "This verdict dies if the cited record is shown not to support it for this candidate-parent pair."
+    },
+    "Q10": {
+     "verdict": "fail",
+     "evidence": "An office displaces no technical default.",
+     "source": "Project Genie record (IPTO funding; 'smaller counterpart to Project MAC')",
+     "falsification": "This verdict dies if the cited record is shown not to support it for this candidate-parent pair."
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "IPTO is the trunk institution of this entire lineage - the same office stands behind the parent centres on both coasts.",
+     "source": "Project Genie record (IPTO funding; 'smaller counterpart to Project MAC')",
+     "falsification": "This verdict dies if the cited record is shown not to support it for this candidate-parent pair."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "The programme model permanently changed how computing research is funded, though the office itself was later reorganised, so partial.",
+     "source": "Project Genie record (IPTO funding; 'smaller counterpart to Project MAC')",
+     "falsification": "This verdict dies if the cited record is shown not to support it for this candidate-parent pair."
+    }
+   },
+   "score": 3.5,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-01T15:30:56+00:00",
+   "leap": {
+    "prior_state": "Timesharing existed only on large expensive machines (the Atlas Supervisor at Manchester, CTSS at MIT, DTSS at Dartmouth) or as limited experiments; commercial machines lacked the paging and protection hardware for safe interactive multi-user work, and no commercial system allowed general-purpose programming by its users.",
+    "jump": "BTS (1965): Project Genie turned a modest SDS 930 into the SDS 940 by adding user/system modes, protected memory and paging, and wrote a from-scratch timesharing system with processes and interactive subsystems - the first commercial timesharing system allowing general-purpose programming, machine language included.",
+    "date": 1965
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove IPTO and Project Genie does not happen in 1964 at Berkeley: Licklider funded it personally as IPTO's head, and the project's own primary paper carries the ARPA contract number (SD-155). The channel is the funder's own decision and contract - no milestone mediates between a funding office and the project it contracted.",
+    "mediator": null,
+    "evidence": "Project Genie record: 'Project Genie was funded by J. C. R. Licklider, the head of ARPA's Information Processing Techniques Office at that time'; Lampson et al. 1966, footnote: 'supported in part by the Advanced Research Projects Agency, Department of Defense, Contract SD-155'."
    }
   }
  ],
@@ -498227,6 +498498,337 @@
       ],
       "member_names": [
        "CODASYL (1959)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "berkeley-timesharing-system-project-genie-1965-1965": {
+   "raw_candidates": [
+    {
+     "causal_claim": "CTSS directly enabled BTS as the ancestor modified: Project Genie was ARPA's smaller counterpart to Project MAC, whose running system was CTSS, and CTSS was the working reference for what a timesharing system is - swapped processes serving many terminals against a shared file system. BTS's design work starts from that model and changes its economics: the same machine, re-implemented from scratch on a small computer with hardware protection. Remove CTSS and there is no demonstrated model for Genie's brief to be the small-machine counterpart of.",
+     "definition": "CTSS: MIT's Compatible Time-Sharing System (Corbato and team, first demonstrated 1961, in service on the IBM 709/7094 and then Project MAC's machine) - the first widely used timesharing system, with swapped processes, terminal users and a shared file system.",
+     "domain": "operating systems",
+     "evidence": "Project Genie record: Genie 'was a smaller counterpart to Massachusetts Institute of Technology's Project MAC' (whose timesharing system was CTSS); BTS record names CTSS among the pioneering systems that 'required large expensive machines' - the class BTS re-implemented cheaply; Lampson et al. (Proc. IEEE, Dec 1966) situate their user machine against the cited earlier time-sharing literature.",
+     "lens": "L2",
+     "name": "Compatible Time-Sharing System (CTSS, MIT, 1961)",
+     "source_title": "Project Genie (funding by Licklider/IPTO; 'a smaller counterpart to MIT's Project MAC')",
+     "source_url": "https://en.wikipedia.org/wiki/Project_Genie",
+     "type": "system",
+     "year": 1961
+    },
+    {
+     "causal_claim": "IPTO directly enabled BTS institutionally: Licklider, as IPTO's head, funded Project Genie himself, and the project's own primary paper carries the ARPA contract (SD-155). The channel is the funder's own decision, not a mediated lineage - the same institutional shape as IPTO's documented funding of the other interactive-computing centres of the moment.",
+     "definition": "IPTO: ARPA's Information Processing Techniques Office (founded 1962 under J. C. R. Licklider), the office that funded the era's interactive-computing and timesharing centres, Project Genie among them.",
+     "domain": "research institutions / funding",
+     "evidence": "Project Genie record: 'Project Genie was funded by J. C. R. Licklider, the head of ARPA's Information Processing Techniques Office at that time'; Lampson, Lichtenberger & Pirtle, Proc. IEEE 54(12), Dec 1966, footnote: 'supported in part by the Advanced Research Projects Agency, Department of Defense, Contract SD-155'.",
+     "lens": "L21",
+     "name": "ARPA Information Processing Techniques Office (IPTO, 1962)",
+     "source_title": "Lampson, Lichtenberger & Pirtle, 'A User Machine in a Time-Sharing System', Proceedings of the IEEE 54(12), Dec 1966 (ARPA Contract SD-155 footnote)",
+     "source_url": "https://www.academia.edu/41012933/A_user_machine_in_a_time_sharing_system",
+     "type": "institution",
+     "year": 1962
+    },
+    {
+     "causal_claim": "Licklider's symbiosis paper enabled BTS only through IPTO: the vision reached Berkeley as a funding programme - Licklider took the paper's agenda into ARPA, ran IPTO on it, and personally funded Project Genie. The document prices the problem; the office is the channel that carried it into this room.",
+     "definition": "Licklider's 1960 paper 'Man-Computer Symbiosis': the founding statement of interactive computing - man and computer coupled in real time, thinking and deciding together - written just before its author went to ARPA to fund the programme it describes.",
+     "domain": "human-computer interaction",
+     "evidence": "Project Genie record: Genie 'was funded by J. C. R. Licklider, the head of ARPA's Information Processing Techniques Office at that time' - the paper's author acting through the office he directed; the BTS/IPTO production record (Contract SD-155) names the agency, not the paper.",
+     "lens": "L20",
+     "name": "Licklider, Man-Computer Symbiosis (1960)",
+     "source_title": "Project Genie (Licklider's personal funding of Genie as IPTO head)",
+     "source_url": "https://en.wikipedia.org/wiki/Project_Genie",
+     "type": "other",
+     "year": 1960
+    },
+    {
+     "causal_claim": "Project MAC enabled BTS only through CTSS: Genie was framed as MAC's smaller counterpart, and the technical content Berkeley took from MIT was the working system MAC ran - CTSS's timesharing model. MAC as an institution supplied the comparison and the rivalry; the mechanism that travelled is CTSS.",
+     "definition": "Project MAC: MIT's Project on Mathematics and Computation (founded 1963, IPTO-funded), the large timesharing centre whose running system was CTSS and whose successor project was Multics - the centre Project Genie was explicitly the smaller counterpart of.",
+     "domain": "research institutions",
+     "evidence": "Project Genie record: Genie 'was a smaller counterpart to Massachusetts Institute of Technology's Project MAC'; BTS record: the system MAC ran in Genie's design years was CTSS, named in BTS's own comparison class.",
+     "lens": "L21",
+     "name": "Project MAC (MIT, 1963)",
+     "source_title": "Project Genie ('a smaller counterpart to MIT's Project MAC')",
+     "source_url": "https://en.wikipedia.org/wiki/Project_Genie",
+     "type": "institution",
+     "year": 1963
+    },
+    {
+     "causal_claim": "The Atlas Supervisor is named in BTS's own record as a member of its comparison class - the large expensive machines BTS defined itself against. No document ties Manchester's one-level storage design to the memory mapping Pirtle and Lichtenberger built into the SDS 930; the Berkeley modifications are presented in the team's own papers as their design. Comparison and independent design, not a documented channel.",
+     "definition": "The Atlas Supervisor and one-level storage system (Manchester, Kilburn's team, 1962): the first virtual-memory system, presenting a single-level store through paging - the era's reference design for paged memory, on a large expensive machine.",
+     "domain": "operating systems / computer architecture",
+     "evidence": "BTS record: 'a few pioneering systems such as the Atlas Supervisor at the University of Manchester, Compatible Time-Sharing System at MIT, and the Dartmouth Time-Sharing System... required large expensive machines' - Atlas appears as comparison; the Genie hardware record (Tymshare review) attributes the 930's protection and memory mapping to Pirtle and Lichtenberger's own extension of the architecture.",
+     "lens": "L6",
+     "name": "Atlas Supervisor and one-level storage (Manchester, 1962)",
+     "source_title": "Berkeley Timesharing System (Atlas named in BTS's comparison class of large-machine systems)",
+     "source_url": "https://en.wikipedia.org/wiki/Berkeley_Timesharing_System",
+     "type": "system",
+     "year": 1962
+    },
+    {
+     "causal_claim": "The SDS 930 is the base machine Genie modified, not the enabling step: as shipped it had no user/system mode split, no protection and no memory mapping - the team added exactly those. Consuming an inexpensive stock machine is substrate; the leap is the modification, which is the parent's own work.",
+     "definition": "The SDS 930: Scientific Data Systems' inexpensive 24-bit commercial computer (1964, up to 32K words), the machine Project Genie bought and modified into the timesharing SDS 940.",
+     "domain": "computer hardware",
+     "evidence": "BTS record: 'Implementation started in 1964 with the arrival of the SDS 930 which was modified slightly, and an operating system was written from scratch'; Tymshare review: 'To create a time-sharing machine from the base SDS-930 architecture, Pirtle and Lichtenberger extended the 930 architecture to include protection and memory mapping.'",
+     "lens": "L9",
+     "name": "SDS 930 computer (1964)",
+     "source_title": "Tymshare's Changes to the Project Genie SDS-940 Operating System: A Historical Review (Kahrs & Hardy)",
+     "source_url": "https://www.researchgate.net/publication/353474217_Tymshare's_Changes_to_the_Project_Genie_SDS-940_Operating_System_A_Historical_Review",
+     "type": "device",
+     "year": 1964
+    },
+    {
+     "causal_claim": "DTSS is a parallel independent system of the same moment, named in BTS's record only as a fellow pioneer on a large machine. No Berkeley document cites Dartmouth's design, and the two systems were built concurrently on opposite coasts for different machines and different users (undergraduate BASIC versus machine-language programmers).",
+     "definition": "DTSS: the Dartmouth Time-Sharing System (Kemeny and Kurtz, first version 1964 on the GE-235 with the Datanet-30), built to give Dartmouth undergraduates interactive access, with BASIC as its language.",
+     "domain": "operating systems",
+     "evidence": "BTS record names DTSS only inside the comparison class of systems that 'required large expensive machines'; CHM's timesharing oral history treats MIT, Dartmouth and Berkeley as separate centres with separate lines.",
+     "lens": "L6",
+     "name": "Dartmouth Time-Sharing System (DTSS, 1964)",
+     "source_title": "Berkeley Timesharing System (DTSS in the comparison class); CHM Timesharing oral history session (2009)",
+     "source_url": "https://en.wikipedia.org/wiki/Berkeley_Timesharing_System",
+     "type": "system",
+     "year": 1964
+    },
+    {
+     "causal_claim": "JOSS was RAND's interactive system for problem-solving, influential in its own line (and on later conversational languages), but no document connects it to the Berkeley design work: Genie's subsystems (its Executive, QED, CAL, Lisp 940) are documented as the team's own implementations for the modified 930.",
+     "definition": "JOSS: RAND's Johnniac Open Shop System (Cliff Shaw, operational 1963), an interactive conversational system and language giving individual users direct access to a computer for calculations.",
+     "domain": "operating systems / interactive languages",
+     "evidence": "BTS production record (Lampson et al. 1966; BTS system record) names the Berkeley team's own subsystems and cites the time-sharing literature of the CTSS line; no JOSS citation or contact appears in the Genie record.",
+     "lens": "L19",
+     "name": "JOSS (RAND, 1963)",
+     "source_title": "Berkeley Timesharing System (subsystems record: Executive, QED, CAL, Lisp 940 as the team's own work)",
+     "source_url": "https://en.wikipedia.org/wiki/Berkeley_Timesharing_System",
+     "type": "system",
+     "year": 1963
+    },
+    {
+     "causal_claim": "The B5000's descriptor architecture is the era's famous hardware-protection precedent, but no document shows it informing the Genie modifications: the Berkeley team extended a simple 24-bit architecture with their own protection and mapping design, published as their own work, for a machine at the opposite end of the price range.",
+     "definition": "The Burroughs B5000 (1961): a descriptor-based, stack-architecture mainframe whose hardware enforced memory protection and segmentation for multiprogramming - the period's best-known protection-by-architecture design.",
+     "domain": "computer hardware",
+     "evidence": "Genie hardware record (Tymshare review; Lampson et al. 1966): the modifications are Pirtle and Lichtenberger's extension of the SDS 930 architecture; no Burroughs reference appears in the Genie design record produced this session.",
+     "lens": "L19",
+     "name": "Burroughs B5000 (1961)",
+     "source_title": "Tymshare's Changes to the Project Genie SDS-940 Operating System: A Historical Review (the 930 modifications as the Berkeley team's own extension)",
+     "source_url": "https://www.researchgate.net/publication/353474217_Tymshare's_Changes_to_the_Project_Genie_SDS-940_Operating_System_A_Historical_Review",
+     "type": "device",
+     "year": 1961
+    }
+   ],
+   "resolution": {
+    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+    "distinct": [
+     {
+      "cand_id": "compatible-time-sharing-system-ctss-mit-1961-1961",
+      "candidate": {
+       "causal_claim": "CTSS directly enabled BTS as the ancestor modified: Project Genie was ARPA's smaller counterpart to Project MAC, whose running system was CTSS, and CTSS was the working reference for what a timesharing system is - swapped processes serving many terminals against a shared file system. BTS's design work starts from that model and changes its economics: the same machine, re-implemented from scratch on a small computer with hardware protection. Remove CTSS and there is no demonstrated model for Genie's brief to be the small-machine counterpart of.",
+       "definition": "CTSS: MIT's Compatible Time-Sharing System (Corbato and team, first demonstrated 1961, in service on the IBM 709/7094 and then Project MAC's machine) - the first widely used timesharing system, with swapped processes, terminal users and a shared file system.",
+       "domain": "operating systems",
+       "evidence": "Project Genie record: Genie 'was a smaller counterpart to Massachusetts Institute of Technology's Project MAC' (whose timesharing system was CTSS); BTS record names CTSS among the pioneering systems that 'required large expensive machines' - the class BTS re-implemented cheaply; Lampson et al. (Proc. IEEE, Dec 1966) situate their user machine against the cited earlier time-sharing literature.",
+       "lens": "L2",
+       "name": "Compatible Time-Sharing System (CTSS, MIT, 1961)",
+       "source_title": "Project Genie (funding by Licklider/IPTO; 'a smaller counterpart to MIT's Project MAC')",
+       "source_url": "https://en.wikipedia.org/wiki/Project_Genie",
+       "type": "system",
+       "year": 1961
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Compatible Time-Sharing System (CTSS, MIT, 1961)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "arpa-information-processing-techniques-office-ipto-1962-1962",
+      "candidate": {
+       "causal_claim": "IPTO directly enabled BTS institutionally: Licklider, as IPTO's head, funded Project Genie himself, and the project's own primary paper carries the ARPA contract (SD-155). The channel is the funder's own decision, not a mediated lineage - the same institutional shape as IPTO's documented funding of the other interactive-computing centres of the moment.",
+       "definition": "IPTO: ARPA's Information Processing Techniques Office (founded 1962 under J. C. R. Licklider), the office that funded the era's interactive-computing and timesharing centres, Project Genie among them.",
+       "domain": "research institutions / funding",
+       "evidence": "Project Genie record: 'Project Genie was funded by J. C. R. Licklider, the head of ARPA's Information Processing Techniques Office at that time'; Lampson, Lichtenberger & Pirtle, Proc. IEEE 54(12), Dec 1966, footnote: 'supported in part by the Advanced Research Projects Agency, Department of Defense, Contract SD-155'.",
+       "lens": "L21",
+       "name": "ARPA Information Processing Techniques Office (IPTO, 1962)",
+       "source_title": "Lampson, Lichtenberger & Pirtle, 'A User Machine in a Time-Sharing System', Proceedings of the IEEE 54(12), Dec 1966 (ARPA Contract SD-155 footnote)",
+       "source_url": "https://www.academia.edu/41012933/A_user_machine_in_a_time_sharing_system",
+       "type": "institution",
+       "year": 1962
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "ARPA Information Processing Techniques Office (IPTO, 1962)"
+      ],
+      "matched_node_id": "arpa-information-processing-techniques-office-ipto-1962-1962",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "licklider-man-computer-symbiosis-1960-1960",
+      "candidate": {
+       "causal_claim": "Licklider's symbiosis paper enabled BTS only through IPTO: the vision reached Berkeley as a funding programme - Licklider took the paper's agenda into ARPA, ran IPTO on it, and personally funded Project Genie. The document prices the problem; the office is the channel that carried it into this room.",
+       "definition": "Licklider's 1960 paper 'Man-Computer Symbiosis': the founding statement of interactive computing - man and computer coupled in real time, thinking and deciding together - written just before its author went to ARPA to fund the programme it describes.",
+       "domain": "human-computer interaction",
+       "evidence": "Project Genie record: Genie 'was funded by J. C. R. Licklider, the head of ARPA's Information Processing Techniques Office at that time' - the paper's author acting through the office he directed; the BTS/IPTO production record (Contract SD-155) names the agency, not the paper.",
+       "lens": "L20",
+       "name": "Licklider, Man-Computer Symbiosis (1960)",
+       "source_title": "Project Genie (Licklider's personal funding of Genie as IPTO head)",
+       "source_url": "https://en.wikipedia.org/wiki/Project_Genie",
+       "type": "other",
+       "year": 1960
+      },
+      "members": [
+       2
+      ],
+      "member_names": [
+       "Licklider, Man-Computer Symbiosis (1960)"
+      ],
+      "matched_node_id": "licklider-man-computer-symbiosis-1960-1960",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "project-mac-mit-1963-1963",
+      "candidate": {
+       "causal_claim": "Project MAC enabled BTS only through CTSS: Genie was framed as MAC's smaller counterpart, and the technical content Berkeley took from MIT was the working system MAC ran - CTSS's timesharing model. MAC as an institution supplied the comparison and the rivalry; the mechanism that travelled is CTSS.",
+       "definition": "Project MAC: MIT's Project on Mathematics and Computation (founded 1963, IPTO-funded), the large timesharing centre whose running system was CTSS and whose successor project was Multics - the centre Project Genie was explicitly the smaller counterpart of.",
+       "domain": "research institutions",
+       "evidence": "Project Genie record: Genie 'was a smaller counterpart to Massachusetts Institute of Technology's Project MAC'; BTS record: the system MAC ran in Genie's design years was CTSS, named in BTS's own comparison class.",
+       "lens": "L21",
+       "name": "Project MAC (MIT, 1963)",
+       "source_title": "Project Genie ('a smaller counterpart to MIT's Project MAC')",
+       "source_url": "https://en.wikipedia.org/wiki/Project_Genie",
+       "type": "institution",
+       "year": 1963
+      },
+      "members": [
+       3
+      ],
+      "member_names": [
+       "Project MAC (MIT, 1963)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "atlas-supervisor-and-one-level-storage-manchester-1962-1962",
+      "candidate": {
+       "causal_claim": "The Atlas Supervisor is named in BTS's own record as a member of its comparison class - the large expensive machines BTS defined itself against. No document ties Manchester's one-level storage design to the memory mapping Pirtle and Lichtenberger built into the SDS 930; the Berkeley modifications are presented in the team's own papers as their design. Comparison and independent design, not a documented channel.",
+       "definition": "The Atlas Supervisor and one-level storage system (Manchester, Kilburn's team, 1962): the first virtual-memory system, presenting a single-level store through paging - the era's reference design for paged memory, on a large expensive machine.",
+       "domain": "operating systems / computer architecture",
+       "evidence": "BTS record: 'a few pioneering systems such as the Atlas Supervisor at the University of Manchester, Compatible Time-Sharing System at MIT, and the Dartmouth Time-Sharing System... required large expensive machines' - Atlas appears as comparison; the Genie hardware record (Tymshare review) attributes the 930's protection and memory mapping to Pirtle and Lichtenberger's own extension of the architecture.",
+       "lens": "L6",
+       "name": "Atlas Supervisor and one-level storage (Manchester, 1962)",
+       "source_title": "Berkeley Timesharing System (Atlas named in BTS's comparison class of large-machine systems)",
+       "source_url": "https://en.wikipedia.org/wiki/Berkeley_Timesharing_System",
+       "type": "system",
+       "year": 1962
+      },
+      "members": [
+       4
+      ],
+      "member_names": [
+       "Atlas Supervisor and one-level storage (Manchester, 1962)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "sds-930-computer-1964-1964",
+      "candidate": {
+       "causal_claim": "The SDS 930 is the base machine Genie modified, not the enabling step: as shipped it had no user/system mode split, no protection and no memory mapping - the team added exactly those. Consuming an inexpensive stock machine is substrate; the leap is the modification, which is the parent's own work.",
+       "definition": "The SDS 930: Scientific Data Systems' inexpensive 24-bit commercial computer (1964, up to 32K words), the machine Project Genie bought and modified into the timesharing SDS 940.",
+       "domain": "computer hardware",
+       "evidence": "BTS record: 'Implementation started in 1964 with the arrival of the SDS 930 which was modified slightly, and an operating system was written from scratch'; Tymshare review: 'To create a time-sharing machine from the base SDS-930 architecture, Pirtle and Lichtenberger extended the 930 architecture to include protection and memory mapping.'",
+       "lens": "L9",
+       "name": "SDS 930 computer (1964)",
+       "source_title": "Tymshare's Changes to the Project Genie SDS-940 Operating System: A Historical Review (Kahrs & Hardy)",
+       "source_url": "https://www.researchgate.net/publication/353474217_Tymshare's_Changes_to_the_Project_Genie_SDS-940_Operating_System_A_Historical_Review",
+       "type": "device",
+       "year": 1964
+      },
+      "members": [
+       5
+      ],
+      "member_names": [
+       "SDS 930 computer (1964)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "dartmouth-time-sharing-system-dtss-1964-1964",
+      "candidate": {
+       "causal_claim": "DTSS is a parallel independent system of the same moment, named in BTS's record only as a fellow pioneer on a large machine. No Berkeley document cites Dartmouth's design, and the two systems were built concurrently on opposite coasts for different machines and different users (undergraduate BASIC versus machine-language programmers).",
+       "definition": "DTSS: the Dartmouth Time-Sharing System (Kemeny and Kurtz, first version 1964 on the GE-235 with the Datanet-30), built to give Dartmouth undergraduates interactive access, with BASIC as its language.",
+       "domain": "operating systems",
+       "evidence": "BTS record names DTSS only inside the comparison class of systems that 'required large expensive machines'; CHM's timesharing oral history treats MIT, Dartmouth and Berkeley as separate centres with separate lines.",
+       "lens": "L6",
+       "name": "Dartmouth Time-Sharing System (DTSS, 1964)",
+       "source_title": "Berkeley Timesharing System (DTSS in the comparison class); CHM Timesharing oral history session (2009)",
+       "source_url": "https://en.wikipedia.org/wiki/Berkeley_Timesharing_System",
+       "type": "system",
+       "year": 1964
+      },
+      "members": [
+       6
+      ],
+      "member_names": [
+       "Dartmouth Time-Sharing System (DTSS, 1964)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "joss-rand-1963-1963",
+      "candidate": {
+       "causal_claim": "JOSS was RAND's interactive system for problem-solving, influential in its own line (and on later conversational languages), but no document connects it to the Berkeley design work: Genie's subsystems (its Executive, QED, CAL, Lisp 940) are documented as the team's own implementations for the modified 930.",
+       "definition": "JOSS: RAND's Johnniac Open Shop System (Cliff Shaw, operational 1963), an interactive conversational system and language giving individual users direct access to a computer for calculations.",
+       "domain": "operating systems / interactive languages",
+       "evidence": "BTS production record (Lampson et al. 1966; BTS system record) names the Berkeley team's own subsystems and cites the time-sharing literature of the CTSS line; no JOSS citation or contact appears in the Genie record.",
+       "lens": "L19",
+       "name": "JOSS (RAND, 1963)",
+       "source_title": "Berkeley Timesharing System (subsystems record: Executive, QED, CAL, Lisp 940 as the team's own work)",
+       "source_url": "https://en.wikipedia.org/wiki/Berkeley_Timesharing_System",
+       "type": "system",
+       "year": 1963
+      },
+      "members": [
+       7
+      ],
+      "member_names": [
+       "JOSS (RAND, 1963)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "burroughs-b5000-1961-1961",
+      "candidate": {
+       "causal_claim": "The B5000's descriptor architecture is the era's famous hardware-protection precedent, but no document shows it informing the Genie modifications: the Berkeley team extended a simple 24-bit architecture with their own protection and mapping design, published as their own work, for a machine at the opposite end of the price range.",
+       "definition": "The Burroughs B5000 (1961): a descriptor-based, stack-architecture mainframe whose hardware enforced memory protection and segmentation for multiprogramming - the period's best-known protection-by-architecture design.",
+       "domain": "computer hardware",
+       "evidence": "Genie hardware record (Tymshare review; Lampson et al. 1966): the modifications are Pirtle and Lichtenberger's extension of the SDS 930 architecture; no Burroughs reference appears in the Genie design record produced this session.",
+       "lens": "L19",
+       "name": "Burroughs B5000 (1961)",
+       "source_title": "Tymshare's Changes to the Project Genie SDS-940 Operating System: A Historical Review (the 930 modifications as the Berkeley team's own extension)",
+       "source_url": "https://www.researchgate.net/publication/353474217_Tymshare's_Changes_to_the_Project_Genie_SDS-940_Operating_System_A_Historical_Review",
+       "type": "device",
+       "year": 1961
+      },
+      "members": [
+       8
+      ],
+      "member_names": [
+       "Burroughs B5000 (1961)"
       ],
       "matched_node_id": null,
       "pending_judge": false
