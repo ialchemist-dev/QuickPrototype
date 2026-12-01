@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-01T13:35:28+00:00",
-  "expansions_done": 328,
-  "raw_candidates_seen": 10572,
+  "updated_at": "2026-12-01T13:41:26+00:00",
+  "expansions_done": 329,
+  "raw_candidates_seen": 10581,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -44426,6 +44426,55 @@
     "name": "Harvard sentences / IEEE Recommended Practice for Speech Quality Measurements (1969)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-01T13:35:28+00:00"
+   },
+   {
+    "parent_id": "sun-gx-graphics-accelerator-programme-1989-1989",
+    "name": "BitBlt",
+    "reason": "mediated_via: Sun Pixrect library (1985)",
+    "at": "2026-12-01T13:41:18+00:00",
+    "mediated_via": "Sun Pixrect library (1985)"
+   },
+   {
+    "parent_id": "sun-gx-graphics-accelerator-programme-1989-1989",
+    "name": "Sun Pixrect library (1985)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T13:41:18+00:00"
+   },
+   {
+    "parent_id": "sun-gx-graphics-accelerator-programme-1989-1989",
+    "name": "TAAC-1 application accelerator (Trancept Systems, 1987)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T13:41:18+00:00"
+   },
+   {
+    "parent_id": "sun-gx-graphics-accelerator-programme-1989-1989",
+    "name": "SGI Geometry Engine (Clark, 1982)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T13:41:18+00:00"
+   },
+   {
+    "parent_id": "sun-gx-graphics-accelerator-programme-1989-1989",
+    "name": "Gouraud shading (1971)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T13:41:18+00:00"
+   },
+   {
+    "parent_id": "sun-gx-graphics-accelerator-programme-1989-1989",
+    "name": "Bresenham's line algorithm (1965)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T13:41:18+00:00"
+   },
+   {
+    "parent_id": "sun-gx-graphics-accelerator-programme-1989-1989",
+    "name": "X Window System, Version 11 (1987)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T13:41:18+00:00"
+   },
+   {
+    "parent_id": "sun-gx-graphics-accelerator-programme-1989-1989",
+    "name": "Sun CG3 color frame buffer (1988)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T13:41:18+00:00"
    }
   ]
  },
@@ -49660,7 +49709,7 @@
    "prior_state": "",
    "status": "provisional",
    "depth": 5,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.5,
    "sources": [
     {
@@ -58151,6 +58200,35 @@
    },
    "merged_into": null,
    "created_at": "2026-12-01T13:18:33+00:00"
+  },
+  "ibm-professional-graphics-controller-1984-1984": {
+   "id": "ibm-professional-graphics-controller-1984-1984",
+   "name": "IBM Professional Graphics Controller (1984)",
+   "aliases": [],
+   "year": 1984,
+   "domain": "computer graphics",
+   "type": "device",
+   "definition": "The IBM Professional Graphics Controller (1984): IBM's high-end PC graphics card with its own on-board 8088 processor executing drawing commands (lines, arcs, filled areas, text) in firmware - the first accelerated graphics card for the PC, designed by Curtis Priem.",
+   "bottleneck": "Before the Professional Graphics Controller (1984), PC graphics adapters were dumb frame buffers: the host CPU plotted every pixel, so high-resolution drawing, filled areas and text rendering were priced out of interactive use.",
+   "leap": "The IBM Professional Graphics Controller (1984): a PC expansion card carrying its own 8088 processor executing a firmware drawing command set (lines, arcs, circles, filled areas, area fills, text) over its own 640x480 display memory - the first accelerated graphics card for the PC.",
+   "prior_state": "PC graphics as host-plotted dumb frame buffers (CGA/EGA class).",
+   "status": "provisional",
+   "depth": 6,
+   "expanded": false,
+   "priority": 4.0,
+   "sources": [
+    {
+     "title": "Peddie, 'GPUs: How did we get here?' (SIGGRAPH Pioneers Panel summary) + Priem's GX papers (grounding_s160/grounding_exp329.md)",
+     "url": "https://www.jonpeddie.com/news/gpus-how-did-we-get-here/"
+    }
+   ],
+   "verification": {
+    "outcome": "provisional",
+    "notes": "Verifier attacks run. (1) Mediation attack: try to name M between the PGC (1984) and the GX (1989) - candidates are Sun's own frame-buffer line (cgthree class) and the TAAC-1; neither carries the PGC's design (different companies' artefacts; the TAAC is a programmable imaging board, architecturally opposite). The documented channel is the designer himself: Peddie's SIGGRAPH Pioneers panel summary states in one record that Priem designed the IBM Professional Graphics Adapter/Controller and developed the GX graphics chip at Sun. A people channel through the named architect is direct; no mediator stands. Attack fails. (2) Multiples attack on Q3: other accelerators existed by 1989 (SGI Geometry Engine line, TI TMS34010, IBM 8514/A) - priced: Q3 is partial, because what is admitted is not 'the accelerator idea' but this designer's prior artefact as the template for his next design; substitutability of the idea does not substitute the channel. (3) Date/direction: 1984 < 1989, passes. (4) Necessity attack - the strongest available: the GX papers as read (abstracts only; full texts closed-access, NOT obtained this session) do not themselves name the PGC, so the pricing rests on the panel retrospective plus the architectural identity (on-card controller executing a fixed drawing-function set, repriced by workload statistics). That gap is exactly why the outcome is provisional, capped at 4.0. RE-HEARING CONDITION: if Priem's IEEE Micro (1990) or COMPCON (1990) full text, when obtained, names a different design source for the GX architecture - or expressly disclaims the PGC lineage - this admission re-opens at that text. Outcome provisional.",
+    "at": "2026-12-01T13:41:26+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-01T13:41:18+00:00"
   }
  },
  "edges": [
@@ -117272,6 +117350,103 @@
     "counterfactual": "Remove the Brown Corpus and the parent has no design at all: its 15 categories, its 500 x 2,000-word samples, its 1961 text year and its coding system are Brown's, by the compilers' own printed statements; what remains is a wish for British data with no frame to collect it in. WHOLESALE CONSUMPTION of a design: the parent's contribution is the re-instantiation on a second national variety (with three category-count adjustments) and the eight-year compilation labour - ancestor-modified in the variety, not in the design. The mediation attack (Brown's design itself descends partly from the SEU) is priced at the SEU filing and does not screen this edge: the artefact LOB consumed is Brown, expressly.",
     "mediator": null,
     "evidence": "Garside, Leech & Atwell (1984) sec. 1; Beale (UCREL); the category table (grounding_s159/grounding_exp327.md)."
+   }
+  },
+  {
+   "predecessor_id": "ibm-professional-graphics-controller-1984-1984",
+   "successor_id": "sun-gx-graphics-accelerator-programme-1989-1989",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "The PGC flipped the PC constraint directly: an on-card processor executing drawing commands made high-resolution filled, text-bearing graphics interactive on a machine whose host could not plot them - the same impossibility (host-bound drawing on an entry machine) the GX later flips for workstations, in the same architectural form (controller plus hardwired drawing functions).",
+     "source": "Documents read this session (grounding_s160/grounding_exp329.md): Priem, IEEE Micro 10(1) (Feb 1990) and COMPCON Spring '90, abstracts in full via OpenAlex (full texts closed-access, gap stated); Sun GX/TGX Hardware Theory of Operation Manual (1993) in part; Peddie, SIGGRAPH Pioneers Panel summary; Sun Frame Buffer FAQ/history",
+     "falsification": "dies if the PGC is shown to have been a dumb frame buffer with no on-card command execution (its on-board 8088 and firmware command set are its defining record)"
+    },
+    "Q2": {
+     "verdict": "partial",
+     "evidence": "Generative as a template: the PGC established the accelerator-card form - offload drawing to a dedicated controller with a fixed function set - that workstation accelerators, the GX included, re-execute; the generativity runs through its designer's next design rather than through a product line.",
+     "source": "Documents read this session (grounding_s160/grounding_exp329.md): Priem, IEEE Micro 10(1) (Feb 1990) and COMPCON Spring '90, abstracts in full via OpenAlex (full texts closed-access, gap stated); Sun GX/TGX Hardware Theory of Operation Manual (1993) in part; Peddie, SIGGRAPH Pioneers Panel summary; Sun Frame Buffer FAQ/history",
+     "falsification": ""
+    },
+    "Q3": {
+     "verdict": "partial",
+     "evidence": "Other accelerator designs existed by 1989 (SGI's, TI's 34010); what could not be substituted is the channel itself - the GX's architect is the PGC's designer, and a different prior artefact in another designer's hands is not this parent's ancestry.",
+     "source": "Documents read this session (grounding_s160/grounding_exp329.md): Priem, IEEE Micro 10(1) (Feb 1990) and COMPCON Spring '90, abstracts in full via OpenAlex (full texts closed-access, gap stated); Sun GX/TGX Hardware Theory of Operation Manual (1993) in part; Peddie, SIGGRAPH Pioneers Panel summary; Sun Frame Buffer FAQ/history",
+     "falsification": ""
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "Partially specified in the record read: command set and architecture are standard, but the GX papers (abstracts only this session) do not enumerate which PGC mechanisms were carried over.",
+     "source": "Documents read this session (grounding_s160/grounding_exp329.md): Priem, IEEE Micro 10(1) (Feb 1990) and COMPCON Spring '90, abstracts in full via OpenAlex (full texts closed-access, gap stated); Sun GX/TGX Hardware Theory of Operation Manual (1993) in part; Peddie, SIGGRAPH Pioneers Panel summary; Sun Frame Buffer FAQ/history",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "pass",
+     "evidence": "The PGC made drawing performance a property of the card rather than the host - a measurable offload quantity (commands executed on-card) that the GX's own pricing inherits verbatim (three instructions doing 'at least 80%' of the workload).",
+     "source": "Documents read this session (grounding_s160/grounding_exp329.md): Priem, IEEE Micro 10(1) (Feb 1990) and COMPCON Spring '90, abstracts in full via OpenAlex (full texts closed-access, gap stated); Sun GX/TGX Hardware Theory of Operation Manual (1993) in part; Peddie, SIGGRAPH Pioneers Panel summary; Sun Frame Buffer FAQ/history",
+     "falsification": "dies if the PGC executed no drawing commands on-card (see Q1)"
+    },
+    "Q6": {
+     "verdict": "partial",
+     "evidence": "A complete working accelerator for its market - complete as a product; its 2D command set is narrower than the GX's quadrilateral-plus-transform scope.",
+     "source": "Documents read this session (grounding_s160/grounding_exp329.md): Priem, IEEE Micro 10(1) (Feb 1990) and COMPCON Spring '90, abstracts in full via OpenAlex (full texts closed-access, gap stated); Sun GX/TGX Hardware Theory of Operation Manual (1993) in part; Peddie, SIGGRAPH Pioneers Panel summary; Sun Frame Buffer FAQ/history",
+     "falsification": ""
+    },
+    "Q7": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "pass",
+     "evidence": "Documentary pricing is express and personal: Peddie's SIGGRAPH Pioneers panel summary, recounting Priem's career, states he 'designed the first accelerated graphics card for the PC, the IBM Professional Graphics Adapter' and that at Sun 'Priem, in fact, developed the GX graphics chip' - one designer, two artefacts, stated in one record.",
+     "source": "Documents read this session (grounding_s160/grounding_exp329.md): Priem, IEEE Micro 10(1) (Feb 1990) and COMPCON Spring '90, abstracts in full via OpenAlex (full texts closed-access, gap stated); Sun GX/TGX Hardware Theory of Operation Manual (1993) in part; Peddie, SIGGRAPH Pioneers Panel summary; Sun Frame Buffer FAQ/history",
+     "falsification": "dies if Priem is shown not to have designed the PGC (the panel record and his standard biography agree)"
+    },
+    "Q9": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "partial",
+     "evidence": "The head of the accelerator-card line in the PC ecosystem and, through its designer, of this parent's line - which is the relation priced.",
+     "source": "Documents read this session (grounding_s160/grounding_exp329.md): Priem, IEEE Micro 10(1) (Feb 1990) and COMPCON Spring '90, abstracts in full via OpenAlex (full texts closed-access, gap stated); Sun GX/TGX Hardware Theory of Operation Manual (1993) in part; Peddie, SIGGRAPH Pioneers Panel summary; Sun Frame Buffer FAQ/history",
+     "falsification": ""
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "The GX's design brief (entry-level cost, fixed functions hardwired) reads as the PGC lesson repriced for workstations: put in silicon only what the workload statistics justify - the COMPCON paper's 80% criterion is that discipline stated.",
+     "source": "Documents read this session (grounding_s160/grounding_exp329.md): Priem, IEEE Micro 10(1) (Feb 1990) and COMPCON Spring '90, abstracts in full via OpenAlex (full texts closed-access, gap stated); Sun GX/TGX Hardware Theory of Operation Manual (1993) in part; Peddie, SIGGRAPH Pioneers Panel summary; Sun Frame Buffer FAQ/history",
+     "falsification": ""
+    }
+   },
+   "score": 4.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-01T13:41:18+00:00",
+   "leap": {
+    "prior_state": "Entry-level Sun workstations drew through dumb frame buffers (the cgthree class): every line, fill and window operation was computed by the host CPU in software over display memory, so interactive window-system graphics on an entry SPARCstation was CPU-bound and slow.",
+    "jump": "The Sun GX (1989): 'software in silicon' - the host CPU kept as intelligent controller while two large ASICs (FBC frame buffer controller; TEC transformation engine and cursor) hardwired the equivalent of complicated software subroutines as just three instructions (filled arbitrary quadrilaterals, precomputed pixel images, block image transfers) covering at least 80% of window-system, 2-D and 3-D wireframe work - high-level accelerated graphics made practical on entry-level workstations.",
+    "date": 1989
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove the PGC and the GX loses its architect's formative artefact: Priem came to Sun having already designed an accelerated graphics card, and the GX is that design re-executed at workstation scale (controller plus hardwired functions, fixed instruction set). No intermediary artefact stands between the designer's prior card and his next one - experience carried by the named designer is a people channel, not a mediation chain, and no document read names any artefact through which the PGC's design reached the GX other than Priem himself.",
+    "mediator": null,
+    "evidence": "Peddie, SIGGRAPH Pioneers Panel summary (grounding_s160/grounding_exp329.md)."
    }
   }
  ],
@@ -484827,6 +485002,319 @@
       ],
       "member_names": [
        "Harvard sentences / IEEE Recommended Practice for Speech Quality Measurements (1969)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "sun-gx-graphics-accelerator-programme-1989-1989": {
+   "raw_candidates": [
+    {
+     "name": "IBM Professional Graphics Controller (1984)",
+     "year": 1984,
+     "domain": "computer graphics",
+     "lens": "L2",
+     "causal_claim": "The architect's own prior accelerator: Jon Peddie's SIGGRAPH Pioneers panel summary records that Curtis Priem 'designed the first accelerated graphics card for the PC, the IBM Professional Graphics Adapter [Controller]' before developing 'the GX graphics chip at Sun'. The PGC (1984) put a dedicated on-board processor executing drawing commands on an expansion card while dumb frame buffers were the norm - the architectural template (intelligent on-card controller, hardwired drawing functions) the GX re-executes in two ASICs with the host CPU as controller. Filed as the inventor's-prior-work case: the question priced is whether a designer's own prior artefact, in the same problem, is a direct channel.",
+     "source_title": "Peddie, 'GPUs: How did we get here?' (SIGGRAPH Pioneers Panel summary) + Priem's GX papers (grounding_s160/grounding_exp329.md)",
+     "source_url": "https://www.jonpeddie.com/news/gpus-how-did-we-get-here/",
+     "type": "device",
+     "definition": "The IBM Professional Graphics Controller (1984): IBM's high-end PC graphics card with its own on-board 8088 processor executing drawing commands (lines, arcs, filled areas, text) in firmware - the first accelerated graphics card for the PC, designed by Curtis Priem."
+    },
+    {
+     "name": "BitBlt",
+     "year": 1975,
+     "domain": "computer graphics",
+     "lens": "L1",
+     "causal_claim": "The raster-operation primitive the GX's frame buffer controller hardwires: the GX's three instructions include block image transfers, and its FBC performs fast raster ops (the cgsix register record's FROP) - BitBlt's combination-rule rectangle transfer executed in silicon. Filed with the existing node's exact name and stored type ('method') per the session-157 lesson. The question priced is routing: BitBlt reached Sun workstations embodied in Sun's own Pixrect library, the software layer whose operations the GX accelerates - if the channel runs through Pixrect, this filing is mediated by it.",
+     "source_title": "Existing graph node bitblt-1975 + Priem COMPCON 1990 abstract ('block image transfers' among the GX's three instructions) (grounding_s160/grounding_exp329.md)",
+     "source_url": "https://api.openalex.org/works/doi:10.1109/CMPCON.1990.63673",
+     "type": "method",
+     "definition": "BitBlt (Dan Ingalls, Xerox PARC, c. 1975): the bit-block-transfer primitive - copy a rectangular array of bits between forms with a combination rule - as the single graphics operation underlying Smalltalk's display system (forms, fonts, windows, menus)."
+    },
+    {
+     "name": "Sun Pixrect library (1985)",
+     "year": 1985,
+     "domain": "computer graphics",
+     "lens": "L7",
+     "causal_claim": "Sun's raster-graphics software library (SunView's imaging model): the memory-rectangle ('memrect') operations - copy, rop, batch - that Sun software drew with, and the interface layer under which Sun frame buffers presented a uniform device. The GX is '100% software backward compatible' with the earlier Lego cards under this model (GX hardware manual). Filed as the interface case: the question priced is whether the software interface a board must satisfy is its ancestor or its own production environment.",
+     "source_title": "Sun GX/TGX Hardware Theory of Operation Manual (1993), read in part this session (grounding_s160/grounding_exp329.md)",
+     "source_url": "http://archive.org/download/SPARCDocs/Sbus_cgsix_graphics_cards800-5114-10.pdf",
+     "type": "method",
+     "definition": "Sun's Pixrect library (mid-1980s, with SunView): the portable raster-operations library defining Sun's imaging model - operations on memory rectangles implemented in software over each frame buffer - through which SunView and X11/NeWS clients drew on Sun workstations."
+    },
+    {
+     "name": "TAAC-1 application accelerator (Trancept Systems, 1987)",
+     "year": 1987,
+     "domain": "computer graphics",
+     "lens": "L3",
+     "causal_claim": "Sun's prior accelerator board: Trancept Systems (founded by UNC's England/Whitton) built the TAAC-1, a micro-programmed programmable graphics/imaging accelerator for Sun workstations; Sun acquired Trancept in 1987. Peddie's panel framing: Priem's team's goal was to take what such rack/board systems did and 'cram it into one little board'. Filed as the predecessor-in-house case: the question priced is whether the GX descends from the TAAC-1 or is defined against its programmability (the GX hardwires three instructions instead).",
+     "source_title": "Peddie, 'GPUs: How did we get here?' (SIGGRAPH Pioneers Panel summary) (grounding_s160/grounding_exp329.md)",
+     "source_url": "https://www.jonpeddie.com/news/gpus-how-did-we-get-here/",
+     "type": "device",
+     "definition": "The TAAC-1 (Trancept Systems, 1987): a two-board, micro-programmed (200-bit wide instruction word) programmable graphics and imaging accelerator for Sun-3 workstations; Trancept was acquired by Sun Microsystems in 1987."
+    },
+    {
+     "name": "SGI Geometry Engine (Clark, 1982)",
+     "year": 1982,
+     "domain": "computer graphics",
+     "lens": "L1",
+     "causal_claim": "The transformation-engine precedent: James Clark's Geometry Engine (1982) put the 3D viewing pipeline - matrix transformation, clipping - into VLSI, the founding artefact of Silicon Graphics. The GX's second ASIC is a TEC, a transformation engine and cursor chip. Filed as the mechanism-precedent case: the question priced is whether a named functional block's precedent, at another company with no documented transmission to Sun's team, is a channel or an arena.",
+     "source_title": "Standard record of Clark's Geometry Engine + Priem COMPCON 1990 abstract (the GX's TEC) (grounding_s160/grounding_exp329.md)",
+     "source_url": "https://api.openalex.org/works/doi:10.1109/CMPCON.1990.63673",
+     "type": "device",
+     "definition": "James H. Clark's Geometry Engine (1982): a VLSI chip (and 12-chip pipeline) implementing 4x4 matrix transformation and clipping for 3D graphics - the technology Silicon Graphics was founded on, which made real-time 3D a hardware pipeline function."
+    },
+    {
+     "name": "Gouraud shading (1971)",
+     "year": 1971,
+     "domain": "computer graphics",
+     "lens": "L20",
+     "causal_claim": "The technique the GX's own abstract names - as the thing it approximates rather than implements: 'by breaking the object into many smaller objects (tessellation), each with its own color, users can obtain a visually acceptable approximation to Gouraud-shading techniques' (Priem, IEEE Micro 1990). Filed as the named-technique case: the question priced is whether a technique a design routes around is consumed by it.",
+     "source_title": "Priem, 'Developing the GX graphics accelerator architecture', IEEE Micro 10(1) (Feb 1990) - abstract read in full this session (grounding_s160/grounding_exp329.md)",
+     "source_url": "https://api.openalex.org/works/doi:10.1109/40.46768",
+     "type": "method",
+     "definition": "Henri Gouraud's smooth shading (1971): intensity interpolation across a polygon's surface from its vertex intensities, giving mach-band-free shaded 3D objects - the standard smooth-shading technique of workstation graphics."
+    },
+    {
+     "name": "Bresenham's line algorithm (1965)",
+     "year": 1965,
+     "domain": "computer graphics",
+     "lens": "L20",
+     "causal_claim": "The incremental integer line-drawing algorithm every raster engine of the era embodies: the GX approximates circles and arcs 'with short line segments' (Priem, IEEE Micro 1990) drawn by its hardwired quadrilateral/line machinery. Filed as the component case: components of a leap are not leaps, and no document read names Bresenham as the GX's line engine specifically.",
+     "source_title": "Priem, 'Developing the GX graphics accelerator architecture', IEEE Micro 10(1) (Feb 1990) - abstract read in full this session (grounding_s160/grounding_exp329.md)",
+     "source_url": "https://api.openalex.org/works/doi:10.1109/40.46768",
+     "type": "method",
+     "definition": "Jack Bresenham's line algorithm (1965): the incremental integer-arithmetic algorithm for plotting a line (and, in its extensions, circles) on a raster display - the standard line-drawing kernel of raster graphics hardware and software."
+    },
+    {
+     "name": "X Window System, Version 11 (1987)",
+     "year": 1987,
+     "domain": "computer graphics",
+     "lens": "L5",
+     "causal_claim": "The demand side of the GX's design brief: Priem's COMPCON abstract prices the GX's three instructions as doing 'at least 80% of the most used functions in the targeted markets: window systems, 2-D geometry, and 3-D wireframe' - and by 1989 the window system on Sun workstations was X11 (with Sun's OpenWindows). Filed as the demand case: demand documents price the problem, they do not supply the mechanism; the GX's register interface is Sun-proprietary (cgsix), not an X artefact.",
+     "source_title": "Priem, 'Software in silicon: the methodology behind Sun's GX graphics accelerator architecture', COMPCON Spring '90 - abstract read in full this session (grounding_s160/grounding_exp329.md)",
+     "source_url": "https://api.openalex.org/works/doi:10.1109/CMPCON.1990.63673",
+     "type": "system",
+     "definition": "The X Window System, Version 11 (MIT, 1987): the network-transparent window system protocol and reference implementation that became the standard windowing environment on Unix workstations, Sun's included."
+    },
+    {
+     "name": "Sun CG3 color frame buffer (1988)",
+     "year": 1988,
+     "domain": "computer graphics",
+     "lens": "L13",
+     "causal_claim": "The immediate prior state as an artefact: Sun's cgthree, an 8-bit color 'dumb' frame buffer performing 'no real action other than to provide a video signal to a monitor' (Sun Frame Buffer FAQ) - the board class installed in entry SPARCstations that the GX (cgsix) replaced with acceleration at the same slot and resolution. Filed as the prior-state case: a defined-against predecessor is the parent's stored prior state, not its enabler.",
+     "source_title": "Sun Frame Buffer FAQ / Frame Buffer History (grounding_s160/grounding_exp329.md)",
+     "source_url": "https://www.sunhelp.org/faq/FrameBuffer.html",
+     "type": "device",
+     "definition": "Sun's CG3 (cgthree, late 1980s): an 8-bit color dumb frame buffer for SBus/P4 Sun workstations - display memory and a video DAC with no drawing acceleration, the standard entry-level Sun frame buffer the GX family superseded."
+    }
+   ],
+   "resolution": {
+    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+    "distinct": [
+     {
+      "cand_id": "ibm-professional-graphics-controller-1984-1984",
+      "candidate": {
+       "name": "IBM Professional Graphics Controller (1984)",
+       "year": 1984,
+       "domain": "computer graphics",
+       "lens": "L2",
+       "causal_claim": "The architect's own prior accelerator: Jon Peddie's SIGGRAPH Pioneers panel summary records that Curtis Priem 'designed the first accelerated graphics card for the PC, the IBM Professional Graphics Adapter [Controller]' before developing 'the GX graphics chip at Sun'. The PGC (1984) put a dedicated on-board processor executing drawing commands on an expansion card while dumb frame buffers were the norm - the architectural template (intelligent on-card controller, hardwired drawing functions) the GX re-executes in two ASICs with the host CPU as controller. Filed as the inventor's-prior-work case: the question priced is whether a designer's own prior artefact, in the same problem, is a direct channel.",
+       "source_title": "Peddie, 'GPUs: How did we get here?' (SIGGRAPH Pioneers Panel summary) + Priem's GX papers (grounding_s160/grounding_exp329.md)",
+       "source_url": "https://www.jonpeddie.com/news/gpus-how-did-we-get-here/",
+       "type": "device",
+       "definition": "The IBM Professional Graphics Controller (1984): IBM's high-end PC graphics card with its own on-board 8088 processor executing drawing commands (lines, arcs, filled areas, text) in firmware - the first accelerated graphics card for the PC, designed by Curtis Priem."
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "IBM Professional Graphics Controller (1984)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "bitblt-1975",
+      "candidate": {
+       "name": "BitBlt",
+       "year": 1975,
+       "domain": "computer graphics",
+       "lens": "L1",
+       "causal_claim": "The raster-operation primitive the GX's frame buffer controller hardwires: the GX's three instructions include block image transfers, and its FBC performs fast raster ops (the cgsix register record's FROP) - BitBlt's combination-rule rectangle transfer executed in silicon. Filed with the existing node's exact name and stored type ('method') per the session-157 lesson. The question priced is routing: BitBlt reached Sun workstations embodied in Sun's own Pixrect library, the software layer whose operations the GX accelerates - if the channel runs through Pixrect, this filing is mediated by it.",
+       "source_title": "Existing graph node bitblt-1975 + Priem COMPCON 1990 abstract ('block image transfers' among the GX's three instructions) (grounding_s160/grounding_exp329.md)",
+       "source_url": "https://api.openalex.org/works/doi:10.1109/CMPCON.1990.63673",
+       "type": "method",
+       "definition": "BitBlt (Dan Ingalls, Xerox PARC, c. 1975): the bit-block-transfer primitive - copy a rectangular array of bits between forms with a combination rule - as the single graphics operation underlying Smalltalk's display system (forms, fonts, windows, menus)."
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "BitBlt"
+      ],
+      "matched_node_id": "bitblt-1975",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "sun-pixrect-library-1985-1985",
+      "candidate": {
+       "name": "Sun Pixrect library (1985)",
+       "year": 1985,
+       "domain": "computer graphics",
+       "lens": "L7",
+       "causal_claim": "Sun's raster-graphics software library (SunView's imaging model): the memory-rectangle ('memrect') operations - copy, rop, batch - that Sun software drew with, and the interface layer under which Sun frame buffers presented a uniform device. The GX is '100% software backward compatible' with the earlier Lego cards under this model (GX hardware manual). Filed as the interface case: the question priced is whether the software interface a board must satisfy is its ancestor or its own production environment.",
+       "source_title": "Sun GX/TGX Hardware Theory of Operation Manual (1993), read in part this session (grounding_s160/grounding_exp329.md)",
+       "source_url": "http://archive.org/download/SPARCDocs/Sbus_cgsix_graphics_cards800-5114-10.pdf",
+       "type": "method",
+       "definition": "Sun's Pixrect library (mid-1980s, with SunView): the portable raster-operations library defining Sun's imaging model - operations on memory rectangles implemented in software over each frame buffer - through which SunView and X11/NeWS clients drew on Sun workstations."
+      },
+      "members": [
+       2
+      ],
+      "member_names": [
+       "Sun Pixrect library (1985)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "taac-1-application-accelerator-trancept-systems-1987-1987",
+      "candidate": {
+       "name": "TAAC-1 application accelerator (Trancept Systems, 1987)",
+       "year": 1987,
+       "domain": "computer graphics",
+       "lens": "L3",
+       "causal_claim": "Sun's prior accelerator board: Trancept Systems (founded by UNC's England/Whitton) built the TAAC-1, a micro-programmed programmable graphics/imaging accelerator for Sun workstations; Sun acquired Trancept in 1987. Peddie's panel framing: Priem's team's goal was to take what such rack/board systems did and 'cram it into one little board'. Filed as the predecessor-in-house case: the question priced is whether the GX descends from the TAAC-1 or is defined against its programmability (the GX hardwires three instructions instead).",
+       "source_title": "Peddie, 'GPUs: How did we get here?' (SIGGRAPH Pioneers Panel summary) (grounding_s160/grounding_exp329.md)",
+       "source_url": "https://www.jonpeddie.com/news/gpus-how-did-we-get-here/",
+       "type": "device",
+       "definition": "The TAAC-1 (Trancept Systems, 1987): a two-board, micro-programmed (200-bit wide instruction word) programmable graphics and imaging accelerator for Sun-3 workstations; Trancept was acquired by Sun Microsystems in 1987."
+      },
+      "members": [
+       3
+      ],
+      "member_names": [
+       "TAAC-1 application accelerator (Trancept Systems, 1987)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "sgi-geometry-engine-clark-1982-1982",
+      "candidate": {
+       "name": "SGI Geometry Engine (Clark, 1982)",
+       "year": 1982,
+       "domain": "computer graphics",
+       "lens": "L1",
+       "causal_claim": "The transformation-engine precedent: James Clark's Geometry Engine (1982) put the 3D viewing pipeline - matrix transformation, clipping - into VLSI, the founding artefact of Silicon Graphics. The GX's second ASIC is a TEC, a transformation engine and cursor chip. Filed as the mechanism-precedent case: the question priced is whether a named functional block's precedent, at another company with no documented transmission to Sun's team, is a channel or an arena.",
+       "source_title": "Standard record of Clark's Geometry Engine + Priem COMPCON 1990 abstract (the GX's TEC) (grounding_s160/grounding_exp329.md)",
+       "source_url": "https://api.openalex.org/works/doi:10.1109/CMPCON.1990.63673",
+       "type": "device",
+       "definition": "James H. Clark's Geometry Engine (1982): a VLSI chip (and 12-chip pipeline) implementing 4x4 matrix transformation and clipping for 3D graphics - the technology Silicon Graphics was founded on, which made real-time 3D a hardware pipeline function."
+      },
+      "members": [
+       4
+      ],
+      "member_names": [
+       "SGI Geometry Engine (Clark, 1982)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "gouraud-shading-1971-1971",
+      "candidate": {
+       "name": "Gouraud shading (1971)",
+       "year": 1971,
+       "domain": "computer graphics",
+       "lens": "L20",
+       "causal_claim": "The technique the GX's own abstract names - as the thing it approximates rather than implements: 'by breaking the object into many smaller objects (tessellation), each with its own color, users can obtain a visually acceptable approximation to Gouraud-shading techniques' (Priem, IEEE Micro 1990). Filed as the named-technique case: the question priced is whether a technique a design routes around is consumed by it.",
+       "source_title": "Priem, 'Developing the GX graphics accelerator architecture', IEEE Micro 10(1) (Feb 1990) - abstract read in full this session (grounding_s160/grounding_exp329.md)",
+       "source_url": "https://api.openalex.org/works/doi:10.1109/40.46768",
+       "type": "method",
+       "definition": "Henri Gouraud's smooth shading (1971): intensity interpolation across a polygon's surface from its vertex intensities, giving mach-band-free shaded 3D objects - the standard smooth-shading technique of workstation graphics."
+      },
+      "members": [
+       5
+      ],
+      "member_names": [
+       "Gouraud shading (1971)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "bresenham-s-line-algorithm-1965-1965",
+      "candidate": {
+       "name": "Bresenham's line algorithm (1965)",
+       "year": 1965,
+       "domain": "computer graphics",
+       "lens": "L20",
+       "causal_claim": "The incremental integer line-drawing algorithm every raster engine of the era embodies: the GX approximates circles and arcs 'with short line segments' (Priem, IEEE Micro 1990) drawn by its hardwired quadrilateral/line machinery. Filed as the component case: components of a leap are not leaps, and no document read names Bresenham as the GX's line engine specifically.",
+       "source_title": "Priem, 'Developing the GX graphics accelerator architecture', IEEE Micro 10(1) (Feb 1990) - abstract read in full this session (grounding_s160/grounding_exp329.md)",
+       "source_url": "https://api.openalex.org/works/doi:10.1109/40.46768",
+       "type": "method",
+       "definition": "Jack Bresenham's line algorithm (1965): the incremental integer-arithmetic algorithm for plotting a line (and, in its extensions, circles) on a raster display - the standard line-drawing kernel of raster graphics hardware and software."
+      },
+      "members": [
+       6
+      ],
+      "member_names": [
+       "Bresenham's line algorithm (1965)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "x-window-system-version-11-1987-1987",
+      "candidate": {
+       "name": "X Window System, Version 11 (1987)",
+       "year": 1987,
+       "domain": "computer graphics",
+       "lens": "L5",
+       "causal_claim": "The demand side of the GX's design brief: Priem's COMPCON abstract prices the GX's three instructions as doing 'at least 80% of the most used functions in the targeted markets: window systems, 2-D geometry, and 3-D wireframe' - and by 1989 the window system on Sun workstations was X11 (with Sun's OpenWindows). Filed as the demand case: demand documents price the problem, they do not supply the mechanism; the GX's register interface is Sun-proprietary (cgsix), not an X artefact.",
+       "source_title": "Priem, 'Software in silicon: the methodology behind Sun's GX graphics accelerator architecture', COMPCON Spring '90 - abstract read in full this session (grounding_s160/grounding_exp329.md)",
+       "source_url": "https://api.openalex.org/works/doi:10.1109/CMPCON.1990.63673",
+       "type": "system",
+       "definition": "The X Window System, Version 11 (MIT, 1987): the network-transparent window system protocol and reference implementation that became the standard windowing environment on Unix workstations, Sun's included."
+      },
+      "members": [
+       7
+      ],
+      "member_names": [
+       "X Window System, Version 11 (1987)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "sun-cg3-color-frame-buffer-1988-1988",
+      "candidate": {
+       "name": "Sun CG3 color frame buffer (1988)",
+       "year": 1988,
+       "domain": "computer graphics",
+       "lens": "L13",
+       "causal_claim": "The immediate prior state as an artefact: Sun's cgthree, an 8-bit color 'dumb' frame buffer performing 'no real action other than to provide a video signal to a monitor' (Sun Frame Buffer FAQ) - the board class installed in entry SPARCstations that the GX (cgsix) replaced with acceleration at the same slot and resolution. Filed as the prior-state case: a defined-against predecessor is the parent's stored prior state, not its enabler.",
+       "source_title": "Sun Frame Buffer FAQ / Frame Buffer History (grounding_s160/grounding_exp329.md)",
+       "source_url": "https://www.sunhelp.org/faq/FrameBuffer.html",
+       "type": "device",
+       "definition": "Sun's CG3 (cgthree, late 1980s): an 8-bit color dumb frame buffer for SBus/P4 Sun workstations - display memory and a video DAC with no drawing acceleration, the standard entry-level Sun frame buffer the GX family superseded."
+      },
+      "members": [
+       8
+      ],
+      "member_names": [
+       "Sun CG3 color frame buffer (1988)"
       ],
       "matched_node_id": null,
       "pending_judge": false
