@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-01T14:23:53+00:00",
-  "expansions_done": 337,
-  "raw_candidates_seen": 10677,
+  "updated_at": "2026-12-01T14:29:32+00:00",
+  "expansions_done": 338,
+  "raw_candidates_seen": 10688,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -44962,6 +44962,55 @@
     "name": "Air Force Office of Scientific Research (AFOSR, 1951)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-01T14:23:44+00:00"
+   },
+   {
+    "parent_id": "xerox-character-code-standard-xccs-1982-1982",
+    "name": "ISO 2022 (1973)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T14:29:16+00:00"
+   },
+   {
+    "parent_id": "xerox-character-code-standard-xccs-1982-1982",
+    "name": "Xerox Star 8010 Information System (1981)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T14:29:16+00:00"
+   },
+   {
+    "parent_id": "xerox-character-code-standard-xccs-1982-1982",
+    "name": "Japanese Document System (JDS, Xerox, 1979)",
+    "reason": "mediated_via: JIS C 6226 (1978)",
+    "at": "2026-12-01T14:29:16+00:00",
+    "mediated_via": "JIS C 6226 (1978)"
+   },
+   {
+    "parent_id": "xerox-character-code-standard-xccs-1982-1982",
+    "name": "GB 2312 (1980)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T14:29:16+00:00"
+   },
+   {
+    "parent_id": "xerox-character-code-standard-xccs-1982-1982",
+    "name": "CCCII (1980)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T14:29:16+00:00"
+   },
+   {
+    "parent_id": "xerox-character-code-standard-xccs-1982-1982",
+    "name": "EBCDIC (IBM, 1964)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T14:29:16+00:00"
+   },
+   {
+    "parent_id": "xerox-character-code-standard-xccs-1982-1982",
+    "name": "Teletex character repertoire (CCITT T.61, 1980)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T14:29:16+00:00"
+   },
+   {
+    "parent_id": "xerox-character-code-standard-xccs-1982-1982",
+    "name": "Xerox PARC (1970)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T14:29:16+00:00"
    }
   ]
  },
@@ -58995,7 +59044,7 @@
    "prior_state": "Xerox product-specific and regional encodings, with no unified internal multilingual code.",
    "status": "provisional",
    "depth": 9,
-   "expanded": false,
+   "expanded": true,
    "priority": 5.0,
    "sources": [
     {
@@ -59068,6 +59117,93 @@
    },
    "merged_into": null,
    "created_at": "2026-12-01T14:23:44+00:00"
+  },
+  "iso-646-1972-1972": {
+   "id": "iso-646-1972-1972",
+   "name": "ISO 646 (1972)",
+   "aliases": [],
+   "year": 1972,
+   "domain": "",
+   "type": "other",
+   "definition": "ISO 646 (first published 1967; the 1972 edition in force for XCCS's design period): the international 7-bit coded character set for information interchange - 94 graphic characters plus controls, with national variants and an International Reference Version - whose set structure and Latin repertoire XCCS's Character Set 0 and code-space structure follow.",
+   "bottleneck": "Before ISO 646, coded character sets for interchange were national and vendor inventions with no common structure, because no international 7-bit code table existed to build on.",
+   "leap": "ISO 646: the international 7-bit coded character set - the 94-graphic-character table, control positions and national-variant framework (with the International Reference Version) that became the structural template for coded character sets, including XCCS's.",
+   "prior_state": "Pre-standard national and vendor 7-bit codes without a shared table structure.",
+   "status": "provisional",
+   "depth": 10,
+   "expanded": false,
+   "priority": 5.5,
+   "sources": [
+    {
+     "title": "Xerox Character Code Standard, XNSS 058605 (May 1986), §2.1, §2.2.2.1",
+     "url": "http://bitsavers.trailing-edge.com/pdf/xerox/xns/standards/XNSS058605_Xerox_Character_Code_Standard_198605.pdf"
+    }
+   ],
+   "verification": {
+    "outcome": "provisional",
+    "notes": "Verifier attacks run. (1) Q1 attack: was international interchange truly unposed before ISO 646? National 7-bit codes existed (ASCII 1963/1967 among them), but no international table with a variant framework did; the flip is scoped to the international framework, and ASCII is priced inside the evaluation as the framework's US sibling rather than ignored. Attack fails on the scoped claim. (2) Multiples attack on Q3 - the strongest available: ASCII is a genuine twin (same table, national dress), so the framework was reachable by either route; priced Q3 partial at evaluation and the outcome is capped at provisional on this twinship. The claim is scoped to the documented route: XCCS's §2.1 names 'ISO 646' (not ASCII) as its background standard and states the Xerox standard maintains 'the same character set code space structure' for conversion ease with the international standards, with CS 0 derived under the joint header 'ASCII/ISO/Teletex'. (3) Date/direction: ISO 646 (1967; 1972 edition in force during XCCS's design) precedes the parent by a decade; the flow runs from the international framework into the corporate standard that says it follows it. Correct. (4) Mediation attack: try to name M between ISO 646 and XCCS - ISO 2022 is the standing candidate, and it fails as a mediator: XCCS's architecture departs from 2022's extension model deliberately (flat absolute codes; its own 377 select code only for string compression), while what it maintains is the 646 table structure; 2022 was itself rejected at this parent on partial directness on this record. No M transforms 646 on its way in. Attack fails. GAP stated: ISO 646's own text was NOT read this session; pricing rests on the consuming standard's §2.1 (which names and characterizes it) plus the uncontroverted standard record of its contents. Re-hearing condition: if XCCS's 1982 form is located and its background section names a different framework source, this edge re-opens at that text. ASCII's direct hearing is assigned at this node's own expansion (carried item).",
+    "at": "2026-12-01T14:29:32+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-01T14:29:16+00:00"
+  },
+  "jis-c-6226-1978-1978": {
+   "id": "jis-c-6226-1978-1978",
+   "name": "JIS C 6226 (1978)",
+   "aliases": [],
+   "year": 1978,
+   "domain": "",
+   "type": "other",
+   "definition": "The Japanese Industrial Standard JIS C 6226 (1978; later renumbered JIS X 0208): the two-byte coded character set for information interchange defining the Level-I and Level-II kanji repertoires plus kana and symbols - the national CJK encoding XCCS's Japanese sets derive from.",
+   "bottleneck": "Before JIS C 6226 (1978), Japanese text interchange had no standardized two-byte kanji repertoire because each vendor carried its own incompatible kanji code.",
+   "leap": "JIS C 6226: the standardized two-byte Japanese coded character set - Level-I and Level-II kanji repertoires with kana and symbols in a 94x94 structure - that became the repertoire foundation of East Asian encoding.",
+   "prior_state": "Vendor-specific Japanese character codes (e.g. early JEF and vendor kanji sets) with no national interchange repertoire.",
+   "status": "provisional",
+   "depth": 10,
+   "expanded": false,
+   "priority": 5.0,
+   "sources": [
+    {
+     "title": "Xerox Character Code Standard, XNSS 058605 (May 1986), §2.2.2.1, §2.2.4, Appendix D",
+     "url": "http://bitsavers.trailing-edge.com/pdf/xerox/xns/standards/XNSS058605_Xerox_Character_Code_Standard_198605.pdf"
+    }
+   ],
+   "verification": {
+    "outcome": "provisional",
+    "notes": "Verifier attacks run. (1) Q1 attack: was standardized Japanese interchange truly impossible before 1978? Vendor kanji codes existed, but interchange between them was conversion-table work with no national repertoire - the flip claimed is scoped to a standardized national repertoire, and no pre-1978 national standard was produced by the attack. Attack fails. (2) Multiples attack on Q3 - the strongest available: GB 2312 (1980) and the later KS repertoire are parallel national CJK paths, so a kanji repertoire was not reachable only through JIS in principle; priced at Q3 partial at evaluation. The claim is scoped to THIS parent, whose own standard itemizes the derivation: allocation table (§2.2.2.1) listing JIS Level-I (CS 60-117) and Level-II (CS 120-163) sets as JIS-derived, §2.2.4's count (over 90% of XCCS characters are kanji; 6,349 assigned), and Appendix D ('Differences between Xerox character encoding and JIS 6226 standards'). The outcome is capped at provisional on the parallel-path twinship, not on any weakness in the derivation documents. (3) Date/direction: JIS C 6226 (1978) predates XCCS's 1980 formation and 1982 maintenance; XCCS re-houses the repertoires with itemized differences - ancestor-modified consumption, direction from the national standard into the corporate one. Correct. (4) Mediation attack: try to name M - the JDS product line is the standing candidate, and it fails as a mediator because the standard names JIS itself as its source and the JDS worked FROM JIS (the JDS filing at this expansion was itself rejected as mediated via JIS on exactly this record). No M. Attack fails. GAP stated: JIS C 6226's own text was NOT read this session; pricing rests on the consuming standard's own derivation apparatus (allocation table + differences appendix), which is the strongest form of documentary pricing for a consumption edge, plus the agreeing secondary record (Amodern; the renumbering to JIS X 0208). Re-hearing condition: if the 1982 form of XCCS is located and its allocations derive the kanji sets from a different source (e.g. a Xerox-internal repertoire later aligned to JIS), this edge re-opens at that text.",
+    "at": "2026-12-01T14:29:32+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-01T14:29:16+00:00"
+  },
+  "belleville-universal-signs-proposal-xerox-parc-1978-1978": {
+   "id": "belleville-universal-signs-proposal-xerox-parc-1978-1978",
+   "name": "Belleville, Universal Signs proposal (Xerox PARC, 1978)",
+   "aliases": [],
+   "year": 1978,
+   "domain": "",
+   "type": "paper",
+   "definition": "Bob Belleville's 1978 Xerox PARC proposal for a set of 'Universal Signs' - the initial proposal for a universal character encoding at Xerox, from which the design efforts that evolved into XCCS by 1980 began.",
+   "bottleneck": "Before Belleville's Universal Signs proposal (1978), a universal character encoding was not an active design project at Xerox because character coding was handled product by product and region by region.",
+   "leap": "The Universal Signs proposal: the initial proposal for a universal character set at Xerox PARC, which started the design efforts that evolved into XCCS by 1980.",
+   "prior_state": "Product-specific and regional character codes at Xerox; no universal-set design effort.",
+   "status": "provisional",
+   "depth": 10,
+   "expanded": false,
+   "priority": 2.0,
+   "sources": [
+    {
+     "title": "Becker, Unicode 88 (1988 draft), as quoted in Unicode mail archive; Becker retrospective (1998)",
+     "url": "https://www.unicode.org/mail-arch/unicode-ml/y2016-m10/0219.html"
+    }
+   ],
+   "verification": {
+    "outcome": "provisional",
+    "notes": "Verifier attacks run. (1) Q1/Q2 attack: the admission rests on generativity, not an impossibility flip (Q1 was priced partial - a proposal makes nothing solvable outright). Was the proposal substantive, or a passing remark later mythologized? The only documentary source is Becker's Unicode 88 draft sentence, written by the standard's own maintainer ten years after the event and repeated in his retrospective's framing ('Beginning in 1980, these efforts evolved into XCCS'); no independent PARC document for the 1978 proposal was located this session. That single-source, interested-party character caps the outcome at provisional. (2) Multiples attack on Q3: Becker's own next sentence - 'Many persons contributed ideas to the development of a new encoding design' - is the strongest multiples evidence and was priced at Q3 partial at evaluation; the claim is scoped to the proposal as the named INITIAL act of the documented efforts, not their sole content. (3) Date/direction: 1978 < 1980 (efforts) < 1982 (maintained standard); the flow runs from the proposal into the efforts Becker says it started. Direction correct on the only account that exists. (4) Mediation attack: try to name M between the proposal and XCCS - the candidates are the 1980 design efforts themselves (the proposal's own continuation, not a separate milestone artefact) and the Star programme (1981, the demand side, priced in its own filing). No M transforms the proposal on its way in. Attack fails. GAP stated: the 1978 proposal document itself was NOT located or read; the Unicode 88 draft was read via the mailing-list quotation, not the draft PDF. Re-hearing condition: if the Unicode 88 draft PDF or a PARC record of the 1978 proposal shows the proposal to have been about something other than a universal character set, or the lineage sentence absent, this edge re-opens at that text.",
+    "at": "2026-12-01T14:29:32+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-01T14:29:16+00:00"
   }
  },
  "edges": [
@@ -119548,6 +119684,297 @@
     "mediator": null,
     "evidence": "Parent §5.5 and ref [14], read in full: the definable-symbols capability is quoted verbatim as the model for the desk-surface display; §5.5 opens by crediting Lincoln Laboratory's display and control techniques. The channel is the paper's own citation - documentary, direct, unmediated (the TX-2 is the artefact's substrate, priced in its own filing as mediated the other way)."
    }
+  },
+  {
+   "predecessor_id": "iso-646-1972-1972",
+   "successor_id": "xerox-character-code-standard-xccs-1982-1982",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "ISO 646 made international text interchange well-posed: a common 7-bit table with defined variant positions where before there were incompatible national codes.",
+     "source": "Xerox Character Code Standard, XNSS 058605 (May 1986), bitsavers OCR (eyeball-checked)",
+     "falsification": "This pass dies if a pre-646 international coded character set with comparable adoption is produced."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked the entire coded-character-set standards space - ISO 2022's extension framework, the ISO 8859 family, and corporate standards like XCCS all build in its structure.",
+     "source": "Xerox Character Code Standard, XNSS 058605 (May 1986), bitsavers OCR (eyeball-checked)",
+     "falsification": "This pass dies if the later standards are shown to have been structured independently of 646."
+    },
+    "Q3": {
+     "verdict": "partial",
+     "evidence": "ASCII, its US national sibling, is a genuine multiple - the same table in national dress; XCCS's text names the ISO form, but the framework was reachable by either route, so necessity is priced partial.",
+     "source": "Xerox Character Code Standard, XNSS 058605 (May 1986), bitsavers OCR (eyeball-checked)",
+     "falsification": ""
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "A shared table collapsed conversion effort between systems in principle; conversion burdens persisted in practice.",
+     "source": "Xerox Character Code Standard, XNSS 058605 (May 1986), bitsavers OCR (eyeball-checked)",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "partial",
+     "evidence": "The code-table-with-variant-positions model taught the field how to design character standards deliberately.",
+     "source": "Xerox Character Code Standard, XNSS 058605 (May 1986), bitsavers OCR (eyeball-checked)",
+     "falsification": ""
+    },
+    "Q7": {
+     "verdict": "pass",
+     "evidence": "The paradigmatic interface standard of its domain: a published table and structure that XCCS (§2.1, in terms) and countless others built on without needing its internals.",
+     "source": "Xerox Character Code Standard, XNSS 058605 (May 1986), bitsavers OCR (eyeball-checked)",
+     "falsification": "This pass dies if XCCS's structure is shown to derive from a non-ISO source despite its §2.1 statement."
+    },
+    "Q8": {
+     "verdict": "pass",
+     "evidence": "Its reach covered every domain that interchanged text - data processing, telecommunications, printing - worldwide.",
+     "source": "Xerox Character Code Standard, XNSS 058605 (May 1986), bitsavers OCR (eyeball-checked)",
+     "falsification": "This pass dies if 646's adoption is shown confined to one sector."
+    },
+    "Q9": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced purely national tables as the reference frame for interchange, though national variants (its own mechanism) persisted by design.",
+     "source": "Xerox Character Code Standard, XNSS 058605 (May 1986), bitsavers OCR (eyeball-checked)",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "Trunk node of character encoding: the ASCII/646 table is the base of ISO 8859, of XCCS's Character Set 0, and of Unicode's first 128 code points.",
+     "source": "Xerox Character Code Standard, XNSS 058605 (May 1986), bitsavers OCR (eyeball-checked)",
+     "falsification": "This pass dies if Unicode's Latin-1/ASCII base is shown to derive from a different table."
+    },
+    "Q12": {
+     "verdict": "pass",
+     "evidence": "The 7-bit table's assignments were never reversed - they persist verbatim inside Unicode today.",
+     "source": "Xerox Character Code Standard, XNSS 058605 (May 1986), bitsavers OCR (eyeball-checked)",
+     "falsification": "This pass dies if the base assignments are shown to have been revised away in successor standards."
+    }
+   },
+   "score": 5.5,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-01T14:29:16+00:00",
+   "leap": {
+    "prior_state": "Xerox product-specific and regional encodings, with no unified internal multilingual code.",
+    "jump": "A single internal 16-bit character code standard, maintained from 1982, covering Latin, Greek, Cyrillic, Hebrew, Arabic, kana, Hangul, Bopomofo and the JIS kanji repertoires in one absolute code space - the working prototype of a universal encoding, whose proved features Unicode 88 later retained wholesale.",
+    "date": 1982
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove ISO 646 and XCCS loses its documented framework: the parent's §2.1 names ISO 646 first among the standards defining code mapping, states that 'the same character set code space structure is maintained within the Xerox standard to maintain ease of conversion' with existing international standards, and that Xerox character sets 'generally follow the ISO structure'; the allocation table derives Character Set 0 and the extended Latin set from 'ASCII/ISO/Teletex'. No milestone mediates - ASCII is priced inside this evaluation as the US national version from which the IRV derives, and XCCS's text names the ISO standard, not a national variant, as its framework.",
+    "mediator": null,
+    "evidence": "XCCS standard §2.1 and §2.2.2.1 (XNSS 058605), read in OCR and eyeball-checked."
+   }
+  },
+  {
+   "predecessor_id": "jis-c-6226-1978-1978",
+   "successor_id": "xerox-character-code-standard-xccs-1982-1982",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "JIS C 6226 made standardized Japanese text interchange solvable: a national two-byte repertoire where before there were only incompatible vendor codes.",
+     "source": "Xerox Character Code Standard, XNSS 058605 (May 1986), bitsavers OCR (eyeball-checked)",
+     "falsification": "This pass dies if a pre-1978 standardized national kanji interchange repertoire is produced."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked Japanese computing as a space - every later Japanese encoding (Shift JIS, EUC-JP, and XCCS's Japanese sets) builds on or reacts to its repertoires and structure.",
+     "source": "Xerox Character Code Standard, XNSS 058605 (May 1986), bitsavers OCR (eyeball-checked)",
+     "falsification": "This pass dies if later Japanese encodings are shown to derive their repertoires independently of C 6226."
+    },
+    "Q3": {
+     "verdict": "partial",
+     "evidence": "Other national CJK repertoires existed or followed (GB 2312, 1980), so a kanji repertoire was not reachable only through JIS in principle; but for THIS parent the documented derivation is JIS specifically - necessity to this child is documentary, priced partial against the parallel-path multiples.",
+     "source": "Xerox Character Code Standard, XNSS 058605 (May 1986), bitsavers OCR (eyeball-checked)",
+     "falsification": ""
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "A shared repertoire collapsed the per-vendor conversion burden for Japanese text, an effort collapse rather than a measured cost collapse.",
+     "source": "Xerox Character Code Standard, XNSS 058605 (May 1986), bitsavers OCR (eyeball-checked)",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "partial",
+     "evidence": "Its two-level repertoire organization (Level-I/Level-II by usage) supplied the model of graded kanji coverage later standards adopted.",
+     "source": "Xerox Character Code Standard, XNSS 058605 (May 1986), bitsavers OCR (eyeball-checked)",
+     "falsification": ""
+    },
+    "Q7": {
+     "verdict": "pass",
+     "evidence": "A published national standard repertoire and structure that other standards - XCCS's allocation table says so in terms - could and did build on directly.",
+     "source": "Xerox Character Code Standard, XNSS 058605 (May 1986), bitsavers OCR (eyeball-checked)",
+     "falsification": "This pass dies if XCCS's JIS-derived sets are shown to have been taken from a different intermediate repertoire rather than C 6226."
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "Its reach extended beyond Japan through exactly this channel: multinational products (Xerox's, later Unicode's CJK work) consumed its repertoires.",
+     "source": "Xerox Character Code Standard, XNSS 058605 (May 1986), bitsavers OCR (eyeball-checked)",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It became the default Japanese interchange repertoire in its home ecosystem; vendor codes persisted alongside it for years.",
+     "source": "Xerox Character Code Standard, XNSS 058605 (May 1986), bitsavers OCR (eyeball-checked)",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "Trunk node of the CJK encoding line: renumbered JIS X 0208, it is the ancestor repertoire of the Japanese side of Unicode's CJK unification.",
+     "source": "Xerox Character Code Standard, XNSS 058605 (May 1986), bitsavers OCR (eyeball-checked)",
+     "falsification": "This pass dies if the X 0208 lineage into Unicode's Japanese repertoire is disproved."
+    },
+    "Q12": {
+     "verdict": "pass",
+     "evidence": "Its repertoires were never abandoned - carried forward through X 0208 editions into the Unicode era.",
+     "source": "Xerox Character Code Standard, XNSS 058605 (May 1986), bitsavers OCR (eyeball-checked)",
+     "falsification": "This pass dies if the Level-I/II repertoires are shown to have been discarded rather than carried forward."
+    }
+   },
+   "score": 5.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-01T14:29:16+00:00",
+   "leap": {
+    "prior_state": "Xerox product-specific and regional encodings, with no unified internal multilingual code.",
+    "jump": "A single internal 16-bit character code standard, maintained from 1982, covering Latin, Greek, Cyrillic, Hebrew, Arabic, kana, Hangul, Bopomofo and the JIS kanji repertoires in one absolute code space - the working prototype of a universal encoding, whose proved features Unicode 88 later retained wholesale.",
+    "date": 1982
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove JIS C 6226 and XCCS as standardized loses its Japanese substance: the parent standard's own allocation table (§2.2.2.1) derives its symbol sets, hiragana, katakana, forms characters and Character Sets 60-163 (Level-I and Level-II kanji) from JIS, §2.2.4 records that over 90% of XCCS's distinct characters are kanji (6,349 assigned), and Appendix D is devoted to the differences between Xerox encoding and 'JIS 6226 standards'. No milestone mediates: the standard names JIS itself as its derivation source - the JDS practice milieu worked FROM JIS, it did not transform it on the way in.",
+    "mediator": null,
+    "evidence": "XCCS standard §2.2.2.1, §2.2.4, Appendix D (XNSS 058605), read in OCR and eyeball-checked."
+   }
+  },
+  {
+   "predecessor_id": "belleville-universal-signs-proposal-xerox-parc-1978-1978",
+   "successor_id": "xerox-character-code-standard-xccs-1982-1982",
+   "verdicts": {
+    "Q1": {
+     "verdict": "partial",
+     "evidence": "A proposal, not a working encoding: it made the universal set a posed, assigned design problem at Xerox rather than making it solvable outright.",
+     "source": "Xerox Character Code Standard, XNSS 058605 (May 1986), bitsavers OCR (eyeball-checked)",
+     "falsification": ""
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked the whole design space the parent occupies: the documented efforts it started produced XCCS, and through XCCS the universal-encoding line that Unicode generalized - a space of work, not one problem.",
+     "source": "Xerox Character Code Standard, XNSS 058605 (May 1986), bitsavers OCR (eyeball-checked)",
+     "falsification": "This pass dies if a Xerox universal-encoding design effort predating 1978 is documented, or if Becker's lineage sentence is shown to be a later invention contradicted by PARC records."
+    },
+    "Q3": {
+     "verdict": "partial",
+     "evidence": "Becker's own sentence prices the multiples: 'Many persons contributed ideas to the development of a new encoding design' - the proposal is the named initial act, not the sole contributor; necessity is 'initiating', priced partial.",
+     "source": "Xerox Character Code Standard, XNSS 058605 (May 1986), bitsavers OCR (eyeball-checked)",
+     "falsification": ""
+    },
+    "Q4": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "partial",
+     "evidence": "'Universal Signs' supplied the design concept - one sign set for all text - that the ensuing efforts designed toward.",
+     "source": "Xerox Character Code Standard, XNSS 058605 (May 1986), bitsavers OCR (eyeball-checked)",
+     "falsification": ""
+    },
+    "Q7": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "The line it started reached, through XCCS and Unicode, every script community - reach realized by its descendants.",
+     "source": "Xerox Character Code Standard, XNSS 058605 (May 1986), bitsavers OCR (eyeball-checked)",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "partial",
+     "evidence": "Trunk of the Xerox universal-encoding line by its maintainer's own history; a side branch in the wider encoding history, where the ISO line runs separately.",
+     "source": "Xerox Character Code Standard, XNSS 058605 (May 1986), bitsavers OCR (eyeball-checked)",
+     "falsification": ""
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "Once posed inside Xerox, the universal-set project was never dropped - it issued in a maintained standard within four years.",
+     "source": "Xerox Character Code Standard, XNSS 058605 (May 1986), bitsavers OCR (eyeball-checked)",
+     "falsification": ""
+    }
+   },
+   "score": 2.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-01T14:29:16+00:00",
+   "leap": {
+    "prior_state": "Xerox product-specific and regional encodings, with no unified internal multilingual code.",
+    "jump": "A single internal 16-bit character code standard, maintained from 1982, covering Latin, Greek, Cyrillic, Hebrew, Arabic, kana, Hangul, Bopomofo and the JIS kanji repertoires in one absolute code space - the working prototype of a universal encoding, whose proved features Unicode 88 later retained wholesale.",
+    "date": 1982
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove the 1978 proposal and, on the only published history by the standard's own maintainer, the design efforts that 'evolved into the Xerox Character Code Standard' by 1980 have no documented starting act: Becker's Unicode 88 draft begins the lineage at this proposal ('In 1978, the initial proposal for a set of Universal Signs was made by Bob Belleville at Xerox PARC... Beginning in 1980, these efforts evolved into XCCS'). No other milestone sits between the proposal and the 1980 efforts - the 'many persons contributed ideas' sentence names contributors to the same effort, not an intervening artefact.",
+    "mediator": null,
+    "evidence": "Becker, Unicode 88 draft (1988), quoted verbatim in the Unicode mailing-list archive from unicode88.pdf; corroborated by Becker's retrospective ('Beginning in 1980, these efforts evolved into XCCS')."
+   }
   }
  ],
  "merge_log": [
@@ -121122,6 +121549,18 @@
     "cosine": 0.7635
    },
    "reason": "The candidate is CONNIVER (McDermott & Sussman, 1972, MIT AI Memo 259), the same artefact as the existing conniver-1972 node: same authors, same year, same Planner-family language with possibilities lists."
+  },
+  {
+   "at": "2026-12-01T14:28:13+00:00",
+   "from_id": "cand:Xerox PARC (1970)",
+   "into_id": "xerox-parc-1970",
+   "signals": [
+    "judge"
+   ],
+   "scores": {
+    "cosine": 0.8085
+   },
+   "reason": "Both cards denote Xerox Palo Alto Research Center, founded 1970, type 'other' in both filings; the differing definition sentences describe the same institution from different parents' angles."
   }
  ],
  "expansions": {
@@ -490870,6 +491309,507 @@
     "prefiltered": []
    },
    "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "xerox-character-code-standard-xccs-1982-1982": {
+   "raw_candidates": [
+    {
+     "name": "Belleville, Universal Signs proposal (Xerox PARC, 1978)",
+     "year": 1978,
+     "type": "paper",
+     "lens": "L5",
+     "causal_claim": "Becker's own history in the Unicode 88 draft names this as the initial act of the line that became the parent: 'In 1978, the initial proposal for a set of \"Universal Signs\" was made by Bob Belleville at Xerox PARC. Many persons contributed ideas to the development of a new encoding design. Beginning in 1980, these efforts evolved into the Xerox Character Code Standard (XCCS).' The proposal started the documented design effort whose product is the parent standard.",
+     "definition": "Bob Belleville's 1978 Xerox PARC proposal for a set of 'Universal Signs' - the initial proposal for a universal character encoding at Xerox, from which the design efforts that evolved into XCCS by 1980 began.",
+     "evidence": "Becker, Unicode 88 draft (1988), quoted in the Unicode mailing-list archive (2016-10-21) from unicode88.pdf: the 1978 proposal, the contributing-ideas sentence, and the 1980 evolution into XCCS in one passage. Becker's retrospective (exp-335 grounding) confirms the 1980 start of the efforts.",
+     "source_title": "Becker, Unicode 88 (1988 draft), as quoted in Unicode mail archive; Becker retrospective (1998)",
+     "source_url": "https://www.unicode.org/mail-arch/unicode-ml/y2016-m10/0219.html"
+    },
+    {
+     "name": "JIS C 6226 (1978)",
+     "year": 1978,
+     "type": "other",
+     "lens": "L6",
+     "causal_claim": "Wholesale consumption, documented by the parent standard itself: XCCS's allocation table (§2.2.2.1) lists its character sets with 'the standard from which they are derived', and under JIS stand the symbol sets, hiragana, katakana, forms characters, Character Sets 60-117 (JIS Level-I kanji) and 120-163 (JIS Level-II kanji); §2.2.4 records that over 90% of XCCS's distinct characters are kanji, 6,349 assigned; Appendix D is devoted to 'Differences between Xerox character encoding and JIS 6226 standards' - i.e. the JIS repertoire is taken over, re-housed in XCCS's 16-bit character-set architecture, with the differences itemized. The JDS practical line is priced inside this filing's milieu (the standard names JIS, not the JDS product, as its source).",
+     "definition": "The Japanese Industrial Standard JIS C 6226 (1978; later renumbered JIS X 0208): the two-byte coded character set for information interchange defining the Level-I and Level-II kanji repertoires plus kana and symbols - the national CJK encoding XCCS's Japanese sets derive from.",
+     "evidence": "XCCS standard (XNSS 058605, 1986), §2.2.2.1 allocation list, §2.2.4 (90% kanji, 6,349 assigned), Appendix D title - read in the bitsavers OCR text and eyeball-checked.",
+     "source_title": "Xerox Character Code Standard, XNSS 058605 (May 1986), §2.2.2.1, §2.2.4, Appendix D",
+     "source_url": "http://bitsavers.trailing-edge.com/pdf/xerox/xns/standards/XNSS058605_Xerox_Character_Code_Standard_198605.pdf"
+    },
+    {
+     "name": "ISO 646 (1972)",
+     "year": 1972,
+     "type": "other",
+     "lens": "L6",
+     "causal_claim": "The parent standard's own §2.1 (Background) names ISO 646 first among the international standards defining code/character mapping, and states that 'the same character set code space structure is maintained within the Xerox standard to maintain ease of conversion between the Xerox standard and existing international standards' and that Xerox character sets 'generally follow the ISO structure' (the 94-graphic-character set form); the allocation table derives Character Set 0 (Latin alphabet and punctuation) and the extended Latin set from 'ASCII/ISO/Teletex'. XCCS's base set and its set structure are the ISO 646 framework consumed. ASCII (the US national version, 1963/1967, from which the IRV derives) is priced inside this filing, with its direct hearing assigned at this node's expansion.",
+     "definition": "ISO 646 (first published 1967; the 1972 edition in force for XCCS's design period): the international 7-bit coded character set for information interchange - 94 graphic characters plus controls, with national variants and an International Reference Version - whose set structure and Latin repertoire XCCS's Character Set 0 and code-space structure follow.",
+     "evidence": "XCCS standard §2.1 and §2.2.2.1, read in the bitsavers OCR text and eyeball-checked: ISO 646 named at §2.1(1); structure-maintenance and ISO-structure sentences verbatim; CS 0 derivation header 'ASCII/ISO/Teletex'.",
+     "source_title": "Xerox Character Code Standard, XNSS 058605 (May 1986), §2.1, §2.2.2.1",
+     "source_url": "http://bitsavers.trailing-edge.com/pdf/xerox/xns/standards/XNSS058605_Xerox_Character_Code_Standard_198605.pdf"
+    },
+    {
+     "name": "ISO 2022 (1973)",
+     "year": 1973,
+     "type": "other",
+     "lens": "L6",
+     "causal_claim": "Named second in the parent's §2.1 background ('ISO 2022 - Code extension techniques and use with the ISO 7-bit coded character set'), and the G0/G1 supplementary-set structure §2.1 describes is 2022's framework as much as 646's. But XCCS's own architecture departs from 2022's model deliberately: instead of shift/escape extension among small sets, it assigns 'a unique, unambiguous, and absolute numeric code to each graphic' in a flat 16-bit space, using its reserved 377 select code only as a string-compression device (Ch. 6). Whether the maintained 94-set structure should be credited to 646 or to 2022's extension framework is genuinely unresolvable from the standard's text, which names them as a pair - partial directness, which fails closed.",
+     "definition": "ISO 2022 (1973): the code extension techniques standard - escape sequences and shift functions (G0/G1/G2/G3 set invocation) for extending the 7-bit ISO 646 environment to further character sets.",
+     "evidence": "XCCS standard §2.1(2) naming, and §2.1's closing design statement (unique, unambiguous, absolute codes) plus §2.2.3/Ch. 6 on the 377 select code - read in OCR, eyeball-checked.",
+     "source_title": "Xerox Character Code Standard, XNSS 058605 (May 1986), §2.1, §2.2.3",
+     "source_url": "http://bitsavers.trailing-edge.com/pdf/xerox/xns/standards/XNSS058605_Xerox_Character_Code_Standard_198605.pdf"
+    },
+    {
+     "name": "Xerox Star 8010 Information System (1981)",
+     "year": 1981,
+     "type": "device",
+     "lens": "L14",
+     "causal_claim": "The demand document and first consumer: XCCS was created for exchange among Xerox Network Systems elements, the Star was its flagship multilingual product, and the JDS manager's account in the Consortium history ties the need directly: 'We needed a 16-bit [character encoding]. Joe Becker came up with the initial 16-bit. This was for the Xerox STAR product [1981], which was truly multilingual.' A product's requirement prices the problem the standard solves; the standard's design content is credited by Becker to the post-1978 design efforts, not to the workstation. The Star's own internal encoding work and XCCS are also sibling forms of one design effort (own-version caution), not ancestor and descendant.",
+     "definition": "The Xerox Star 8010 Information System (introduced 27 April 1981): Xerox's commercial multilingual office workstation (27 languages in time, including Japanese and Chinese), the flagship consumer of XCCS within the Xerox Network Systems architecture.",
+     "evidence": "Consortium, Early Years of Unicode (JDS manager's quoted account); reference summary of XCCS ('created in 1980 for the exchange of information between elements of the Xerox Network Systems Architecture').",
+     "source_title": "Unicode Consortium, Early Years of Unicode; XCCS reference summary",
+     "source_url": "http://www.unicode.org/history/earlyyears.html"
+    },
+    {
+     "name": "Japanese Document System (JDS, Xerox, 1979)",
+     "year": 1979,
+     "type": "system",
+     "lens": "L9",
+     "causal_claim": "The JDS line (from the 1975 Alto Japanese system with Fuji Xerox through the Japanese word processor Becker's team worked on) devised the practical methods for encoding and rendering thousands of Han characters at Xerox, drawing on the two-byte JIS encoding. But the parent standard's own derivation table names JIS C 6226 - not the JDS product - as the source of its Japanese sets: the documented channel from Xerox's Japanese experience into XCCS runs through the JIS repertoire the standard consumed, so the JDS's contribution reaches the parent through that documented derivation.",
+     "definition": "Xerox's Japanese Document System work (PARC/Fuji Xerox, late 1970s): the Japanese-language word-processing system effort whose team devised methods for encoding and rendering thousands of Han characters on Xerox machines, working from the two-byte JIS encoding; ancestor practice to the Star's Japanese support.",
+     "evidence": "Amodern scholarly account of the JDS line (JDS researchers 'drew from multi-byte alternatives to ASCII, like the two-byte Japanese Industrial Standards (JIS) encoding, JIS C 6266 (now JIS X 0208)'); Consortium Early Years (1975 Alto Japanese system; JDS managed within Star). The standard's §2.2.2.1 names JIS as the derivation source.",
+     "source_title": "Amodern, Unreasonable Characters (JDS account); XCCS standard §2.2.2.1",
+     "source_url": "https://amodern.net/article/unreasonable-characters/"
+    },
+    {
+     "name": "GB 2312 (1980)",
+     "year": 1980,
+     "type": "other",
+     "lens": "L6",
+     "causal_claim": "China's national coded character set (1980) is a parallel two-byte standard of the same year as XCCS's formation. It is not named anywhere in the parent standard's derivation allocations - XCCS's Chinese coverage runs through its Bopomofo set and the JIS kanji repertoire (the parent's recorded 'un-unified Han' limit) - so no documented channel runs from GB 2312 into the 1982 standard; a parallel national solution, not a source.",
+     "definition": "GB 2312-80: the People's Republic of China's national standard coded Chinese character set for information interchange (simplified characters, two-byte), published 1980.",
+     "evidence": "XCCS standard §2.2.2.1 allocation list (read in OCR, eyeball-checked): derivation sources listed are ASCII/ISO/Teletex, JIS, and 'Other' (Bopomofo, IBM forms, mosaic, Arabic, Hebrew, Hangul, symbols) - no GB source set. (Presence claim about the list's contents, not an OCR absence claim: the list is short and was read in full.)",
+     "source_title": "Xerox Character Code Standard, XNSS 058605 (May 1986), §2.2.2.1",
+     "source_url": "http://bitsavers.trailing-edge.com/pdf/xerox/xns/standards/XNSS058605_Xerox_Character_Code_Standard_198605.pdf"
+    },
+    {
+     "name": "CCCII (1980)",
+     "year": 1980,
+     "type": "other",
+     "lens": "L6",
+     "causal_claim": "The Chinese Character Code for Information Interchange (Taiwan, 1980) was a contemporary multi-layer CJK encoding effort - a parallel attempt at comprehensive Chinese-character coding from the same years. No document connects it to Xerox's internal standard: it is not named in XCCS's derivations, and the two efforts proceeded independently on opposite sides of the Pacific. A parallel, not a path.",
+     "definition": "CCCII (1980): the Chinese Character Code for Information Interchange developed in Taiwan - a large multi-byte CJK character code with layered structure, a contemporary of XCCS.",
+     "evidence": "XCCS standard §2.2.2.1 derivation list (read in full, as above) contains no CCCII-derived set; no source in the grounding set records any Xerox-CCCII contact.",
+     "source_title": "Xerox Character Code Standard, XNSS 058605 (May 1986), §2.2.2.1",
+     "source_url": "http://bitsavers.trailing-edge.com/pdf/xerox/xns/standards/XNSS058605_Xerox_Character_Code_Standard_198605.pdf"
+    },
+    {
+     "name": "EBCDIC (IBM, 1964)",
+     "year": 1964,
+     "type": "other",
+     "lens": "L6",
+     "causal_claim": "IBM's 8-bit incumbent is the rival encoding of the era, and XCCS's only IBM-derived allocation is a forms-characters set (CS 50R, 'IBM forms characters') - a glyph repertoire component, not EBCDIC's code structure, which XCCS's ISO-structured design pointedly does not follow (§2.1 maintains the ISO structure for conversion ease). The incumbent a design departs from is a comparison baseline, not an enabler.",
+     "definition": "EBCDIC (1964): IBM's 8-bit Extended Binary Coded Decimal Interchange Code, introduced with System/360 - the dominant non-ISO character encoding of the mainframe era.",
+     "evidence": "XCCS standard §2.1 (ISO structure maintained) and §2.2.2.1 ('IBM forms characters' as a repertoire set under 'Other').",
+     "source_title": "Xerox Character Code Standard, XNSS 058605 (May 1986), §2.1, §2.2.2.1",
+     "source_url": "http://bitsavers.trailing-edge.com/pdf/xerox/xns/standards/XNSS058605_Xerox_Character_Code_Standard_198605.pdf"
+    },
+    {
+     "name": "Teletex character repertoire (CCITT T.61, 1980)",
+     "year": 1980,
+     "type": "other",
+     "lens": "L6",
+     "causal_claim": "Teletex is named jointly in the parent standard's derivation header for its Latin sets ('ASCII/ISO/Teletex' in §2.2.2.1) - a real but joint and minor share: the header credits three sources together for Character Set 0 and the extended Latin set, and the load-bearing framework is the ISO structure priced under ISO 646. A jointly-named minor derivation share does not establish this candidate's own direct channel - partial directness, fails closed.",
+     "definition": "The CCITT Teletex service's character repertoire (Recommendation T.61, 1980): an ISO-6937-lineage Latin repertoire with non-spacing diacritics for international text communication, named in XCCS's derivation header for its Latin character sets.",
+     "evidence": "XCCS standard §2.2.2.1 allocation header 'ASCII/ISOtreletex' (OCR) for Character Sets 0 and 43R - read and eyeball-checked.",
+     "source_title": "Xerox Character Code Standard, XNSS 058605 (May 1986), §2.2.2.1",
+     "source_url": "http://bitsavers.trailing-edge.com/pdf/xerox/xns/standards/XNSS058605_Xerox_Character_Code_Standard_198605.pdf"
+    },
+    {
+     "name": "Xerox PARC (1970)",
+     "year": 1970,
+     "type": "other",
+     "lens": "L13",
+     "causal_claim": "LINK to existing node (exact stored name and type 'other'). PARC is the host institution: Belleville made the Universal Signs proposal there (1978) and Becker's multilingual work was PARC work. A host institution is the setting of the design effort, not a supplier of the standard's content - the proposal and the design work are the priced acts, filed separately (Belleville) or credited to the standard's maintainers (Becker, Smura, Pellar). Institutional framework, creator lineage.",
+     "definition": "Xerox Palo Alto Research Center (founded 1970): the research laboratory where the Universal Signs proposal was made and Xerox's multilingual workstation software work was done.",
+     "evidence": "Becker's Unicode 88 passage ('made by Bob Belleville at Xerox PARC'); the standard is a Xerox corporate (XSI/XNS) publication, not a PARC publication.",
+     "source_title": "Becker, Unicode 88 (1988 draft), as quoted in Unicode mail archive",
+     "source_url": "https://www.unicode.org/mail-arch/unicode-ml/y2016-m10/0219.html"
+    }
+   ],
+   "resolution": {
+    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+    "distinct": [
+     {
+      "cand_id": "belleville-universal-signs-proposal-xerox-parc-1978-1978",
+      "candidate": {
+       "name": "Belleville, Universal Signs proposal (Xerox PARC, 1978)",
+       "year": 1978,
+       "type": "paper",
+       "lens": "L5",
+       "causal_claim": "Becker's own history in the Unicode 88 draft names this as the initial act of the line that became the parent: 'In 1978, the initial proposal for a set of \"Universal Signs\" was made by Bob Belleville at Xerox PARC. Many persons contributed ideas to the development of a new encoding design. Beginning in 1980, these efforts evolved into the Xerox Character Code Standard (XCCS).' The proposal started the documented design effort whose product is the parent standard.",
+       "definition": "Bob Belleville's 1978 Xerox PARC proposal for a set of 'Universal Signs' - the initial proposal for a universal character encoding at Xerox, from which the design efforts that evolved into XCCS by 1980 began.",
+       "evidence": "Becker, Unicode 88 draft (1988), quoted in the Unicode mailing-list archive (2016-10-21) from unicode88.pdf: the 1978 proposal, the contributing-ideas sentence, and the 1980 evolution into XCCS in one passage. Becker's retrospective (exp-335 grounding) confirms the 1980 start of the efforts.",
+       "source_title": "Becker, Unicode 88 (1988 draft), as quoted in Unicode mail archive; Becker retrospective (1998)",
+       "source_url": "https://www.unicode.org/mail-arch/unicode-ml/y2016-m10/0219.html"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Belleville, Universal Signs proposal (Xerox PARC, 1978)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "jis-c-6226-1978-1978",
+      "candidate": {
+       "name": "JIS C 6226 (1978)",
+       "year": 1978,
+       "type": "other",
+       "lens": "L6",
+       "causal_claim": "Wholesale consumption, documented by the parent standard itself: XCCS's allocation table (§2.2.2.1) lists its character sets with 'the standard from which they are derived', and under JIS stand the symbol sets, hiragana, katakana, forms characters, Character Sets 60-117 (JIS Level-I kanji) and 120-163 (JIS Level-II kanji); §2.2.4 records that over 90% of XCCS's distinct characters are kanji, 6,349 assigned; Appendix D is devoted to 'Differences between Xerox character encoding and JIS 6226 standards' - i.e. the JIS repertoire is taken over, re-housed in XCCS's 16-bit character-set architecture, with the differences itemized. The JDS practical line is priced inside this filing's milieu (the standard names JIS, not the JDS product, as its source).",
+       "definition": "The Japanese Industrial Standard JIS C 6226 (1978; later renumbered JIS X 0208): the two-byte coded character set for information interchange defining the Level-I and Level-II kanji repertoires plus kana and symbols - the national CJK encoding XCCS's Japanese sets derive from.",
+       "evidence": "XCCS standard (XNSS 058605, 1986), §2.2.2.1 allocation list, §2.2.4 (90% kanji, 6,349 assigned), Appendix D title - read in the bitsavers OCR text and eyeball-checked.",
+       "source_title": "Xerox Character Code Standard, XNSS 058605 (May 1986), §2.2.2.1, §2.2.4, Appendix D",
+       "source_url": "http://bitsavers.trailing-edge.com/pdf/xerox/xns/standards/XNSS058605_Xerox_Character_Code_Standard_198605.pdf"
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "JIS C 6226 (1978)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "iso-646-1972-1972",
+      "candidate": {
+       "name": "ISO 646 (1972)",
+       "year": 1972,
+       "type": "other",
+       "lens": "L6",
+       "causal_claim": "The parent standard's own §2.1 (Background) names ISO 646 first among the international standards defining code/character mapping, and states that 'the same character set code space structure is maintained within the Xerox standard to maintain ease of conversion between the Xerox standard and existing international standards' and that Xerox character sets 'generally follow the ISO structure' (the 94-graphic-character set form); the allocation table derives Character Set 0 (Latin alphabet and punctuation) and the extended Latin set from 'ASCII/ISO/Teletex'. XCCS's base set and its set structure are the ISO 646 framework consumed. ASCII (the US national version, 1963/1967, from which the IRV derives) is priced inside this filing, with its direct hearing assigned at this node's expansion.",
+       "definition": "ISO 646 (first published 1967; the 1972 edition in force for XCCS's design period): the international 7-bit coded character set for information interchange - 94 graphic characters plus controls, with national variants and an International Reference Version - whose set structure and Latin repertoire XCCS's Character Set 0 and code-space structure follow.",
+       "evidence": "XCCS standard §2.1 and §2.2.2.1, read in the bitsavers OCR text and eyeball-checked: ISO 646 named at §2.1(1); structure-maintenance and ISO-structure sentences verbatim; CS 0 derivation header 'ASCII/ISO/Teletex'.",
+       "source_title": "Xerox Character Code Standard, XNSS 058605 (May 1986), §2.1, §2.2.2.1",
+       "source_url": "http://bitsavers.trailing-edge.com/pdf/xerox/xns/standards/XNSS058605_Xerox_Character_Code_Standard_198605.pdf"
+      },
+      "members": [
+       2
+      ],
+      "member_names": [
+       "ISO 646 (1972)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "iso-2022-1973-1973",
+      "candidate": {
+       "name": "ISO 2022 (1973)",
+       "year": 1973,
+       "type": "other",
+       "lens": "L6",
+       "causal_claim": "Named second in the parent's §2.1 background ('ISO 2022 - Code extension techniques and use with the ISO 7-bit coded character set'), and the G0/G1 supplementary-set structure §2.1 describes is 2022's framework as much as 646's. But XCCS's own architecture departs from 2022's model deliberately: instead of shift/escape extension among small sets, it assigns 'a unique, unambiguous, and absolute numeric code to each graphic' in a flat 16-bit space, using its reserved 377 select code only as a string-compression device (Ch. 6). Whether the maintained 94-set structure should be credited to 646 or to 2022's extension framework is genuinely unresolvable from the standard's text, which names them as a pair - partial directness, which fails closed.",
+       "definition": "ISO 2022 (1973): the code extension techniques standard - escape sequences and shift functions (G0/G1/G2/G3 set invocation) for extending the 7-bit ISO 646 environment to further character sets.",
+       "evidence": "XCCS standard §2.1(2) naming, and §2.1's closing design statement (unique, unambiguous, absolute codes) plus §2.2.3/Ch. 6 on the 377 select code - read in OCR, eyeball-checked.",
+       "source_title": "Xerox Character Code Standard, XNSS 058605 (May 1986), §2.1, §2.2.3",
+       "source_url": "http://bitsavers.trailing-edge.com/pdf/xerox/xns/standards/XNSS058605_Xerox_Character_Code_Standard_198605.pdf"
+      },
+      "members": [
+       3
+      ],
+      "member_names": [
+       "ISO 2022 (1973)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "xerox-star-8010-information-system-1981-1981",
+      "candidate": {
+       "name": "Xerox Star 8010 Information System (1981)",
+       "year": 1981,
+       "type": "device",
+       "lens": "L14",
+       "causal_claim": "The demand document and first consumer: XCCS was created for exchange among Xerox Network Systems elements, the Star was its flagship multilingual product, and the JDS manager's account in the Consortium history ties the need directly: 'We needed a 16-bit [character encoding]. Joe Becker came up with the initial 16-bit. This was for the Xerox STAR product [1981], which was truly multilingual.' A product's requirement prices the problem the standard solves; the standard's design content is credited by Becker to the post-1978 design efforts, not to the workstation. The Star's own internal encoding work and XCCS are also sibling forms of one design effort (own-version caution), not ancestor and descendant.",
+       "definition": "The Xerox Star 8010 Information System (introduced 27 April 1981): Xerox's commercial multilingual office workstation (27 languages in time, including Japanese and Chinese), the flagship consumer of XCCS within the Xerox Network Systems architecture.",
+       "evidence": "Consortium, Early Years of Unicode (JDS manager's quoted account); reference summary of XCCS ('created in 1980 for the exchange of information between elements of the Xerox Network Systems Architecture').",
+       "source_title": "Unicode Consortium, Early Years of Unicode; XCCS reference summary",
+       "source_url": "http://www.unicode.org/history/earlyyears.html"
+      },
+      "members": [
+       4
+      ],
+      "member_names": [
+       "Xerox Star 8010 Information System (1981)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "japanese-document-system-jds-xerox-1979-1979",
+      "candidate": {
+       "name": "Japanese Document System (JDS, Xerox, 1979)",
+       "year": 1979,
+       "type": "system",
+       "lens": "L9",
+       "causal_claim": "The JDS line (from the 1975 Alto Japanese system with Fuji Xerox through the Japanese word processor Becker's team worked on) devised the practical methods for encoding and rendering thousands of Han characters at Xerox, drawing on the two-byte JIS encoding. But the parent standard's own derivation table names JIS C 6226 - not the JDS product - as the source of its Japanese sets: the documented channel from Xerox's Japanese experience into XCCS runs through the JIS repertoire the standard consumed, so the JDS's contribution reaches the parent through that documented derivation.",
+       "definition": "Xerox's Japanese Document System work (PARC/Fuji Xerox, late 1970s): the Japanese-language word-processing system effort whose team devised methods for encoding and rendering thousands of Han characters on Xerox machines, working from the two-byte JIS encoding; ancestor practice to the Star's Japanese support.",
+       "evidence": "Amodern scholarly account of the JDS line (JDS researchers 'drew from multi-byte alternatives to ASCII, like the two-byte Japanese Industrial Standards (JIS) encoding, JIS C 6266 (now JIS X 0208)'); Consortium Early Years (1975 Alto Japanese system; JDS managed within Star). The standard's §2.2.2.1 names JIS as the derivation source.",
+       "source_title": "Amodern, Unreasonable Characters (JDS account); XCCS standard §2.2.2.1",
+       "source_url": "https://amodern.net/article/unreasonable-characters/"
+      },
+      "members": [
+       5
+      ],
+      "member_names": [
+       "Japanese Document System (JDS, Xerox, 1979)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "gb-2312-1980-1980",
+      "candidate": {
+       "name": "GB 2312 (1980)",
+       "year": 1980,
+       "type": "other",
+       "lens": "L6",
+       "causal_claim": "China's national coded character set (1980) is a parallel two-byte standard of the same year as XCCS's formation. It is not named anywhere in the parent standard's derivation allocations - XCCS's Chinese coverage runs through its Bopomofo set and the JIS kanji repertoire (the parent's recorded 'un-unified Han' limit) - so no documented channel runs from GB 2312 into the 1982 standard; a parallel national solution, not a source.",
+       "definition": "GB 2312-80: the People's Republic of China's national standard coded Chinese character set for information interchange (simplified characters, two-byte), published 1980.",
+       "evidence": "XCCS standard §2.2.2.1 allocation list (read in OCR, eyeball-checked): derivation sources listed are ASCII/ISO/Teletex, JIS, and 'Other' (Bopomofo, IBM forms, mosaic, Arabic, Hebrew, Hangul, symbols) - no GB source set. (Presence claim about the list's contents, not an OCR absence claim: the list is short and was read in full.)",
+       "source_title": "Xerox Character Code Standard, XNSS 058605 (May 1986), §2.2.2.1",
+       "source_url": "http://bitsavers.trailing-edge.com/pdf/xerox/xns/standards/XNSS058605_Xerox_Character_Code_Standard_198605.pdf"
+      },
+      "members": [
+       6
+      ],
+      "member_names": [
+       "GB 2312 (1980)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "cccii-1980-1980",
+      "candidate": {
+       "name": "CCCII (1980)",
+       "year": 1980,
+       "type": "other",
+       "lens": "L6",
+       "causal_claim": "The Chinese Character Code for Information Interchange (Taiwan, 1980) was a contemporary multi-layer CJK encoding effort - a parallel attempt at comprehensive Chinese-character coding from the same years. No document connects it to Xerox's internal standard: it is not named in XCCS's derivations, and the two efforts proceeded independently on opposite sides of the Pacific. A parallel, not a path.",
+       "definition": "CCCII (1980): the Chinese Character Code for Information Interchange developed in Taiwan - a large multi-byte CJK character code with layered structure, a contemporary of XCCS.",
+       "evidence": "XCCS standard §2.2.2.1 derivation list (read in full, as above) contains no CCCII-derived set; no source in the grounding set records any Xerox-CCCII contact.",
+       "source_title": "Xerox Character Code Standard, XNSS 058605 (May 1986), §2.2.2.1",
+       "source_url": "http://bitsavers.trailing-edge.com/pdf/xerox/xns/standards/XNSS058605_Xerox_Character_Code_Standard_198605.pdf"
+      },
+      "members": [
+       7
+      ],
+      "member_names": [
+       "CCCII (1980)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "ebcdic-ibm-1964-1964",
+      "candidate": {
+       "name": "EBCDIC (IBM, 1964)",
+       "year": 1964,
+       "type": "other",
+       "lens": "L6",
+       "causal_claim": "IBM's 8-bit incumbent is the rival encoding of the era, and XCCS's only IBM-derived allocation is a forms-characters set (CS 50R, 'IBM forms characters') - a glyph repertoire component, not EBCDIC's code structure, which XCCS's ISO-structured design pointedly does not follow (§2.1 maintains the ISO structure for conversion ease). The incumbent a design departs from is a comparison baseline, not an enabler.",
+       "definition": "EBCDIC (1964): IBM's 8-bit Extended Binary Coded Decimal Interchange Code, introduced with System/360 - the dominant non-ISO character encoding of the mainframe era.",
+       "evidence": "XCCS standard §2.1 (ISO structure maintained) and §2.2.2.1 ('IBM forms characters' as a repertoire set under 'Other').",
+       "source_title": "Xerox Character Code Standard, XNSS 058605 (May 1986), §2.1, §2.2.2.1",
+       "source_url": "http://bitsavers.trailing-edge.com/pdf/xerox/xns/standards/XNSS058605_Xerox_Character_Code_Standard_198605.pdf"
+      },
+      "members": [
+       8
+      ],
+      "member_names": [
+       "EBCDIC (IBM, 1964)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "teletex-character-repertoire-ccitt-t-61-1980-1980",
+      "candidate": {
+       "name": "Teletex character repertoire (CCITT T.61, 1980)",
+       "year": 1980,
+       "type": "other",
+       "lens": "L6",
+       "causal_claim": "Teletex is named jointly in the parent standard's derivation header for its Latin sets ('ASCII/ISO/Teletex' in §2.2.2.1) - a real but joint and minor share: the header credits three sources together for Character Set 0 and the extended Latin set, and the load-bearing framework is the ISO structure priced under ISO 646. A jointly-named minor derivation share does not establish this candidate's own direct channel - partial directness, fails closed.",
+       "definition": "The CCITT Teletex service's character repertoire (Recommendation T.61, 1980): an ISO-6937-lineage Latin repertoire with non-spacing diacritics for international text communication, named in XCCS's derivation header for its Latin character sets.",
+       "evidence": "XCCS standard §2.2.2.1 allocation header 'ASCII/ISOtreletex' (OCR) for Character Sets 0 and 43R - read and eyeball-checked.",
+       "source_title": "Xerox Character Code Standard, XNSS 058605 (May 1986), §2.2.2.1",
+       "source_url": "http://bitsavers.trailing-edge.com/pdf/xerox/xns/standards/XNSS058605_Xerox_Character_Code_Standard_198605.pdf"
+      },
+      "members": [
+       9
+      ],
+      "member_names": [
+       "Teletex character repertoire (CCITT T.61, 1980)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "xerox-parc-1970-1970",
+      "candidate": {
+       "name": "Xerox PARC (1970)",
+       "year": 1970,
+       "type": "other",
+       "lens": "L13",
+       "causal_claim": "LINK to existing node (exact stored name and type 'other'). PARC is the host institution: Belleville made the Universal Signs proposal there (1978) and Becker's multilingual work was PARC work. A host institution is the setting of the design effort, not a supplier of the standard's content - the proposal and the design work are the priced acts, filed separately (Belleville) or credited to the standard's maintainers (Becker, Smura, Pellar). Institutional framework, creator lineage.",
+       "definition": "Xerox Palo Alto Research Center (founded 1970): the research laboratory where the Universal Signs proposal was made and Xerox's multilingual workstation software work was done.",
+       "evidence": "Becker's Unicode 88 passage ('made by Bob Belleville at Xerox PARC'); the standard is a Xerox corporate (XSI/XNS) publication, not a PARC publication.",
+       "source_title": "Becker, Unicode 88 (1988 draft), as quoted in Unicode mail archive",
+       "source_url": "https://www.unicode.org/mail-arch/unicode-ml/y2016-m10/0219.html"
+      },
+      "members": [
+       10
+      ],
+      "member_names": [
+       "Xerox PARC (1970)"
+      ],
+      "matched_node_id": "xerox-parc-1970",
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [
+     {
+      "pair_id": "cand-node:0:xerox-parc-1970",
+      "kind": "cand-node",
+      "a": {
+       "cand_index": 0,
+       "card": {
+        "name": "Belleville, Universal Signs proposal (Xerox PARC, 1978)",
+        "aliases": [],
+        "year": 1978,
+        "domain": "",
+        "type": "paper",
+        "definition": "Bob Belleville's 1978 Xerox PARC proposal for a set of 'Universal Signs' - the initial proposal for a universal character encoding at Xerox, from which the design efforts that evolved into XCCS by 1980 began.",
+        "wikidata": null
+       }
+      },
+      "b": {
+       "node_id": "xerox-parc-1970",
+       "card": {
+        "name": "Xerox PARC",
+        "aliases": [],
+        "year": 1970,
+        "domain": "programming languages",
+        "type": "other",
+        "definition": "Xerox Palo Alto Research Center (founded 1970): the laboratory that created Smalltalk, employed the parent's co-designer Randall Smith, hosted the Alternate Reality Kit, and was where Smith and Ungar began designing Self in 1986.",
+        "wikidata": null
+       }
+      },
+      "similarity": 0.5309,
+      "note": "gray-zone band 0.80-0.92; adjudicate SAME / DIFFERENT / SUBTYPE"
+     },
+     {
+      "pair_id": "cand-node:10:xerox-parc-1970",
+      "kind": "cand-node",
+      "a": {
+       "cand_index": 10,
+       "card": {
+        "name": "Xerox PARC (1970)",
+        "aliases": [],
+        "year": 1970,
+        "domain": "",
+        "type": "other",
+        "definition": "Xerox Palo Alto Research Center (founded 1970): the research laboratory where the Universal Signs proposal was made and Xerox's multilingual workstation software work was done.",
+        "wikidata": null
+       }
+      },
+      "b": {
+       "node_id": "xerox-parc-1970",
+       "card": {
+        "name": "Xerox PARC",
+        "aliases": [],
+        "year": 1970,
+        "domain": "programming languages",
+        "type": "other",
+        "definition": "Xerox Palo Alto Research Center (founded 1970): the laboratory that created Smalltalk, employed the parent's co-designer Randall Smith, hosted the Alternate Reality Kit, and was where Smith and Ungar began designing Self in 1986.",
+        "wikidata": null
+       }
+      },
+      "similarity": 0.8085,
+      "note": "gray-zone band 0.80-0.92; adjudicate SAME / DIFFERENT / SUBTYPE"
+     }
+    ],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [
+    {
+     "pair_id": "cand-node:0:xerox-parc-1970",
+     "kind": "cand-node",
+     "a": {
+      "cand_index": 0,
+      "card": {
+       "name": "Belleville, Universal Signs proposal (Xerox PARC, 1978)",
+       "aliases": [],
+       "year": 1978,
+       "domain": "",
+       "type": "paper",
+       "definition": "Bob Belleville's 1978 Xerox PARC proposal for a set of 'Universal Signs' - the initial proposal for a universal character encoding at Xerox, from which the design efforts that evolved into XCCS by 1980 began.",
+       "wikidata": null
+      }
+     },
+     "b": {
+      "node_id": "xerox-parc-1970",
+      "card": {
+       "name": "Xerox PARC",
+       "aliases": [],
+       "year": 1970,
+       "domain": "programming languages",
+       "type": "other",
+       "definition": "Xerox Palo Alto Research Center (founded 1970): the laboratory that created Smalltalk, employed the parent's co-designer Randall Smith, hosted the Alternate Reality Kit, and was where Smith and Ungar began designing Self in 1986.",
+       "wikidata": null
+      }
+     },
+     "similarity": 0.5309,
+     "note": "gray-zone band 0.80-0.92; adjudicate SAME / DIFFERENT / SUBTYPE"
+    },
+    {
+     "pair_id": "cand-node:10:xerox-parc-1970",
+     "kind": "cand-node",
+     "a": {
+      "cand_index": 10,
+      "card": {
+       "name": "Xerox PARC (1970)",
+       "aliases": [],
+       "year": 1970,
+       "domain": "",
+       "type": "other",
+       "definition": "Xerox Palo Alto Research Center (founded 1970): the research laboratory where the Universal Signs proposal was made and Xerox's multilingual workstation software work was done.",
+       "wikidata": null
+      }
+     },
+     "b": {
+      "node_id": "xerox-parc-1970",
+      "card": {
+       "name": "Xerox PARC",
+       "aliases": [],
+       "year": 1970,
+       "domain": "programming languages",
+       "type": "other",
+       "definition": "Xerox Palo Alto Research Center (founded 1970): the laboratory that created Smalltalk, employed the parent's co-designer Randall Smith, hosted the Alternate Reality Kit, and was where Smith and Ungar began designing Self in 1986.",
+       "wikidata": null
+      }
+     },
+     "similarity": 0.8085,
+     "note": "gray-zone band 0.80-0.92; adjudicate SAME / DIFFERENT / SUBTYPE"
+    }
+   ],
    "judgments_applied": true,
    "stage": "evaluated"
   }
