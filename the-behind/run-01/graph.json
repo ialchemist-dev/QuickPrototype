@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-01T13:41:26+00:00",
-  "expansions_done": 329,
-  "raw_candidates_seen": 10581,
+  "updated_at": "2026-12-01T13:46:02+00:00",
+  "expansions_done": 330,
+  "raw_candidates_seen": 10589,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -44475,6 +44475,44 @@
     "name": "Sun CG3 color frame buffer (1988)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-01T13:41:18+00:00"
+   },
+   {
+    "parent_id": "the-unicode-standard-version-2-0-1996-1996",
+    "name": "The Unicode Standard, Version 1.1 (1993)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T13:45:49+00:00"
+   },
+   {
+    "parent_id": "the-unicode-standard-version-2-0-1996-1996",
+    "name": "Becker, Unicode 88 (1988)",
+    "reason": "mediated_via: The Unicode Standard, Version 1.1 (1993)",
+    "at": "2026-12-01T13:45:49+00:00",
+    "mediated_via": "The Unicode Standard, Version 1.1 (1993)"
+   },
+   {
+    "parent_id": "the-unicode-standard-version-2-0-1996-1996",
+    "name": "Xerox Character Code Standard (XCCS, 1982)",
+    "reason": "mediated_via: The Unicode Standard, Version 1.1 (1993)",
+    "at": "2026-12-01T13:45:49+00:00",
+    "mediated_via": "The Unicode Standard, Version 1.1 (1993)"
+   },
+   {
+    "parent_id": "the-unicode-standard-version-2-0-1996-1996",
+    "name": "ASCII (1967)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T13:45:49+00:00"
+   },
+   {
+    "parent_id": "the-unicode-standard-version-2-0-1996-1996",
+    "name": "ISO 8859-1 (Latin-1, 1987)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T13:45:49+00:00"
+   },
+   {
+    "parent_id": "the-unicode-standard-version-2-0-1996-1996",
+    "name": "UTF-8 (Thompson & Pike, 1992)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T13:45:49+00:00"
    }
   ]
  },
@@ -53882,7 +53920,7 @@
    "prior_state": "ASCII plus vendor and national code pages (Latin-1, Shift-JIS, GB) with mutually incompatible assignments.",
    "status": "provisional",
    "depth": 5,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.5,
    "sources": [
     {
@@ -58229,6 +58267,64 @@
    },
    "merged_into": null,
    "created_at": "2026-12-01T13:41:18+00:00"
+  },
+  "iso-iec-10646-1-1993-universal-multiple-octet-coded-characte-1993": {
+   "id": "iso-iec-10646-1-1993-universal-multiple-octet-coded-characte-1993",
+   "name": "ISO/IEC 10646-1:1993, Universal Multiple-Octet Coded Character Set (UCS)",
+   "aliases": [],
+   "year": 1993,
+   "domain": "language standards",
+   "type": "other",
+   "definition": "ISO/IEC 10646-1:1993: the ISO universal coded character set (UCS) - the merged counterpart of Unicode after the 1991 synchronization agreement, maintained code-for-code identical with the Unicode repertoire, with new characters entering through its amendment ballots.",
+   "bottleneck": "Before ISO/IEC 10646-1:1993, two universal character sets were advancing in parallel - Unicode and the ISO draft - so 'the' universal repertoire did not exist: implementers faced competing assignments for the same characters.",
+   "leap": "ISO/IEC 10646-1:1993: the merged universal coded character set - after the 1991 synchronization agreement its repertoire is code-for-code identical with Unicode's, and its amendment ballots are the channel through which new characters (the Korean realignment among them) entered both standards.",
+   "prior_state": "Parallel universal-set efforts (Unicode 1.0; DIS 10646) with divergent assignments.",
+   "status": "provisional",
+   "depth": 6,
+   "expanded": false,
+   "priority": 5.0,
+   "sources": [
+    {
+     "title": "Unicode Consortium, The Unicode Standard 17.0.0 core specification, Appendix C (Relationship to ISO/IEC 10646) - read in full this session (grounding_s160/grounding_exp330.md)",
+     "url": "https://www.unicode.org/versions/Unicode17.0.0/core-spec/appendix-c/"
+    }
+   ],
+   "verification": {
+    "outcome": "provisional",
+    "notes": "Verifier attacks run. (1) Multiples attack on Q3 - the strongest available, and the same ground on which the parent's own admission (from the ECMA-262 side) was capped: 10646 was the parallel universal set, so a different citable repertoire existed in principle. Priced, not evaded: Appendix C records that the 1991 merger made the two repertoires one ('merged their combined repertoire into a single numerical character encoding'; 10646-1:1993 and Unicode 1.1 'precisely the same'), and Appendix D defines Version 2.0 by its match to '10646-1 plus amendments' - the candidate is not a substitute for the parent's source, it is the named source. Q3 stays partial and the outcome stays provisional on exactly this twinship: the edge records a synchronization channel between two publications of one repertoire, and a future hearing could re-price it as identity rather than ancestry if the 1993-96 liaison documents, read in full, show the amendments flowing the other way (Unicode to ISO) for the specific additions 2.0 carries. (2) Mediation attack: try to name M between 10646-1:1993 and Version 2.0 - Version 1.1 is the only candidate, and it fails as a mediator because 1.1 is the parent's own prior edition (its record, per the exp-330 verdicts), not an intermediary artefact transforming the amendments; the amendments reach 2.0 as ballots matched expressly, per Appendix C ('Versions 2.0, 2.1, and 3.0 successively added more characters, matching a series of amendments to ISO/IEC 10646-1'). Attack fails. (3) Date/direction: 1993 < 1996; the amendment series runs 1993-96 into the 1996 version, direction correct. (4) Gap stated: the 1996 Version 2.0 book itself was not re-read this session; pricing rests on the consortium's maintained core-spec appendices plus the contemporary Annex D.3 record, which agree. RE-HEARING CONDITION: if the Version 2.0 book's front matter or the WG2 liaison record, read in full, shows 2.0's additions originating in the UTC and merely registered in 10646, this edge re-opens at that text. Outcome provisional.",
+    "at": "2026-12-01T13:46:02+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-01T13:45:49+00:00"
+  },
+  "ks-c-5601-1992-johab-encoding-1992": {
+   "id": "ks-c-5601-1992-johab-encoding-1992",
+   "name": "KS C 5601-1992 (Johab encoding)",
+   "aliases": [],
+   "year": 1992,
+   "domain": "language standards",
+   "type": "other",
+   "definition": "KS C 5601-1992: the Korean national coded character set standard whose 'Johab' (combination-type) encoding enumerates all 11,172 modern Hangul syllables algorithmically from initial/medial/final jamo combinations.",
+   "bottleneck": "Before KS C 5601-1992's Johab design, Korean coded character sets enumerated attested syllables: the encoded Hangul repertoire was whatever subset the enumerators had listed, and complete modern coverage was impossible in principle.",
+   "leap": "KS C 5601-1992 (Johab): the Korean national standard whose combination-type encoding enumerates all 11,172 modern Hangul syllables algorithmically - every initial/medial/final jamo combination in a defined alphabetical order, attested or not.",
+   "prior_state": "Enumerated Hangul sets (KS C 5601-1987's 2,350 syllables; the supplementary sets of 1990-91).",
+   "status": "provisional",
+   "depth": 6,
+   "expanded": false,
+   "priority": 4.5,
+   "sources": [
+    {
+     "title": "Whistler, account of the Version 1 / Version 2 Hangul sets (Unicode mailing list, 2015) + the Unicode 2.0 Annex D.3 change record as quoted on the Unicode mailing list (grounding_s160/grounding_exp330.md)",
+     "url": "https://corp.unicode.org/pipermail/unicode/2015-June/002038.html"
+    }
+   ],
+   "verification": {
+    "outcome": "provisional",
+    "notes": "Verifier attacks run. (1) Scope attack - the strongest available: the candidate supplies ONE block (Hangul, 11,172 of 38,885 characters) of the parent, so is this a component rather than an enabler? Answered on the record: the admission is expressly scoped to the Hangul block, which is the parent's largest single change and the only block replacement in its history (Annex D.3: the 1.0/1.1 areas removed, 11,172 added at U+AC00-U+D7A3); a consumed artefact named in the parent's production record and adopted wholesale passes at its scope, and scoped admissions stay scoped - the edge claims nothing about the rest of the repertoire. (2) Mediation attack: Amendment 5 to ISO/IEC 10646-1:1993 sits between KS C 5601-1992 and Version 2.0 - but a ballot is the adoption instrument, not an artefact that transformed the set; Whistler's participant account states Unicode 'adopted the change wholesale into the documentation and data files for Unicode 2.0', and the mediation chain is carried by its cited final link only where a link transforms or transmits a mechanism - here the set arrived unchanged. Attack fails. (3) Multiples attack on Q3: the enumerated Korean sets (KS C 5601-1987; KS C 5659-1990; KS C 5657-1991) were the alternatives and are exactly what was discarded; no other algorithmic complete set existed to adopt. Q3 partial, priced. (4) Date/direction: 1992 < 1996, passes. (5) Gap stated: KS C 5601-1992's own text was not read this session (Korean national standard); pricing rests on Whistler's account plus the Annex D.3 record plus the arithmetic identity (11,172 = 19x21x28, the full jamo product), which agree. RE-HEARING CONDITION: if the KS C 5601-1992 text, when obtained, shows the Johab set differing from the U+AC00-U+D7A3 block as adopted, this admission re-opens. Outcome provisional.",
+    "at": "2026-12-01T13:46:02+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-01T13:45:49+00:00"
   }
  },
  "edges": [
@@ -117447,6 +117543,200 @@
     "counterfactual": "Remove the PGC and the GX loses its architect's formative artefact: Priem came to Sun having already designed an accelerated graphics card, and the GX is that design re-executed at workstation scale (controller plus hardwired functions, fixed instruction set). No intermediary artefact stands between the designer's prior card and his next one - experience carried by the named designer is a people channel, not a mediation chain, and no document read names any artefact through which the PGC's design reached the GX other than Priem himself.",
     "mediator": null,
     "evidence": "Peddie, SIGGRAPH Pioneers Panel summary (grounding_s160/grounding_exp329.md)."
+   }
+  },
+  {
+   "predecessor_id": "iso-iec-10646-1-1993-universal-multiple-octet-coded-characte-1993",
+   "successor_id": "the-unicode-standard-version-2-0-1996-1996",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "10646-1:1993 removed the two-standards impossibility for the parent's line: Appendix C records that the merger 'merged their combined repertoire into a single numerical character encoding' and that 10646-1:1993 and Unicode 1.1 are 'precisely the same' in encoded characters - without that identity there is no single repertoire for Version 2.0 to be the synchronized edition of.",
+     "source": "Documents read this session (grounding_s160/grounding_exp330.md): Unicode Consortium, The Unicode Standard 17.0.0 core spec Appendix C and Appendix D, in full; Unicode 2.0 Annex D.3 change record as quoted in the Unicode mailing-list archive; Whistler (2015) on the Hangul sets and KS C 5601-1992; Becker, Unicode 88 and its XCCS retrospective",
+     "falsification": "dies if 10646-1:1993 is shown to have diverged from Unicode's repertoire after 1993 (Appendix C's synchronization commitment and the version table record the opposite)"
+    },
+    "Q2": {
+     "verdict": "partial",
+     "evidence": "Generative as the amendment machine: Appendix C - 'Versions 2.0, 2.1, and 3.0 successively added more characters, matching a series of amendments to ISO/IEC 10646-1' - the parent's growth channel is this candidate's ballot process; generativity is real but exercised jointly, through the liaison, which is why this is partial.",
+     "source": "Documents read this session (grounding_s160/grounding_exp330.md): Unicode Consortium, The Unicode Standard 17.0.0 core spec Appendix C and Appendix D, in full; Unicode 2.0 Annex D.3 change record as quoted in the Unicode mailing-list archive; Whistler (2015) on the Hangul sets and KS C 5601-1992; Becker, Unicode 88 and its XCCS retrospective",
+     "falsification": ""
+    },
+    "Q3": {
+     "verdict": "partial",
+     "evidence": "The multiplicity is the documented fact of this space - 10646 was the parallel universal set, and the parent's own stored verification (from the ECMA-262 side) already caps necessity on exactly this ground. What the merger record adds is that the two are not substitutes but one repertoire in two publications; necessity stays partial, priced, not hidden.",
+     "source": "Documents read this session (grounding_s160/grounding_exp330.md): Unicode Consortium, The Unicode Standard 17.0.0 core spec Appendix C and Appendix D, in full; Unicode 2.0 Annex D.3 change record as quoted in the Unicode mailing-list archive; Whistler (2015) on the Hangul sets and KS C 5601-1992; Becker, Unicode 88 and its XCCS retrospective",
+     "falsification": ""
+    },
+    "Q4": {
+     "verdict": "pass",
+     "evidence": "Fully specified as a channel: Appendix C's timeline is amendment-by-amendment (1995 '10646 amendments: Korean realigned, plus additions'; 1996 'Unicode 2.0: Synchronized with 10646 amendments'), and Appendix D's version table states 2.0 'Matches 10646-1 plus amendments'.",
+     "source": "Documents read this session (grounding_s160/grounding_exp330.md): Unicode Consortium, The Unicode Standard 17.0.0 core spec Appendix C and Appendix D, in full; Unicode 2.0 Annex D.3 change record as quoted in the Unicode mailing-list archive; Whistler (2015) on the Hangul sets and KS C 5601-1992; Becker, Unicode 88 and its XCCS retrospective",
+     "falsification": "dies if the version table is shown to describe 2.0 as independent of the amendments (it states the match expressly)"
+    },
+    "Q5": {
+     "verdict": "pass",
+     "evidence": "10646 made 'the repertoire' a single measurable, ballotable quantity - characters enter by numbered amendments with recorded dispositions, the measurability discipline a synchronized version is made of.",
+     "source": "Documents read this session (grounding_s160/grounding_exp330.md): Unicode Consortium, The Unicode Standard 17.0.0 core spec Appendix C and Appendix D, in full; Unicode 2.0 Annex D.3 change record as quoted in the Unicode mailing-list archive; Whistler (2015) on the Hangul sets and KS C 5601-1992; Becker, Unicode 88 and its XCCS retrospective",
+     "falsification": "dies if amendments to 10646-1 are shown to have had no repertoire effect on Unicode versions (Appendix C states the matching expressly)"
+    },
+    "Q6": {
+     "verdict": "partial",
+     "evidence": "Complete as the architecture-and-BMP part of the UCS (Part 1) - complete for the parent's plane; the multi-plane architecture completes across both standards jointly.",
+     "source": "Documents read this session (grounding_s160/grounding_exp330.md): Unicode Consortium, The Unicode Standard 17.0.0 core spec Appendix C and Appendix D, in full; Unicode 2.0 Annex D.3 change record as quoted in the Unicode mailing-list archive; Whistler (2015) on the Hangul sets and KS C 5601-1992; Becker, Unicode 88 and its XCCS retrospective",
+     "falsification": ""
+    },
+    "Q7": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "pass",
+     "evidence": "Documentary pricing of the strongest kind - express synchronization statements in the consortium's own maintained history: the standards' repertoires are maintained identical, and Version 2.0 is defined in the version table by its match to '10646-1 plus amendments'. A version defined by its match to a candidate consumes that candidate as its source.",
+     "source": "Documents read this session (grounding_s160/grounding_exp330.md): Unicode Consortium, The Unicode Standard 17.0.0 core spec Appendix C and Appendix D, in full; Unicode 2.0 Annex D.3 change record as quoted in the Unicode mailing-list archive; Whistler (2015) on the Hangul sets and KS C 5601-1992; Becker, Unicode 88 and its XCCS retrospective",
+     "falsification": "dies if Appendix C/D are shown to be retrospective invention contradicted by the 1993-96 documents (they are the consortium's standing record, agreeing with the contemporary Annex D.3 ballot history)"
+    },
+    "Q9": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The trunk of the universal-character-set line jointly with Unicode itself - the ISO half of the single repertoire every later version, and every citing standard (ECMA-262 included), stands on.",
+     "source": "Documents read this session (grounding_s160/grounding_exp330.md): Unicode Consortium, The Unicode Standard 17.0.0 core spec Appendix C and Appendix D, in full; Unicode 2.0 Annex D.3 change record as quoted in the Unicode mailing-list archive; Whistler (2015) on the Hangul sets and KS C 5601-1992; Becker, Unicode 88 and its XCCS retrospective",
+     "falsification": "dies if later Unicode versions are shown to have abandoned synchronization with 10646 (Appendix C records the commitment as standing)"
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "Priced with the multiplicity caveat carried from the parent's own record: a different citable repertoire existed in principle - it is this one, and the documents name it.",
+     "source": "Documents read this session (grounding_s160/grounding_exp330.md): Unicode Consortium, The Unicode Standard 17.0.0 core spec Appendix C and Appendix D, in full; Unicode 2.0 Annex D.3 change record as quoted in the Unicode mailing-list archive; Whistler (2015) on the Hangul sets and KS C 5601-1992; Becker, Unicode 88 and its XCCS retrospective",
+     "falsification": ""
+    }
+   },
+   "score": 5.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-01T13:45:49+00:00",
+   "leap": {
+    "prior_state": "ASCII plus vendor and national code pages (Latin-1, Shift-JIS, GB) with mutually incompatible assignments - and, for the standard itself after 1993, a merged Unicode/10646 repertoire (Version 1.1) whose Hangul sets were enumerated subsets and whose code space was a single 16-bit plane.",
+    "jump": "The Unicode Standard, Version 2.0 (1996): the universal repertoire synchronized with the ISO/IEC 10646-1 amendments - 38,885 characters, the surrogate mechanism reserving the space beyond the Basic Multilingual Plane, and the Hangul block replaced wholesale by the algorithmic 11,172-syllable set of KS C 5601-1992 via Amendment 5 - the repertoire ECMA-262 defines its String type over.",
+    "date": 1996
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove ISO/IEC 10646-1:1993 and Version 2.0 loses its defining operation: there is no 'synchronized with 10646 amendments' edition, and its largest change - the Hangul realignment - has no vehicle, since that change was balloted as Amendment 5 to 10646-1:1993 and adopted by Unicode to stay in synch. No intermediary stands between the amendment ballots and the version that matches them; the liaison is a process, not an artefact mediator. Wholesale consumption by definition passes: a standard whose content is fixed by another standard's amendments consumes that standard.",
+    "mediator": null,
+    "evidence": "Appendix C sec.C.1/C.1.2 and the timeline; Appendix D version table (grounding_s160/grounding_exp330.md)."
+   }
+  },
+  {
+   "predecessor_id": "ks-c-5601-1992-johab-encoding-1992",
+   "successor_id": "the-unicode-standard-version-2-0-1996-1996",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "Johab flipped Hangul coverage from enumeration to algorithm: all 11,172 modern syllables exist in the set by construction (19x21x28 jamo combinations), where the sets Unicode 1.0/1.1 carried (2,350 + 4,306) were enumerated subsets. Version 2.0's complete Hangul block is impossible without exactly this flip.",
+     "source": "Documents read this session (grounding_s160/grounding_exp330.md): Unicode Consortium, The Unicode Standard 17.0.0 core spec Appendix C and Appendix D, in full; Unicode 2.0 Annex D.3 change record as quoted in the Unicode mailing-list archive; Whistler (2015) on the Hangul sets and KS C 5601-1992; Becker, Unicode 88 and its XCCS retrospective",
+     "falsification": "dies if the Johab set is shown to be another enumerated list rather than the algorithmic combination set (Whistler's account and the 11,172 count - the full combination product - record the opposite)"
+    },
+    "Q2": {
+     "verdict": "partial",
+     "evidence": "Generative within its scope: an algorithmic set generates its own completeness - any modern syllable is encodable without a new ballot; the generativity does not extend beyond the Hangul block, and the admission is scoped accordingly.",
+     "source": "Documents read this session (grounding_s160/grounding_exp330.md): Unicode Consortium, The Unicode Standard 17.0.0 core spec Appendix C and Appendix D, in full; Unicode 2.0 Annex D.3 change record as quoted in the Unicode mailing-list archive; Whistler (2015) on the Hangul sets and KS C 5601-1992; Becker, Unicode 88 and its XCCS retrospective",
+     "falsification": ""
+    },
+    "Q3": {
+     "verdict": "partial",
+     "evidence": "No other complete Hangul set existed to adopt - the alternatives were the enumerated Korean sets 2.0 discarded; equally, Unicode could in principle have designed its own algorithmic set rather than adopting Korea's, which is why necessity is partial.",
+     "source": "Documents read this session (grounding_s160/grounding_exp330.md): Unicode Consortium, The Unicode Standard 17.0.0 core spec Appendix C and Appendix D, in full; Unicode 2.0 Annex D.3 change record as quoted in the Unicode mailing-list archive; Whistler (2015) on the Hangul sets and KS C 5601-1992; Becker, Unicode 88 and its XCCS retrospective",
+     "falsification": ""
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "Specified in the record as to design (jamo combination order) and count; the syllable-name algorithm that travels with the adoption is part of the same Amendment 5 package.",
+     "source": "Documents read this session (grounding_s160/grounding_exp330.md): Unicode Consortium, The Unicode Standard 17.0.0 core spec Appendix C and Appendix D, in full; Unicode 2.0 Annex D.3 change record as quoted in the Unicode mailing-list archive; Whistler (2015) on the Hangul sets and KS C 5601-1992; Becker, Unicode 88 and its XCCS retrospective",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "partial",
+     "evidence": "Johab made Hangul coverage a checkable quantity - 11,172, the full product, against the attested subsets before it.",
+     "source": "Documents read this session (grounding_s160/grounding_exp330.md): Unicode Consortium, The Unicode Standard 17.0.0 core spec Appendix C and Appendix D, in full; Unicode 2.0 Annex D.3 change record as quoted in the Unicode mailing-list archive; Whistler (2015) on the Hangul sets and KS C 5601-1992; Becker, Unicode 88 and its XCCS retrospective",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "Complete for its purpose by construction: the algorithmic enumeration IS completeness - every combination is present whether or not attested in modern use.",
+     "source": "Documents read this session (grounding_s160/grounding_exp330.md): Unicode Consortium, The Unicode Standard 17.0.0 core spec Appendix C and Appendix D, in full; Unicode 2.0 Annex D.3 change record as quoted in the Unicode mailing-list archive; Whistler (2015) on the Hangul sets and KS C 5601-1992; Becker, Unicode 88 and its XCCS retrospective",
+     "falsification": "dies if the 11,172 set is shown to omit modern syllable combinations (its count is the full 19x21x28 product)"
+    },
+    "Q7": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "pass",
+     "evidence": "Express taking statement by a participant: Whistler records the 2.0 set 'was known as the Johab set from KS C 5601-1992' and that when Amendment 5 passed, 'Unicode adopted the change wholesale into the documentation and data files for Unicode 2.0'. Wholesale adoption, stated in so many words.",
+     "source": "Documents read this session (grounding_s160/grounding_exp330.md): Unicode Consortium, The Unicode Standard 17.0.0 core spec Appendix C and Appendix D, in full; Unicode 2.0 Annex D.3 change record as quoted in the Unicode mailing-list archive; Whistler (2015) on the Hangul sets and KS C 5601-1992; Becker, Unicode 88 and its XCCS retrospective",
+     "falsification": "dies if the 2.0 Hangul block is shown to differ from the KS C 5601-1992 Johab set (the Annex D.3 record's 11,172 at U+AC00-U+D7A3 is that set)"
+    },
+    "Q9": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "partial",
+     "evidence": "A branch standard nationally - but the trunk source of the parent's largest block, which is the relation priced; scoped admissions stay scoped.",
+     "source": "Documents read this session (grounding_s160/grounding_exp330.md): Unicode Consortium, The Unicode Standard 17.0.0 core spec Appendix C and Appendix D, in full; Unicode 2.0 Annex D.3 change record as quoted in the Unicode mailing-list archive; Whistler (2015) on the Hangul sets and KS C 5601-1992; Becker, Unicode 88 and its XCCS retrospective",
+     "falsification": ""
+    },
+    "Q12": {
+     "verdict": "pass",
+     "evidence": "The adoption is ballot-documented end to end: Amendment 5 to 10646-1:1993 ('fixing Korean') is the contemporary record, and Annex D.3 of Version 2.0 itself prints the change (old areas removed, 11,172 added at U+AC00-U+D7A3) - the parent's own text prices the taking.",
+     "source": "Documents read this session (grounding_s160/grounding_exp330.md): Unicode Consortium, The Unicode Standard 17.0.0 core spec Appendix C and Appendix D, in full; Unicode 2.0 Annex D.3 change record as quoted in the Unicode mailing-list archive; Whistler (2015) on the Hangul sets and KS C 5601-1992; Becker, Unicode 88 and its XCCS retrospective",
+     "falsification": "dies if Annex D.3 is shown not to record the Hangul replacement (the mailing-list quotation reproduces it verbatim)"
+    }
+   },
+   "score": 4.5,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-01T13:45:49+00:00",
+   "leap": {
+    "prior_state": "ASCII plus vendor and national code pages (Latin-1, Shift-JIS, GB) with mutually incompatible assignments - and, for the standard itself after 1993, a merged Unicode/10646 repertoire (Version 1.1) whose Hangul sets were enumerated subsets and whose code space was a single 16-bit plane.",
+    "jump": "The Unicode Standard, Version 2.0 (1996): the universal repertoire synchronized with the ISO/IEC 10646-1 amendments - 38,885 characters, the surrogate mechanism reserving the space beyond the Basic Multilingual Plane, and the Hangul block replaced wholesale by the algorithmic 11,172-syllable set of KS C 5601-1992 via Amendment 5 - the repertoire ECMA-262 defines its String type over.",
+    "date": 1996
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove KS C 5601-1992 and Version 2.0's Hangul block has no source: the 11,172 algorithmic syllables are this standard's Johab set, taken wholesale - a consumed artefact named in the parent's production record (its own Annex D.3) passes. The routing runs through Amendment 5's ballot as a process, but the ballot is the adoption instrument, not an intermediary artefact that transformed the set - the set arrived unchanged, which is what 'adopted wholesale' means. Admission is SCOPED to the Hangul block, the parent's largest single change; it claims nothing about the rest of the repertoire.",
+    "mediator": null,
+    "evidence": "Whistler (2015); Unicode 2.0 Annex D.3 as quoted in the mailing-list archive (grounding_s160/grounding_exp330.md)."
    }
   }
  ],
@@ -485315,6 +485605,286 @@
       ],
       "member_names": [
        "Sun CG3 color frame buffer (1988)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "the-unicode-standard-version-2-0-1996-1996": {
+   "raw_candidates": [
+    {
+     "name": "ISO/IEC 10646-1:1993, Universal Multiple-Octet Coded Character Set (UCS)",
+     "year": 1993,
+     "domain": "language standards",
+     "lens": "L7",
+     "causal_claim": "The merged twin standard whose amendments the parent synchronizes with: Appendix C of the Unicode core spec records that the 1991 merger 'merged their combined repertoire into a single numerical character encoding', that ISO/IEC 10646-1:1993 and Unicode 1.1 are 'precisely the same' in encoded characters, and that 'Versions 2.0, 2.1, and 3.0 successively added more characters, matching a series of amendments to ISO/IEC 10646-1' - the timeline entry for 1996 reads 'Unicode 2.0: Synchronized with 10646 amendments'. The parent's largest single change (the Hangul realignment) was Amendment 5 to 10646-1:1993, balloted in ISO and adopted by Unicode to stay in synch. Filed as the synchronization-source case: the question priced is whether the standard whose amendments a version expressly matches is its ancestor or merely its twin.",
+     "source_title": "Unicode Consortium, The Unicode Standard 17.0.0 core specification, Appendix C (Relationship to ISO/IEC 10646) - read in full this session (grounding_s160/grounding_exp330.md)",
+     "source_url": "https://www.unicode.org/versions/Unicode17.0.0/core-spec/appendix-c/",
+     "type": "other",
+     "definition": "ISO/IEC 10646-1:1993: the ISO universal coded character set (UCS) - the merged counterpart of Unicode after the 1991 synchronization agreement, maintained code-for-code identical with the Unicode repertoire, with new characters entering through its amendment ballots."
+    },
+    {
+     "name": "KS C 5601-1992 (Johab encoding)",
+     "year": 1992,
+     "domain": "language standards",
+     "lens": "L8",
+     "causal_claim": "The consumed source of the parent's largest block: Whistler's account records that 'The Unicode 2.0 set of 11,172 was known as the Johab set from KS C 5601-1992 - an algorithmically designed replacement of the earlier sets from Korean standards, designed to cover all modern syllables algorithmically, by putting all the combinations of initial, medial and final jamos in a defined alphabetical order'; balloted as Amendment 5 to ISO/IEC 10646-1:1993, 'Unicode adopted the change wholesale into the documentation and data files for Unicode 2.0'. Filed as the wholesale-consumption case: the question priced is whether a national standard's complete algorithmic set, taken wholesale into a version, is that version's enabler (scoped to the Hangul block).",
+     "source_title": "Whistler, account of the Version 1 / Version 2 Hangul sets (Unicode mailing list, 2015) + the Unicode 2.0 Annex D.3 change record as quoted on the Unicode mailing list (grounding_s160/grounding_exp330.md)",
+     "source_url": "https://corp.unicode.org/pipermail/unicode/2015-June/002038.html",
+     "type": "other",
+     "definition": "KS C 5601-1992: the Korean national coded character set standard whose 'Johab' (combination-type) encoding enumerates all 11,172 modern Hangul syllables algorithmically from initial/medial/final jamo combinations."
+    },
+    {
+     "name": "The Unicode Standard, Version 1.1 (1993)",
+     "year": 1993,
+     "domain": "language standards",
+     "lens": "L19",
+     "causal_claim": "The parent's own prior edition: Version 1.1 (June 1993) is the merged-merger edition (matching ISO/IEC 10646-1:1993) from which 2.0's Annex D.3 expressly reckons its changes ('Changes from Unicode 1.1 to Unicode 2.0'). Filed as the own-version case: the question priced is whether a standard's immediately prior edition is its ancestor or its own record (compare the Fisher specifications subsumption at exp-328 and TAGGIT's scoping at exp-327).",
+     "source_title": "Unicode Consortium, The Unicode Standard 17.0.0 core specification, Appendix C (Relationship to ISO/IEC 10646) - read in full this session (grounding_s160/grounding_exp330.md)",
+     "source_url": "https://www.unicode.org/versions/Unicode17.0.0/core-spec/appendix-c/",
+     "type": "other",
+     "definition": "The Unicode Standard, Version 1.1 (1993): the edition of Unicode revised to match ISO/IEC 10646-1:1993 exactly, completing the Unicode/10646 merger, with 34,168 characters."
+    },
+    {
+     "name": "Becker, Unicode 88 (1988)",
+     "year": 1988,
+     "domain": "language standards",
+     "lens": "L19",
+     "causal_claim": "The founding proposal: Joe Becker's August 1988 draft for an 'international/multilingual text character encoding system, tentatively called Unicode' - the 16-bit universal scheme, the name, and the 'begin at 0 and add the next character' architecture from which the whole standard descends. Filed as the founding-document case for THIS version: its route to Version 2.0 runs through Versions 1.0 and 1.1, the editions that embody it - if the chain is mediated, the cited final link is Version 1.1.",
+     "source_title": "Becker, 'Unicode 88' (1988), with the Unicode Consortium's Early Years history (grounding_s160/grounding_exp330.md)",
+     "source_url": "http://www.unicode.org/history/earlyyears.html",
+     "type": "paper",
+     "definition": "Joseph D. Becker, 'Unicode 88' (August 1988): the draft proposal for a 16-bit universal character encoding - the founding document of the Unicode project, written at Xerox with Lee Collins and Mark Davis."
+    },
+    {
+     "name": "Xerox Character Code Standard (XCCS, 1982)",
+     "year": 1982,
+     "domain": "language standards",
+     "lens": "L2",
+     "causal_claim": "The founding proposal's own source: Becker records that 'Unicode arose as the result of eight years of working experience with XCCS', Xerox's internal multilingual character code standard maintained since 1982, whose proved features Unicode retains and whose differences from Unicode were the Fenwick/Opstad pure-16-bit and Collins Han-unification proposals. Filed as the deep-source case for this version: its route to 2.0 runs XCCS -> Unicode 88 -> Versions 1.0/1.1 -> 2.0, mediated by the cited final link, Version 1.1.",
+     "source_title": "Becker, 'Unicode 88', retrospective note (grounding_s160/grounding_exp330.md)",
+     "source_url": "https://en.wikipedia.org/wiki/Unicode_Transformation_Format",
+     "type": "other",
+     "definition": "The Xerox Character Code Standard (XCCS, maintained from 1982): Xerox's internal multilingual character encoding - a variable/compressed multilingual code whose eight years of operational experience Becker's Unicode proposal was built on."
+    },
+    {
+     "name": "ASCII (1967)",
+     "year": 1967,
+     "domain": "language standards",
+     "lens": "L13",
+     "causal_claim": "The substrate the whole Unicode line presupposes: the 7-bit American Standard Code whose repertoire occupies Unicode's first 128 code points identically, and whose single-script limits are the parent's stored prior state ('ASCII plus vendor and national code pages'). Filed as the framework case: framework presupposition fails - ASCII is what every candidate in this space is built over, and 2.0's leap (the synchronized post-merger repertoire, surrogates, the Hangul realignment) consumes nothing from it that 1.0 had not already consumed.",
+     "source_title": "Standard record of ASCII (ASA X3.4-1967) and the parent's stored prior state (grounding_s160/grounding_exp330.md)",
+     "source_url": "https://www.unicode.org/versions/Unicode17.0.0/core-spec/appendix-c/",
+     "type": "other",
+     "definition": "ASCII (American Standard Code for Information Interchange, first published 1963, revised 1967): the 7-bit, 128-character code for Latin letters, digits and control characters - the base encoding of Anglo-American computing."
+    },
+    {
+     "name": "ISO 8859-1 (Latin-1, 1987)",
+     "year": 1987,
+     "domain": "language standards",
+     "lens": "L13",
+     "causal_claim": "The strongest form of the code-page world the parent replaces: ISO's 8-bit single-byte standard for Western European languages, whose repertoire Unicode's Latin-1 Supplement block mirrors at U+0080-U+00FF. Filed as the prior-state case: a defined-against contemporary is the stored prior state's best artefact, not an enabler of the 1996 version's specific changes (merger synchronization, surrogates, Hangul) - its repertoire relation runs to Version 1.0, not to 2.0.",
+     "source_title": "Standard record of ISO/IEC 8859-1:1987 + the parent's stored prior state (grounding_s160/grounding_exp330.md)",
+     "source_url": "https://www.unicode.org/versions/Unicode17.0.0/core-spec/appendix-c/",
+     "type": "other",
+     "definition": "ISO 8859-1 (Latin-1, 1987): ISO's 8-bit coded character set for Western European languages - the most successful of the single-byte code pages Unicode was designed to transcend."
+    },
+    {
+     "name": "UTF-8 (Thompson & Pike, 1992)",
+     "year": 1992,
+     "domain": "language standards",
+     "lens": "L7",
+     "causal_claim": "The encoding form that carried Unicode to the Unix/Internet world: Thompson and Pike's variable-length encoding (designed September 1992, presented at USENIX January 1993), self-synchronizing and ASCII-transparent. Filed as the encoding-form case: the question priced is whether an encoding OF the repertoire is an enabler of a repertoire VERSION - Version 2.0's own architectural addition in this space is the surrogate mechanism (its UTF-16 side), and UTF-8 encodes whatever repertoire the standard defines without supplying any of it.",
+     "source_title": "Standard record of UTF-8 (FSS-UTF, 1992; USENIX 1993) (grounding_s160/grounding_exp330.md)",
+     "source_url": "https://en.wikipedia.org/wiki/Unicode_Transformation_Format",
+     "type": "method",
+     "definition": "UTF-8 (Thompson & Pike, 1992): the variable-length (1-4 byte) encoding of the Unicode repertoire, designed at Bell Labs for Plan 9 - ASCII-transparent, self-synchronizing, and later the dominant encoding of the web."
+    }
+   ],
+   "resolution": {
+    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+    "distinct": [
+     {
+      "cand_id": "iso-iec-10646-1-1993-universal-multiple-octet-coded-characte-1993",
+      "candidate": {
+       "name": "ISO/IEC 10646-1:1993, Universal Multiple-Octet Coded Character Set (UCS)",
+       "year": 1993,
+       "domain": "language standards",
+       "lens": "L7",
+       "causal_claim": "The merged twin standard whose amendments the parent synchronizes with: Appendix C of the Unicode core spec records that the 1991 merger 'merged their combined repertoire into a single numerical character encoding', that ISO/IEC 10646-1:1993 and Unicode 1.1 are 'precisely the same' in encoded characters, and that 'Versions 2.0, 2.1, and 3.0 successively added more characters, matching a series of amendments to ISO/IEC 10646-1' - the timeline entry for 1996 reads 'Unicode 2.0: Synchronized with 10646 amendments'. The parent's largest single change (the Hangul realignment) was Amendment 5 to 10646-1:1993, balloted in ISO and adopted by Unicode to stay in synch. Filed as the synchronization-source case: the question priced is whether the standard whose amendments a version expressly matches is its ancestor or merely its twin.",
+       "source_title": "Unicode Consortium, The Unicode Standard 17.0.0 core specification, Appendix C (Relationship to ISO/IEC 10646) - read in full this session (grounding_s160/grounding_exp330.md)",
+       "source_url": "https://www.unicode.org/versions/Unicode17.0.0/core-spec/appendix-c/",
+       "type": "other",
+       "definition": "ISO/IEC 10646-1:1993: the ISO universal coded character set (UCS) - the merged counterpart of Unicode after the 1991 synchronization agreement, maintained code-for-code identical with the Unicode repertoire, with new characters entering through its amendment ballots."
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "ISO/IEC 10646-1:1993, Universal Multiple-Octet Coded Character Set (UCS)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "ks-c-5601-1992-johab-encoding-1992",
+      "candidate": {
+       "name": "KS C 5601-1992 (Johab encoding)",
+       "year": 1992,
+       "domain": "language standards",
+       "lens": "L8",
+       "causal_claim": "The consumed source of the parent's largest block: Whistler's account records that 'The Unicode 2.0 set of 11,172 was known as the Johab set from KS C 5601-1992 - an algorithmically designed replacement of the earlier sets from Korean standards, designed to cover all modern syllables algorithmically, by putting all the combinations of initial, medial and final jamos in a defined alphabetical order'; balloted as Amendment 5 to ISO/IEC 10646-1:1993, 'Unicode adopted the change wholesale into the documentation and data files for Unicode 2.0'. Filed as the wholesale-consumption case: the question priced is whether a national standard's complete algorithmic set, taken wholesale into a version, is that version's enabler (scoped to the Hangul block).",
+       "source_title": "Whistler, account of the Version 1 / Version 2 Hangul sets (Unicode mailing list, 2015) + the Unicode 2.0 Annex D.3 change record as quoted on the Unicode mailing list (grounding_s160/grounding_exp330.md)",
+       "source_url": "https://corp.unicode.org/pipermail/unicode/2015-June/002038.html",
+       "type": "other",
+       "definition": "KS C 5601-1992: the Korean national coded character set standard whose 'Johab' (combination-type) encoding enumerates all 11,172 modern Hangul syllables algorithmically from initial/medial/final jamo combinations."
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "KS C 5601-1992 (Johab encoding)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "the-unicode-standard-version-1-1-1993-1993",
+      "candidate": {
+       "name": "The Unicode Standard, Version 1.1 (1993)",
+       "year": 1993,
+       "domain": "language standards",
+       "lens": "L19",
+       "causal_claim": "The parent's own prior edition: Version 1.1 (June 1993) is the merged-merger edition (matching ISO/IEC 10646-1:1993) from which 2.0's Annex D.3 expressly reckons its changes ('Changes from Unicode 1.1 to Unicode 2.0'). Filed as the own-version case: the question priced is whether a standard's immediately prior edition is its ancestor or its own record (compare the Fisher specifications subsumption at exp-328 and TAGGIT's scoping at exp-327).",
+       "source_title": "Unicode Consortium, The Unicode Standard 17.0.0 core specification, Appendix C (Relationship to ISO/IEC 10646) - read in full this session (grounding_s160/grounding_exp330.md)",
+       "source_url": "https://www.unicode.org/versions/Unicode17.0.0/core-spec/appendix-c/",
+       "type": "other",
+       "definition": "The Unicode Standard, Version 1.1 (1993): the edition of Unicode revised to match ISO/IEC 10646-1:1993 exactly, completing the Unicode/10646 merger, with 34,168 characters."
+      },
+      "members": [
+       2
+      ],
+      "member_names": [
+       "The Unicode Standard, Version 1.1 (1993)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "becker-unicode-88-1988-1988",
+      "candidate": {
+       "name": "Becker, Unicode 88 (1988)",
+       "year": 1988,
+       "domain": "language standards",
+       "lens": "L19",
+       "causal_claim": "The founding proposal: Joe Becker's August 1988 draft for an 'international/multilingual text character encoding system, tentatively called Unicode' - the 16-bit universal scheme, the name, and the 'begin at 0 and add the next character' architecture from which the whole standard descends. Filed as the founding-document case for THIS version: its route to Version 2.0 runs through Versions 1.0 and 1.1, the editions that embody it - if the chain is mediated, the cited final link is Version 1.1.",
+       "source_title": "Becker, 'Unicode 88' (1988), with the Unicode Consortium's Early Years history (grounding_s160/grounding_exp330.md)",
+       "source_url": "http://www.unicode.org/history/earlyyears.html",
+       "type": "paper",
+       "definition": "Joseph D. Becker, 'Unicode 88' (August 1988): the draft proposal for a 16-bit universal character encoding - the founding document of the Unicode project, written at Xerox with Lee Collins and Mark Davis."
+      },
+      "members": [
+       3
+      ],
+      "member_names": [
+       "Becker, Unicode 88 (1988)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "xerox-character-code-standard-xccs-1982-1982",
+      "candidate": {
+       "name": "Xerox Character Code Standard (XCCS, 1982)",
+       "year": 1982,
+       "domain": "language standards",
+       "lens": "L2",
+       "causal_claim": "The founding proposal's own source: Becker records that 'Unicode arose as the result of eight years of working experience with XCCS', Xerox's internal multilingual character code standard maintained since 1982, whose proved features Unicode retains and whose differences from Unicode were the Fenwick/Opstad pure-16-bit and Collins Han-unification proposals. Filed as the deep-source case for this version: its route to 2.0 runs XCCS -> Unicode 88 -> Versions 1.0/1.1 -> 2.0, mediated by the cited final link, Version 1.1.",
+       "source_title": "Becker, 'Unicode 88', retrospective note (grounding_s160/grounding_exp330.md)",
+       "source_url": "https://en.wikipedia.org/wiki/Unicode_Transformation_Format",
+       "type": "other",
+       "definition": "The Xerox Character Code Standard (XCCS, maintained from 1982): Xerox's internal multilingual character encoding - a variable/compressed multilingual code whose eight years of operational experience Becker's Unicode proposal was built on."
+      },
+      "members": [
+       4
+      ],
+      "member_names": [
+       "Xerox Character Code Standard (XCCS, 1982)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "ascii-1967-1967",
+      "candidate": {
+       "name": "ASCII (1967)",
+       "year": 1967,
+       "domain": "language standards",
+       "lens": "L13",
+       "causal_claim": "The substrate the whole Unicode line presupposes: the 7-bit American Standard Code whose repertoire occupies Unicode's first 128 code points identically, and whose single-script limits are the parent's stored prior state ('ASCII plus vendor and national code pages'). Filed as the framework case: framework presupposition fails - ASCII is what every candidate in this space is built over, and 2.0's leap (the synchronized post-merger repertoire, surrogates, the Hangul realignment) consumes nothing from it that 1.0 had not already consumed.",
+       "source_title": "Standard record of ASCII (ASA X3.4-1967) and the parent's stored prior state (grounding_s160/grounding_exp330.md)",
+       "source_url": "https://www.unicode.org/versions/Unicode17.0.0/core-spec/appendix-c/",
+       "type": "other",
+       "definition": "ASCII (American Standard Code for Information Interchange, first published 1963, revised 1967): the 7-bit, 128-character code for Latin letters, digits and control characters - the base encoding of Anglo-American computing."
+      },
+      "members": [
+       5
+      ],
+      "member_names": [
+       "ASCII (1967)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "iso-8859-1-latin-1-1987-1987",
+      "candidate": {
+       "name": "ISO 8859-1 (Latin-1, 1987)",
+       "year": 1987,
+       "domain": "language standards",
+       "lens": "L13",
+       "causal_claim": "The strongest form of the code-page world the parent replaces: ISO's 8-bit single-byte standard for Western European languages, whose repertoire Unicode's Latin-1 Supplement block mirrors at U+0080-U+00FF. Filed as the prior-state case: a defined-against contemporary is the stored prior state's best artefact, not an enabler of the 1996 version's specific changes (merger synchronization, surrogates, Hangul) - its repertoire relation runs to Version 1.0, not to 2.0.",
+       "source_title": "Standard record of ISO/IEC 8859-1:1987 + the parent's stored prior state (grounding_s160/grounding_exp330.md)",
+       "source_url": "https://www.unicode.org/versions/Unicode17.0.0/core-spec/appendix-c/",
+       "type": "other",
+       "definition": "ISO 8859-1 (Latin-1, 1987): ISO's 8-bit coded character set for Western European languages - the most successful of the single-byte code pages Unicode was designed to transcend."
+      },
+      "members": [
+       6
+      ],
+      "member_names": [
+       "ISO 8859-1 (Latin-1, 1987)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "utf-8-thompson-pike-1992-1992",
+      "candidate": {
+       "name": "UTF-8 (Thompson & Pike, 1992)",
+       "year": 1992,
+       "domain": "language standards",
+       "lens": "L7",
+       "causal_claim": "The encoding form that carried Unicode to the Unix/Internet world: Thompson and Pike's variable-length encoding (designed September 1992, presented at USENIX January 1993), self-synchronizing and ASCII-transparent. Filed as the encoding-form case: the question priced is whether an encoding OF the repertoire is an enabler of a repertoire VERSION - Version 2.0's own architectural addition in this space is the surrogate mechanism (its UTF-16 side), and UTF-8 encodes whatever repertoire the standard defines without supplying any of it.",
+       "source_title": "Standard record of UTF-8 (FSS-UTF, 1992; USENIX 1993) (grounding_s160/grounding_exp330.md)",
+       "source_url": "https://en.wikipedia.org/wiki/Unicode_Transformation_Format",
+       "type": "method",
+       "definition": "UTF-8 (Thompson & Pike, 1992): the variable-length (1-4 byte) encoding of the Unicode repertoire, designed at Bell Labs for Plan 9 - ASCII-transparent, self-synchronizing, and later the dominant encoding of the web."
+      },
+      "members": [
+       7
+      ],
+      "member_names": [
+       "UTF-8 (Thompson & Pike, 1992)"
       ],
       "matched_node_id": null,
       "pending_judge": false
