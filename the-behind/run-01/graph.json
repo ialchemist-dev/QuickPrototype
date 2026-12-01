@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-01T09:17:27+00:00",
-  "expansions_done": 285,
-  "raw_candidates_seen": 10102,
+  "updated_at": "2026-12-01T09:20:41+00:00",
+  "expansions_done": 286,
+  "raw_candidates_seen": 10112,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -41976,6 +41976,42 @@
     "name": "Winkler, discovery of germanium (1886)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-01T09:17:21+00:00"
+   },
+   {
+    "parent_id": "tmg-mcclure-1965-1965",
+    "name": "META II (Schorre, 1964)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T09:20:39+00:00"
+   },
+   {
+    "parent_id": "tmg-mcclure-1965-1965",
+    "name": "Brooker & Morris, the Compiler Compiler (Atlas, 1963)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T09:20:39+00:00"
+   },
+   {
+    "parent_id": "tmg-mcclure-1965-1965",
+    "name": "Chomsky, hierarchy of formal grammars (1956)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T09:20:39+00:00"
+   },
+   {
+    "parent_id": "tmg-mcclure-1965-1965",
+    "name": "Grau, recursive processes and ALGOL translation (1961)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T09:20:39+00:00"
+   },
+   {
+    "parent_id": "tmg-mcclure-1965-1965",
+    "name": "PL/I (IBM, 1964)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T09:20:39+00:00"
+   },
+   {
+    "parent_id": "tmg-mcclure-1965-1965",
+    "name": "IBM 7094 / GE-635 macro porting chain (the TMG implementations, 1963)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-01T09:20:39+00:00"
    }
   ]
  },
@@ -44490,6 +44526,10 @@
     {
      "title": "McCarthy, 'Definition of new data types in ALGOL X', ALGOL Bulletin No. 18 (Oct 1964), AB18.3.12, pp.45-46",
      "url": "https://archive.computerhistory.org/resources/text/algol/algol_bulletin/A18/A18P45.GIF"
+    },
+    {
+     "title": "Report on the Algorithmic Language ALGOL 60 (Naur et al., 1960); Schorre, META II a syntax-oriented compiler writing language, Proc. 1964 19th ACM National Conference",
+     "url": "https://en.wikipedia.org/wiki/ALGOL_60"
     }
    ],
    "verification": {
@@ -51942,7 +51982,7 @@
    "prior_state": "Compilers hand-written one at a time in assembler or general languages; on the PDP-7, only Thompson's own assembler existed.",
    "status": "provisional",
    "depth": 11,
-   "expanded": false,
+   "expanded": true,
    "priority": 5.0,
    "sources": [
     {
@@ -54636,6 +54676,35 @@
    },
    "merged_into": null,
    "created_at": "2026-12-01T09:17:21+00:00"
+  },
+  "irons-a-syntax-directed-compiler-for-algol-60-1961-1961": {
+   "id": "irons-a-syntax-directed-compiler-for-algol-60-1961-1961",
+   "name": "Irons, a syntax-directed compiler for ALGOL 60 (1961)",
+   "aliases": [],
+   "year": 1961,
+   "domain": "compiler construction",
+   "type": "method",
+   "definition": "Edgar Irons's 1961 syntax-directed compiler for ALGOL 60: a translator driven by formal rules stating both the syntax and the semantics of the source language - the founding artefact of syntax-directed compilation.",
+   "bottleneck": "Before Irons (1961), a compiler mixed the definition of its language into its parsing code, because no one had separated the language's formal definition from the translation algorithm.",
+   "leap": "Irons's 1961 syntax-directed compiler for ALGOL 60: a translator driven by formal rules stating both the syntax and the semantics of the source language - the founding artefact of syntax-directed compilation, recognised by the ACM as a landmark paper.",
+   "prior_state": "Each compiler was a bespoke program; changing the language meant rewriting the translator.",
+   "status": "provisional",
+   "depth": 12,
+   "expanded": false,
+   "priority": 4.0,
+   "sources": [
+    {
+     "title": "Irons, A Syntax Directed Compiler for ALGOL 60, Communications of the ACM 4(1) (Jan 1961)",
+     "url": "https://dl.acm.org/doi/10.1145/366062.366083"
+    }
+   ],
+   "verification": {
+    "outcome": "provisional",
+    "notes": "Admitted at exp-286 (TMG, McClure, 1965), grade 4.0. Channel: the method the parent's own title names - McClure's 1965 paper is 'TMG - A Syntax-Directed Compiler' (Proc. ACM 20th National Conference), and syntax-directed compilation is Irons's 1961 founding artefact (CACM 4(1), Jan 1961; recognised by the ACM in 1982 as a landmark publication): the first compiler driven directly by formal rules stating both the syntax and the semantics of the source language, separating the language's definition from the translation algorithm. TMG is that method generalised from one language's compiler into a compiler-writing language. Documentary pricing: the parent's own title; Schorre's META II paper (1964, read this session) organising the era's history around the 1963 Working Group on Syntax-Directed Compilers and expressly distinguishing its method from Irons's - which confirms Irons's method as the named reference point of the 1963-65 compiler-compiler moment. Mediation attack via ALGOL 60/BNF run and failed: BNF supplies the notation's shape, but a definitional grammar alone compiles nothing; the step to a grammar that drives translation with semantic actions is Irons's, and the two admissions at this expansion price different strata (notation at the ALGOL 60 LINK edge, method here), neither mediating the other. Q3 priced PARTIAL in the verdicts, and the grade is 4.0 for exactly this reason: WART - no document in the record names a direct McClure<-Irons transmission, and rival executions of the method existed by 1964 (META II, rejected at this expansion as a documented parallel). The admission rests on the parent's own title carrying the method's name, the method's founding paper in the open literature four years prior, and the era's own history (Schorre) treating Irons's method as the reference point - a named-method channel, stated with its gap per the standing evidence discipline. REOPENING SHAPE: a document showing McClure's 'syntax-directed' usage deriving from a different, named source, or TMG's rule form predating 1961 in McClure's own earlier work, would reopen this edge. The judge pair at this expansion (Irons candidate vs the ALGOL 60 node) was decided DIFFERENT on the record: the compiler is a distinct artefact from the language it compiled.",
+    "at": "2026-12-01T09:20:41+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-01T09:20:39+00:00"
   }
  },
  "edges": [
@@ -109198,6 +109267,200 @@
     "counterfactual": "Remove the 1940 silicon finding and its type framework, and the parent cannot be stated: its stock is 'n-type, about 10 ohm-cm', its patent converts p-type to n-type, and its leap text names the group-III/V identification as the development. Mediation attack via Scaff run and failed on identity: Scaff is not an intermediate artefact between the finding and the parent - he is co-author of BOTH (with Ohl in 1940; with Theuerer in 1944), a person-carried channel documented in the record, not a mediating milestone. ANCESTOR-MODIFIED: the finding is consumed generalised - a silicon observation becomes the specification framework for a germanium production material.",
     "mediator": null,
     "evidence": "Documentary pricing: Shockley 1976 (the designations, the group-III/V methods, and the Scaff & Theuerer compensation patent in one passage); the ETHW Ohl record (Ohl and Scaff named the two types); the parent's own patent written in the type vocabulary."
+   }
+  },
+  {
+   "predecessor_id": "algol-60-1960",
+   "successor_id": "tmg-mcclure-1965-1965",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "TMG's form IS an executable BNF grammar: its recognition rules are productions in the Backus-Naur line, with translation actions attached - remove the BNF notation and a 'syntax-directed compiler' has no syntax to be directed by. Schorre's META II paper states the shared form for the sibling system: syntax equations 'resembling Backus normal form', 'similar to the meta language of the ALGOL 60 report'.",
+     "source": "McClure, TMG - A Syntax-Directed Compiler, Proc. ACM 20th Natl Conf. (1965); Schorre, META II (1964); Irons, CACM 4(1) (1961); Sammet 1969 p.636 via FOLDOC; HOPL TMG entry (grounding_s138)",
+     "falsification": "this pass dies if TMG's 1965 notation is shown to be a non-grammatical formalism unrelated to BNF (its papers and the HOPL/Sammet descriptions present it as a grammar)"
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "BNF was generative for the whole compiler-compiler moment: it made 'write the grammar, get the compiler' a thinkable programme - Irons, META II and TMG are its three documented executions.",
+     "source": "McClure, TMG - A Syntax-Directed Compiler, Proc. ACM 20th Natl Conf. (1965); Schorre, META II (1964); Irons, CACM 4(1) (1961); Sammet 1969 p.636 via FOLDOC; HOPL TMG entry (grounding_s138)",
+     "falsification": "this pass dies if the compiler-compilers are shown to predate or ignore the BNF form (all three are 1961-65 and grammar-shaped)"
+    },
+    "Q3": {
+     "verdict": "partial",
+     "evidence": "Priced partial: a grammar notation could in principle have come from another formalisation (Chomsky's, or the diagram methods of Glennie and Conway), so BNF was not logically unique; what is priced is the documented form TMG actually uses.",
+     "source": "McClure, TMG - A Syntax-Directed Compiler, Proc. ACM 20th Natl Conf. (1965); Schorre, META II (1964); Irons, CACM 4(1) (1961); Sammet 1969 p.636 via FOLDOC; HOPL TMG entry (grounding_s138)",
+     "falsification": ""
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "The notation collapsed the cost of stating a language's syntax - an economy TMG inherits and mechanises.",
+     "source": "McClure, TMG - A Syntax-Directed Compiler, Proc. ACM 20th Natl Conf. (1965); Schorre, META II (1964); Irons, CACM 4(1) (1961); Sammet 1969 p.636 via FOLDOC; HOPL TMG entry (grounding_s138)",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "The grammar-as-program model - a language IS its production rules, executable - is the deep model TMG's users think in.",
+     "source": "McClure, TMG - A Syntax-Directed Compiler, Proc. ACM 20th Natl Conf. (1965); Schorre, META II (1964); Irons, CACM 4(1) (1961); Sammet 1969 p.636 via FOLDOC; HOPL TMG entry (grounding_s138)",
+     "falsification": "this pass dies if TMG programs are shown to be ordinary procedural code with grammars as comments (the descriptions present the grammar as the program)"
+    },
+    "Q7": {
+     "verdict": "pass",
+     "evidence": "BNF is the interface every later compiler tool consumes: a TMG program is written against it without re-deriving it.",
+     "source": "McClure, TMG - A Syntax-Directed Compiler, Proc. ACM 20th Natl Conf. (1965); Schorre, META II (1964); Irons, CACM 4(1) (1961); Sammet 1969 p.636 via FOLDOC; HOPL TMG entry (grounding_s138)",
+     "falsification": "this pass dies if TMG is shown to define its own incompatible grammar notation from scratch (it is described as BNF-line)"
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "BNF's reach is all of language definition; through this parent, the compiler-compiler line specifically.",
+     "source": "McClure, TMG - A Syntax-Directed Compiler, Proc. ACM 20th Natl Conf. (1965); Schorre, META II (1964); Irons, CACM 4(1) (1961); Sammet 1969 p.636 via FOLDOC; HOPL TMG entry (grounding_s138)",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "The 1960 notation was itself a leap, priced here only for the channel consumed.",
+     "source": "McClure, TMG - A Syntax-Directed Compiler, Proc. ACM 20th Natl Conf. (1965); Schorre, META II (1964); Irons, CACM 4(1) (1961); Sammet 1969 p.636 via FOLDOC; HOPL TMG entry (grounding_s138)",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "partial",
+     "evidence": "The trunk: the BNF grammar descends through TMG to the parser-generator tradition.",
+     "source": "McClure, TMG - A Syntax-Directed Compiler, Proc. ACM 20th Natl Conf. (1965); Schorre, META II (1964); Irons, CACM 4(1) (1961); Sammet 1969 p.636 via FOLDOC; HOPL TMG entry (grounding_s138)",
+     "falsification": ""
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "BNF permanently changed what a syntax IS - from prose to an executable artefact - the reset TMG exploits.",
+     "source": "McClure, TMG - A Syntax-Directed Compiler, Proc. ACM 20th Natl Conf. (1965); Schorre, META II (1964); Irons, CACM 4(1) (1961); Sammet 1969 p.636 via FOLDOC; HOPL TMG entry (grounding_s138)",
+     "falsification": ""
+    }
+   },
+   "score": 4.5,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-01T09:20:39+00:00",
+   "leap": {
+    "prior_state": "Compilers hand-written one at a time in assembler or general languages; on the PDP-7, only Thompson's own assembler existed.",
+    "jump": "McClure's TMG (1965) made compiler-writing a programmable notation - top-down recursive descent mixing grammar with action - and McIlroy's PDP-7 implementation of it became Unix's first higher-level language: the documented trigger for B's creation and the tool its first compiler was written in.",
+    "date": 1965
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove BNF and TMG, as stored, is undefined: a top-down compiler whose program is a grammar has no notation to be written in. Mediation attack via Irons run and failed: Irons's compiler is one EXECUTION of the BNF idea for one language; TMG consumes the notation itself (any language's grammar can be a TMG program), and Irons is admitted at this same expansion for the distinct method channel - the two filings price different strata (notation vs method), not a chain. ANCESTOR-MODIFIED: a notation for DEFINING languages becomes a notation for COMPILING them - the grammar is executed, with actions attached.",
+    "mediator": null,
+    "evidence": "Documentary pricing: the ALGOL 60 Report's form; Schorre 1964 on the sibling system's identical resemblance; Sammet/HOPL descriptions of TMG as a grammar-driven recursive-descent system. LINK admission to the existing algol-60-1960 node; the edge is scoped to the BNF-notation channel, and the node's stored lexical-scoping identity (its Lisp-line edge) is untouched by it."
+   }
+  },
+  {
+   "predecessor_id": "irons-a-syntax-directed-compiler-for-algol-60-1961-1961",
+   "successor_id": "tmg-mcclure-1965-1965",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "The parent's own title carries the method: 'TMG - A Syntax-Directed Compiler' (Proc. ACM 1965). What TMG adds to 1961 is generality (a LANGUAGE for writing such compilers), but the impossibility flipped in the parent - compiler-writing as a notation rather than a craft - is Irons's separation of definition from translation, mechanised. Remove the syntax-directed method and TMG is a macro assembler with delusions.",
+     "source": "McClure, TMG - A Syntax-Directed Compiler, Proc. ACM 20th Natl Conf. (1965); Schorre, META II (1964); Irons, CACM 4(1) (1961); Sammet 1969 p.636 via FOLDOC; HOPL TMG entry (grounding_s138)",
+     "falsification": "this pass dies if McClure's 1965 paper is shown to use 'syntax-directed' in a sense unrelated to Irons's method (the term has one technical meaning in the 1961-65 literature, Irons's)"
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "The method was generative for the entire compiler-compiler moment: META II's paper organises its own history around the 1963 Working Group on Syntax-Directed Compilers, and TMG is the moment's third documented system - the method is what they share.",
+     "source": "McClure, TMG - A Syntax-Directed Compiler, Proc. ACM 20th Natl Conf. (1965); Schorre, META II (1964); Irons, CACM 4(1) (1961); Sammet 1969 p.636 via FOLDOC; HOPL TMG entry (grounding_s138)",
+     "falsification": "this pass dies if TMG is shown to belong to a different, non-syntax-directed tradition (its title forbids the reading)"
+    },
+    "Q3": {
+     "verdict": "partial",
+     "evidence": "Priced partial, and the reason the grade is 4.0 not higher: no document in the record names a direct McClure<-Irons transmission, and rival executions of the method existed by 1964 (META II), so the method was not strictly McClure's only route to the idea. What is priced is the named method in the open literature, four years prior, under the parent's own title.",
+     "source": "McClure, TMG - A Syntax-Directed Compiler, Proc. ACM 20th Natl Conf. (1965); Schorre, META II (1964); Irons, CACM 4(1) (1961); Sammet 1969 p.636 via FOLDOC; HOPL TMG entry (grounding_s138)",
+     "falsification": ""
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "The method collapsed compiler-construction cost conceptually before TMG collapsed it practically.",
+     "source": "McClure, TMG - A Syntax-Directed Compiler, Proc. ACM 20th Natl Conf. (1965); Schorre, META II (1964); Irons, CACM 4(1) (1961); Sammet 1969 p.636 via FOLDOC; HOPL TMG entry (grounding_s138)",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "Syntax-directed translation - recognition rules carrying semantic actions - IS TMG's design model, rule for rule.",
+     "source": "McClure, TMG - A Syntax-Directed Compiler, Proc. ACM 20th Natl Conf. (1965); Schorre, META II (1964); Irons, CACM 4(1) (1961); Sammet 1969 p.636 via FOLDOC; HOPL TMG entry (grounding_s138)",
+     "falsification": "this pass dies if TMG's actions are shown to be an unrelated mechanism bolted onto a parser (the descriptions present grammar+action as one rule form)"
+    },
+    "Q7": {
+     "verdict": "partial",
+     "evidence": "The method is an interface in the design sense: TMG's users write definitions against it.",
+     "source": "McClure, TMG - A Syntax-Directed Compiler, Proc. ACM 20th Natl Conf. (1965); Schorre, META II (1964); Irons, CACM 4(1) (1961); Sammet 1969 p.636 via FOLDOC; HOPL TMG entry (grounding_s138)",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "The method's reach is compiler construction generally; through this parent, the Unix line specifically.",
+     "source": "McClure, TMG - A Syntax-Directed Compiler, Proc. ACM 20th Natl Conf. (1965); Schorre, META II (1964); Irons, CACM 4(1) (1961); Sammet 1969 p.636 via FOLDOC; HOPL TMG entry (grounding_s138)",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "pass",
+     "evidence": "Irons's separation was itself a leap - the first compiler driven by a formal language definition - priced here for the channel consumed.",
+     "source": "McClure, TMG - A Syntax-Directed Compiler, Proc. ACM 20th Natl Conf. (1965); Schorre, META II (1964); Irons, CACM 4(1) (1961); Sammet 1969 p.636 via FOLDOC; HOPL TMG entry (grounding_s138)",
+     "falsification": "this pass dies if an earlier syntax-directed compiler is documented (the ACM landmark citation and the histories name Irons's as the first)"
+    },
+    "Q10": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "partial",
+     "evidence": "The method descends through TMG to the parser-generator tradition's self-understanding.",
+     "source": "McClure, TMG - A Syntax-Directed Compiler, Proc. ACM 20th Natl Conf. (1965); Schorre, META II (1964); Irons, CACM 4(1) (1961); Sammet 1969 p.636 via FOLDOC; HOPL TMG entry (grounding_s138)",
+     "falsification": ""
+    },
+    "Q12": {
+     "verdict": "fail",
+     "evidence": "",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 4.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-01T09:20:39+00:00",
+   "leap": {
+    "prior_state": "Compilers hand-written one at a time in assembler or general languages; on the PDP-7, only Thompson's own assembler existed.",
+    "jump": "McClure's TMG (1965) made compiler-writing a programmable notation - top-down recursive descent mixing grammar with action - and McIlroy's PDP-7 implementation of it became Unix's first higher-level language: the documented trigger for B's creation and the tool its first compiler was written in.",
+    "date": 1965
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove the syntax-directed method and the parent's title is unintelligible and its rule form (grammar productions carrying translation actions) has no source in the record: the method is the parent's stated kind. Mediation attack via ALGOL 60/BNF run and failed: BNF supplies the notation's SHAPE, but a BNF grammar alone compiles nothing - the step from a definitional grammar to a grammar that DRIVES translation with semantic actions is Irons's, and it is that step TMG generalises; the two admissions price different strata and neither mediates the other. The transmission variance (no named McClure<-Irons document) is priced at Q3 and recorded as a wart in the verification record, with a reopening shape.",
+    "mediator": null,
+    "evidence": "Documentary pricing: the parent's own title (McClure 1965); Irons 1961 as the method's founding artefact (ACM landmark); Schorre 1964's history placing the method at the centre of the 1963-65 compiler-compiler moment."
    }
   }
  ],
@@ -459013,6 +459276,403 @@
     "prefiltered": []
    },
    "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "tmg-mcclure-1965-1965": {
+   "raw_candidates": [
+    {
+     "name": "ALGOL 60",
+     "year": 1960,
+     "domain": "computer science",
+     "lens": "L1",
+     "causal_claim": "The notation the parent is written in: TMG's recognition rules are a grammar in the Backus-Naur line the ALGOL 60 Revised Report (Naur et al., 1960) introduced - the same resemblance Schorre's META II paper states for its own equations ('resembling Backus normal form... similar to the meta language of the ALGOL 60 report'). A syntax-directed compiler is, in its form, an executable BNF grammar with actions; remove BNF and TMG's notation has no shape. Filed under its existing graph name so resolution links the existing node.",
+     "source_title": "Report on the Algorithmic Language ALGOL 60 (Naur et al., 1960); Schorre, META II a syntax-oriented compiler writing language, Proc. 1964 19th ACM National Conference",
+     "source_url": "https://en.wikipedia.org/wiki/ALGOL_60",
+     "type": "language",
+     "definition": "The algorithmic language of the 1960 Revised Report (Naur et al.), whose Backus-Naur Form made a programming language's syntax a formal, machine-usable grammar for the first time."
+    },
+    {
+     "name": "Irons, a syntax-directed compiler for ALGOL 60 (1961)",
+     "year": 1961,
+     "domain": "compiler construction",
+     "lens": "L1",
+     "causal_claim": "The method the parent's own title names: McClure's 1965 paper is 'TMG - A Syntax-Directed Compiler', and syntax-directed compilation is Irons's 1961 founding artefact - the first compiler driven directly by formal rules defining both the syntax and the semantics of the language, separating the language's definition from the translation algorithm. TMG is that method generalised into a compiler-writing language. Filed as the named-method case: the channel is the method itself, in the open literature from 1961, carried by its founding paper.",
+     "source_title": "Irons, A Syntax Directed Compiler for ALGOL 60, Communications of the ACM 4(1) (Jan 1961)",
+     "source_url": "https://dl.acm.org/doi/10.1145/366062.366083",
+     "type": "method",
+     "definition": "Edgar Irons's 1961 syntax-directed compiler for ALGOL 60: a translator driven by formal rules stating both the syntax and the semantics of the source language - the founding artefact of syntax-directed compilation."
+    },
+    {
+     "name": "META II (Schorre, 1964)",
+     "year": 1964,
+     "domain": "compiler construction",
+     "lens": "L6",
+     "causal_claim": "The incumbent/parallel compiler-compiler: Schorre's META II (1963-64) is a syntax-oriented compiler-writing language, self-hosting, from the Los Angeles SIGPLAN Working Group on Syntax-Directed Compilers (Schmidt, Metcalf, Schorre, 1963 Denver papers). Filed as the parallel case, expected most contestable negative: META II's own paper documents a sibling method ('entirely different from the one used by Irons'), and no document routes McClure's TMG through META II - the two are independent members of the same 1963-65 compiler-compiler moment.",
+     "source_title": "Schorre, META II a syntax-oriented compiler writing language, Proc. 1964 19th ACM National Conference",
+     "source_url": "https://en.wikipedia.org/wiki/META_II",
+     "type": "method",
+     "definition": "Dewey Val Schorre's META II (1964): a syntax-oriented compiler-writing language whose syntax equations, resembling Backus normal form with embedded output instructions, compile compilers - the first documented metacompiler."
+    },
+    {
+     "name": "Brooker & Morris, the Compiler Compiler (Atlas, 1963)",
+     "year": 1963,
+     "domain": "compiler construction",
+     "lens": "L6",
+     "causal_claim": "The other documented compiler-compiler of the moment: Brooker, MacCallum, Morris and Rohl's Atlas Compiler Compiler (1963) wrote compilers from formal language descriptions in Manchester. Filed as the parallel case: Morris later used TMG itself to write the EPL compiler (a person-overlap with the parent's own career, downstream), but no document makes the Atlas system an input to McClure's design.",
+     "source_title": "Brooker, MacCallum, Morris & Rohl, The Compiler Compiler, Annual Review in Automatic Programming 3 (1963)",
+     "source_url": "https://en.wikipedia.org/wiki/Compiler-compiler",
+     "type": "method",
+     "definition": "The Atlas Compiler Compiler (Brooker, MacCallum, Morris & Rohl, 1963): a Manchester system for writing compilers from formal descriptions of source and target languages - with TMG and META II, one of the three documented compiler-compilers of 1963-65."
+    },
+    {
+     "name": "Chomsky, hierarchy of formal grammars (1956)",
+     "year": 1956,
+     "domain": "mathematics",
+     "lens": "L3",
+     "causal_claim": "The framework everything in this pool presupposes: Chomsky's 1956/59 grammar hierarchy made context-free syntax a mathematical object; META II's paper traces the whole method 'back to the mathematical study of natural languages, as described by Chomsky'. Filed as the framework case: TMG presupposes the context-free picture; it does not consume Chomsky's hierarchy as a mechanism (framework presupposition pricing).",
+     "source_title": "Chomsky, Three models for the description of language (1956); On certain formal properties of grammars (1959)",
+     "source_url": "https://en.wikipedia.org/wiki/Chomsky_hierarchy",
+     "type": "theory",
+     "definition": "Noam Chomsky's hierarchy of formal grammars (1956-59): the classification of languages by grammar type that made context-free syntax - the kind BNF writes and TMG executes - a mathematical object."
+    },
+    {
+     "name": "Grau, recursive processes and ALGOL translation (1961)",
+     "year": 1961,
+     "domain": "compiler construction",
+     "lens": "L3",
+     "causal_claim": "An early description of recursive procedures in translation, from the same January 1961 CACM ALGOL issue as Irons's paper: TMG is a recursive-descent system, and recursive translation is its technique's family. Filed as the generic-technique case: no document routes McClure through Grau's paper specifically; recursive descent is the answer's technique-shape, described by several hands at once.",
+     "source_title": "Grau, Recursive Processes and ALGOL Translation, Communications of the ACM 4(1) (1961)",
+     "source_url": "https://en.wikipedia.org/wiki/Recursive_descent_parser",
+     "type": "method",
+     "definition": "A. A. Grau's 1961 account of recursive processes in ALGOL translation - an early published description of the recursive-descent technique that TMG's recognition scheme embodies."
+    },
+    {
+     "name": "PL/I (IBM, 1964)",
+     "year": 1964,
+     "domain": "computer science",
+     "lens": "L12",
+     "causal_claim": "The demand arena's flagship language: PL/I's scale is what made compiler-writing cost a first-order problem on the GE-635/Multics side, where TMG was in fact used (by McIlroy and Morris) to write the EPL compiler. Filed as the demand-arena case: PL/I registers the problem the parent answers; the consumption runs the other way (TMG was used ON PL/I's early compiler), which is the parent's career, not its ancestry.",
+     "source_title": "IBM PL/I (1964), as recorded in FOLDOC, TMG (from Sammet 1969, p.636); TMG, HOPL: Online Historical Encyclopaedia of Programming Languages",
+     "source_url": "https://en.wikipedia.org/wiki/PL/I",
+     "type": "language",
+     "definition": "IBM's PL/I (1964): the large unified scientific/commercial language whose early Multics compiler (EPL) was written in TMG - the demand-side artefact of the parent's own best-documented application."
+    },
+    {
+     "name": "IBM 7094 / GE-635 macro porting chain (the TMG implementations, 1963)",
+     "year": 1963,
+     "domain": "computer science",
+     "lens": "L9",
+     "causal_claim": "The machine line the parent travelled: FOLDOC records TMG 'was macroed from the IBM 1604 to the IBM 709 to the IBM 7094 to the GE-635'. Filed as the compute-carrier case: the porting chain is the parent's own implementation history (own-substance/career), not an enabler artefact - no single machine in the chain is documented as shaping TMG's design.",
+     "source_title": "FOLDOC, TMG (from Sammet 1969, p.636)",
+     "source_url": "http://foldoc.org/TMG",
+     "type": "machine",
+     "definition": "The succession of machines TMG was macro-ported across in 1963-65 (IBM 1604, 709, 7094, GE-635) - the parent's own implementation career, ending at the GE-635 where it wrote the EPL compiler."
+    },
+    {
+     "name": "Knuth, on the translation of languages from left to right (1965)",
+     "year": 1965,
+     "domain": "compiler construction",
+     "lens": "L3",
+     "causal_claim": "Filed deliberately as the same-year case: Knuth's LR(k) paper is 1965, the parent's own year, so resolve's year bound should drop it; the drop is to be logged and the paper never re-dated. Substantively it is also the rival bottom-up tradition, not TMG's top-down channel.",
+     "source_title": "Knuth, On the Translation of Languages from Left to Right, Information and Control 8 (1965)",
+     "source_url": "https://en.wikipedia.org/wiki/LR_parser",
+     "type": "theory",
+     "definition": "Donald Knuth's 1965 LR(k) theory: the bottom-up parsing method published in the parent's own year - a same-year contemporary, not a precursor."
+    },
+    {
+     "name": "Sammet, Programming Languages: History and Fundamentals (1969)",
+     "year": 1969,
+     "domain": "computer science",
+     "lens": "L20",
+     "causal_claim": "Filed as the direction check on the scout's own main source: Sammet's 1969 survey is where the standard TMG description (FOLDOC's) comes from, but it POSTDATES the 1965 parent, so resolve's year bound should drop it; logged, never re-dated. A source's date is not the artefact's date.",
+     "source_title": "Sammet, Programming Languages: History and Fundamentals (1969), p.636",
+     "source_url": "http://foldoc.org/TMG",
+     "type": "theory",
+     "definition": "Jean Sammet's 1969 survey of programming languages - the standard secondary source for TMG's description, published four years after the parent itself."
+    }
+   ],
+   "resolution": {
+    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+    "distinct": [
+     {
+      "cand_id": "algol-60-1960",
+      "candidate": {
+       "name": "ALGOL 60",
+       "year": 1960,
+       "domain": "computer science",
+       "lens": "L1",
+       "causal_claim": "The notation the parent is written in: TMG's recognition rules are a grammar in the Backus-Naur line the ALGOL 60 Revised Report (Naur et al., 1960) introduced - the same resemblance Schorre's META II paper states for its own equations ('resembling Backus normal form... similar to the meta language of the ALGOL 60 report'). A syntax-directed compiler is, in its form, an executable BNF grammar with actions; remove BNF and TMG's notation has no shape. Filed under its existing graph name so resolution links the existing node.",
+       "source_title": "Report on the Algorithmic Language ALGOL 60 (Naur et al., 1960); Schorre, META II a syntax-oriented compiler writing language, Proc. 1964 19th ACM National Conference",
+       "source_url": "https://en.wikipedia.org/wiki/ALGOL_60",
+       "type": "language",
+       "definition": "The algorithmic language of the 1960 Revised Report (Naur et al.), whose Backus-Naur Form made a programming language's syntax a formal, machine-usable grammar for the first time."
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "ALGOL 60"
+      ],
+      "matched_node_id": "algol-60-1960",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "irons-a-syntax-directed-compiler-for-algol-60-1961-1961",
+      "candidate": {
+       "name": "Irons, a syntax-directed compiler for ALGOL 60 (1961)",
+       "year": 1961,
+       "domain": "compiler construction",
+       "lens": "L1",
+       "causal_claim": "The method the parent's own title names: McClure's 1965 paper is 'TMG - A Syntax-Directed Compiler', and syntax-directed compilation is Irons's 1961 founding artefact - the first compiler driven directly by formal rules defining both the syntax and the semantics of the language, separating the language's definition from the translation algorithm. TMG is that method generalised into a compiler-writing language. Filed as the named-method case: the channel is the method itself, in the open literature from 1961, carried by its founding paper.",
+       "source_title": "Irons, A Syntax Directed Compiler for ALGOL 60, Communications of the ACM 4(1) (Jan 1961)",
+       "source_url": "https://dl.acm.org/doi/10.1145/366062.366083",
+       "type": "method",
+       "definition": "Edgar Irons's 1961 syntax-directed compiler for ALGOL 60: a translator driven by formal rules stating both the syntax and the semantics of the source language - the founding artefact of syntax-directed compilation."
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "Irons, a syntax-directed compiler for ALGOL 60 (1961)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "meta-ii-schorre-1964-1964",
+      "candidate": {
+       "name": "META II (Schorre, 1964)",
+       "year": 1964,
+       "domain": "compiler construction",
+       "lens": "L6",
+       "causal_claim": "The incumbent/parallel compiler-compiler: Schorre's META II (1963-64) is a syntax-oriented compiler-writing language, self-hosting, from the Los Angeles SIGPLAN Working Group on Syntax-Directed Compilers (Schmidt, Metcalf, Schorre, 1963 Denver papers). Filed as the parallel case, expected most contestable negative: META II's own paper documents a sibling method ('entirely different from the one used by Irons'), and no document routes McClure's TMG through META II - the two are independent members of the same 1963-65 compiler-compiler moment.",
+       "source_title": "Schorre, META II a syntax-oriented compiler writing language, Proc. 1964 19th ACM National Conference",
+       "source_url": "https://en.wikipedia.org/wiki/META_II",
+       "type": "method",
+       "definition": "Dewey Val Schorre's META II (1964): a syntax-oriented compiler-writing language whose syntax equations, resembling Backus normal form with embedded output instructions, compile compilers - the first documented metacompiler."
+      },
+      "members": [
+       2
+      ],
+      "member_names": [
+       "META II (Schorre, 1964)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "brooker-morris-the-compiler-compiler-atlas-1963-1963",
+      "candidate": {
+       "name": "Brooker & Morris, the Compiler Compiler (Atlas, 1963)",
+       "year": 1963,
+       "domain": "compiler construction",
+       "lens": "L6",
+       "causal_claim": "The other documented compiler-compiler of the moment: Brooker, MacCallum, Morris and Rohl's Atlas Compiler Compiler (1963) wrote compilers from formal language descriptions in Manchester. Filed as the parallel case: Morris later used TMG itself to write the EPL compiler (a person-overlap with the parent's own career, downstream), but no document makes the Atlas system an input to McClure's design.",
+       "source_title": "Brooker, MacCallum, Morris & Rohl, The Compiler Compiler, Annual Review in Automatic Programming 3 (1963)",
+       "source_url": "https://en.wikipedia.org/wiki/Compiler-compiler",
+       "type": "method",
+       "definition": "The Atlas Compiler Compiler (Brooker, MacCallum, Morris & Rohl, 1963): a Manchester system for writing compilers from formal descriptions of source and target languages - with TMG and META II, one of the three documented compiler-compilers of 1963-65."
+      },
+      "members": [
+       3
+      ],
+      "member_names": [
+       "Brooker & Morris, the Compiler Compiler (Atlas, 1963)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "chomsky-hierarchy-of-formal-grammars-1956-1956",
+      "candidate": {
+       "name": "Chomsky, hierarchy of formal grammars (1956)",
+       "year": 1956,
+       "domain": "mathematics",
+       "lens": "L3",
+       "causal_claim": "The framework everything in this pool presupposes: Chomsky's 1956/59 grammar hierarchy made context-free syntax a mathematical object; META II's paper traces the whole method 'back to the mathematical study of natural languages, as described by Chomsky'. Filed as the framework case: TMG presupposes the context-free picture; it does not consume Chomsky's hierarchy as a mechanism (framework presupposition pricing).",
+       "source_title": "Chomsky, Three models for the description of language (1956); On certain formal properties of grammars (1959)",
+       "source_url": "https://en.wikipedia.org/wiki/Chomsky_hierarchy",
+       "type": "theory",
+       "definition": "Noam Chomsky's hierarchy of formal grammars (1956-59): the classification of languages by grammar type that made context-free syntax - the kind BNF writes and TMG executes - a mathematical object."
+      },
+      "members": [
+       4
+      ],
+      "member_names": [
+       "Chomsky, hierarchy of formal grammars (1956)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "grau-recursive-processes-and-algol-translation-1961-1961",
+      "candidate": {
+       "name": "Grau, recursive processes and ALGOL translation (1961)",
+       "year": 1961,
+       "domain": "compiler construction",
+       "lens": "L3",
+       "causal_claim": "An early description of recursive procedures in translation, from the same January 1961 CACM ALGOL issue as Irons's paper: TMG is a recursive-descent system, and recursive translation is its technique's family. Filed as the generic-technique case: no document routes McClure through Grau's paper specifically; recursive descent is the answer's technique-shape, described by several hands at once.",
+       "source_title": "Grau, Recursive Processes and ALGOL Translation, Communications of the ACM 4(1) (1961)",
+       "source_url": "https://en.wikipedia.org/wiki/Recursive_descent_parser",
+       "type": "method",
+       "definition": "A. A. Grau's 1961 account of recursive processes in ALGOL translation - an early published description of the recursive-descent technique that TMG's recognition scheme embodies."
+      },
+      "members": [
+       5
+      ],
+      "member_names": [
+       "Grau, recursive processes and ALGOL translation (1961)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "pl-i-ibm-1964-1964",
+      "candidate": {
+       "name": "PL/I (IBM, 1964)",
+       "year": 1964,
+       "domain": "computer science",
+       "lens": "L12",
+       "causal_claim": "The demand arena's flagship language: PL/I's scale is what made compiler-writing cost a first-order problem on the GE-635/Multics side, where TMG was in fact used (by McIlroy and Morris) to write the EPL compiler. Filed as the demand-arena case: PL/I registers the problem the parent answers; the consumption runs the other way (TMG was used ON PL/I's early compiler), which is the parent's career, not its ancestry.",
+       "source_title": "IBM PL/I (1964), as recorded in FOLDOC, TMG (from Sammet 1969, p.636); TMG, HOPL: Online Historical Encyclopaedia of Programming Languages",
+       "source_url": "https://en.wikipedia.org/wiki/PL/I",
+       "type": "language",
+       "definition": "IBM's PL/I (1964): the large unified scientific/commercial language whose early Multics compiler (EPL) was written in TMG - the demand-side artefact of the parent's own best-documented application."
+      },
+      "members": [
+       6
+      ],
+      "member_names": [
+       "PL/I (IBM, 1964)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "ibm-7094-ge-635-macro-porting-chain-the-tmg-implementations-1963",
+      "candidate": {
+       "name": "IBM 7094 / GE-635 macro porting chain (the TMG implementations, 1963)",
+       "year": 1963,
+       "domain": "computer science",
+       "lens": "L9",
+       "causal_claim": "The machine line the parent travelled: FOLDOC records TMG 'was macroed from the IBM 1604 to the IBM 709 to the IBM 7094 to the GE-635'. Filed as the compute-carrier case: the porting chain is the parent's own implementation history (own-substance/career), not an enabler artefact - no single machine in the chain is documented as shaping TMG's design.",
+       "source_title": "FOLDOC, TMG (from Sammet 1969, p.636)",
+       "source_url": "http://foldoc.org/TMG",
+       "type": "machine",
+       "definition": "The succession of machines TMG was macro-ported across in 1963-65 (IBM 1604, 709, 7094, GE-635) - the parent's own implementation career, ending at the GE-635 where it wrote the EPL compiler."
+      },
+      "members": [
+       7
+      ],
+      "member_names": [
+       "IBM 7094 / GE-635 macro porting chain (the TMG implementations, 1963)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [
+     {
+      "pair_id": "cand-node:1:algol-60-1960",
+      "kind": "cand-node",
+      "a": {
+       "cand_index": 1,
+       "card": {
+        "name": "Irons, a syntax-directed compiler for ALGOL 60 (1961)",
+        "aliases": [],
+        "year": 1961,
+        "domain": "compiler construction",
+        "type": "method",
+        "definition": "Edgar Irons's 1961 syntax-directed compiler for ALGOL 60: a translator driven by formal rules stating both the syntax and the semantics of the source language - the founding artefact of syntax-directed compilation.",
+        "wikidata": null
+       }
+      },
+      "b": {
+       "node_id": "algol-60-1960",
+       "card": {
+        "name": "ALGOL 60",
+        "aliases": [
+         "ALGOL 60 (1960)"
+        ],
+        "year": 1960,
+        "domain": "programming languages",
+        "type": "method",
+        "definition": "The algorithmic language of the 1960 Revised Report (Naur et al.), whose block structure made lexical scoping the discipline of an implemented language - the example from which, per the record, Sussman imported lexical scoping into Lisp.",
+        "wikidata": null
+       }
+      },
+      "similarity": 0.5916,
+      "note": "gray-zone band 0.80-0.92; adjudicate SAME / DIFFERENT / SUBTYPE"
+     }
+    ],
+    "auto_merges": [],
+    "dropped": [
+     {
+      "candidate": {
+       "name": "Knuth, on the translation of languages from left to right (1965)",
+       "year": 1965,
+       "domain": "compiler construction",
+       "lens": "L3",
+       "causal_claim": "Filed deliberately as the same-year case: Knuth's LR(k) paper is 1965, the parent's own year, so resolve's year bound should drop it; the drop is to be logged and the paper never re-dated. Substantively it is also the rival bottom-up tradition, not TMG's top-down channel.",
+       "source_title": "Knuth, On the Translation of Languages from Left to Right, Information and Control 8 (1965)",
+       "source_url": "https://en.wikipedia.org/wiki/LR_parser",
+       "type": "theory",
+       "definition": "Donald Knuth's 1965 LR(k) theory: the bottom-up parsing method published in the parent's own year - a same-year contemporary, not a precursor."
+      },
+      "reason": "dated on/after parent year 1965"
+     },
+     {
+      "candidate": {
+       "name": "Sammet, Programming Languages: History and Fundamentals (1969)",
+       "year": 1969,
+       "domain": "computer science",
+       "lens": "L20",
+       "causal_claim": "Filed as the direction check on the scout's own main source: Sammet's 1969 survey is where the standard TMG description (FOLDOC's) comes from, but it POSTDATES the 1965 parent, so resolve's year bound should drop it; logged, never re-dated. A source's date is not the artefact's date.",
+       "source_title": "Sammet, Programming Languages: History and Fundamentals (1969), p.636",
+       "source_url": "http://foldoc.org/TMG",
+       "type": "theory",
+       "definition": "Jean Sammet's 1969 survey of programming languages - the standard secondary source for TMG's description, published four years after the parent itself."
+      },
+      "reason": "dated on/after parent year 1965"
+     }
+    ],
+    "prefiltered": []
+   },
+   "judge_queue": [
+    {
+     "pair_id": "cand-node:1:algol-60-1960",
+     "kind": "cand-node",
+     "a": {
+      "cand_index": 1,
+      "card": {
+       "name": "Irons, a syntax-directed compiler for ALGOL 60 (1961)",
+       "aliases": [],
+       "year": 1961,
+       "domain": "compiler construction",
+       "type": "method",
+       "definition": "Edgar Irons's 1961 syntax-directed compiler for ALGOL 60: a translator driven by formal rules stating both the syntax and the semantics of the source language - the founding artefact of syntax-directed compilation.",
+       "wikidata": null
+      }
+     },
+     "b": {
+      "node_id": "algol-60-1960",
+      "card": {
+       "name": "ALGOL 60",
+       "aliases": [
+        "ALGOL 60 (1960)"
+       ],
+       "year": 1960,
+       "domain": "programming languages",
+       "type": "method",
+       "definition": "The algorithmic language of the 1960 Revised Report (Naur et al.), whose block structure made lexical scoping the discipline of an implemented language - the example from which, per the record, Sussman imported lexical scoping into Lisp.",
+       "wikidata": null
+      }
+     },
+     "similarity": 0.5916,
+     "note": "gray-zone band 0.80-0.92; adjudicate SAME / DIFFERENT / SUBTYPE"
+    }
+   ],
    "judgments_applied": true,
    "stage": "evaluated"
   }
