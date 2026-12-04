@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T14:05:44+00:00",
-  "expansions_done": 626,
-  "raw_candidates_seen": 12055,
+  "updated_at": "2026-12-04T14:07:32+00:00",
+  "expansions_done": 627,
+  "raw_candidates_seen": 12056,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -51714,6 +51714,12 @@
     "name": "Multics (1965)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T14:05:44+00:00"
+   },
+   {
+    "parent_id": "jis-c-6220-1969-1969",
+    "name": "ASCII (ASA X3.4, 1963)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T14:07:32+00:00"
    }
   ]
  },
@@ -66110,7 +66116,7 @@
    "prior_state": "JIS C 0803 6-bit teleprinter codes and vendor practice.",
    "status": "provisional",
    "depth": 11,
-   "expanded": false,
+   "expanded": true,
    "priority": 3.5,
    "sources": [
     {
@@ -577626,6 +577632,57 @@
        "Multics (1965)"
       ],
       "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "jis-c-6220-1969-1969": {
+   "raw_candidates": [
+    {
+     "name": "ASCII (ASA X3.4, 1963)",
+     "year": 1963,
+     "domain": "character encoding",
+     "lens": "L5",
+     "type": "standard",
+     "definition": "ASCII (1963): the 7-bit coded character set whose invariant core and national-variant frame JIS C 6220's Roman half instantiates for Japan.",
+     "causal_claim": "The base code localised, priced on its merits: JIS C 6220's first half is the Japanese ISO 646 variant, and ISO 646 is ASCII internationalised - the dependence is structural and total for the Roman half (layout, controls, invariant repertoire). Against a pass, the import pricing (exp-519/548): the Japanese standard's substance is the localisation and the extension (national-use reassignments, the katakana second half - the very thing that makes it JAPAN's first coded character set), which ASCII does not contain. The base supplies the frame; the national standard supplies the country. Partial. The candidate carries the live node's exact name and id, read directly from the graph this expansion. (The ISO 646 node itself is dated 1972 in-graph - after the parent - so the variant relation is filed through ASCII, its documented source; no re-dating attempted.)",
+     "source_title": "The base code localised: ASCII (ASA X3.4, 1963) - the 7-bit code whose repertoire and layout the ISO 646 national-variant system (of which JIS C 6220's first half is the Japanese instance) adapts: the invariant core (Latin letters, digits, controls) carried entire, the national-use positions reassigned (yen for backslash in the Japanese variant), and the second half extended with half-width katakana - the American standard supplying the frame the Japanese standard localises and extends within three years of ASCII's revision",
+     "source_url": "https://dl.acm.org/doi/10.1145/363707.363722",
+     "link_existing_id": "ascii-asa-x3-4-1963-1963"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "ascii-asa-x3-4-1963-1963",
+      "candidate": {
+       "name": "ASCII (ASA X3.4, 1963)",
+       "year": 1963,
+       "domain": "character encoding",
+       "lens": "L5",
+       "type": "standard",
+       "definition": "ASCII (1963): the 7-bit coded character set whose invariant core and national-variant frame JIS C 6220's Roman half instantiates for Japan.",
+       "causal_claim": "The base code localised, priced on its merits: JIS C 6220's first half is the Japanese ISO 646 variant, and ISO 646 is ASCII internationalised - the dependence is structural and total for the Roman half (layout, controls, invariant repertoire). Against a pass, the import pricing (exp-519/548): the Japanese standard's substance is the localisation and the extension (national-use reassignments, the katakana second half - the very thing that makes it JAPAN's first coded character set), which ASCII does not contain. The base supplies the frame; the national standard supplies the country. Partial. The candidate carries the live node's exact name and id, read directly from the graph this expansion. (The ISO 646 node itself is dated 1972 in-graph - after the parent - so the variant relation is filed through ASCII, its documented source; no re-dating attempted.)",
+       "source_title": "The base code localised: ASCII (ASA X3.4, 1963) - the 7-bit code whose repertoire and layout the ISO 646 national-variant system (of which JIS C 6220's first half is the Japanese instance) adapts: the invariant core (Latin letters, digits, controls) carried entire, the national-use positions reassigned (yen for backslash in the Japanese variant), and the second half extended with half-width katakana - the American standard supplying the frame the Japanese standard localises and extends within three years of ASCII's revision",
+       "source_url": "https://dl.acm.org/doi/10.1145/363707.363722",
+       "link_existing_id": "ascii-asa-x3-4-1963-1963"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "ASCII (ASA X3.4, 1963)"
+      ],
+      "matched_node_id": "ascii-asa-x3-4-1963-1963",
       "pending_judge": false
      }
     ],
