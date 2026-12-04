@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T10:16:27+00:00",
-  "expansions_done": 509,
-  "raw_candidates_seen": 11936,
+  "updated_at": "2026-12-04T10:18:01+00:00",
+  "expansions_done": 510,
+  "raw_candidates_seen": 11938,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -51066,6 +51066,12 @@
     "name": "Baliani's siphon observation and letter to Galileo (1630)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T10:16:27+00:00"
+   },
+   {
+    "parent_id": "instructgpt-2022",
+    "name": "Large-scale pretraining (GPT-3)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T10:18:01+00:00"
    }
   ]
  },
@@ -51454,7 +51460,7 @@
    "prior_state": "GPT-3 deployments relied on prompt engineering; outputs frequently ignored the instruction's intent.",
    "status": "provisional",
    "depth": 1,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.0,
    "sources": [
     {
@@ -51757,6 +51763,10 @@
     {
      "title": "Learning to summarize from human feedback",
      "url": "https://huggingface.co/datasets/rl-llm-wiki/knowledge-base/raw/477a540765a74eec24ad16c7c4f139a3481fb2f3/sources/arxiv-2009.01325.md"
+    },
+    {
+     "title": "The method's descent, documented in the InstructGPT paper itself (Ouyang et al., 2022): the pipeline - supervised fine-tuning on demonstrations, a reward model trained on human rankings of outputs, and PPO optimisation against the reward model - is the pipeline of Stiennon et al.'s 'Learning to summarize from human feedback' (2020), OpenAI's summarisation work, which the InstructGPT paper takes as its methodological foundation and generalises from one task (summaries) to instruction-following in general, with overlapping personnel and the same labelling apparatus",
+     "url": "https://arxiv.org/abs/2203.02155"
     }
    ],
    "verification": {
@@ -152983,6 +152993,103 @@
     "counterfactual": "The thing redesigned: the plate is the jar with its form changed for one purpose - dissection - by the jar's own analyst, and its mechanism is the jar's mechanism unchanged (charge stored in coated glass, the coatings the jar's coatings flattened). The plate's doctrine (the charge resides in the glass) is not a new device's spec but a discovery about the jar, made by rebuilding the jar inspectably; remove the jar and the plate has neither mechanism nor question. The exp-500 consumption shape at device level, distinguished from the exp-492 foil shape in the census and held here: Franklin does not build elsewhere and re-mean an exhibit - he builds the exhibit, opened. Direct descent, declared in the Letters.",
     "mediator": null,
     "evidence": "Franklin's 1749 letters (the charged jar dissected - water poured out, coatings removed, the charge found in the glass); the plate as that experiment's device form."
+   }
+  },
+  {
+   "predecessor_id": "learning-to-summarize-from-human-feedback-stiennon-et-al-2020",
+   "successor_id": "instructgpt-2022",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "Stiennon made RLHF a demonstrated pipeline - the capability InstructGPT is an application of, stage for stage.",
+     "source": "Ouyang et al., InstructGPT (2022), methods (the pipeline as Stiennon et al.'s, generalised); Stiennon et al. (2020)",
+     "falsification": "Defeated if InstructGPT's pipeline is shown to differ in substance from Stiennon's (e.g. a different RL algorithm or reward construction as its core) - the paper's own methods section, which follows the summarisation recipe, is the standing evidence against it."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked alignment-as-training - InstructGPT is the generalisation the 2020 result invited, from the same laboratory.",
+     "source": "Ouyang et al., InstructGPT (2022), methods (the pipeline as Stiennon et al.'s, generalised); Stiennon et al. (2020)",
+     "falsification": "Defeated if the InstructGPT team is shown to have developed the pipeline independently of the summarisation work - the overlapping authorship and citations stand against it."
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary in the mechanism sense: the parent node's identity is the pipeline's demonstration at instruction scale; remove the pipeline and no InstructGPT exists, only GPT-3 with prompts.",
+     "source": "Ouyang et al., InstructGPT (2022), methods (the pipeline as Stiennon et al.'s, generalised); Stiennon et al. (2020)",
+     "falsification": "Defeated if a parallel RLHF pipeline (e.g. an independent lab's) is shown to be InstructGPT's actual template."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "The pipeline cut alignment costs relative to scale (the 1.3B-beats-175B comparison), transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "partial",
+     "evidence": "The OpenAI paper register is the shared one - same lab, same venues.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "partial",
+     "evidence": "The three-stage architecture is shared in form, stage for stage - priced here.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q7": {
+     "verdict": "fail",
+     "evidence": "No interface in the systems sense.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "Stiennon's reach was the alignment era's, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "Its human-evaluation protocol became the standard InstructGPT's claims are checked by.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced pure scaling as the lab's quality strategy.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "partial",
+     "evidence": "The alignment line's link at this parent (toward the modern agent) is the RLHF pipeline itself - inherited, then generalised.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "RLHF never left the field's centre after 2020.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 4.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T10:18:01+00:00",
+   "leap": {
+    "prior_state": "GPT-3 deployments relied on prompt engineering; outputs frequently ignored the instruction's intent.",
+    "jump": "InstructGPT (Mar 2022) was the first system whose smaller aligned model beat its 100x larger base model on human preference - the steering discontinuity, demonstrated.",
+    "date": 2022
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "The method consumed whole: InstructGPT's three stages are Stiennon's three stages (demonstration fine-tune, ranking-trained reward model, PPO against it), the paper presents them as the summarisation pipeline generalised, and the personnel and labelling apparatus carry over. Remove Stiennon and InstructGPT has no method - only a base model and a wish; the counterfactual is the bottleneck's own (alignment unoperationalised). This is the exp-473 shape: the child's mechanism IS the parent's construction, applied to a wider class - generalisation of a consumed method, as BCJR's recursion was consumed by the turbo loop. Direct descent, documented by the child's own methods section.",
+    "mediator": null,
+    "evidence": "The InstructGPT paper's methods (the pipeline's stages and their provenance); Stiennon et al. (2020) as the pipeline's first full run."
    }
   }
  ],
@@ -569822,6 +569929,92 @@
        "Baliani's siphon observation and letter to Galileo (1630)"
       ],
       "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "instructgpt-2022": {
+   "raw_candidates": [
+    {
+     "name": "Learning to summarize from human feedback (Stiennon et al.)",
+     "year": 2020,
+     "domain": "machine learning",
+     "lens": "L5",
+     "type": "method",
+     "definition": "Stiennon et al. (2020): RLHF demonstrated end-to-end for summarisation - human rankings training a reward model, PPO fine-tuning a language model against it, the aligned summaries beating far larger models and reference summaries on human judgment.",
+     "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. PASS expected, priced on its merits: InstructGPT's pipeline IS this paper's pipeline, taken over stage by stage (demonstrations, rankings, reward model, PPO) and generalised from summaries to instructions - the exp-473 shape (the method consumed as the child's mechanism), with the child's own paper as the channel document. The generalisation (task to instruction-following) is InstructGPT's contribution, stated against the method it inherits, exactly as a leap is stated against its parent.",
+     "source_title": "The method's descent, documented in the InstructGPT paper itself (Ouyang et al., 2022): the pipeline - supervised fine-tuning on demonstrations, a reward model trained on human rankings of outputs, and PPO optimisation against the reward model - is the pipeline of Stiennon et al.'s 'Learning to summarize from human feedback' (2020), OpenAI's summarisation work, which the InstructGPT paper takes as its methodological foundation and generalises from one task (summaries) to instruction-following in general, with overlapping personnel and the same labelling apparatus",
+     "source_url": "https://arxiv.org/abs/2203.02155",
+     "link_existing_id": "learning-to-summarize-from-human-feedback-stiennon-et-al-2020"
+    },
+    {
+     "name": "Large-scale pretraining (GPT-3)",
+     "year": 2020,
+     "domain": "machine learning",
+     "lens": "L2",
+     "type": "system",
+     "definition": "GPT-3 (2020): the 175B-parameter pretrained language model - few-shot capability from scale, the base model InstructGPT fine-tunes.",
+     "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. The substrate, priced on its merits: the aligned models are GPT-3 fine-tuned, so the dependence is material and total - but the parent node's leap is the steering pipeline, and the base is what gets steered; any sufficiently capable base would serve (the paper's own comparisons treat the base as the control condition). A control condition is not the treatment's parent: partial, the exp-490 solver shape in model dress.",
+     "source_title": "The substrate, from the same paper: InstructGPT's models are GPT-3 (Brown et al., 2020) fine-tuned - the 175B base and its smaller siblings supply the capability the pipeline steers; the paper's headline comparison (labelers preferring the 1.3B aligned model to the 175B base) is a claim about the pipeline's effect ON the base, the base itself being the era's standard large model, in this graph the large-scale-pretraining node",
+     "source_url": "https://arxiv.org/abs/2005.14165",
+     "link_existing_id": "large-scale-pretraining-gpt-3-2020"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "learning-to-summarize-from-human-feedback-stiennon-et-al-2020",
+      "candidate": {
+       "name": "Learning to summarize from human feedback (Stiennon et al.)",
+       "year": 2020,
+       "domain": "machine learning",
+       "lens": "L5",
+       "type": "method",
+       "definition": "Stiennon et al. (2020): RLHF demonstrated end-to-end for summarisation - human rankings training a reward model, PPO fine-tuning a language model against it, the aligned summaries beating far larger models and reference summaries on human judgment.",
+       "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. PASS expected, priced on its merits: InstructGPT's pipeline IS this paper's pipeline, taken over stage by stage (demonstrations, rankings, reward model, PPO) and generalised from summaries to instructions - the exp-473 shape (the method consumed as the child's mechanism), with the child's own paper as the channel document. The generalisation (task to instruction-following) is InstructGPT's contribution, stated against the method it inherits, exactly as a leap is stated against its parent.",
+       "source_title": "The method's descent, documented in the InstructGPT paper itself (Ouyang et al., 2022): the pipeline - supervised fine-tuning on demonstrations, a reward model trained on human rankings of outputs, and PPO optimisation against the reward model - is the pipeline of Stiennon et al.'s 'Learning to summarize from human feedback' (2020), OpenAI's summarisation work, which the InstructGPT paper takes as its methodological foundation and generalises from one task (summaries) to instruction-following in general, with overlapping personnel and the same labelling apparatus",
+       "source_url": "https://arxiv.org/abs/2203.02155",
+       "link_existing_id": "learning-to-summarize-from-human-feedback-stiennon-et-al-2020"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Learning to summarize from human feedback (Stiennon et al.)"
+      ],
+      "matched_node_id": "learning-to-summarize-from-human-feedback-stiennon-et-al-2020",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "large-scale-pretraining-gpt-3-2020",
+      "candidate": {
+       "name": "Large-scale pretraining (GPT-3)",
+       "year": 2020,
+       "domain": "machine learning",
+       "lens": "L2",
+       "type": "system",
+       "definition": "GPT-3 (2020): the 175B-parameter pretrained language model - few-shot capability from scale, the base model InstructGPT fine-tunes.",
+       "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. The substrate, priced on its merits: the aligned models are GPT-3 fine-tuned, so the dependence is material and total - but the parent node's leap is the steering pipeline, and the base is what gets steered; any sufficiently capable base would serve (the paper's own comparisons treat the base as the control condition). A control condition is not the treatment's parent: partial, the exp-490 solver shape in model dress.",
+       "source_title": "The substrate, from the same paper: InstructGPT's models are GPT-3 (Brown et al., 2020) fine-tuned - the 175B base and its smaller siblings supply the capability the pipeline steers; the paper's headline comparison (labelers preferring the 1.3B aligned model to the 175B base) is a claim about the pipeline's effect ON the base, the base itself being the era's standard large model, in this graph the large-scale-pretraining node",
+       "source_url": "https://arxiv.org/abs/2005.14165",
+       "link_existing_id": "large-scale-pretraining-gpt-3-2020"
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "Large-scale pretraining (GPT-3)"
+      ],
+      "matched_node_id": "large-scale-pretraining-gpt-3-2020",
       "pending_judge": false
      }
     ],
