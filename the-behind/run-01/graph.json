@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T08:05:02+00:00",
-  "expansions_done": 441,
-  "raw_candidates_seen": 11835,
+  "updated_at": "2026-12-04T08:07:31+00:00",
+  "expansions_done": 442,
+  "raw_candidates_seen": 11838,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -50695,6 +50695,12 @@
     "name": "EISPACK and the NATS portability project (1972)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T08:05:02+00:00"
+   },
+   {
+    "parent_id": "cjk-unified-ideographs-repertoire-uro-cjk-joint-research-gro-1992",
+    "name": "EACC, the East Asian Character Code (ANSI Z39.64, 1989)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T08:07:18+00:00"
    }
   ]
  },
@@ -64611,7 +64617,7 @@
    "prior_state": "Separate national Han repertoires (GB, CNS, JIS, KS) with overlapping cognate characters and no agreed unification.",
    "status": "provisional",
    "depth": 7,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.5,
    "sources": [
     {
@@ -64923,6 +64929,10 @@
     {
      "title": "Xerox Character Code Standard, XNSS 058605 (May 1986), §2.2.2.1, §2.2.4, Appendix D",
      "url": "http://bitsavers.trailing-edge.com/pdf/xerox/xns/standards/XNSS058605_Xerox_Character_Code_Standard_198605.pdf"
+    },
+    {
+     "title": "ISO/IEC JTC1/SC2/WG2/IRG N377R, Annex S: Procedure for the unification and arrangement of CJK Ideographs ('The graphic character collection CJK UNIFIED IDEOGRAPHS in this Edition of ISO/IEC 10646-1 contains 20,902 ideographs... The source code standards are shown in five groups: G-source (GB2312-80, GB12345-90, GB7589-87, GB7590-87, GB8565-88, GB16500-95), T-source (CNS 11643), J-source (JIS X 0208-1990, JIS X 0212-1990), K-source (KS C 5601-1989, KS C 5657-1991), V-source'; the arrangement by Kangxi Dictionary order of priority)",
+     "url": "https://appsrv.cse.cuhk.edu.hk/~irg/irg/N377R"
     }
    ],
    "verification": {
@@ -69213,6 +69223,35 @@
    },
    "merged_into": null,
    "created_at": "2026-12-04T08:03:02+00:00"
+  },
+  "gb-2312-80-1980-1980": {
+   "id": "gb-2312-80-1980-1980",
+   "name": "GB 2312-80 (1980)",
+   "aliases": [],
+   "year": 1980,
+   "domain": "character encoding",
+   "type": "artifact",
+   "definition": "GB 2312-80 (1980): the People's Republic of China's foundational coded character set - 6,763 hanzi in a 94x94 grid with the simplified repertoire - the G-source anchor of every subsequent Chinese encoding and of the unified repertoire.",
+   "bottleneck": "Before GB 2312-80, the People's Republic's characters had no national coded set, because pre-standard practice ran on telegraph codes and ad-hoc collections, and a machine-readable Chinese repertoire for the simplified script did not exist.",
+   "leap": "GB 2312-80 (1980) standardised 6,763 hanzi (with symbols and kana/ Greek/ Cyrillic auxiliaries) on the 94x94 grid - the foundational Chinese character code, and the head of the G-source group in every later unification list.",
+   "prior_state": "Before 1980, digital Chinese began from scratch at every vendor.",
+   "status": "verified",
+   "depth": 8,
+   "expanded": false,
+   "priority": 5.0,
+   "sources": [
+    {
+     "title": "Unicode/ISO-10646 Unified 'Ideographs' (the CJK-JRG record) ('The CJK character set is derived from a merger of a set proposed by Unicode (an extension of the EACC list) and a draft for a proposed Chinese standard GB 13000. Since February 1990, it has been developed by the CJK Joint Research Group. A set comprising 20,902 characters was issued in March 1992... It includes all hanzi/kanji/hanja from: GB 2312-80, GB 12345-90 and GB 8565-89; CNS 11643-1986 planes 1 and 2; JIS X0208-1990 and JIS X0212-1990; KSC 5601-1987 and KSC 5657-1991'; the Source Set Separation Rule: 'distinct codepoints in any of the source sets are mapped to distinct codepoints in the new set')",
+     "url": "https://www.ibiblio.org/pub/packages/ccic/software/info/cjk-codes/Unicode-Ideographs.html"
+    }
+   ],
+   "verification": {
+    "outcome": "verified",
+    "notes": "Filed from the CJK-JRG merger record and IRG Annex S.",
+    "at": "2026-12-04T08:07:31+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-04T08:07:18+00:00"
   }
  },
  "edges": [
@@ -148122,6 +148161,200 @@
     "counterfactual": "Remove the 1979 set and the 1988 paper has no existence as what it is: its title declares it 'An Extended Set of Fortran Basic Linear Algebra Subprograms' - the same set, extended - and its document adopts the 1979 specification's style, naming grammar (precision prefixes, operation codes) and kernel philosophy wholesale, changing only the operation class to meet machines 'where Level 1 BLAS are suboptimal'. An extension descends directly from the set it extends; this is the same candidate priced mediated-partial at exp-439 facing level 3, and the difference is the edge, not the candidate - directness is edge-scoped (the exp-400/402 precedents).",
     "mediator": null,
     "evidence": "Intel bibliography (the two titles in the canon, the extension declared in the 1988 title itself); Wikipedia (level 2 intended for vector processors where level 1 was suboptimal)."
+   }
+  },
+  {
+   "predecessor_id": "gb-2312-80-1980-1980",
+   "successor_id": "cjk-unified-ideographs-repertoire-uro-cjk-joint-research-gro-1992",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "It made the machine-readable simplified-Chinese repertoire exist - the substance without which the unified set has no Chinese third and the GB 13000 draft no basis.",
+     "source": "Unicode/ISO-10646 Unified 'Ideographs' (the CJK-JRG record)",
+     "falsification": "This pass dies if the URO's G-source is shown to derive from another Chinese set (e.g. the telegraph code tradition) with GB 2312 as a bystander."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked Chinese computing as a national practice - the practice whose standard the JRG had to unify with the others.",
+     "source": "Unicode/ISO-10646 Unified 'Ideographs' (the CJK-JRG record)",
+     "falsification": "This pass dies if Chinese character coding is shown to begin elsewhere."
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary on this record: the source-separation rule makes the URO a function of its sources - remove a head source and the output repertoire changes by thousands of characters and distinctions.",
+     "source": "IRG N377R, Annex S (unification and arrangement procedure); Unicode/ISO-10646 Unified 'Ideographs' (the CJK-JRG record)",
+     "falsification": "This pass dies if the URO is shown to have been compiled independently of the source standards."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "A national set cut the cost of Chinese text processing from per-vendor invention to conformance.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "partial",
+     "evidence": "The 94x94 grid is the era's East Asian encoding register, shared with JIS and KS.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "Repertoire-as-list with code positions is the shared model-form: the URO is the same kind of object, merged - Annex S describes the derivation from the source codes as its procedure.",
+     "source": "IRG N377R, Annex S (unification and arrangement procedure)",
+     "falsification": "This pass dies if the URO's derivation procedure is shown to be editorial rather than source-driven."
+    },
+    "Q7": {
+     "verdict": "fail",
+     "evidence": "No interface.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "GB 2312's reach was all of Chinese computing, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "A published repertoire made character coverage a checkable claim - the JRG's working method.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced telegraph-code and vendor sets in its domain.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The encoding line runs GB 2312 through the URO to ISO/IEC 10646 (this parent's child in the graph) and Unicode's Han block; this edge is a load-bearing link.",
+     "source": "The graph's structure (10646-1:1993 as this parent's child).",
+     "falsification": "This pass dies if the line is re-rooted."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "GB 2312 never left Chinese computing (it persists inside GB 18030's lineage).",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 5.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T08:07:18+00:00",
+   "leap": {
+    "prior_state": "Separate national Han repertoires (GB, CNS, JIS, KS) with overlapping cognate characters and no agreed unification.",
+    "jump": "The URO (1992): 20,902 unified CJK ideographs derived from over 70,000 source-standard characters under the unification procedure and source-separation rule - the Han block the merged standard publishes.",
+    "date": 1992
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove GB 2312-80 and the URO loses its Chinese foundation twice over: as repertoire (the G-source group is headed by it in both the merger record and Annex S, and the unified set's Chinese substance descends from the GB line) and as project (the merger's Chinese seed was 'a draft for a proposed Chinese standard GB 13000', the national project built on the GB repertoire). The source-separation rule then guarantees the descent is character-for-character traceable: every distinction GB 2312 makes survives in the URO by rule. A named, rule-preserved source of a merged repertoire is a direct parent of the merge.",
+    "mediator": null,
+    "evidence": "The CJK-JRG merger record (the GB 13000 seed; GB 2312-80 first in the source list); Annex S (the G-source group headed by GB2312-80)."
+   }
+  },
+  {
+   "predecessor_id": "jis-c-6226-1978-1978",
+   "successor_id": "cjk-unified-ideographs-repertoire-uro-cjk-joint-research-gro-1992",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "It made the national kanji repertoire exist as a standard object - the J-source substance the URO incorporates wholesale.",
+     "source": "IRG N377R, Annex S (unification and arrangement procedure)",
+     "falsification": "This pass dies if the URO's Japanese characters are shown to derive from another set (e.g. the Dai Kan-Wa dictionary directly)."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked Japanese text processing as a standardised practice - the practice the unification had to reconcile with the Chinese and Korean ones.",
+     "source": "IRG N377R, Annex S (unification and arrangement procedure)",
+     "falsification": "This pass dies if Japanese coding is shown to begin with a different standard."
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary on this record: by the separation rule the URO preserves JIS distinctions by construction; a merge computed from these sources cannot omit a head source and remain itself.",
+     "source": "IRG N377R, Annex S (unification and arrangement procedure); Unicode/ISO-10646 Unified 'Ideographs' (the CJK-JRG record)",
+     "falsification": "This pass dies if the URO is shown to have been compiled independently of the source standards."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "A national set cut the cost of Japanese text processing to conformance.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "partial",
+     "evidence": "The two-byte 94x94 grid is the shared register of the era's CJK standards.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "Repertoire-as-list is the shared model-form, as with the G-source: Annex S's procedure derives the unified collection from the source codes, this one among them.",
+     "source": "IRG N377R, Annex S (unification and arrangement procedure)",
+     "falsification": "This pass dies if the derivation is shown to be editorial rather than source-driven."
+    },
+    "Q7": {
+     "verdict": "fail",
+     "evidence": "No interface.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "The JIS set's reach was all of Japanese computing, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "Published repertoires made coverage checkable - the JRG's method.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced vendor kanji sets in its domain.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The encoding line runs JIS C 6226 through the URO to 10646 and Unicode; this edge is a load-bearing link.",
+     "source": "The graph's structure (10646-1:1993 as this parent's child).",
+     "falsification": "This pass dies if the line is re-rooted."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "The JIS kanji set never left Japanese computing.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 5.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T08:07:18+00:00",
+   "leap": {
+    "prior_state": "Separate national Han repertoires (GB, CNS, JIS, KS) with overlapping cognate characters and no agreed unification.",
+    "jump": "The URO (1992): 20,902 unified CJK ideographs derived from over 70,000 source-standard characters under the unification procedure and source-separation rule - the Han block the merged standard publishes.",
+    "date": 1992
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove the JIS line and the URO loses its Japanese substance and its hardest problem: Annex S lists JIS X 0208-1990 - this standard's direct continuation, same set grown by revision - as the J-source, the merger record includes 'all hanzi/kanji/hanja from... JIS X0208-1990 and JIS X0212-1990', and the source-separation rule's conservative character (refusing to unify what any source distinguishes) is driven substantially by Japanese distinctions that had to survive round-tripping. A source standard whose distinctions the merge is rule-bound to preserve is a direct parent of the merge; the 1978 node is that standard's graph identity, its 1990 edition being a revision of it, not a new work.",
+    "mediator": null,
+    "evidence": "Annex S (J-source: JIS X 0208-1990); the merger record (the source list and the separation rule)."
    }
   }
  ],
@@ -560419,6 +560652,123 @@
       "reason": "dated on/after parent year 1979"
      }
     ],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "cjk-unified-ideographs-repertoire-uro-cjk-joint-research-gro-1992": {
+   "raw_candidates": [
+    {
+     "name": "GB 2312-80 (1980)",
+     "year": 1980,
+     "domain": "character encoding",
+     "lens": "L1",
+     "type": "artifact",
+     "definition": "GB 2312-80 (1980): the People's Republic of China's foundational coded character set - 6,763 hanzi in a 94x94 grid with the simplified repertoire - the G-source anchor of every subsequent Chinese encoding and of the unified repertoire.",
+     "causal_claim": "The parent's largest national source and its Chinese seed: the URO's G-source is headed by GB 2312-80, and the merger record states the unified set derives from 'a draft for a proposed Chinese standard GB 13000' - the Chinese national project built directly on the GB repertoire. Every G-source character in the URO traces to this standard's lineage, and the source-separation rule preserves its distinctions by name. Remove GB 2312 and the unified repertoire loses its Chinese foundation and a third of its substance.",
+     "source_title": "Unicode/ISO-10646 Unified 'Ideographs' (the CJK-JRG record) ('The CJK character set is derived from a merger of a set proposed by Unicode (an extension of the EACC list) and a draft for a proposed Chinese standard GB 13000. Since February 1990, it has been developed by the CJK Joint Research Group. A set comprising 20,902 characters was issued in March 1992... It includes all hanzi/kanji/hanja from: GB 2312-80, GB 12345-90 and GB 8565-89; CNS 11643-1986 planes 1 and 2; JIS X0208-1990 and JIS X0212-1990; KSC 5601-1987 and KSC 5657-1991'; the Source Set Separation Rule: 'distinct codepoints in any of the source sets are mapped to distinct codepoints in the new set')",
+     "source_url": "https://www.ibiblio.org/pub/packages/ccic/software/info/cjk-codes/Unicode-Ideographs.html"
+    },
+    {
+     "name": "JIS C 6226 (1978)",
+     "year": 1978,
+     "domain": "character encoding",
+     "lens": "L2",
+     "type": "artifact",
+     "definition": "JIS C 6226 (1978): Japan's foundational kanji coded character set (the standard later redesignated JIS X 0208, whose 1990 edition is the URO's J-source) - 6,355 kanji and associated characters in the two-byte 94x94 structure the other East Asian standards paralleled.",
+     "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. The parent's J-source anchor: the URO includes all kanji of JIS X 0208-1990 - the direct continuation of this 1978 standard - and the Japanese forms were the unification procedure's hardest cases (the source-separation rule exists largely because JIS distinctions had to survive). Remove the JIS line and the unified repertoire has no Japanese substance and half its reason for the separation rule.",
+     "source_title": "ISO/IEC JTC1/SC2/WG2/IRG N377R, Annex S: Procedure for the unification and arrangement of CJK Ideographs ('The graphic character collection CJK UNIFIED IDEOGRAPHS in this Edition of ISO/IEC 10646-1 contains 20,902 ideographs... The source code standards are shown in five groups: G-source (GB2312-80, GB12345-90, GB7589-87, GB7590-87, GB8565-88, GB16500-95), T-source (CNS 11643), J-source (JIS X 0208-1990, JIS X 0212-1990), K-source (KS C 5601-1989, KS C 5657-1991), V-source'; the arrangement by Kangxi Dictionary order of priority)",
+     "source_url": "https://appsrv.cse.cuhk.edu.hk/~irg/irg/N377R",
+     "link_existing_id": "jis-c-6226-1978-1978"
+    },
+    {
+     "name": "EACC, the East Asian Character Code (ANSI Z39.64, 1989)",
+     "year": 1989,
+     "domain": "character encoding",
+     "lens": "L19",
+     "type": "artifact",
+     "definition": "EACC (ANSI/NISO Z39.64, from the 1983 library standard): the East Asian Character Code for bibliographic use - the Library of Congress/RLIN character set covering Chinese, Japanese and Korean ideographs for catalogue records, the broadest single CJK repertoire in existence before unification.",
+     "causal_claim": "Filed as the merger's other seed: the record states the unified set derives from a merger of 'a set proposed by Unicode (an extension of the EACC list)' and the GB 13000 draft - EACC is the ancestor of the Unicode-side input, the proof that a single multi-national ideograph repertoire was operable (in libraries) before the JRG. The evaluator prices whether a seed repertoire, superseded in the merger it fed, is a direct parent of the merged result or its tributary.",
+     "source_title": "Unicode/ISO-10646 Unified 'Ideographs' (the CJK-JRG record) ('The CJK character set is derived from a merger of a set proposed by Unicode (an extension of the EACC list) and a draft for a proposed Chinese standard GB 13000. Since February 1990, it has been developed by the CJK Joint Research Group. A set comprising 20,902 characters was issued in March 1992... It includes all hanzi/kanji/hanja from: GB 2312-80, GB 12345-90 and GB 8565-89; CNS 11643-1986 planes 1 and 2; JIS X0208-1990 and JIS X0212-1990; KSC 5601-1987 and KSC 5657-1991'; the Source Set Separation Rule: 'distinct codepoints in any of the source sets are mapped to distinct codepoints in the new set')",
+     "source_url": "https://www.ibiblio.org/pub/packages/ccic/software/info/cjk-codes/Unicode-Ideographs.html"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "gb-2312-80-1980-1980",
+      "candidate": {
+       "name": "GB 2312-80 (1980)",
+       "year": 1980,
+       "domain": "character encoding",
+       "lens": "L1",
+       "type": "artifact",
+       "definition": "GB 2312-80 (1980): the People's Republic of China's foundational coded character set - 6,763 hanzi in a 94x94 grid with the simplified repertoire - the G-source anchor of every subsequent Chinese encoding and of the unified repertoire.",
+       "causal_claim": "The parent's largest national source and its Chinese seed: the URO's G-source is headed by GB 2312-80, and the merger record states the unified set derives from 'a draft for a proposed Chinese standard GB 13000' - the Chinese national project built directly on the GB repertoire. Every G-source character in the URO traces to this standard's lineage, and the source-separation rule preserves its distinctions by name. Remove GB 2312 and the unified repertoire loses its Chinese foundation and a third of its substance.",
+       "source_title": "Unicode/ISO-10646 Unified 'Ideographs' (the CJK-JRG record) ('The CJK character set is derived from a merger of a set proposed by Unicode (an extension of the EACC list) and a draft for a proposed Chinese standard GB 13000. Since February 1990, it has been developed by the CJK Joint Research Group. A set comprising 20,902 characters was issued in March 1992... It includes all hanzi/kanji/hanja from: GB 2312-80, GB 12345-90 and GB 8565-89; CNS 11643-1986 planes 1 and 2; JIS X0208-1990 and JIS X0212-1990; KSC 5601-1987 and KSC 5657-1991'; the Source Set Separation Rule: 'distinct codepoints in any of the source sets are mapped to distinct codepoints in the new set')",
+       "source_url": "https://www.ibiblio.org/pub/packages/ccic/software/info/cjk-codes/Unicode-Ideographs.html"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "GB 2312-80 (1980)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "jis-c-6226-1978-1978",
+      "candidate": {
+       "name": "JIS C 6226 (1978)",
+       "year": 1978,
+       "domain": "character encoding",
+       "lens": "L2",
+       "type": "artifact",
+       "definition": "JIS C 6226 (1978): Japan's foundational kanji coded character set (the standard later redesignated JIS X 0208, whose 1990 edition is the URO's J-source) - 6,355 kanji and associated characters in the two-byte 94x94 structure the other East Asian standards paralleled.",
+       "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. The parent's J-source anchor: the URO includes all kanji of JIS X 0208-1990 - the direct continuation of this 1978 standard - and the Japanese forms were the unification procedure's hardest cases (the source-separation rule exists largely because JIS distinctions had to survive). Remove the JIS line and the unified repertoire has no Japanese substance and half its reason for the separation rule.",
+       "source_title": "ISO/IEC JTC1/SC2/WG2/IRG N377R, Annex S: Procedure for the unification and arrangement of CJK Ideographs ('The graphic character collection CJK UNIFIED IDEOGRAPHS in this Edition of ISO/IEC 10646-1 contains 20,902 ideographs... The source code standards are shown in five groups: G-source (GB2312-80, GB12345-90, GB7589-87, GB7590-87, GB8565-88, GB16500-95), T-source (CNS 11643), J-source (JIS X 0208-1990, JIS X 0212-1990), K-source (KS C 5601-1989, KS C 5657-1991), V-source'; the arrangement by Kangxi Dictionary order of priority)",
+       "source_url": "https://appsrv.cse.cuhk.edu.hk/~irg/irg/N377R",
+       "link_existing_id": "jis-c-6226-1978-1978"
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "JIS C 6226 (1978)"
+      ],
+      "matched_node_id": "jis-c-6226-1978-1978",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "eacc-the-east-asian-character-code-ansi-z39-64-1989-1989",
+      "candidate": {
+       "name": "EACC, the East Asian Character Code (ANSI Z39.64, 1989)",
+       "year": 1989,
+       "domain": "character encoding",
+       "lens": "L19",
+       "type": "artifact",
+       "definition": "EACC (ANSI/NISO Z39.64, from the 1983 library standard): the East Asian Character Code for bibliographic use - the Library of Congress/RLIN character set covering Chinese, Japanese and Korean ideographs for catalogue records, the broadest single CJK repertoire in existence before unification.",
+       "causal_claim": "Filed as the merger's other seed: the record states the unified set derives from a merger of 'a set proposed by Unicode (an extension of the EACC list)' and the GB 13000 draft - EACC is the ancestor of the Unicode-side input, the proof that a single multi-national ideograph repertoire was operable (in libraries) before the JRG. The evaluator prices whether a seed repertoire, superseded in the merger it fed, is a direct parent of the merged result or its tributary.",
+       "source_title": "Unicode/ISO-10646 Unified 'Ideographs' (the CJK-JRG record) ('The CJK character set is derived from a merger of a set proposed by Unicode (an extension of the EACC list) and a draft for a proposed Chinese standard GB 13000. Since February 1990, it has been developed by the CJK Joint Research Group. A set comprising 20,902 characters was issued in March 1992... It includes all hanzi/kanji/hanja from: GB 2312-80, GB 12345-90 and GB 8565-89; CNS 11643-1986 planes 1 and 2; JIS X0208-1990 and JIS X0212-1990; KSC 5601-1987 and KSC 5657-1991'; the Source Set Separation Rule: 'distinct codepoints in any of the source sets are mapped to distinct codepoints in the new set')",
+       "source_url": "https://www.ibiblio.org/pub/packages/ccic/software/info/cjk-codes/Unicode-Ideographs.html"
+      },
+      "members": [
+       2
+      ],
+      "member_names": [
+       "EACC, the East Asian Character Code (ANSI Z39.64, 1989)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
     "prefiltered": []
    },
    "judge_queue": [],
