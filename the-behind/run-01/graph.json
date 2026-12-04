@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T09:05:36+00:00",
-  "expansions_done": 471,
-  "raw_candidates_seen": 11887,
+  "updated_at": "2026-12-04T09:07:15+00:00",
+  "expansions_done": 472,
+  "raw_candidates_seen": 11889,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -59618,7 +59618,12 @@
    "depth": 8,
    "expanded": true,
    "priority": 8.0,
-   "sources": [],
+   "sources": [
+    {
+     "title": "McEliece, MacKay & Cheng, 'Turbo decoding as an instance of Pearl's belief propagation algorithm', IEEE JSAC 16 (1998): the paper's thesis is an identification - the turbo decoder's two constituent decoders exchanging extrinsic information are performing Pearl's belief propagation (the message-passing of Probabilistic Reasoning in Intelligent Systems, 1988) on the turbo code's graph, cycles and all, against Pearl's own warning that the algorithm was not sanctioned on loopy graphs; the phenomenon being explained is Berrou, Glavieux & Thitimajshima's turbo code (ICC 1993), whose iterative decoder had approached the Shannon limit with no theory of why the iteration worked",
+     "url": "https://www.inference.org.uk/mackay/turboBP.pdf"
+    }
+   ],
    "verification": {
     "outcome": "provisional",
     "notes": "Session 85 adversarial verification (RUNBOOK 6.4) of the NEW edge Pearl (1988) -> Loopy belief propagation (Murphy, Weiss & Jordan, 1999), score 8.0. Outcome PROVISIONAL. Attack 1 (Q1): the flip claim is narrow and survives - the edge does not claim Pearl invented inference from nothing; it records that the parent's method IS this candidate's algorithm (abstract: 'the use of Pearl's polytree algorithm in a Bayesian network with loops'; s.2 reproduces eqs. 1-5 from [12]). Pearl's own earlier papers (1982/1986) are the book's strata, not a rival artifact. Attack fails. Attack 2 (multiples on Q3): PARTIALLY LANDS as recorded at evaluation (Q3 partial) - parallel exact-propagation formulations existed (Lauritzen & Spiegelhalter's clique propagation, 1988; the Shafer-Shenoy axioms), so the pi/lambda form's necessity is historical, not logical; the parent's object is nevertheless definitionally Pearl's algorithm, and no multiple displaces the edge - downgrade pressure recorded, node capped at provisional on this ground. Attack 3 (date/direction): 1988 < 1999; s.1 quotes [12, p.195] and records Pearl's personal-communication advocacy of the loopy use plus his exercise 4.7 - direction is documented by the parent itself. Clean. Attack 4 (mediation): try Lauritzen & Spiegelhalter (1988) as M - fails: clique propagation over a triangulated graph is a different algorithm, wielded by the parent only as its exact oracle; the implemented updates are Pearl's pi/lambda node messages. Try Peot & Shachter (1991) as M - fails: an evidence convention inside the implementation (judged a fail-closed partial at this parent), not a channel for the algorithm. No mediation object.",
@@ -59640,7 +59645,7 @@
    "prior_state": "Turbo codes as an isolated coding breakthrough; belief propagation believed incoherent on loopy graphs on the authority of Pearl's own warning.",
    "status": "provisional",
    "depth": 8,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.5,
    "sources": [],
    "verification": {
@@ -69838,6 +69843,35 @@
    },
    "merged_into": null,
    "created_at": "2026-12-04T09:04:10+00:00"
+  },
+  "turbo-codes-berrou-glavieux-thitimajshima-1993-1993": {
+   "id": "turbo-codes-berrou-glavieux-thitimajshima-1993-1993",
+   "name": "Turbo codes (Berrou, Glavieux & Thitimajshima, 1993)",
+   "aliases": [],
+   "year": 1993,
+   "domain": "information theory",
+   "type": "method",
+   "definition": "Turbo codes (Berrou, Glavieux & Thitimajshima, ICC 1993): parallel concatenated convolutional codes decoded by two soft decoders exchanging extrinsic information iteratively - the scheme that approached the Shannon limit and whose decoder's success no theory explained for five years.",
+   "bottleneck": "Before turbo codes, approaching the Shannon limit was thought to require impractical complexity, because the best codes of 1993 sat decibels from the limit and the gap was widely read as the price of decodability - capacity was a theorist's bound, not an engineer's target.",
+   "leap": "Berrou, Glavieux & Thitimajshima's turbo codes (ICC 1993) closed the gap: two recursive convolutional encoders in parallel through an interleaver, decoded by two soft decoders passing extrinsic information back and forth - performance within half a decibel of the Shannon limit, from an iteration nobody could yet explain.",
+   "prior_state": "Before 1993, the Shannon limit was an asymptote; after it, a measurement a working decoder nearly reached - by a mechanism its inventors could not theorise.",
+   "status": "verified",
+   "depth": 9,
+   "expanded": false,
+   "priority": 5.0,
+   "sources": [
+    {
+     "title": "McEliece, MacKay & Cheng, 'Turbo decoding as an instance of Pearl's belief propagation algorithm', IEEE JSAC 16 (1998): the paper's thesis is an identification - the turbo decoder's two constituent decoders exchanging extrinsic information are performing Pearl's belief propagation (the message-passing of Probabilistic Reasoning in Intelligent Systems, 1988) on the turbo code's graph, cycles and all, against Pearl's own warning that the algorithm was not sanctioned on loopy graphs; the phenomenon being explained is Berrou, Glavieux & Thitimajshima's turbo code (ICC 1993), whose iterative decoder had approached the Shannon limit with no theory of why the iteration worked",
+     "url": "https://www.inference.org.uk/mackay/turboBP.pdf"
+    }
+   ],
+   "verification": {
+    "outcome": "verified",
+    "notes": "Claude Berrou, Alain Glavieux & Punya Thitimajshima, 'Near Shannon limit error-correcting coding and decoding: Turbo-codes', Proc. IEEE ICC 1993, 1064-1070: parallel concatenation of two recursive systematic convolutional encoders through an interleaver, decoded iteratively by two soft-output decoders exchanging extrinsic information; reported performance within ~0.5 dB of the Shannon limit at BER 10^-5. The child's identification (McEliece, MacKay & Cheng, IEEE JSAC 16(2), 1998, 140-152) takes this decoder as its object throughout. VERIFIED AS the identification's second term: the constituent decoders run the BCJR algorithm (1974), recorded inside this node's history in the scout census rather than filed separately at the parent - the BCJR edge, if ever filed, belongs to this node's own expansion.",
+    "at": "2026-12-04T09:07:15+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-04T09:07:14+00:00"
   }
  },
  "edges": [
@@ -150687,6 +150721,200 @@
     "counterfactual": "Remove the craft and the 1955 paper is a proof without an object: its theorem is that THIS procedure - the gene-counting iteration as practised since Cotterman - is maximum likelihood in all cases, and its second act (the hidden variance) prices the variance of THIS estimator under the hidden genotypes. The parent node's own record names the candidate as its prior state, in terms. A general warrant for a named practice descends from the practice it warrants - the theorem does not float above the craft, it is the craft with its guarantee attached, and the descending literature (Orchard & Woodbury take the principle FROM the 1955 paper) confirms the line runs through the practice, not around it.",
     "mediator": null,
     "evidence": "The 1955 paper's stated prior state (Cotterman 1947 named), and the descending record (the missing-information principle extracted from this paper in 1972)."
+   }
+  },
+  {
+   "predecessor_id": "probabilistic-reasoning-in-intelligent-systems-pearl-1988-1988",
+   "successor_id": "turbo-decoding-as-an-instance-of-pearl-s-belief-propagation-1998",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "It made belief propagation exist as a named, canonical algorithm - the object the 1998 paper recognises inside the decoder.",
+     "source": "McEliece, MacKay & Cheng, 'Turbo decoding as an instance of Pearl's belief propagation algorithm', IEEE JSAC 16 (1998)",
+     "falsification": "This pass dies if the messages the paper identifies are shown to be a different algorithm than Pearl's (e.g. a generic sum-product with no Pearl lineage)."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked the identification by giving the decoder's behaviour a candidate identity: without a canonical propagation algorithm in the literature, there is nothing for turbo decoding to be an instance OF.",
+     "source": "McEliece, MacKay & Cheng, 'Turbo decoding as an instance of Pearl's belief propagation algorithm', IEEE JSAC 16 (1998)",
+     "falsification": "This pass dies if the identification is shown to have been made against a different inference scheme."
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary: the paper's mapping is term-by-term onto Pearl's messages; strike the 1988 algorithm and the mapping's target vanishes.",
+     "source": "McEliece, MacKay & Cheng, 'Turbo decoding as an instance of Pearl's belief propagation algorithm', IEEE JSAC 16 (1998)",
+     "falsification": "This pass dies if the mapping is shown to be analogical rather than exact at the message level."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "Belief propagation cut inference costs across AI.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "partial",
+     "evidence": "The JSAC paper argues in Pearl's vocabulary throughout.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "The form correspondence is the paper's content: decoder exchanges on one side, propagation messages on the other, identified pairwise.",
+     "source": "McEliece, MacKay & Cheng, 'Turbo decoding as an instance of Pearl's belief propagation algorithm', IEEE JSAC 16 (1998)",
+     "falsification": "This pass dies if the correspondence is shown to hold only at the level of metaphor."
+    },
+    "Q7": {
+     "verdict": "fail",
+     "evidence": "No interface kind.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "Pearl's reach was all of probabilistic AI, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "Pearl's own loopy warning was the standing challenge the turbo phenomenon answered.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "The book displaced ad hoc network inference.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The loopy-BP line in this graph runs Pearl (1988) -> the 1998 identification -> Murphy, Weiss & Jordan (1999, the parent's child per the graph's record); this edge is the line's first hinge.",
+     "source": "The graph's structure (the 1998 paper as parent of loopy BP, 1999).",
+     "falsification": "This pass dies if the line is re-rooted."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "Belief propagation is still graphical models' first algorithm.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 5.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T09:07:14+00:00",
+   "leap": {
+    "prior_state": "Turbo codes as an isolated coding breakthrough; belief propagation believed incoherent on loopy graphs on the authority of Pearl's own warning.",
+    "jump": "McEliece, MacKay & Cheng (1998) identified turbo decoding as an instance of Pearl's belief propagation algorithm in a loopy Bayesian network, and conjectured the phenomenon was general - undiscovered theorems about belief propagation on loopy DAGs having nothing directly to do with coding.",
+    "date": 1998
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove Pearl's algorithm and the 1998 paper has no thesis: its claim, in its title, is that turbo decoding is an INSTANCE of this algorithm - the exchanged extrinsic informations are Pearl's pi and lambda messages, the code's graph is a Bayesian network, and the paper's surprise is precisely that the algorithm works where its author's book fenced it off. An identification's first term supplies the identity claimed; every step of the 1998 argument is a translation of a turbo component into a propagation term. The algorithm descends into the paper not as influence but as the very thing recognised.",
+    "mediator": null,
+    "evidence": "The 1998 paper's title and argument (the identification executed message by message; Pearl's warning as the paper's foil)."
+   }
+  },
+  {
+   "predecessor_id": "turbo-codes-berrou-glavieux-thitimajshima-1993-1993",
+   "successor_id": "turbo-decoding-as-an-instance-of-pearl-s-belief-propagation-1998",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "It made near-Shannon-limit decoding exist - the phenomenon the 1998 paper exists to explain.",
+     "source": "McEliece, MacKay & Cheng, 'Turbo decoding as an instance of Pearl's belief propagation algorithm', IEEE JSAC 16 (1998)",
+     "falsification": "This pass dies if the explained phenomenon is shown to be a different decoder than Berrou's."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked the identification by presenting an unexplained iterative message-exchange that WORKED: the five-year mystery is the paper's stated occasion.",
+     "source": "McEliece, MacKay & Cheng, 'Turbo decoding as an instance of Pearl's belief propagation algorithm', IEEE JSAC 16 (1998)",
+     "falsification": "This pass dies if turbo decoding is shown to have been theoretically understood before 1998."
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary: the mapping's source side is this decoder's components; a different code gives a different paper or none.",
+     "source": "McEliece, MacKay & Cheng, 'Turbo decoding as an instance of Pearl's belief propagation algorithm', IEEE JSAC 16 (1998)",
+     "falsification": "This pass dies if the identification is shown to be code-independent in its construction."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "Turbo codes cut the power/bandwidth cost of reliable links across communications.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "partial",
+     "evidence": "The coding register is the paper's home register.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "The form correspondence runs from this side too: the decoder's exchange structure is what gets identified, component by component, with the propagation graph.",
+     "source": "McEliece, MacKay & Cheng, 'Turbo decoding as an instance of Pearl's belief propagation algorithm', IEEE JSAC 16 (1998)",
+     "falsification": "This pass dies if the correspondence is shown to be imposed rather than found in the decoder's structure."
+    },
+    "Q7": {
+     "verdict": "fail",
+     "evidence": "No interface kind.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "Turbo codes reached every deep-space and mobile standard of the next decade, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "The decoder's measured performance was the empirical fact the theory had to answer.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced the concatenated-code orthodoxy of the era.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The loopy-BP line's other hinge: coding's mystery is what carried Pearl's algorithm across the fence into loopy territory - the 1999 child's experiments generalise from this decoder's identification.",
+     "source": "The graph's structure and the 1998 paper's conjecture, generalised from the turbo case.",
+     "falsification": "This pass dies if the line is re-rooted."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "Turbo codes remain the textbook capacity-approaching construction.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 5.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T09:07:14+00:00",
+   "leap": {
+    "prior_state": "Turbo codes as an isolated coding breakthrough; belief propagation believed incoherent on loopy graphs on the authority of Pearl's own warning.",
+    "jump": "McEliece, MacKay & Cheng (1998) identified turbo decoding as an instance of Pearl's belief propagation algorithm in a loopy Bayesian network, and conjectured the phenomenon was general - undiscovered theorems about belief propagation on loopy DAGs having nothing directly to do with coding.",
+    "date": 1998
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove the turbo code and the 1998 paper has no second term and no phenomenon: the identification maps THIS decoder - its two constituent decoders, its interleaver, its exchanged extrinsic information - onto Pearl's messages, and the paper exists because this artefact performed near the Shannon limit for five years with no theory of why its iteration worked. An identification descends from both its terms; this term supplies the artefact, the data and the mystery, and the paper's conjecture (general theorems about loopy propagation) is generalised FROM this decoder's behaviour. The 1998 authors did not apply Pearl to coding in the abstract - they recognised Pearl in Berrou's machine.",
+    "mediator": null,
+    "evidence": "The 1998 paper (its object throughout is the Berrou-Glavieux-Thitimajshima decoder) and the ICC 1993 record of the code's performance."
    }
   }
  ],
@@ -565272,6 +565500,90 @@
       ],
       "member_names": [
        "Bernstein's three-allele theory and ABO frequency estimation (1924)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "turbo-decoding-as-an-instance-of-pearl-s-belief-propagation-1998": {
+   "raw_candidates": [
+    {
+     "name": "Probabilistic Reasoning in Intelligent Systems (Pearl, 1988)",
+     "year": 1988,
+     "domain": "artificial intelligence",
+     "lens": "L1",
+     "type": "theory",
+     "definition": "Pearl's Probabilistic Reasoning in Intelligent Systems (1988): belief propagation - the message-passing algorithm by which Bayesian networks compute posteriors - stated for trees and singly connected networks, with the author's own warning against its use on loopy graphs.",
+     "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. The identified algorithm: the 1998 paper's claim is that turbo decoding IS this book's belief propagation, run where the book said not to run it - the messages the turbo decoder exchanges are Pearl's messages, the graph is a Bayesian network for the code, and the identification is the paper's whole content, announced in its title. Remove Pearl's algorithm and the paper has no thesis: an identification descends from both its terms, and this term supplies the algorithm whose identity is claimed.",
+     "source_title": "McEliece, MacKay & Cheng, 'Turbo decoding as an instance of Pearl's belief propagation algorithm', IEEE JSAC 16 (1998): the paper's thesis is an identification - the turbo decoder's two constituent decoders exchanging extrinsic information are performing Pearl's belief propagation (the message-passing of Probabilistic Reasoning in Intelligent Systems, 1988) on the turbo code's graph, cycles and all, against Pearl's own warning that the algorithm was not sanctioned on loopy graphs; the phenomenon being explained is Berrou, Glavieux & Thitimajshima's turbo code (ICC 1993), whose iterative decoder had approached the Shannon limit with no theory of why the iteration worked",
+     "source_url": "https://www.inference.org.uk/mackay/turboBP.pdf",
+     "link_existing_id": "probabilistic-reasoning-in-intelligent-systems-pearl-1988-1988"
+    },
+    {
+     "name": "Turbo codes (Berrou, Glavieux & Thitimajshima, 1993)",
+     "year": 1993,
+     "domain": "information theory",
+     "lens": "L1",
+     "type": "method",
+     "definition": "Turbo codes (Berrou, Glavieux & Thitimajshima, ICC 1993): parallel concatenated convolutional codes decoded by two soft decoders exchanging extrinsic information iteratively - the scheme that approached the Shannon limit and whose decoder's success no theory explained for five years.",
+     "causal_claim": "The other term of the identification: the phenomenon the 1998 paper explains is this decoder - its two component decoders, its interleaver, its exchanged extrinsic information are the objects mapped, message by message, onto Pearl's propagation. Remove the turbo code and the identification has no second term and the near-Shannon performance no existence. An identification paper descends from both identified things; this one supplies the artefact and the mystery.",
+     "source_title": "McEliece, MacKay & Cheng, 'Turbo decoding as an instance of Pearl's belief propagation algorithm', IEEE JSAC 16 (1998): the paper's thesis is an identification - the turbo decoder's two constituent decoders exchanging extrinsic information are performing Pearl's belief propagation (the message-passing of Probabilistic Reasoning in Intelligent Systems, 1988) on the turbo code's graph, cycles and all, against Pearl's own warning that the algorithm was not sanctioned on loopy graphs; the phenomenon being explained is Berrou, Glavieux & Thitimajshima's turbo code (ICC 1993), whose iterative decoder had approached the Shannon limit with no theory of why the iteration worked",
+     "source_url": "https://www.inference.org.uk/mackay/turboBP.pdf"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "probabilistic-reasoning-in-intelligent-systems-pearl-1988-1988",
+      "candidate": {
+       "name": "Probabilistic Reasoning in Intelligent Systems (Pearl, 1988)",
+       "year": 1988,
+       "domain": "artificial intelligence",
+       "lens": "L1",
+       "type": "theory",
+       "definition": "Pearl's Probabilistic Reasoning in Intelligent Systems (1988): belief propagation - the message-passing algorithm by which Bayesian networks compute posteriors - stated for trees and singly connected networks, with the author's own warning against its use on loopy graphs.",
+       "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. The identified algorithm: the 1998 paper's claim is that turbo decoding IS this book's belief propagation, run where the book said not to run it - the messages the turbo decoder exchanges are Pearl's messages, the graph is a Bayesian network for the code, and the identification is the paper's whole content, announced in its title. Remove Pearl's algorithm and the paper has no thesis: an identification descends from both its terms, and this term supplies the algorithm whose identity is claimed.",
+       "source_title": "McEliece, MacKay & Cheng, 'Turbo decoding as an instance of Pearl's belief propagation algorithm', IEEE JSAC 16 (1998): the paper's thesis is an identification - the turbo decoder's two constituent decoders exchanging extrinsic information are performing Pearl's belief propagation (the message-passing of Probabilistic Reasoning in Intelligent Systems, 1988) on the turbo code's graph, cycles and all, against Pearl's own warning that the algorithm was not sanctioned on loopy graphs; the phenomenon being explained is Berrou, Glavieux & Thitimajshima's turbo code (ICC 1993), whose iterative decoder had approached the Shannon limit with no theory of why the iteration worked",
+       "source_url": "https://www.inference.org.uk/mackay/turboBP.pdf",
+       "link_existing_id": "probabilistic-reasoning-in-intelligent-systems-pearl-1988-1988"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Probabilistic Reasoning in Intelligent Systems (Pearl, 1988)"
+      ],
+      "matched_node_id": "probabilistic-reasoning-in-intelligent-systems-pearl-1988-1988",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "turbo-codes-berrou-glavieux-thitimajshima-1993-1993",
+      "candidate": {
+       "name": "Turbo codes (Berrou, Glavieux & Thitimajshima, 1993)",
+       "year": 1993,
+       "domain": "information theory",
+       "lens": "L1",
+       "type": "method",
+       "definition": "Turbo codes (Berrou, Glavieux & Thitimajshima, ICC 1993): parallel concatenated convolutional codes decoded by two soft decoders exchanging extrinsic information iteratively - the scheme that approached the Shannon limit and whose decoder's success no theory explained for five years.",
+       "causal_claim": "The other term of the identification: the phenomenon the 1998 paper explains is this decoder - its two component decoders, its interleaver, its exchanged extrinsic information are the objects mapped, message by message, onto Pearl's propagation. Remove the turbo code and the identification has no second term and the near-Shannon performance no existence. An identification paper descends from both identified things; this one supplies the artefact and the mystery.",
+       "source_title": "McEliece, MacKay & Cheng, 'Turbo decoding as an instance of Pearl's belief propagation algorithm', IEEE JSAC 16 (1998): the paper's thesis is an identification - the turbo decoder's two constituent decoders exchanging extrinsic information are performing Pearl's belief propagation (the message-passing of Probabilistic Reasoning in Intelligent Systems, 1988) on the turbo code's graph, cycles and all, against Pearl's own warning that the algorithm was not sanctioned on loopy graphs; the phenomenon being explained is Berrou, Glavieux & Thitimajshima's turbo code (ICC 1993), whose iterative decoder had approached the Shannon limit with no theory of why the iteration worked",
+       "source_url": "https://www.inference.org.uk/mackay/turboBP.pdf"
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "Turbo codes (Berrou, Glavieux & Thitimajshima, 1993)"
       ],
       "matched_node_id": null,
       "pending_judge": false
