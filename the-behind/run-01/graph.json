@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T14:47:56+00:00",
-  "expansions_done": 648,
-  "raw_candidates_seen": 12077,
+  "updated_at": "2026-12-04T14:49:36+00:00",
+  "expansions_done": 649,
+  "raw_candidates_seen": 12078,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -51846,6 +51846,12 @@
     "name": "Kantorovich's linear programming (1939)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T14:47:56+00:00"
+   },
+   {
+    "parent_id": "ap-news-corpus-1994",
+    "name": "Brown Corpus",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T14:49:36+00:00"
    }
   ]
  },
@@ -54626,7 +54632,7 @@
    "prior_state": "Million-word-scale corpora (Brown) as the largest standard training texts.",
    "status": "provisional",
    "depth": 5,
-   "expanded": false,
+   "expanded": true,
    "priority": 2.5,
    "sources": [
     {
@@ -578924,6 +578930,57 @@
        "Kantorovich's linear programming (1939)"
       ],
       "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "ap-news-corpus-1994": {
+   "raw_candidates": [
+    {
+     "name": "Brown Corpus",
+     "year": 1964,
+     "domain": "corpus linguistics",
+     "lens": "L16",
+     "type": "dataset",
+     "definition": "The Brown Corpus (1964): the million-word standard training text the AP newswire corpus succeeds at sixteen times the scale.",
+     "causal_claim": "The prior standard, priced on its merits: named in the parent's own prior_state - Brown founded the form (the corpus as distributed research resource) that the AP corpus inherits. Against a pass, the scale pricing (the exp-515/529 corpus pricing): a dataset's successor at a new scale is a new resource, not the old one's development - what the parent's experiment consumes is precisely the quantity Brown lacks; the form's founder is priced below the scale that made the experiment possible throughout this run. Partial. The candidate carries the live node's exact name and id, read directly from the graph this expansion. (Brown's own expansion, exp-598, priced the Survey of English Usage facing it - a different edge, unaffected.)",
+     "source_title": "The prior standard: the Brown Corpus (1964) - the million-word balanced corpus that was, for thirty years, the largest standard training text (the parent's own prior_state) - the scale the AP newswire corpus exceeds sixteen-fold as distributed research data: Brown established the FORM (a corpus as a shared, citable research resource) at the million-word scale; the AP corpus keeps the form and changes the quantity, and the quantity is what the parent's experiment (the 2003 neural LM's training run) is about",
+     "source_url": "https://www.ldc.upenn.edu/language-resources/data/obtaining",
+     "link_existing_id": "brown-corpus-1964"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "brown-corpus-1964",
+      "candidate": {
+       "name": "Brown Corpus",
+       "year": 1964,
+       "domain": "corpus linguistics",
+       "lens": "L16",
+       "type": "dataset",
+       "definition": "The Brown Corpus (1964): the million-word standard training text the AP newswire corpus succeeds at sixteen times the scale.",
+       "causal_claim": "The prior standard, priced on its merits: named in the parent's own prior_state - Brown founded the form (the corpus as distributed research resource) that the AP corpus inherits. Against a pass, the scale pricing (the exp-515/529 corpus pricing): a dataset's successor at a new scale is a new resource, not the old one's development - what the parent's experiment consumes is precisely the quantity Brown lacks; the form's founder is priced below the scale that made the experiment possible throughout this run. Partial. The candidate carries the live node's exact name and id, read directly from the graph this expansion. (Brown's own expansion, exp-598, priced the Survey of English Usage facing it - a different edge, unaffected.)",
+       "source_title": "The prior standard: the Brown Corpus (1964) - the million-word balanced corpus that was, for thirty years, the largest standard training text (the parent's own prior_state) - the scale the AP newswire corpus exceeds sixteen-fold as distributed research data: Brown established the FORM (a corpus as a shared, citable research resource) at the million-word scale; the AP corpus keeps the form and changes the quantity, and the quantity is what the parent's experiment (the 2003 neural LM's training run) is about",
+       "source_url": "https://www.ldc.upenn.edu/language-resources/data/obtaining",
+       "link_existing_id": "brown-corpus-1964"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Brown Corpus"
+      ],
+      "matched_node_id": "brown-corpus-1964",
       "pending_judge": false
      }
     ],
