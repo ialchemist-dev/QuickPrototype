@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T09:09:00+00:00",
-  "expansions_done": 473,
-  "raw_candidates_seen": 11890,
+  "updated_at": "2026-12-04T09:10:33+00:00",
+  "expansions_done": 474,
+  "raw_candidates_seen": 11891,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -50890,6 +50890,12 @@
     "name": "Bernstein's three-allele theory and ABO frequency estimation (1924)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T09:05:36+00:00"
+   },
+   {
+    "parent_id": "the-bcjr-algorithm-bahl-cocke-jelinek-raviv-1974-1974",
+    "name": "Baum and Petrie's statistical inference for probabilistic functions of Markov chains (1966)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T09:10:33+00:00"
    }
   ]
  },
@@ -69886,7 +69892,7 @@
    "prior_state": "Before 1974, a decoder announced a sequence; after it, a decoder could report graded belief about every symbol - a report no one yet had a use for.",
    "status": "verified",
    "depth": 10,
-   "expanded": false,
+   "expanded": true,
    "priority": 5.0,
    "sources": [
     {
@@ -565761,6 +565767,57 @@
        "The BCJR algorithm (Bahl, Cocke, Jelinek & Raviv, 1974)"
       ],
       "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "the-bcjr-algorithm-bahl-cocke-jelinek-raviv-1974-1974": {
+   "raw_candidates": [
+    {
+     "name": "Baum and Petrie's statistical inference for probabilistic functions of Markov chains (1966)",
+     "year": 1966,
+     "domain": "statistics",
+     "lens": "L1",
+     "type": "theory",
+     "definition": "Baum & Petrie (1966): the probabilistic function of a finite-state Markov chain defined, its likelihood written as a sum over hidden paths and computed by forward and backward inductions - the estimation framework of hidden Markov processes, and the forward-backward skeleton's first systematic home.",
+     "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. The recursion family's home, priced on its merits facing the transplant: the skeleton is the same (forward induction over the past, backward over the future, posteriors by their product at each state - Baum & Petrie's own construction, per this graph's exp-460 record), and the 1974 paper's trellis is a Markov state sequence wearing a code. Against a pass: the transplant is the paper's work - the statistics framework estimates a chain's PARAMETERS from its probabilistic function, while BCJR estimates the chain's STATES for a known channel, and the 1974 paper routes its presentation through the coding literature (channels, symbol error rate) rather than deriving itself from the 1966 framework; the two literatures ran in parallel with shared people (the IBM milieu) rather than in citation. Same skeleton, separate derivation: partial - the twinship the exp-473 verification note promised to price, priced.",
+     "source_title": "The recursion family's documented geography (the 1974 paper, IEEE Trans. Inf. Theory 20, 284-287, and the estimation literature): a forward recursion accumulating the likelihood of the past and a backward recursion accumulating the future, multiplied at each state to give posteriors - this is the computational skeleton Baum's school built for probabilistic functions of Markov chains (Baum & Petrie 1966: the likelihood as a sum over hidden paths computed by forward and backward inductions - the parent node's own record at exp-460), and Bahl, Cocke, Jelinek & Raviv's paper transplants the skeleton onto a code's trellis, where the 'hidden path' is the encoder's state sequence; Jelinek's milieu (IBM speech research) worked both sides of the family, but the 1974 paper presents the algorithm in the coding literature's terms, for channels and codes, without routing its derivation through the statistics papers",
+     "source_url": "https://ieeexplore.ieee.org/document/1055186",
+     "link_existing_id": "baum-and-petrie-s-statistical-inference-for-probabilistic-fu-1966"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "baum-and-petrie-s-statistical-inference-for-probabilistic-fu-1966",
+      "candidate": {
+       "name": "Baum and Petrie's statistical inference for probabilistic functions of Markov chains (1966)",
+       "year": 1966,
+       "domain": "statistics",
+       "lens": "L1",
+       "type": "theory",
+       "definition": "Baum & Petrie (1966): the probabilistic function of a finite-state Markov chain defined, its likelihood written as a sum over hidden paths and computed by forward and backward inductions - the estimation framework of hidden Markov processes, and the forward-backward skeleton's first systematic home.",
+       "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. The recursion family's home, priced on its merits facing the transplant: the skeleton is the same (forward induction over the past, backward over the future, posteriors by their product at each state - Baum & Petrie's own construction, per this graph's exp-460 record), and the 1974 paper's trellis is a Markov state sequence wearing a code. Against a pass: the transplant is the paper's work - the statistics framework estimates a chain's PARAMETERS from its probabilistic function, while BCJR estimates the chain's STATES for a known channel, and the 1974 paper routes its presentation through the coding literature (channels, symbol error rate) rather than deriving itself from the 1966 framework; the two literatures ran in parallel with shared people (the IBM milieu) rather than in citation. Same skeleton, separate derivation: partial - the twinship the exp-473 verification note promised to price, priced.",
+       "source_title": "The recursion family's documented geography (the 1974 paper, IEEE Trans. Inf. Theory 20, 284-287, and the estimation literature): a forward recursion accumulating the likelihood of the past and a backward recursion accumulating the future, multiplied at each state to give posteriors - this is the computational skeleton Baum's school built for probabilistic functions of Markov chains (Baum & Petrie 1966: the likelihood as a sum over hidden paths computed by forward and backward inductions - the parent node's own record at exp-460), and Bahl, Cocke, Jelinek & Raviv's paper transplants the skeleton onto a code's trellis, where the 'hidden path' is the encoder's state sequence; Jelinek's milieu (IBM speech research) worked both sides of the family, but the 1974 paper presents the algorithm in the coding literature's terms, for channels and codes, without routing its derivation through the statistics papers",
+       "source_url": "https://ieeexplore.ieee.org/document/1055186",
+       "link_existing_id": "baum-and-petrie-s-statistical-inference-for-probabilistic-fu-1966"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Baum and Petrie's statistical inference for probabilistic functions of Markov chains (1966)"
+      ],
+      "matched_node_id": "baum-and-petrie-s-statistical-inference-for-probabilistic-fu-1966",
       "pending_judge": false
      }
     ],
