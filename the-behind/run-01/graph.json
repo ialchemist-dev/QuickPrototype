@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T12:08:44+00:00",
-  "expansions_done": 574,
-  "raw_candidates_seen": 12003,
+  "updated_at": "2026-12-04T12:10:24+00:00",
+  "expansions_done": 575,
+  "raw_candidates_seen": 12004,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -51414,6 +51414,12 @@
     "name": "Goldberg's photoelectric document selector (1931)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T12:08:44+00:00"
+   },
+   {
+    "parent_id": "ibm-704-real-time-package-boeing-rpq-1957-1957",
+    "name": "The DYSEAC interrupt facility (1954)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T12:10:24+00:00"
    }
   ]
  },
@@ -66295,7 +66301,7 @@
    "prior_state": "Interrupts unavailable on the 704; McCarthy's proposed relay could only put the machine into trapping mode at a jump.",
    "status": "provisional",
    "depth": 11,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.0,
    "sources": [
     {
@@ -574476,6 +574482,55 @@
       ],
       "member_names": [
        "Goldberg's photoelectric document selector (1931)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "ibm-704-real-time-package-boeing-rpq-1957-1957": {
+   "raw_candidates": [
+    {
+     "name": "The DYSEAC interrupt facility (1954)",
+     "year": 1954,
+     "domain": "computer architecture",
+     "lens": "L2",
+     "type": "mechanism",
+     "definition": "The DYSEAC interrupt facility (1954): program interrupts for I/O on the NBS machine - external events seizing and returning control asynchronously, among the first interrupt systems.",
+     "causal_claim": "The concept's prior embodiment, priced on its merits: the RPQ's facility is the interrupt concept entire (asynchronous seizure with resumption after any instruction), embodied before on a research machine. Against a pass, the concept-priority pricing (exp-544/547): the record grounds the concept's priority, not a channel from the NBS machine to IBM's RPQ engineering - the modification's substance (fitting interrupts into the 704's control for a customer's wind tunnel) is IBM's and Boeing's own work. The embodiment: partial. Graph grepped first: no DYSEAC node exists.",
+     "source_title": "The concept's prior embodiment: the DYSEAC's interrupt facility (NBS, 1954) - among the first machines with program interrupts for input/output, letting an external event seize the machine's attention between instructions and return it to the interrupted programme; the interrupt-after-any-instruction that the Boeing RPQ buys for the 704 is DYSEAC's facility as a purchasable modification, three years on, in the industry's mainstream - the concept (asynchronous attention with resumption) identical, the embodiment new (an RPQ hardware change to a production machine, requested by a customer for wind-tunnel data) rather than a research machine's native design",
+     "source_url": "https://www.nist.gov/programs-projects/dyseac"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "the-dyseac-interrupt-facility-1954-1954",
+      "candidate": {
+       "name": "The DYSEAC interrupt facility (1954)",
+       "year": 1954,
+       "domain": "computer architecture",
+       "lens": "L2",
+       "type": "mechanism",
+       "definition": "The DYSEAC interrupt facility (1954): program interrupts for I/O on the NBS machine - external events seizing and returning control asynchronously, among the first interrupt systems.",
+       "causal_claim": "The concept's prior embodiment, priced on its merits: the RPQ's facility is the interrupt concept entire (asynchronous seizure with resumption after any instruction), embodied before on a research machine. Against a pass, the concept-priority pricing (exp-544/547): the record grounds the concept's priority, not a channel from the NBS machine to IBM's RPQ engineering - the modification's substance (fitting interrupts into the 704's control for a customer's wind tunnel) is IBM's and Boeing's own work. The embodiment: partial. Graph grepped first: no DYSEAC node exists.",
+       "source_title": "The concept's prior embodiment: the DYSEAC's interrupt facility (NBS, 1954) - among the first machines with program interrupts for input/output, letting an external event seize the machine's attention between instructions and return it to the interrupted programme; the interrupt-after-any-instruction that the Boeing RPQ buys for the 704 is DYSEAC's facility as a purchasable modification, three years on, in the industry's mainstream - the concept (asynchronous attention with resumption) identical, the embodiment new (an RPQ hardware change to a production machine, requested by a customer for wind-tunnel data) rather than a research machine's native design",
+       "source_url": "https://www.nist.gov/programs-projects/dyseac"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "The DYSEAC interrupt facility (1954)"
       ],
       "matched_node_id": null,
       "pending_judge": false
