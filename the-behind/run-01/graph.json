@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T07:46:07+00:00",
-  "expansions_done": 432,
-  "raw_candidates_seen": 11812,
+  "updated_at": "2026-12-04T07:48:26+00:00",
+  "expansions_done": 433,
+  "raw_candidates_seen": 11816,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -50632,6 +50632,19 @@
     "name": "Boltzmann's statistical entropy (1877)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T07:45:49+00:00"
+   },
+   {
+    "parent_id": "thinglab-borning-1979-1979",
+    "name": "Simula (Dahl, Myhrhaug & Nygaard, 1967)",
+    "reason": "mediated_via: smalltalk-76-1976",
+    "at": "2026-12-04T07:48:26+00:00",
+    "mediated_via": "smalltalk-76-1976"
+   },
+   {
+    "parent_id": "thinglab-borning-1979-1979",
+    "name": "Actor model",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T07:48:26+00:00"
    }
   ]
  },
@@ -53877,6 +53890,10 @@
     {
      "title": "The Smalltalk-76 Programming System: Design and Implementation (Ingalls, POPL 1978)",
      "url": "https://docs.huihoo.com/smalltalk/esug/HistoricalDocuments/Smalltalk76/The-Smalltalk-76-Programming-System/Smalltalk-76.html"
+    },
+    {
+     "title": "Stanford CS reports listing, 1979 (STAN-CS-79-746, Borning thesis abstract: 'ThingLab is implemented in the Smalltalk-76 programming language, and runs on a personal computer... constraints are employed as a way of describing the relations among its parts... the user to specify independently all the relations to be maintained, leaving it up to the system to plan exactly how the constraints are to be satisfied')",
+     "url": "https://www.saildart.org/FIVE[BIB,CSR]"
     }
    ],
    "verification": {
@@ -53982,6 +53999,10 @@
     {
      "title": "Sketchpad (Sutherland, 1963) - masters and instances, constraints, direct manipulation",
      "url": "https://vectree.io/pdf/c/sketchpad"
+    },
+    {
+     "title": "Alan Borning, ThingLab - An Object-Oriented System for Building Simulations Using Constraints (IJCAI 1979) ('One of the principal influences on the design of Thinglab has been Sketchpad [Sutherland 1963]. Many of Sketchpad's interactive graphics techniques have been adopted, but its domain of constrained geometric objects has been extended... The Sketchpad notions of constraints and of recursive merging have been used extensively. The other main influence on the design has been Smalltalk [Learning Research Group 1976, Goldberg & Kay 1976]... Ideas from other object-oriented languages, in particular Simula [Dahl, Myhrhaug, & Nygaard 1970], KRL [Bobrow & Winograd 1977], and the various Actor formalisms [Hewitt 1976], have also been very useful')",
+     "url": "https://www.ijcai.org/Proceedings/77-1/Papers/085.pdf"
     }
    ],
    "verification": {
@@ -64295,7 +64316,7 @@
    "prior_state": "Simulation as hand-written procedural code over Smalltalk objects, with consistency maintained manually.",
    "status": "provisional",
    "depth": 6,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.5,
    "sources": [
     {
@@ -146671,6 +146692,200 @@
     "counterfactual": "Remove Hartley and Shannon's paper loses its object: the 1948 theory is the probabilistic completion of Hartley's programme - the same quantity (a logarithm of the number of distinguishable sequences), the same severance from meaning, with equal likelihood replaced by the source's probabilities, so that Hartley's H is recovered exactly when all sequences are equiprobable. The field's history names Hartley one of 'the most direct antecedents', at Shannon's own institution, in the journal tradition Shannon inherited. A measure and its generalisation stand in direct descent.",
     "mediator": null,
     "evidence": "History of information theory (Hartley as most direct antecedent; the measurable-quantity definition in terms)."
+   }
+  },
+  {
+   "predecessor_id": "sketchpad-1963",
+   "successor_id": "thinglab-borning-1979-1979",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "It made the maintained constraint exist as a working mechanism - the exact mechanism ThingLab generalises from geometry to all simulation relations.",
+     "source": "Borning, ThingLab (IJCAI 1979), Previous Work",
+     "falsification": "This pass dies if an earlier working constraint-maintenance system is produced."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked interactive systems built on declared relations - the space ThingLab, and later every constraint UI and spreadsheet-like dependency system, occupies.",
+     "source": "Borning, ThingLab (IJCAI 1979), Previous Work",
+     "falsification": "This pass dies if the constraint-systems line is shown to begin elsewhere."
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary on this record: Borning names the borrowed notions (constraints, recursive merging) - the parent's skeleton is Sketchpad's, by its author's testimony.",
+     "source": "Borning, ThingLab (IJCAI 1979), Previous Work",
+     "falsification": "This pass dies if the attribution is shown to be ceremonial rather than technical."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "Maintained constraints cut the cost of keeping a model consistent from hand-written update code to none.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "fail",
+     "evidence": "No register.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "Declare the relation, let the system satisfy it: Sketchpad's model-form is ThingLab's, with the domain widened - the paper's own framing of the extension.",
+     "source": "Borning, ThingLab (IJCAI 1979), Previous Work",
+     "falsification": "This pass dies if ThingLab's constraint semantics are shown to be independently derived (e.g. from the MIT constraint-language line)."
+    },
+    "Q7": {
+     "verdict": "partial",
+     "evidence": "The light-pen direct manipulation Sketchpad pioneered is ThingLab's construction style.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "Sketchpad's reach was all of interactive computing, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "A maintained drawing made consistency a visible, checkable property.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced static plotting in its domain.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The constraint line runs Sketchpad through ThingLab to Borning's later constraint hierarchies (this parent's child in the graph is his 1986 paper); the Sketchpad edge is its root link.",
+     "source": "The graph's structure (Borning 1986 as this parent's child); Borning, ThingLab (IJCAI 1979), Previous Work",
+     "falsification": "This pass dies if the line is re-rooted."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "Constraint maintenance never left interactive systems.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 5.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T07:48:26+00:00",
+   "leap": {
+    "prior_state": "Simulation as hand-written procedural code over Smalltalk objects, with consistency maintained manually.",
+    "jump": "ThingLab (1979): the constraint-oriented simulation laboratory - models built from objects connected by constraints, relations that must hold and are maintained automatically by the system's constraint satisfaction, inside a Smalltalk-based graphical environment (Stanford PhD thesis 1979; TOPLAS 1981).",
+    "date": 1979
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove Sketchpad and ThingLab's defining idea has no source: the constraint - a relation declared once and maintained by the system - is Sketchpad's invention as a working system, and Borning's paper states the descent in terms ('One of the principal influences on the design of Thinglab has been Sketchpad... The Sketchpad notions of constraints and of recursive merging have been used extensively'), with ThingLab's contribution framed as the extension of Sketchpad's constrained geometric objects to arbitrary simulations. An author's own principal-influence attribution, with the borrowed mechanisms named, is the strongest directness evidence this pipeline admits.",
+    "mediator": null,
+    "evidence": "Borning, ThingLab (IJCAI 1979), Previous Work section (the attribution and the named borrowings in terms)."
+   }
+  },
+  {
+   "predecessor_id": "smalltalk-76-1976",
+   "successor_id": "thinglab-borning-1979-1979",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "It made the inspectable, message-sending object exist as a working environment - the substrate every ThingLab model is built from.",
+     "source": "Stanford CS reports listing 1979 (STAN-CS-79-746 thesis abstract); Borning, ThingLab (IJCAI 1979), Previous Work",
+     "falsification": "This pass dies if ThingLab is shown to have been implemented in another medium."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked object-oriented simulation and interactive system-building at PARC - the programme of which ThingLab is the constraint chapter.",
+     "source": "Borning, ThingLab (IJCAI 1979), Previous Work",
+     "falsification": "This pass dies if the PARC simulation line is shown to run on another substrate."
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary on this record: the implementation fact alone settles it - the system IS Smalltalk-76 code and objects.",
+     "source": "Stanford CS reports listing 1979 (STAN-CS-79-746 thesis abstract)",
+     "falsification": "This pass dies if the thesis abstract's implementation statement is false."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "The environment cut the cost of building a simulation from a programming project to interactive assembly.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "fail",
+     "evidence": "No register.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "partial",
+     "evidence": "Knowledge organised around conceptual objects rather than procedures is the shared model-form - Borning's paper states it as Smalltalk's contribution to the design.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q7": {
+     "verdict": "pass",
+     "evidence": "Message passing is the interface by which every ThingLab part interacts - the system's connective tissue is Smalltalk's protocol.",
+     "source": "Borning, ThingLab (IJCAI 1979), Previous Work",
+     "falsification": "This pass dies if ThingLab's parts are shown to interact by another mechanism."
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "Smalltalk-76's reach was PARC and its diaspora, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "A live object system made simulation behaviour inspectable - the laboratory quality the thesis title claims.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced procedural simulation code in its community.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The object line runs Smalltalk-76 through ThingLab to the classes-versus-prototypes debate (this parent's child) and modern OO; this edge is a load-bearing link.",
+     "source": "The graph's structure (Borning 1986 as this parent's child).",
+     "falsification": "This pass dies if the line is re-rooted."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "The object model never left programming.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 5.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T07:48:26+00:00",
+   "leap": {
+    "prior_state": "Simulation as hand-written procedural code over Smalltalk objects, with consistency maintained manually.",
+    "jump": "ThingLab (1979): the constraint-oriented simulation laboratory - models built from objects connected by constraints, relations that must hold and are maintained automatically by the system's constraint satisfaction, inside a Smalltalk-based graphical environment (Stanford PhD thesis 1979; TOPLAS 1981).",
+    "date": 1979
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove Smalltalk-76 and ThingLab does not exist as a system: the thesis abstract states the implementation outright ('ThingLab is implemented in the Smalltalk-76 programming language'), and the paper names Smalltalk 'the other main influence on the design' - ThingLab's objects, its part-whole and inheritance hierarchies, and its interactive kit-building are Smalltalk-76's machinery, extended by constraints and prototypes. Medium and object model both descend directly; the attribution is the author's own.",
+    "mediator": null,
+    "evidence": "Stanford thesis abstract (implementation in terms); Borning, ThingLab (the 'other main influence' attribution)."
    }
   }
  ],
@@ -558050,6 +558265,160 @@
        "Boltzmann's statistical entropy (1877)"
       ],
       "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "thinglab-borning-1979-1979": {
+   "raw_candidates": [
+    {
+     "name": "Sketchpad",
+     "year": 1963,
+     "domain": "computer graphics",
+     "lens": "L1",
+     "type": "system",
+     "definition": "Sketchpad (Sutherland, 1963): the interactive graphical system in which drawn objects obey declared geometric constraints, maintained by the system as the drawing is manipulated - the origin of constraint-based interactive graphics, with recursive merging of object descriptions.",
+     "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. The parent's self-declared principal influence, in the designer's own words: 'One of the principal influences on the design of Thinglab has been Sketchpad... The Sketchpad notions of constraints and of recursive merging have been used extensively' - ThingLab extends Sketchpad's constrained geometric objects to arbitrary simulations (circuits, bridges, documents). Remove Sketchpad and ThingLab's defining idea - relations maintained by the system - has no ancestor implementation.",
+     "source_title": "Alan Borning, ThingLab - An Object-Oriented System for Building Simulations Using Constraints (IJCAI 1979) ('One of the principal influences on the design of Thinglab has been Sketchpad [Sutherland 1963]. Many of Sketchpad's interactive graphics techniques have been adopted, but its domain of constrained geometric objects has been extended... The Sketchpad notions of constraints and of recursive merging have been used extensively. The other main influence on the design has been Smalltalk [Learning Research Group 1976, Goldberg & Kay 1976]... Ideas from other object-oriented languages, in particular Simula [Dahl, Myhrhaug, & Nygaard 1970], KRL [Bobrow & Winograd 1977], and the various Actor formalisms [Hewitt 1976], have also been very useful')",
+     "source_url": "https://www.ijcai.org/Proceedings/77-1/Papers/085.pdf",
+     "link_existing_id": "sketchpad-1963"
+    },
+    {
+     "name": "Smalltalk-76",
+     "year": 1976,
+     "domain": "programming languages",
+     "lens": "L2",
+     "type": "system",
+     "definition": "Smalltalk-76 (1976): the Learning Research Group's Smalltalk as it stood in 1976 - objects communicating by messages, knowledge organised around the conceptual objects of a program - the language and environment in which ThingLab was implemented at Xerox PARC.",
+     "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. The parent's other self-declared main influence and its implementation language in one: 'The other main influence on the design has been Smalltalk'; 'ThingLab is implemented in the Smalltalk-76 programming language' (thesis abstract). ThingLab's objects, part-whole and inheritance hierarchies, and interactive construction are Smalltalk-76's, extended with constraints and prototypes. Remove Smalltalk-76 and the system has neither medium nor object model.",
+     "source_title": "Stanford CS reports listing, 1979 (STAN-CS-79-746, Borning thesis abstract: 'ThingLab is implemented in the Smalltalk-76 programming language, and runs on a personal computer... constraints are employed as a way of describing the relations among its parts... the user to specify independently all the relations to be maintained, leaving it up to the system to plan exactly how the constraints are to be satisfied')",
+     "source_url": "https://www.saildart.org/FIVE[BIB,CSR]",
+     "link_existing_id": "smalltalk-76-1976"
+    },
+    {
+     "name": "Simula (Dahl, Myhrhaug & Nygaard, 1967)",
+     "year": 1967,
+     "domain": "programming languages",
+     "lens": "L19",
+     "type": "artifact",
+     "definition": "Simula (1967): the first object-oriented language - classes, objects, inheritance in embryo, and quasi-parallel processes for simulation - the Norwegian Computing Center's simulation language from which the very notion of a simulation built of objects descends.",
+     "causal_claim": "Filed on Borning's own list ('Ideas from other object-oriented languages, in particular Simula... have also been very useful') - but at the remove his sentence itself marks: Simula's contribution reaches ThingLab largely through Smalltalk (whose object model is Simula's heir), and the 'very useful' tier is explicitly below the two 'principal/main' influences. The evaluator prices whether the grandfather of the object model, consumed via its Smalltalk descendant, is a direct parent or the mediated ancestor the sentence structure suggests.",
+     "source_title": "Alan Borning, ThingLab - An Object-Oriented System for Building Simulations Using Constraints (IJCAI 1979) ('One of the principal influences on the design of Thinglab has been Sketchpad [Sutherland 1963]. Many of Sketchpad's interactive graphics techniques have been adopted, but its domain of constrained geometric objects has been extended... The Sketchpad notions of constraints and of recursive merging have been used extensively. The other main influence on the design has been Smalltalk [Learning Research Group 1976, Goldberg & Kay 1976]... Ideas from other object-oriented languages, in particular Simula [Dahl, Myhrhaug, & Nygaard 1970], KRL [Bobrow & Winograd 1977], and the various Actor formalisms [Hewitt 1976], have also been very useful')",
+     "source_url": "https://www.ijcai.org/Proceedings/77-1/Papers/085.pdf"
+    },
+    {
+     "name": "Actor model",
+     "year": 1973,
+     "domain": "computer science",
+     "lens": "L19",
+     "type": "theory",
+     "definition": "Actor model (Hewitt, 1973): computation as actors communicating solely by asynchronous messages - the formalism that grew out of PLANNER in the same MIT/PARC conversation in which object-oriented message passing was being defined.",
+     "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. Filed on Borning's list ('the various Actor formalisms [Hewitt 1976] have also been very useful') - again the 'very useful' tier, and the channel (message passing) reaches ThingLab natively through Smalltalk, whose messages are the Actors' idea in sibling form. The evaluator prices the sibling formalism's directness against the mediation its own citation pattern implies.",
+     "source_title": "Alan Borning, ThingLab - An Object-Oriented System for Building Simulations Using Constraints (IJCAI 1979) ('One of the principal influences on the design of Thinglab has been Sketchpad [Sutherland 1963]. Many of Sketchpad's interactive graphics techniques have been adopted, but its domain of constrained geometric objects has been extended... The Sketchpad notions of constraints and of recursive merging have been used extensively. The other main influence on the design has been Smalltalk [Learning Research Group 1976, Goldberg & Kay 1976]... Ideas from other object-oriented languages, in particular Simula [Dahl, Myhrhaug, & Nygaard 1970], KRL [Bobrow & Winograd 1977], and the various Actor formalisms [Hewitt 1976], have also been very useful')",
+     "source_url": "https://www.ijcai.org/Proceedings/77-1/Papers/085.pdf",
+     "link_existing_id": "actor-model-1973"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "sketchpad-1963",
+      "candidate": {
+       "name": "Sketchpad",
+       "year": 1963,
+       "domain": "computer graphics",
+       "lens": "L1",
+       "type": "system",
+       "definition": "Sketchpad (Sutherland, 1963): the interactive graphical system in which drawn objects obey declared geometric constraints, maintained by the system as the drawing is manipulated - the origin of constraint-based interactive graphics, with recursive merging of object descriptions.",
+       "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. The parent's self-declared principal influence, in the designer's own words: 'One of the principal influences on the design of Thinglab has been Sketchpad... The Sketchpad notions of constraints and of recursive merging have been used extensively' - ThingLab extends Sketchpad's constrained geometric objects to arbitrary simulations (circuits, bridges, documents). Remove Sketchpad and ThingLab's defining idea - relations maintained by the system - has no ancestor implementation.",
+       "source_title": "Alan Borning, ThingLab - An Object-Oriented System for Building Simulations Using Constraints (IJCAI 1979) ('One of the principal influences on the design of Thinglab has been Sketchpad [Sutherland 1963]. Many of Sketchpad's interactive graphics techniques have been adopted, but its domain of constrained geometric objects has been extended... The Sketchpad notions of constraints and of recursive merging have been used extensively. The other main influence on the design has been Smalltalk [Learning Research Group 1976, Goldberg & Kay 1976]... Ideas from other object-oriented languages, in particular Simula [Dahl, Myhrhaug, & Nygaard 1970], KRL [Bobrow & Winograd 1977], and the various Actor formalisms [Hewitt 1976], have also been very useful')",
+       "source_url": "https://www.ijcai.org/Proceedings/77-1/Papers/085.pdf",
+       "link_existing_id": "sketchpad-1963"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Sketchpad"
+      ],
+      "matched_node_id": "sketchpad-1963",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "smalltalk-76-1976",
+      "candidate": {
+       "name": "Smalltalk-76",
+       "year": 1976,
+       "domain": "programming languages",
+       "lens": "L2",
+       "type": "system",
+       "definition": "Smalltalk-76 (1976): the Learning Research Group's Smalltalk as it stood in 1976 - objects communicating by messages, knowledge organised around the conceptual objects of a program - the language and environment in which ThingLab was implemented at Xerox PARC.",
+       "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. The parent's other self-declared main influence and its implementation language in one: 'The other main influence on the design has been Smalltalk'; 'ThingLab is implemented in the Smalltalk-76 programming language' (thesis abstract). ThingLab's objects, part-whole and inheritance hierarchies, and interactive construction are Smalltalk-76's, extended with constraints and prototypes. Remove Smalltalk-76 and the system has neither medium nor object model.",
+       "source_title": "Stanford CS reports listing, 1979 (STAN-CS-79-746, Borning thesis abstract: 'ThingLab is implemented in the Smalltalk-76 programming language, and runs on a personal computer... constraints are employed as a way of describing the relations among its parts... the user to specify independently all the relations to be maintained, leaving it up to the system to plan exactly how the constraints are to be satisfied')",
+       "source_url": "https://www.saildart.org/FIVE[BIB,CSR]",
+       "link_existing_id": "smalltalk-76-1976"
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "Smalltalk-76"
+      ],
+      "matched_node_id": "smalltalk-76-1976",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "simula-dahl-myhrhaug-nygaard-1967-1967",
+      "candidate": {
+       "name": "Simula (Dahl, Myhrhaug & Nygaard, 1967)",
+       "year": 1967,
+       "domain": "programming languages",
+       "lens": "L19",
+       "type": "artifact",
+       "definition": "Simula (1967): the first object-oriented language - classes, objects, inheritance in embryo, and quasi-parallel processes for simulation - the Norwegian Computing Center's simulation language from which the very notion of a simulation built of objects descends.",
+       "causal_claim": "Filed on Borning's own list ('Ideas from other object-oriented languages, in particular Simula... have also been very useful') - but at the remove his sentence itself marks: Simula's contribution reaches ThingLab largely through Smalltalk (whose object model is Simula's heir), and the 'very useful' tier is explicitly below the two 'principal/main' influences. The evaluator prices whether the grandfather of the object model, consumed via its Smalltalk descendant, is a direct parent or the mediated ancestor the sentence structure suggests.",
+       "source_title": "Alan Borning, ThingLab - An Object-Oriented System for Building Simulations Using Constraints (IJCAI 1979) ('One of the principal influences on the design of Thinglab has been Sketchpad [Sutherland 1963]. Many of Sketchpad's interactive graphics techniques have been adopted, but its domain of constrained geometric objects has been extended... The Sketchpad notions of constraints and of recursive merging have been used extensively. The other main influence on the design has been Smalltalk [Learning Research Group 1976, Goldberg & Kay 1976]... Ideas from other object-oriented languages, in particular Simula [Dahl, Myhrhaug, & Nygaard 1970], KRL [Bobrow & Winograd 1977], and the various Actor formalisms [Hewitt 1976], have also been very useful')",
+       "source_url": "https://www.ijcai.org/Proceedings/77-1/Papers/085.pdf"
+      },
+      "members": [
+       2
+      ],
+      "member_names": [
+       "Simula (Dahl, Myhrhaug & Nygaard, 1967)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "actor-model-1973",
+      "candidate": {
+       "name": "Actor model",
+       "year": 1973,
+       "domain": "computer science",
+       "lens": "L19",
+       "type": "theory",
+       "definition": "Actor model (Hewitt, 1973): computation as actors communicating solely by asynchronous messages - the formalism that grew out of PLANNER in the same MIT/PARC conversation in which object-oriented message passing was being defined.",
+       "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. Filed on Borning's list ('the various Actor formalisms [Hewitt 1976] have also been very useful') - again the 'very useful' tier, and the channel (message passing) reaches ThingLab natively through Smalltalk, whose messages are the Actors' idea in sibling form. The evaluator prices the sibling formalism's directness against the mediation its own citation pattern implies.",
+       "source_title": "Alan Borning, ThingLab - An Object-Oriented System for Building Simulations Using Constraints (IJCAI 1979) ('One of the principal influences on the design of Thinglab has been Sketchpad [Sutherland 1963]. Many of Sketchpad's interactive graphics techniques have been adopted, but its domain of constrained geometric objects has been extended... The Sketchpad notions of constraints and of recursive merging have been used extensively. The other main influence on the design has been Smalltalk [Learning Research Group 1976, Goldberg & Kay 1976]... Ideas from other object-oriented languages, in particular Simula [Dahl, Myhrhaug, & Nygaard 1970], KRL [Bobrow & Winograd 1977], and the various Actor formalisms [Hewitt 1976], have also been very useful')",
+       "source_url": "https://www.ijcai.org/Proceedings/77-1/Papers/085.pdf",
+       "link_existing_id": "actor-model-1973"
+      },
+      "members": [
+       3
+      ],
+      "member_names": [
+       "Actor model"
+      ],
+      "matched_node_id": "actor-model-1973",
       "pending_judge": false
      }
     ],
