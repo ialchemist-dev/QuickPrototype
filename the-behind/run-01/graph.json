@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T08:39:11+00:00",
-  "expansions_done": 457,
-  "raw_candidates_seen": 11869,
+  "updated_at": "2026-12-04T08:41:10+00:00",
+  "expansions_done": 458,
+  "raw_candidates_seen": 11871,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -50828,6 +50828,13 @@
     "name": "The Thomas-Fermi statistical atom (1927)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T08:39:01+00:00"
+   },
+   {
+    "parent_id": "the-linc-clark-1962-1962",
+    "name": "TX-0 computer (MIT Lincoln Laboratory, 1956)",
+    "reason": "mediated_via: tx-2-computer-mit-lincoln-laboratory-1957-1957",
+    "at": "2026-12-04T08:41:10+00:00",
+    "mediated_via": "tx-2-computer-mit-lincoln-laboratory-1957-1957"
    }
   ]
  },
@@ -58836,7 +58843,7 @@
    "prior_state": "Institutional batch computing and staff-operated machines.",
    "status": "verified",
    "depth": 7,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.5,
    "sources": [],
    "verification": {
@@ -62009,6 +62016,10 @@
     {
      "title": "Sutherland, Sketchpad: A man-machine graphical communication system (MIT PhD thesis, Jan 1963; UCAM-CL-TR-574)",
      "url": "https://www.cl.cam.ac.uk/techreports/UCAM-CL-TR-574.pdf"
+    },
+    {
+     "title": "Memorial Tributes: Wesley A. Clark, National Academy of Engineering ('a pioneering architect of several revolutionary computers in the 1950s and 1960s, all motivated by his early, and at the time heretical, conviction that computers should be designed to enhance the productivity of the user, not the efficiency of the machine... in the mid-1950s he designed the TX-2 at MIT's Lincoln Laboratory with a light pen and large display - and, although it was the most powerful computer in the world at the time, he insisted that it be dedicated to individual users. He resisted attempts to time-share it... complete individual ownership was vital... By the early 1960s Clark recognized that hardware size and costs were about to shrink dramatically, further facilitating individual ownership... In 1961 he addressed the first symposium of the Brain Research Institute: Ideally the researcher would have the general-purpose computer in his laboratory for use on-line. By 1962 this vision had become the LINC')",
+     "url": "https://www.nae.edu/File.aspx?id=191984"
     }
    ],
    "verification": {
@@ -149717,6 +149728,103 @@
     "counterfactual": "Remove Bohr's 1948 treatise and LSS loses its programme and its concepts: the field's own reviewer writes the lineage as a single breath - the scattering analysis is 'Bohr (1948), Lindhard et al. (1963, 1963)' - and the institutional facts match the textual ones (Lindhard formed at Bohr's Copenhagen institute; both bodies of work in the Danish academy's series). What LSS adds is machinery Bohr lacked - the Thomas-Fermi universal cross sections, the low-velocity completion - applied to Bohr's problem: one theory of how a particle's energy is divided between nuclei and electrons along its path. A systematisation that states its predecessor's programme as its own, from the predecessor's institute, by the predecessor's intellectual heirs, is direct descent in the strongest form the history of theory affords.",
     "mediator": null,
     "evidence": "Robinson's review (the Bohr-first lineage statement); the NIFS compilation (LSS as the low-energy completion of the stopping programme, Bethe-Bloch holding the high range)."
+   }
+  },
+  {
+   "predecessor_id": "tx-2-computer-mit-lincoln-laboratory-1957-1957",
+   "successor_id": "the-linc-clark-1962-1962",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "It made dedicated interactive computing exist as a demonstrated doctrine - the most powerful machine of its day run as one person's instrument; the parent's entire premise is this doctrine at small scale.",
+     "source": "Memorial Tributes: Wesley A. Clark (National Academy of Engineering)",
+     "falsification": "This pass dies if the TX-2's dedication to individual users is shown to be a retrospective myth (the tribute's specificity - the time-sharing fight - says otherwise)."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked the LINC's conception: Clark's recognition that shrinking hardware would let the TX-2's ownership model descend to laboratory machines is the tribute's stated bridge between the two designs.",
+     "source": "Memorial Tributes: Wesley A. Clark (National Academy of Engineering)",
+     "falsification": "This pass dies if the LINC's design documents show an unrelated origin (a biomedical-instrument brief with no reference to the interactive line)."
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary as the doctrine's proof: a small personal computer proposed in 1961 needed the demonstration that personal dedication of a computer was fruitful rather than wasteful - the TX-2 was that demonstration, and its designer was the proposer.",
+     "source": "Memorial Tributes: Wesley A. Clark (National Academy of Engineering)",
+     "falsification": "This pass dies if Clark is shown to have arrived at the LINC's philosophy independently of his TX-2 experience (his own tribute arc contradicts it)."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "Dedicated access cut the turnaround cost of interactive work wherever the TX-2's example was followed.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "partial",
+     "evidence": "The TX-2's console practice was the interactive community's register.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "partial",
+     "evidence": "The form correspondence is doctrinal and interactional (one user, display, direct control) rather than architectural - the LINC's circuitry is its own; priced partial here, the descent carried by Q1-Q3 and the simulation channel.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q7": {
+     "verdict": "partial",
+     "evidence": "The LINC's console-and-tape interface descends from the TX-2's display-centred interaction model.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "The TX-2's reach ran through Sketchpad and the interactive community, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "The TX-2 served as the LINC's simulation host - the parent was quite literally run on the candidate before it existed.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced, within its laboratory, the batch submission of interactive work.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The personal-computing line runs TX-2 -> LINC -> Dynabook in this graph (the LINC is the Dynabook paper's wielded feasibility precedent, per the parent node's own record); this edge is the line's documented root link.",
+     "source": "The graph's structure (LINC as parent of the Dynabook, 1972).",
+     "falsification": "This pass dies if the line is re-rooted."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "The ownership doctrine never left personal computing after the LINC carried it down-market.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 5.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T08:41:10+00:00",
+   "leap": {
+    "prior_state": "Institutional batch computing and staff-operated machines.",
+    "jump": "The LINC: a small, interactive, personally operated laboratory computer - and in its literature (Clark 1966; Wilkes 1967) the worked schemes for conversational access, tape-resident files with the directory in the middle of the tape, and primary memory run as a cache over the file device.",
+    "date": 1962
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove the TX-2 and the LINC loses its doctrine, its evidence and its workbench: the Academy's tribute narrates one arc - the conviction that computers serve the user's productivity and that 'complete individual ownership was vital' was formed on the TX-0/TX-2 work and fought for on the TX-2 specifically (the most powerful computer in the world, kept from time-sharing so one person could own it whole); Clark's 1961 statement of the laboratory vision follows from that fight; 'By 1962 this vision had become the LINC'. And the descent has a mechanical strand beside the doctrinal one: Wilkes simulated the LINC on the TX-2 before the small machine's hardware existed. The LINC is the TX-2's answer re-issued at a price and size a laboratory could own - same designer, same doctrine, the large machine as the small one's prototype host. That is direct descent of a design philosophy with a documented working channel.",
+    "mediator": null,
+    "evidence": "The NAE tribute (the conviction; the TX-2 dedication fight; the 1961 statement; 'By 1962 this vision had become the LINC'); the LINC record (Wilkes's simulation of the LINC on the TX-2)."
    }
   }
  ],
@@ -563464,6 +563572,92 @@
        "The Thomas-Fermi statistical atom (1927)"
       ],
       "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "the-linc-clark-1962-1962": {
+   "raw_candidates": [
+    {
+     "name": "TX-2 computer (MIT Lincoln Laboratory, 1957)",
+     "year": 1957,
+     "domain": "interactive computing",
+     "lens": "L1",
+     "type": "system",
+     "definition": "TX-2 computer (MIT Lincoln Laboratory, 1957): Wesley Clark's large interactive machine - a million-bit core memory, light pen and large display - designed, against the era's instinct, to be dedicated to one individual user at a time for extended periods, the proving ground of interactive, graphical, personally controlled computing.",
+     "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. The parent's design philosophy in its first machine: the Academy's tribute draws the line in one arc - the conviction that a computer serves its user's productivity, 'complete individual ownership was vital', was formed and defended on the TX-2 (Clark refusing to time-share the world's most powerful computer so one person could own it whole), and 'By 1962 this vision had become the LINC'. The channel is also mechanical: the LINC was simulated on the TX-2 before its hardware existed, by the programmer who then wrote its system. The LINC is the TX-2's ethos made small and ownable - the same designer's answer, at laboratory scale, to the question the TX-2 answered at institutional scale. Remove the TX-2 years and Clark has neither the conviction, the evidence it could work, nor the machine his small computer was prototyped on.",
+     "source_title": "Memorial Tributes: Wesley A. Clark, National Academy of Engineering ('a pioneering architect of several revolutionary computers in the 1950s and 1960s, all motivated by his early, and at the time heretical, conviction that computers should be designed to enhance the productivity of the user, not the efficiency of the machine... in the mid-1950s he designed the TX-2 at MIT's Lincoln Laboratory with a light pen and large display - and, although it was the most powerful computer in the world at the time, he insisted that it be dedicated to individual users. He resisted attempts to time-share it... complete individual ownership was vital... By the early 1960s Clark recognized that hardware size and costs were about to shrink dramatically, further facilitating individual ownership... In 1961 he addressed the first symposium of the Brain Research Institute: Ideally the researcher would have the general-purpose computer in his laboratory for use on-line. By 1962 this vision had become the LINC')",
+     "source_url": "https://www.nae.edu/File.aspx?id=191984",
+     "link_existing_id": "tx-2-computer-mit-lincoln-laboratory-1957-1957"
+    },
+    {
+     "name": "TX-0 computer (MIT Lincoln Laboratory, 1956)",
+     "year": 1956,
+     "domain": "interactive computing",
+     "lens": "L3",
+     "type": "system",
+     "definition": "TX-0 computer (MIT Lincoln Laboratory, 1956): the first all-transistorized computer, Clark's small (by the era's standards) interactive testbed machine - the TX-2's predecessor and the start of Lincoln Laboratory's interactive line.",
+     "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. The line's first member: Clark led the TX-0's design too, and its interactive testbed character begins the sequence the TX-2 enlarges and the LINC miniaturises. Priced on its merits facing the LINC: everything the LINC takes from the TX-0 - the designer, the interactivity, the laboratory - reaches it through the TX-2, the machine where the ownership philosophy was actually fought for and proved. The direct edge belongs to the TX-2's own expansion.",
+     "source_title": "LINC, CodeArchaeology ('Clark had already led the design of the TX-0 and TX-2 at Lincoln Laboratory... Mary Allen Wilkes... Before the hardware existed she simulated the LINC on the TX-2. She also designed the prototype's console'; LAP3, December 1962, 'a complete on-line system: the user typed program lines at the LINC keyboard, watched them appear on the oscilloscope screens, and stored and converted them on LINC tape')",
+     "source_url": "https://www.codearchaeology.dev/languages/linc/",
+     "link_existing_id": "tx-0-computer-mit-lincoln-laboratory-1956-1956"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "tx-2-computer-mit-lincoln-laboratory-1957-1957",
+      "candidate": {
+       "name": "TX-2 computer (MIT Lincoln Laboratory, 1957)",
+       "year": 1957,
+       "domain": "interactive computing",
+       "lens": "L1",
+       "type": "system",
+       "definition": "TX-2 computer (MIT Lincoln Laboratory, 1957): Wesley Clark's large interactive machine - a million-bit core memory, light pen and large display - designed, against the era's instinct, to be dedicated to one individual user at a time for extended periods, the proving ground of interactive, graphical, personally controlled computing.",
+       "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. The parent's design philosophy in its first machine: the Academy's tribute draws the line in one arc - the conviction that a computer serves its user's productivity, 'complete individual ownership was vital', was formed and defended on the TX-2 (Clark refusing to time-share the world's most powerful computer so one person could own it whole), and 'By 1962 this vision had become the LINC'. The channel is also mechanical: the LINC was simulated on the TX-2 before its hardware existed, by the programmer who then wrote its system. The LINC is the TX-2's ethos made small and ownable - the same designer's answer, at laboratory scale, to the question the TX-2 answered at institutional scale. Remove the TX-2 years and Clark has neither the conviction, the evidence it could work, nor the machine his small computer was prototyped on.",
+       "source_title": "Memorial Tributes: Wesley A. Clark, National Academy of Engineering ('a pioneering architect of several revolutionary computers in the 1950s and 1960s, all motivated by his early, and at the time heretical, conviction that computers should be designed to enhance the productivity of the user, not the efficiency of the machine... in the mid-1950s he designed the TX-2 at MIT's Lincoln Laboratory with a light pen and large display - and, although it was the most powerful computer in the world at the time, he insisted that it be dedicated to individual users. He resisted attempts to time-share it... complete individual ownership was vital... By the early 1960s Clark recognized that hardware size and costs were about to shrink dramatically, further facilitating individual ownership... In 1961 he addressed the first symposium of the Brain Research Institute: Ideally the researcher would have the general-purpose computer in his laboratory for use on-line. By 1962 this vision had become the LINC')",
+       "source_url": "https://www.nae.edu/File.aspx?id=191984",
+       "link_existing_id": "tx-2-computer-mit-lincoln-laboratory-1957-1957"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "TX-2 computer (MIT Lincoln Laboratory, 1957)"
+      ],
+      "matched_node_id": "tx-2-computer-mit-lincoln-laboratory-1957-1957",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "tx-0-computer-mit-lincoln-laboratory-1956-1956",
+      "candidate": {
+       "name": "TX-0 computer (MIT Lincoln Laboratory, 1956)",
+       "year": 1956,
+       "domain": "interactive computing",
+       "lens": "L3",
+       "type": "system",
+       "definition": "TX-0 computer (MIT Lincoln Laboratory, 1956): the first all-transistorized computer, Clark's small (by the era's standards) interactive testbed machine - the TX-2's predecessor and the start of Lincoln Laboratory's interactive line.",
+       "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. The line's first member: Clark led the TX-0's design too, and its interactive testbed character begins the sequence the TX-2 enlarges and the LINC miniaturises. Priced on its merits facing the LINC: everything the LINC takes from the TX-0 - the designer, the interactivity, the laboratory - reaches it through the TX-2, the machine where the ownership philosophy was actually fought for and proved. The direct edge belongs to the TX-2's own expansion.",
+       "source_title": "LINC, CodeArchaeology ('Clark had already led the design of the TX-0 and TX-2 at Lincoln Laboratory... Mary Allen Wilkes... Before the hardware existed she simulated the LINC on the TX-2. She also designed the prototype's console'; LAP3, December 1962, 'a complete on-line system: the user typed program lines at the LINC keyboard, watched them appear on the oscilloscope screens, and stored and converted them on LINC tape')",
+       "source_url": "https://www.codearchaeology.dev/languages/linc/",
+       "link_existing_id": "tx-0-computer-mit-lincoln-laboratory-1956-1956"
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "TX-0 computer (MIT Lincoln Laboratory, 1956)"
+      ],
+      "matched_node_id": "tx-0-computer-mit-lincoln-laboratory-1956-1956",
       "pending_judge": false
      }
     ],
