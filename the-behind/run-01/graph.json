@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T07:50:37+00:00",
-  "expansions_done": 434,
-  "raw_candidates_seen": 11819,
+  "updated_at": "2026-12-04T07:52:47+00:00",
+  "expansions_done": 435,
+  "raw_candidates_seen": 11822,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -50657,6 +50657,12 @@
     "name": "Cauchy's method of steepest descent (1847)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T07:50:37+00:00"
+   },
+   {
+    "parent_id": "a-maximization-technique-occurring-in-the-statistical-analys-1970",
+    "name": "Maximum likelihood estimation from incomplete data (Hartley, 1958)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T07:52:32+00:00"
    }
   ]
  },
@@ -61380,7 +61386,7 @@
    "prior_state": "Inference theory for Markov probabilistic functions existed (Baum & Petrie, 1966) without a practical guaranteed ML computation.",
    "status": "provisional",
    "depth": 7,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.5,
    "sources": [],
    "verification": {
@@ -68964,6 +68970,64 @@
    },
    "merged_into": null,
    "created_at": "2026-12-04T07:45:49+00:00"
+  },
+  "baum-and-eagon-s-inequality-1967-1967": {
+   "id": "baum-and-eagon-s-inequality-1967-1967",
+   "name": "Baum and Eagon's inequality (1967)",
+   "aliases": [],
+   "year": 1967,
+   "domain": "mathematics",
+   "type": "theory",
+   "definition": "Baum & Eagon (1967): 'An Inequality with Applications to Statistical Estimation for Probabilistic Functions of a Markov Process and to a Model for Ecology' - for a homogeneous polynomial with positive coefficients over the probability simplex, the proportional-derivative (growth) transformation strictly increases the polynomial unless at a stationary point.",
+   "bottleneck": "Before the Baum-Eagon inequality, maximising a positive homogeneous polynomial over the simplex had no guaranteed ascent step, because the surface's stationary conditions could be written but no transformation was known that provably climbs from any interior point.",
+   "leap": "Baum & Eagon (1967) proved that for such a polynomial, replacing each variable by its share of the variable-weighted partial derivatives strictly increases the polynomial's value unless the point is already stationary - the growth transformation.",
+   "prior_state": "Before 1967, an iteration could hope to climb; after it, one class of iterations was proved to.",
+   "status": "verified",
+   "depth": 8,
+   "expanded": false,
+   "priority": 4.5,
+   "sources": [
+    {
+     "title": "Leonard E. Baum, An Inequality and Associated Maximization Technique in Statistical Estimation for Probabilistic Functions of Markov Processes (Inequalities III, 1972 - the parent technique's full statement) ('We see a Y sample but not an X sample and desire to estimate the transition and output parameters... We would like to choose maximum likelihood parameter values'; the transformation defined from the likelihood's partial derivatives, with Theorem 1: the transformation does not decrease P unless at a critical point; 'Eagon and the author originally observed that P is a homogeneous polynomial of degree 2T + 1... and obtained the result as an application of the following theorem' - the Baum-Eagon inequality)",
+     "url": "https://files.library.northwestern.edu/public/Files/Baum.pdf"
+    }
+   ],
+   "verification": {
+    "outcome": "verified",
+    "notes": "Filed from Sewell's reference list and Baum's 1972 text quoting the derivation.",
+    "at": "2026-12-04T07:52:47+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-04T07:52:32+00:00"
+  },
+  "baum-and-petrie-s-statistical-inference-for-probabilistic-fu-1966": {
+   "id": "baum-and-petrie-s-statistical-inference-for-probabilistic-fu-1966",
+   "name": "Baum and Petrie's statistical inference for probabilistic functions of Markov chains (1966)",
+   "aliases": [],
+   "year": 1966,
+   "domain": "statistics",
+   "type": "theory",
+   "definition": "Baum & Petrie (1966): 'Statistical Inference for Probabilistic Functions of Finite State Markov Chains' - the framework paper: the model defined (a Markov chain observed only through a probabilistic function of its states), the likelihood written, and the inference problem posed, with the forward and backward inductive quantities the later estimation machinery computes with.",
+   "bottleneck": "Before Baum & Petrie, a Markov chain observed only through noisy functions of its states had no statistical theory, because the observation process destroyed the chain's tractability - no likelihood could be written for parameters never directly seen.",
+   "leap": "Baum & Petrie (1966) defined the probabilistic function of a finite-state Markov chain, wrote its likelihood as a sum over hidden paths computable by forward and backward inductions, and posed maximum-likelihood estimation for its parameters.",
+   "prior_state": "Before 1966, hidden-state inference was a collection of filtering crafts without a likelihood.",
+   "status": "verified",
+   "depth": 8,
+   "expanded": false,
+   "priority": 4.5,
+   "sources": [
+    {
+     "title": "Martin Sewell, Hidden Markov Model (2007/2008) ('The theory of hidden Markov models was developed in the late 1960s and early 1970s by Baum, Eagon, Petrie, Soules and Weiss (Baum and Petrie 1966; Baum and Eagon 1967; Baum, et al. 1970; Baum 1972)'; references: Baum & Petrie 1966, Ann. Math. Statist. 37(6), 1554-1563; Baum & Eagon 1967, Bull. Amer. Math. Soc. 73(3), 360-363; Baum et al. 1970, Ann. Math. Statist. 41(1), 164-171)",
+     "url": "http://www.stats.org.uk/hmm/hmm.pdf"
+    }
+   ],
+   "verification": {
+    "outcome": "verified",
+    "notes": "Filed from Sewell's HMM history/reference list and Baum's 1972 restatement of the framework.",
+    "at": "2026-12-04T07:52:47+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-04T07:52:32+00:00"
   }
  },
  "edges": [
@@ -147000,6 +147064,200 @@
     "counterfactual": "Remove Wiener's optimum and the delta rule is motion without a destination: the mean-square surface whose gradient LMS descends has its minimum at exactly Wiener's solution - the least-squares lineage study states the identity in terms (the stationary point is R^-1 h; batch methods solve it directly, 'the delta rule approaches it by repeated local corrections') - and Widrow's stated problems (noise cancellation, echo suppression, prediction) are Wiener's filtering problem under unknown, drifting statistics, which is the only reason an iterative route to Wiener's point was worth inventing. A rule whose entire content is 'approach that optimum online' descends directly from the theory that defines the optimum.",
     "mediator": null,
     "evidence": "Least Squares lineage study (the stationary point as the Wiener solution; the delta rule as its iterative approach); the ADALINE study notes (Widrow's adaptive-filtering motivations)."
+   }
+  },
+  {
+   "predecessor_id": "baum-and-eagon-s-inequality-1967-1967",
+   "successor_id": "a-maximization-technique-occurring-in-the-statistical-analys-1970",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "It made guaranteed ascent exist for the polynomial class the likelihood belongs to - the guarantee is the 1970 paper's claim to be a technique rather than a recipe.",
+     "source": "Baum, An Inequality and Associated Maximization Technique (Inequalities III, 1972)",
+     "falsification": "This pass dies if the 1970 monotonicity is shown to be proved independently of the 1967 inequality."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked proved iterative estimation for the whole probabilistic-function class - and, through the child generalisation, for incomplete data generally.",
+     "source": "Sewell, Hidden Markov Model (the HMM theory census); Baum, An Inequality and Associated Maximization Technique (Inequalities III, 1972)",
+     "falsification": "This pass dies if the technique's proof is re-founded elsewhere."
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary on this record: the author's own derivation routes through it by name and by logical dependence.",
+     "source": "Baum, An Inequality and Associated Maximization Technique (Inequalities III, 1972)",
+     "falsification": "This pass dies if the derivation is shown to cite the inequality ceremonially while proving monotonicity another way."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "A guaranteed step cut the cost of estimation from global search to iteration.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "fail",
+     "evidence": "No register.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "Proportional-derivative transformation is the model-form: the 1970 re-estimation formulas are the growth transformation written for this polynomial.",
+     "source": "Baum, An Inequality and Associated Maximization Technique (Inequalities III, 1972)",
+     "falsification": "This pass dies if the formulas are shown to differ from the transformation."
+    },
+    "Q7": {
+     "verdict": "fail",
+     "evidence": "No interface.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "The inequality's reach ran through the Baum papers to the EM literature, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "Monotonicity made each iteration's progress a checkable fact - the property practitioners still verify.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced unproved fixed-point iterations in its class.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The EM line's guarantee descends from this inequality through the 1970 technique to DLR's Q-function proof, which is the same argument generalised; this edge is a load-bearing link.",
+     "source": "Baum, An Inequality and Associated Maximization Technique (Inequalities III, 1972)",
+     "falsification": "This pass dies if the line's guarantee is re-founded."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "Growth transformations never left estimation theory.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 4.5,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T07:52:32+00:00",
+   "leap": {
+    "prior_state": "Inference theory for Markov probabilistic functions existed (Baum & Petrie, 1966) without a practical guaranteed ML computation.",
+    "jump": "Baum et al. (1970) gave the maximization technique: an auxiliary function, built on the Baum-Eagon inequality, whose maximization at each step guarantees the likelihood does not decrease - the first proved monotone ML iteration of EM type, which Dempster, Laird & Rubin (1977) generalized into the Q-function machinery for all incomplete data.",
+    "date": 1970
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove the inequality and the 1970 technique loses its theorem: Baum's own derivation states that the likelihood is a homogeneous polynomial of degree 2T+1 in the parameters and that the maximisation transformation 'was obtained as an application of' the Baum-Eagon result - the monotonicity that makes the technique an algorithm rather than a heuristic IS the 1967 theorem, instantiated. An engine and the machine built around it stand in direct descent.",
+    "mediator": null,
+    "evidence": "Baum's 1972 statement (the polynomial observation and the application of the theorem, in terms); Sewell (the 1967 paper in the development census, Bull. AMS 73:360-363)."
+   }
+  },
+  {
+   "predecessor_id": "baum-and-petrie-s-statistical-inference-for-probabilistic-fu-1966",
+   "successor_id": "a-maximization-technique-occurring-in-the-statistical-analys-1970",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "It made the hidden-chain likelihood exist as a computable object - the function the 1970 technique maximises, in the form the technique computes with.",
+     "source": "Sewell, Hidden Markov Model (the HMM theory census); Baum, An Inequality and Associated Maximization Technique (Inequalities III, 1972)",
+     "falsification": "This pass dies if the 1970 paper is shown to define its own model independently of the 1966 framework."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked hidden Markov inference as a research space - the space of the 1970 technique, of Baum-Welch, and of the speech-recognition industry that followed.",
+     "source": "Sewell, Hidden Markov Model (the HMM theory census)",
+     "falsification": "This pass dies if the HMM line is shown to begin elsewhere."
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary on this record: the technique's variables, objective and computational quantities are the 1966 paper's, item for item.",
+     "source": "Baum, An Inequality and Associated Maximization Technique (Inequalities III, 1972)",
+     "falsification": "This pass dies if the correspondence is shown to be notational only."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "The forward-backward factorisation cut the likelihood's cost from exponential in the sample to linear - the computability the 1970 iteration exploits at every step.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "fail",
+     "evidence": "No register.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "Sum-over-hidden-paths likelihood is the model-form entire: the 1970 auxiliary function is built from the 1966 decomposition.",
+     "source": "Baum, An Inequality and Associated Maximization Technique (Inequalities III, 1972)",
+     "falsification": "This pass dies if the auxiliary function is shown to rest on a different decomposition."
+    },
+    "Q7": {
+     "verdict": "fail",
+     "evidence": "No interface.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "The framework's reach was the IDA group and then the field, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "A written likelihood made estimation quality a checkable claim.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced ad-hoc hidden-state filtering in its problem class.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The EM line runs Baum-Petrie through Baum et al. to Dempster-Laird-Rubin (this parent's child in the graph); this edge is its root link.",
+     "source": "The graph's structure (EM 1977 as this parent's child); Sewell, Hidden Markov Model (the HMM theory census)",
+     "falsification": "This pass dies if the line is re-rooted."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "The probabilistic-function framework never left HMM theory.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 4.5,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T07:52:32+00:00",
+   "leap": {
+    "prior_state": "Inference theory for Markov probabilistic functions existed (Baum & Petrie, 1966) without a practical guaranteed ML computation.",
+    "jump": "Baum et al. (1970) gave the maximization technique: an auxiliary function, built on the Baum-Eagon inequality, whose maximization at each step guarantees the likelihood does not decrease - the first proved monotone ML iteration of EM type, which Dempster, Laird & Rubin (1977) generalized into the Q-function machinery for all incomplete data.",
+    "date": 1970
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove Baum & Petrie and the 1970 technique estimates nothing: its parameters are the 1966 paper's transition and output probabilities, its likelihood is the 1966 likelihood, and its iteration is computed from the 1966 forward-backward quantities - the HMM literature's census runs the development as one line (1966; 1967; 1970; 1972) for this reason. A framework paper and the algorithm that operates inside it stand in direct descent.",
+    "mediator": null,
+    "evidence": "Sewell (the four-paper development census, with full citations); Baum's 1972 statement (the model and estimation problem restated from the 1966 framework)."
    }
   }
  ],
@@ -558650,6 +558908,123 @@
        "Cauchy's method of steepest descent (1847)"
       ],
       "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "a-maximization-technique-occurring-in-the-statistical-analys-1970": {
+   "raw_candidates": [
+    {
+     "name": "Baum and Petrie's statistical inference for probabilistic functions of Markov chains (1966)",
+     "year": 1966,
+     "domain": "statistics",
+     "lens": "L1",
+     "type": "theory",
+     "definition": "Baum & Petrie (1966): 'Statistical Inference for Probabilistic Functions of Finite State Markov Chains' - the framework paper: the model defined (a Markov chain observed only through a probabilistic function of its states), the likelihood written, and the inference problem posed, with the forward and backward inductive quantities the later estimation machinery computes with.",
+     "causal_claim": "The parent's framework and problem in one: the 1970 technique estimates exactly the parameters Baum & Petrie defined, by exactly the forward-backward quantities they introduced, for exactly the likelihood they wrote down. The HMM literature's own census runs the line 'Baum and Petrie 1966; Baum and Eagon 1967; Baum et al. 1970' as one development. Remove the 1966 paper and the 1970 technique has neither its model nor its problem.",
+     "source_title": "Martin Sewell, Hidden Markov Model (2007/2008) ('The theory of hidden Markov models was developed in the late 1960s and early 1970s by Baum, Eagon, Petrie, Soules and Weiss (Baum and Petrie 1966; Baum and Eagon 1967; Baum, et al. 1970; Baum 1972)'; references: Baum & Petrie 1966, Ann. Math. Statist. 37(6), 1554-1563; Baum & Eagon 1967, Bull. Amer. Math. Soc. 73(3), 360-363; Baum et al. 1970, Ann. Math. Statist. 41(1), 164-171)",
+     "source_url": "http://www.stats.org.uk/hmm/hmm.pdf"
+    },
+    {
+     "name": "Baum and Eagon's inequality (1967)",
+     "year": 1967,
+     "domain": "mathematics",
+     "lens": "L2",
+     "type": "theory",
+     "definition": "Baum & Eagon (1967): 'An Inequality with Applications to Statistical Estimation for Probabilistic Functions of a Markov Process and to a Model for Ecology' - for a homogeneous polynomial with positive coefficients over the probability simplex, the proportional-derivative (growth) transformation strictly increases the polynomial unless at a stationary point.",
+     "causal_claim": "The parent's engine: Baum's own text states the derivation - the likelihood 'is a homogeneous polynomial of degree 2T + 1' in the parameters, and the maximization transformation 'was obtained as an application of' the Baum-Eagon theorem. The 1970 paper's guarantee (likelihood never decreases) IS the 1967 inequality applied. Remove the inequality and the technique is a heuristic iteration; with it, a proved monotone algorithm - the property Dempster, Laird & Rubin later generalised.",
+     "source_title": "Leonard E. Baum, An Inequality and Associated Maximization Technique in Statistical Estimation for Probabilistic Functions of Markov Processes (Inequalities III, 1972 - the parent technique's full statement) ('We see a Y sample but not an X sample and desire to estimate the transition and output parameters... We would like to choose maximum likelihood parameter values'; the transformation defined from the likelihood's partial derivatives, with Theorem 1: the transformation does not decrease P unless at a critical point; 'Eagon and the author originally observed that P is a homogeneous polynomial of degree 2T + 1... and obtained the result as an application of the following theorem' - the Baum-Eagon inequality)",
+     "source_url": "https://files.library.northwestern.edu/public/Files/Baum.pdf"
+    },
+    {
+     "name": "Maximum likelihood estimation from incomplete data (Hartley, 1958)",
+     "year": 1958,
+     "domain": "statistics",
+     "lens": "L19",
+     "type": "method",
+     "definition": "Hartley (1958): maximum-likelihood estimation from incomplete data by an iterative scheme (the incomplete contingency-table problem) - with H. O. Hartley's name attached in Dempster, Laird & Rubin's 1977 census to one of the pre-EM iterative ML procedures the general algorithm subsumes.",
+     "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. Filed as the parallel instance: Hartley's 1958 iteration and Baum's 1970 technique are the two proved streams Dempster-Laird-Rubin (this parent's child) unified in 1977 - but Baum's derivation runs through the Baum-Eagon inequality at IDA, owing Hartley nothing documentable. The evaluator prices whether the sibling stream a later generalisation joins is a direct parent of this stream, or its parallel.",
+     "source_title": "Martin Sewell, Hidden Markov Model (2007/2008) ('The theory of hidden Markov models was developed in the late 1960s and early 1970s by Baum, Eagon, Petrie, Soules and Weiss (Baum and Petrie 1966; Baum and Eagon 1967; Baum, et al. 1970; Baum 1972)'; references: Baum & Petrie 1966, Ann. Math. Statist. 37(6), 1554-1563; Baum & Eagon 1967, Bull. Amer. Math. Soc. 73(3), 360-363; Baum et al. 1970, Ann. Math. Statist. 41(1), 164-171)",
+     "source_url": "http://www.stats.org.uk/hmm/hmm.pdf",
+     "link_existing_id": "maximum-likelihood-estimation-from-incomplete-data-hartley-1-1958"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "baum-and-petrie-s-statistical-inference-for-probabilistic-fu-1966",
+      "candidate": {
+       "name": "Baum and Petrie's statistical inference for probabilistic functions of Markov chains (1966)",
+       "year": 1966,
+       "domain": "statistics",
+       "lens": "L1",
+       "type": "theory",
+       "definition": "Baum & Petrie (1966): 'Statistical Inference for Probabilistic Functions of Finite State Markov Chains' - the framework paper: the model defined (a Markov chain observed only through a probabilistic function of its states), the likelihood written, and the inference problem posed, with the forward and backward inductive quantities the later estimation machinery computes with.",
+       "causal_claim": "The parent's framework and problem in one: the 1970 technique estimates exactly the parameters Baum & Petrie defined, by exactly the forward-backward quantities they introduced, for exactly the likelihood they wrote down. The HMM literature's own census runs the line 'Baum and Petrie 1966; Baum and Eagon 1967; Baum et al. 1970' as one development. Remove the 1966 paper and the 1970 technique has neither its model nor its problem.",
+       "source_title": "Martin Sewell, Hidden Markov Model (2007/2008) ('The theory of hidden Markov models was developed in the late 1960s and early 1970s by Baum, Eagon, Petrie, Soules and Weiss (Baum and Petrie 1966; Baum and Eagon 1967; Baum, et al. 1970; Baum 1972)'; references: Baum & Petrie 1966, Ann. Math. Statist. 37(6), 1554-1563; Baum & Eagon 1967, Bull. Amer. Math. Soc. 73(3), 360-363; Baum et al. 1970, Ann. Math. Statist. 41(1), 164-171)",
+       "source_url": "http://www.stats.org.uk/hmm/hmm.pdf"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Baum and Petrie's statistical inference for probabilistic functions of Markov chains (1966)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "baum-and-eagon-s-inequality-1967-1967",
+      "candidate": {
+       "name": "Baum and Eagon's inequality (1967)",
+       "year": 1967,
+       "domain": "mathematics",
+       "lens": "L2",
+       "type": "theory",
+       "definition": "Baum & Eagon (1967): 'An Inequality with Applications to Statistical Estimation for Probabilistic Functions of a Markov Process and to a Model for Ecology' - for a homogeneous polynomial with positive coefficients over the probability simplex, the proportional-derivative (growth) transformation strictly increases the polynomial unless at a stationary point.",
+       "causal_claim": "The parent's engine: Baum's own text states the derivation - the likelihood 'is a homogeneous polynomial of degree 2T + 1' in the parameters, and the maximization transformation 'was obtained as an application of' the Baum-Eagon theorem. The 1970 paper's guarantee (likelihood never decreases) IS the 1967 inequality applied. Remove the inequality and the technique is a heuristic iteration; with it, a proved monotone algorithm - the property Dempster, Laird & Rubin later generalised.",
+       "source_title": "Leonard E. Baum, An Inequality and Associated Maximization Technique in Statistical Estimation for Probabilistic Functions of Markov Processes (Inequalities III, 1972 - the parent technique's full statement) ('We see a Y sample but not an X sample and desire to estimate the transition and output parameters... We would like to choose maximum likelihood parameter values'; the transformation defined from the likelihood's partial derivatives, with Theorem 1: the transformation does not decrease P unless at a critical point; 'Eagon and the author originally observed that P is a homogeneous polynomial of degree 2T + 1... and obtained the result as an application of the following theorem' - the Baum-Eagon inequality)",
+       "source_url": "https://files.library.northwestern.edu/public/Files/Baum.pdf"
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "Baum and Eagon's inequality (1967)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "maximum-likelihood-estimation-from-incomplete-data-hartley-1-1958",
+      "candidate": {
+       "name": "Maximum likelihood estimation from incomplete data (Hartley, 1958)",
+       "year": 1958,
+       "domain": "statistics",
+       "lens": "L19",
+       "type": "method",
+       "definition": "Hartley (1958): maximum-likelihood estimation from incomplete data by an iterative scheme (the incomplete contingency-table problem) - with H. O. Hartley's name attached in Dempster, Laird & Rubin's 1977 census to one of the pre-EM iterative ML procedures the general algorithm subsumes.",
+       "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. Filed as the parallel instance: Hartley's 1958 iteration and Baum's 1970 technique are the two proved streams Dempster-Laird-Rubin (this parent's child) unified in 1977 - but Baum's derivation runs through the Baum-Eagon inequality at IDA, owing Hartley nothing documentable. The evaluator prices whether the sibling stream a later generalisation joins is a direct parent of this stream, or its parallel.",
+       "source_title": "Martin Sewell, Hidden Markov Model (2007/2008) ('The theory of hidden Markov models was developed in the late 1960s and early 1970s by Baum, Eagon, Petrie, Soules and Weiss (Baum and Petrie 1966; Baum and Eagon 1967; Baum, et al. 1970; Baum 1972)'; references: Baum & Petrie 1966, Ann. Math. Statist. 37(6), 1554-1563; Baum & Eagon 1967, Bull. Amer. Math. Soc. 73(3), 360-363; Baum et al. 1970, Ann. Math. Statist. 41(1), 164-171)",
+       "source_url": "http://www.stats.org.uk/hmm/hmm.pdf",
+       "link_existing_id": "maximum-likelihood-estimation-from-incomplete-data-hartley-1-1958"
+      },
+      "members": [
+       2
+      ],
+      "member_names": [
+       "Maximum likelihood estimation from incomplete data (Hartley, 1958)"
+      ],
+      "matched_node_id": "maximum-likelihood-estimation-from-incomplete-data-hartley-1-1958",
       "pending_judge": false
      }
     ],
