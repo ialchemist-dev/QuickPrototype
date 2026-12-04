@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T10:44:39+00:00",
-  "expansions_done": 525,
-  "raw_candidates_seen": 11953,
+  "updated_at": "2026-12-04T10:46:06+00:00",
+  "expansions_done": 526,
+  "raw_candidates_seen": 11954,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -51156,6 +51156,12 @@
     "name": "Neural probabilistic language model (Bengio et al.)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T10:44:39+00:00"
+   },
+   {
+    "parent_id": "learning-without-state-estimation-in-partially-observable-ma-1994",
+    "name": "The POMDP framework and belief-state solution (Sondik, 1971)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T10:46:06+00:00"
    }
   ]
  },
@@ -64526,7 +64532,7 @@
    "prior_state": "Belief-state DP as the only POMDP route; unexamined Markov assumptions.",
    "status": "provisional",
    "depth": 5,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.0,
    "sources": [
     {
@@ -571040,6 +571046,55 @@
        "Neural probabilistic language model (Bengio et al.)"
       ],
       "matched_node_id": "neural-probabilistic-language-model-bengio-et-al-2003",
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "learning-without-state-estimation-in-partially-observable-ma-1994": {
+   "raw_candidates": [
+    {
+     "name": "The POMDP framework and belief-state solution (Sondik, 1971)",
+     "year": 1971,
+     "domain": "decision theory",
+     "lens": "L4",
+     "type": "formalism",
+     "definition": "The POMDP framework (Sondik, 1971; Smallwood & Sondik, 1973): partial observability posed as a Markov decision process over belief states, solved by dynamic programming over the belief simplex - the canonical formulation the 1994 paper both inherits and refuses.",
+     "causal_claim": "The problem's formulator and displaced orthodoxy, priced on its merits: the 1994 paper's problem IS Sondik's problem (its title names the POMDP), and its negative results are results ABOUT the framework's assumptions - the dependence is constitutive at the problem level and the characterisation is unintelligible without the orthodoxy. Against a pass, the exp-521 problem pricing: the paper inherits the problem and refuses the solution concept (belief-state estimation) entire - its framework (stochastic policies, observation values) is built against the orthodoxy, not from it. The formulator: partial. Graph grepped first: no Sondik/POMDP-framework node exists.",
+     "source_title": "The orthodoxy the paper characterises itself against: the POMDP framework and its belief-state solution (Sondik's 1971 dissertation and Smallwood & Sondik, 1973) - the partially observable Markov decision process posed as a fully observable problem over belief states, with dynamic programming over the belief simplex as the canonical route; it is this framework's assumption (that the learner estimates state, via beliefs) that Singh, Jaakkola & Jordan's 1994 paper removes, proving what breaks when conventional RL is applied to observations directly and building the stochastic-policy framework on the POMDP's own problem statement",
+     "source_url": "https://www.sciencedirect.com/science/article/pii/0030422073900118"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "the-pomdp-framework-and-belief-state-solution-sondik-1971-1971",
+      "candidate": {
+       "name": "The POMDP framework and belief-state solution (Sondik, 1971)",
+       "year": 1971,
+       "domain": "decision theory",
+       "lens": "L4",
+       "type": "formalism",
+       "definition": "The POMDP framework (Sondik, 1971; Smallwood & Sondik, 1973): partial observability posed as a Markov decision process over belief states, solved by dynamic programming over the belief simplex - the canonical formulation the 1994 paper both inherits and refuses.",
+       "causal_claim": "The problem's formulator and displaced orthodoxy, priced on its merits: the 1994 paper's problem IS Sondik's problem (its title names the POMDP), and its negative results are results ABOUT the framework's assumptions - the dependence is constitutive at the problem level and the characterisation is unintelligible without the orthodoxy. Against a pass, the exp-521 problem pricing: the paper inherits the problem and refuses the solution concept (belief-state estimation) entire - its framework (stochastic policies, observation values) is built against the orthodoxy, not from it. The formulator: partial. Graph grepped first: no Sondik/POMDP-framework node exists.",
+       "source_title": "The orthodoxy the paper characterises itself against: the POMDP framework and its belief-state solution (Sondik's 1971 dissertation and Smallwood & Sondik, 1973) - the partially observable Markov decision process posed as a fully observable problem over belief states, with dynamic programming over the belief simplex as the canonical route; it is this framework's assumption (that the learner estimates state, via beliefs) that Singh, Jaakkola & Jordan's 1994 paper removes, proving what breaks when conventional RL is applied to observations directly and building the stochastic-policy framework on the POMDP's own problem statement",
+       "source_url": "https://www.sciencedirect.com/science/article/pii/0030422073900118"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "The POMDP framework and belief-state solution (Sondik, 1971)"
+      ],
+      "matched_node_id": null,
       "pending_judge": false
      }
     ],
