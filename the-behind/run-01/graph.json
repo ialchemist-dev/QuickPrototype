@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T08:31:31+00:00",
-  "expansions_done": 453,
-  "raw_candidates_seen": 11862,
+  "updated_at": "2026-12-04T08:33:21+00:00",
+  "expansions_done": 454,
+  "raw_candidates_seen": 11864,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -50798,6 +50798,18 @@
     "name": "Heaviside's transmission-line theory and operational calculus (1887)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T08:31:31+00:00"
+   },
+   {
+    "parent_id": "ooze-object-oriented-zoned-environment-1975",
+    "name": "Smalltalk-74 (1974)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T08:33:21+00:00"
+   },
+   {
+    "parent_id": "ooze-object-oriented-zoned-environment-1975",
+    "name": "Demand-paged virtual memory (Atlas, 1962)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T08:33:21+00:00"
    }
   ]
  },
@@ -54270,7 +54282,7 @@
    "prior_state": "Core-bound Smalltalk-72 images; conventional demand paging designed for code, not object graphs.",
    "status": "provisional",
    "depth": 7,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.5,
    "sources": [
     {
@@ -562885,6 +562897,88 @@
       ],
       "member_names": [
        "Heaviside's transmission-line theory and operational calculus (1887)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "ooze-object-oriented-zoned-environment-1975": {
+   "raw_candidates": [
+    {
+     "name": "Smalltalk-74 (1974)",
+     "year": 1974,
+     "domain": "programming language system",
+     "lens": "L1",
+     "type": "system",
+     "definition": "Smalltalk-74 (1974): the second Smalltalk generation at Xerox PARC - a fuller object system with a growing persistent image of objects, running on the Alto, whose world of objects had outgrown what the machine's core memory could hold whole.",
+     "causal_claim": "The served system and the problem's source: Kaehler's record states OOZE 'supported Smalltalk-74 and then Smalltalk-76', and the parent's bottleneck is Smalltalk's own growth (the image exceeding the Alto's core). Priced on its merits: Smalltalk-74 supplies the demand, the object semantics and the machine - and the mechanism is not its: Smalltalk-72 had used direct memory addresses as object pointers, so the indirection OOZE lives on (an object table holding the only real addresses) is the VM's own invention, adopted back into the language line only at Smalltalk-78. The customer and the occasion, not the design's parent.",
+     "source_title": "Ted Kaehler, A Technical Tour (his project record: 'I implemented OOZE, the first purely object-oriented virtual memory. It allowed 64K objects to exist in a 16 bit address space on a 16-bit machine. It swapped 160k bytes of objects on the disk into 40k bytes in memory. This system worked very well and supported Smalltalk-74 and then Smalltalk-76'; '(Idea by Dan Ingalls and Ted)'; 'I was responsible for the object format, the storage manager, the OOZE virtual memory' in Smalltalk-76)",
+     "source_url": "https://web.archive.org/web/20211016202106/http://weather-dimensions.com/tedkaehler/us/ted/resume/resume-oct03.html"
+    },
+    {
+     "name": "Demand-paged virtual memory (Atlas, 1962)",
+     "year": 1962,
+     "domain": "operating systems",
+     "lens": "L4",
+     "type": "method",
+     "definition": "Demand-paged virtual memory (Atlas supervisor, 1962, and its descendants): the technique of keeping a program's address space on disk and bringing pages into core on reference - one-level storage - designed for code and data pages in a conventional address space.",
+     "causal_claim": "The technique class the parent rethinks: Ingalls's own phrasing marks the relation - 'a virtual memory made expressly for objects' - which presupposes the existing kind made for pages. OOZE's departures are its identity: the unit is the object, not the page; the table holds object identities, not addresses; purging and checkpointing are object-graph operations. Priced on its merits: the genus is inherited from the field's common stock, the species is the invention, and no document ties Kaehler's design to a particular paging system's text.",
+     "source_title": "Dan Ingalls, on the OOP acronym's origin (C2 wiki record: 'Then around 1974 Ted Kaehler and I invented a virtual memory made expressly for objects, called OOZE (Object Oriented Zoned Environment)'); Heinrich Moser, Smalltalk: Overview and Implementation Issues ('The original Smalltalk-72 used direct memory addresses as object pointers... Smalltalk-76 included OOZE, a virtual memory system... Smalltalk-78, on the other hand, used an indexed object table')",
+     "source_url": "https://kidneybone.com/c2/wiki/OopAcronym"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "smalltalk-74-1974-1974",
+      "candidate": {
+       "name": "Smalltalk-74 (1974)",
+       "year": 1974,
+       "domain": "programming language system",
+       "lens": "L1",
+       "type": "system",
+       "definition": "Smalltalk-74 (1974): the second Smalltalk generation at Xerox PARC - a fuller object system with a growing persistent image of objects, running on the Alto, whose world of objects had outgrown what the machine's core memory could hold whole.",
+       "causal_claim": "The served system and the problem's source: Kaehler's record states OOZE 'supported Smalltalk-74 and then Smalltalk-76', and the parent's bottleneck is Smalltalk's own growth (the image exceeding the Alto's core). Priced on its merits: Smalltalk-74 supplies the demand, the object semantics and the machine - and the mechanism is not its: Smalltalk-72 had used direct memory addresses as object pointers, so the indirection OOZE lives on (an object table holding the only real addresses) is the VM's own invention, adopted back into the language line only at Smalltalk-78. The customer and the occasion, not the design's parent.",
+       "source_title": "Ted Kaehler, A Technical Tour (his project record: 'I implemented OOZE, the first purely object-oriented virtual memory. It allowed 64K objects to exist in a 16 bit address space on a 16-bit machine. It swapped 160k bytes of objects on the disk into 40k bytes in memory. This system worked very well and supported Smalltalk-74 and then Smalltalk-76'; '(Idea by Dan Ingalls and Ted)'; 'I was responsible for the object format, the storage manager, the OOZE virtual memory' in Smalltalk-76)",
+       "source_url": "https://web.archive.org/web/20211016202106/http://weather-dimensions.com/tedkaehler/us/ted/resume/resume-oct03.html"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Smalltalk-74 (1974)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "demand-paged-virtual-memory-atlas-1962-1962",
+      "candidate": {
+       "name": "Demand-paged virtual memory (Atlas, 1962)",
+       "year": 1962,
+       "domain": "operating systems",
+       "lens": "L4",
+       "type": "method",
+       "definition": "Demand-paged virtual memory (Atlas supervisor, 1962, and its descendants): the technique of keeping a program's address space on disk and bringing pages into core on reference - one-level storage - designed for code and data pages in a conventional address space.",
+       "causal_claim": "The technique class the parent rethinks: Ingalls's own phrasing marks the relation - 'a virtual memory made expressly for objects' - which presupposes the existing kind made for pages. OOZE's departures are its identity: the unit is the object, not the page; the table holds object identities, not addresses; purging and checkpointing are object-graph operations. Priced on its merits: the genus is inherited from the field's common stock, the species is the invention, and no document ties Kaehler's design to a particular paging system's text.",
+       "source_title": "Dan Ingalls, on the OOP acronym's origin (C2 wiki record: 'Then around 1974 Ted Kaehler and I invented a virtual memory made expressly for objects, called OOZE (Object Oriented Zoned Environment)'); Heinrich Moser, Smalltalk: Overview and Implementation Issues ('The original Smalltalk-72 used direct memory addresses as object pointers... Smalltalk-76 included OOZE, a virtual memory system... Smalltalk-78, on the other hand, used an indexed object table')",
+       "source_url": "https://kidneybone.com/c2/wiki/OopAcronym"
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "Demand-paged virtual memory (Atlas, 1962)"
       ],
       "matched_node_id": null,
       "pending_judge": false
