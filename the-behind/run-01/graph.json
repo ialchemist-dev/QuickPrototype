@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T09:59:06+00:00",
-  "expansions_done": 500,
-  "raw_candidates_seen": 11925,
+  "updated_at": "2026-12-04T10:00:58+00:00",
+  "expansions_done": 501,
+  "raw_candidates_seen": 11927,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -51012,6 +51012,12 @@
     "name": "Coolidge's ductile tungsten (1910)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T09:59:06+00:00"
+   },
+   {
+    "parent_id": "clausius-s-mechanical-theory-of-heat-clausius-1850-1850",
+    "name": "Joule's mechanical equivalent of heat (1849)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T10:00:57+00:00"
    }
   ]
  },
@@ -67007,7 +67013,7 @@
    "prior_state": "Carnot's cycle theory stood on the caloric hypothesis; Joule's equivalent was an experimental result without a general theory.",
    "status": "provisional",
    "depth": 19,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.5,
    "sources": [
     {
@@ -70301,6 +70307,35 @@
    },
    "merged_into": null,
    "created_at": "2026-12-04T09:43:45+00:00"
+  },
+  "carnot-s-reflections-on-the-motive-power-of-fire-1824-1824": {
+   "id": "carnot-s-reflections-on-the-motive-power-of-fire-1824-1824",
+   "name": "Carnot's Reflections on the Motive Power of Fire (1824)",
+   "aliases": [],
+   "year": 1824,
+   "domain": "thermodynamics",
+   "type": "treatise",
+   "definition": "Carnot's Reflections (1824): the cycle, the reversibility criterion, and the principle that an engine's maximum efficiency depends only on its two temperatures - founded, in Carnot's text, on the conservation of caloric.",
+   "bottleneck": "Before Carnot's Reflections (1824), the steam engine had no theory, because no one had asked what limits ANY engine's efficiency - engines were improved by tinkering, and 'motive power' had no maximum principle to be measured against.",
+   "leap": "Carnot's Reflections (1824) supplied the theory: the reversible cycle as the ideal engine, and the principle that maximum efficiency depends only on the two working temperatures - the founding argument of thermodynamics, erected on the caloric hypothesis.",
+   "prior_state": "Before 1824, engines had makers; after it, a limit - and a science to explain the limit.",
+   "status": "verified",
+   "depth": 20,
+   "expanded": false,
+   "priority": 4.0,
+   "sources": [
+    {
+     "title": "Clausius's memoir 'On the moving force of heat' (Annalen der Physik 79, 1850) is explicitly built on Carnot's Reflections (1824): Clausius takes Carnot's principle - no engine between two temperatures can exceed the reversible one's efficiency - and Carnot's cycle as his apparatus, shows the principle survives the abandonment of the caloric hypothesis (heat conserved in the cycle) that Carnot had founded it on, and re-derives it from the equivalence of heat and work plus a new axiom (heat does not pass spontaneously from colder to hotter); the memoir's structure is Carnot's theory re-founded, its famous correction being that in the cycle heat is not conserved but converted",
+     "url": "https://archive.org/details/onmovingforceofh00clau"
+    }
+   ],
+   "verification": {
+    "outcome": "verified",
+    "notes": "Carnot's Reflections on the Motive Power of Fire (1824): the reversible cycle and the principle that maximum engine efficiency depends only on the two working temperatures, founded in the text on caloric conservation. The descent to the parent is the parent memoir's own structure: Clausius (Ann. d. Physik 79, 1850) retains Carnot's cycle and principle as his working apparatus, strikes the caloric foundation, and re-derives the principle from the heat-work equivalence plus the axiom that heat does not pass spontaneously from colder to hotter - recording the correction that in the cycle heat is converted, not conserved. Clapeyron's 1834 analytical restatement is the channel through which the Reflections (a rare book by 1850) reached Clausius's generation; it is priced inside this node's history, not filed separately.",
+    "at": "2026-12-04T10:00:58+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-04T10:00:57+00:00"
   }
  },
  "edges": [
@@ -152702,6 +152737,103 @@
     "counterfactual": "The component consumed, named by both sides: the Tungar's specification IS a thoriated-tungsten cathode in argon, and the filament node's own definition names GERL's gas-filled tubes as its application - the graph's two records corroborate each other without intermediaries. The counterfactual is the bottleneck's: without emission at survivable temperature, the hot cathode in gas stays the prior_state's laboratory claim and the Tungar has no cathode. This is the exp-493 shape (the thing the child's specification names) with a documentary bonus - both nodes state the relation. Direct descent.",
     "mediator": null,
     "evidence": "The Tungar node's definition (thoriated-tungsten cathode specified); the filament node's definition (gas-filled tubes named as its application); Langmuir's 1914 patent filing."
+   }
+  },
+  {
+   "predecessor_id": "carnot-s-reflections-on-the-motive-power-of-fire-1824-1824",
+   "successor_id": "clausius-s-mechanical-theory-of-heat-clausius-1850-1850",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "Carnot made engine efficiency a theoretical quantity with a maximum - the quantity Clausius's whole memoir computes with.",
+     "source": "Carnot, Reflections sur la puissance motrice du feu (1824); Clausius, Ann. d. Physik 79 (1850) (the re-founding)",
+     "falsification": "Defeated if Clausius's memoir is shown to proceed independently of Carnot's cycle (e.g. deriving its results from gas laws alone with Carnot as decoration) - the memoir's structure, which opens from Carnot's principle, is the standing evidence against it."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked thermodynamics as a science - the 1850 memoir is its second founding document, unintelligible as anything but Carnot's continuation.",
+     "source": "Carnot, Reflections sur la puissance motrice du feu (1824); Clausius, Ann. d. Physik 79 (1850) (the re-founding)",
+     "falsification": "Defeated if the memoir's reception treated it as a new theory unrelated to Carnot rather than as Carnot preserved - the contemporary record (Thomson's parallel re-founding) stands against it."
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary in the apparatus sense: the memoir's derivations run the cycle; remove Carnot's cycle and principle and the memoir has no theorems, only postulates.",
+     "source": "Carnot, Reflections sur la puissance motrice du feu (1824); Clausius, Ann. d. Physik 79 (1850) (the re-founding)",
+     "falsification": "Defeated if the specific-heat doctrine and equivalence, the memoir's other contents, are shown to be its substance with the Carnot material a detachable preface."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "Carnot's principle cut engine-design waste wherever theory reached practice, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "partial",
+     "evidence": "The memoir register is the shared one at one remove (Paris 1824, Berlin 1850).",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "partial",
+     "evidence": "The cycle diagram and the two-temperature form are shared - the apparatus's shape, priced here.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q7": {
+     "verdict": "fail",
+     "evidence": "No interface.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "Carnot's reach was all of thermodynamics, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "The reversibility criterion became the standard every engine claim is checked against.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced rule-of-thumb engine improvement as the field's method.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "partial",
+     "evidence": "The thermodynamics line's link at this parent is the re-founded Carnot principle - the thing Clausius hands to his kinetic theory and to Thomson.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "The Reflections never left the canon once Clapeyron and Thomson revived them.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 4.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T10:00:57+00:00",
+   "leap": {
+    "prior_state": "Carnot's cycle theory stood on the caloric hypothesis; Joule's equivalent was an experimental result without a general theory.",
+    "jump": "Clausius (1850) restated the theory of heat on the assumption that heat is a motion: the equivalence of heat and work, Carnot's principle preserved without caloric, and the specific-heat doctrine for gases.",
+    "date": 1850
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "The apparatus re-founded: Clausius's memoir takes Carnot's cycle and principle as its working machinery, strikes the caloric foundation, and re-derives the principle from equivalence plus the no-spontaneous-uphill-flow axiom - the memoir's celebrated move is precisely that Carnot's theorem SURVIVES its foundation's replacement, which is a claim about Carnot's apparatus, argued in its terms. This is the exp-465 shape (revision of the parent's foundation with the parent's apparatus kept as the working machinery), distinguished in the census from the exp-492 foil shape, where the child built elsewhere and only re-meant an exhibit; here there is no elsewhere - the memoir is Carnot's theory, re-based. Direct descent, by the child's own declaration.",
+    "mediator": null,
+    "evidence": "Clausius's 1850 memoir (the Carnot principle restated without caloric; the cycle retained; the heat-not-conserved correction argued inside Carnot's framework)."
    }
   }
  ],
@@ -569026,6 +569158,88 @@
       ],
       "member_names": [
        "Coolidge's ductile tungsten (1910)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "clausius-s-mechanical-theory-of-heat-clausius-1850-1850": {
+   "raw_candidates": [
+    {
+     "name": "Carnot's Reflections on the Motive Power of Fire (1824)",
+     "year": 1824,
+     "domain": "thermodynamics",
+     "lens": "L1",
+     "type": "treatise",
+     "definition": "Carnot's Reflections (1824): the cycle, the reversibility criterion, and the principle that an engine's maximum efficiency depends only on its two temperatures - founded, in Carnot's text, on the conservation of caloric.",
+     "causal_claim": "PASS expected, priced on its merits: the memoir's own structure is Carnot's apparatus re-founded - the cycle and the principle are taken over as the theory's working machinery, the caloric foundation struck out and replaced, the principle re-derived on the new basis; this is the exp-465 revision shape (the child keeps the parent's apparatus and corrects its foundation in the parent's terms), not the exp-492 foil shape (there the child re-meant an exhibit while building elsewhere; here the building IS Carnot's, re-based). The channel is the memoir's explicit engagement.",
+     "source_title": "Clausius's memoir 'On the moving force of heat' (Annalen der Physik 79, 1850) is explicitly built on Carnot's Reflections (1824): Clausius takes Carnot's principle - no engine between two temperatures can exceed the reversible one's efficiency - and Carnot's cycle as his apparatus, shows the principle survives the abandonment of the caloric hypothesis (heat conserved in the cycle) that Carnot had founded it on, and re-derives it from the equivalence of heat and work plus a new axiom (heat does not pass spontaneously from colder to hotter); the memoir's structure is Carnot's theory re-founded, its famous correction being that in the cycle heat is not conserved but converted",
+     "source_url": "https://archive.org/details/onmovingforceofh00clau"
+    },
+    {
+     "name": "Joule's mechanical equivalent of heat (1849)",
+     "year": 1849,
+     "domain": "physics",
+     "lens": "L23",
+     "type": "measurement",
+     "definition": "Joule's mechanical equivalent (1843-49): the experimentally fixed rate at which work converts to heat - the empirical constant asserting their interconvertibility.",
+     "causal_claim": "The premise, priced on its merits: Clausius assumes the equivalence as the memoir's first principle - without Joule's result the re-founding has no basis - but a premise is consumed as an axiom, not developed as an apparatus: the memoir does not re-derive, extend or correct the equivalent, it builds the theory that the equivalent makes possible. The strongest premise partial (the exp-490 currency shape in experimental dress).",
+     "source_title": "Joule's mechanical equivalent of heat (experiments 1843-49; the 1849 Royal Society paper fixing ~772 foot-pounds per pound-degree): the experimental constant asserting heat and work are interconvertible at a fixed rate - the empirical premise Clausius's memoir assumes as its first principle ('heat is a motion', with equivalence) when re-founding Carnot; the memoir is a theory built ON the equivalent, not a re-measurement of it",
+     "source_url": "https://royalsocietypublishing.org/doi/10.1098/rstl.1850.0004"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "carnot-s-reflections-on-the-motive-power-of-fire-1824-1824",
+      "candidate": {
+       "name": "Carnot's Reflections on the Motive Power of Fire (1824)",
+       "year": 1824,
+       "domain": "thermodynamics",
+       "lens": "L1",
+       "type": "treatise",
+       "definition": "Carnot's Reflections (1824): the cycle, the reversibility criterion, and the principle that an engine's maximum efficiency depends only on its two temperatures - founded, in Carnot's text, on the conservation of caloric.",
+       "causal_claim": "PASS expected, priced on its merits: the memoir's own structure is Carnot's apparatus re-founded - the cycle and the principle are taken over as the theory's working machinery, the caloric foundation struck out and replaced, the principle re-derived on the new basis; this is the exp-465 revision shape (the child keeps the parent's apparatus and corrects its foundation in the parent's terms), not the exp-492 foil shape (there the child re-meant an exhibit while building elsewhere; here the building IS Carnot's, re-based). The channel is the memoir's explicit engagement.",
+       "source_title": "Clausius's memoir 'On the moving force of heat' (Annalen der Physik 79, 1850) is explicitly built on Carnot's Reflections (1824): Clausius takes Carnot's principle - no engine between two temperatures can exceed the reversible one's efficiency - and Carnot's cycle as his apparatus, shows the principle survives the abandonment of the caloric hypothesis (heat conserved in the cycle) that Carnot had founded it on, and re-derives it from the equivalence of heat and work plus a new axiom (heat does not pass spontaneously from colder to hotter); the memoir's structure is Carnot's theory re-founded, its famous correction being that in the cycle heat is not conserved but converted",
+       "source_url": "https://archive.org/details/onmovingforceofh00clau"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Carnot's Reflections on the Motive Power of Fire (1824)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "joule-s-mechanical-equivalent-of-heat-1849-1849",
+      "candidate": {
+       "name": "Joule's mechanical equivalent of heat (1849)",
+       "year": 1849,
+       "domain": "physics",
+       "lens": "L23",
+       "type": "measurement",
+       "definition": "Joule's mechanical equivalent (1843-49): the experimentally fixed rate at which work converts to heat - the empirical constant asserting their interconvertibility.",
+       "causal_claim": "The premise, priced on its merits: Clausius assumes the equivalence as the memoir's first principle - without Joule's result the re-founding has no basis - but a premise is consumed as an axiom, not developed as an apparatus: the memoir does not re-derive, extend or correct the equivalent, it builds the theory that the equivalent makes possible. The strongest premise partial (the exp-490 currency shape in experimental dress).",
+       "source_title": "Joule's mechanical equivalent of heat (experiments 1843-49; the 1849 Royal Society paper fixing ~772 foot-pounds per pound-degree): the experimental constant asserting heat and work are interconvertible at a fixed rate - the empirical premise Clausius's memoir assumes as its first principle ('heat is a motion', with equivalence) when re-founding Carnot; the memoir is a theory built ON the equivalent, not a re-measurement of it",
+       "source_url": "https://royalsocietypublishing.org/doi/10.1098/rstl.1850.0004"
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "Joule's mechanical equivalent of heat (1849)"
       ],
       "matched_node_id": null,
       "pending_judge": false
