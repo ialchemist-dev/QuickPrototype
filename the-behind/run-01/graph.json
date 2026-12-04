@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T11:18:24+00:00",
-  "expansions_done": 546,
-  "raw_candidates_seen": 11974,
+  "updated_at": "2026-12-04T11:19:47+00:00",
+  "expansions_done": 547,
+  "raw_candidates_seen": 11975,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -51270,6 +51270,12 @@
     "name": "The ARPANET socket (NCP, 1970)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T11:18:24+00:00"
+   },
+   {
+    "parent_id": "selective-oxidation-soi-cmos-process-kubota-et-al-iedm-1986-1986",
+    "name": "LOCOS isolation (Appels & Verkuil, 1970)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T11:19:47+00:00"
    }
   ]
  },
@@ -58082,7 +58088,7 @@
    "prior_state": "SOI in 1986 meant SIMOX (high-dose implanted oxygen; a damaged, defect-prone device layer) or recrystallized polysilicon films (grain boundaries); an SOI layer that simply IS bulk crystal did not exist.",
    "status": "provisional",
    "depth": 6,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.0,
    "sources": [
     {
@@ -572447,6 +572453,55 @@
       ],
       "member_names": [
        "The ARPANET socket (NCP, 1970)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "selective-oxidation-soi-cmos-process-kubota-et-al-iedm-1986-1986": {
+   "raw_candidates": [
+    {
+     "name": "LOCOS isolation (Appels & Verkuil, 1970)",
+     "year": 1970,
+     "domain": "semiconductor processes",
+     "lens": "L5",
+     "type": "technique",
+     "definition": "LOCOS (1970): local oxidation of silicon through a patterned nitride mask - selective growth of thick field oxide, the planar era's standard device isolation.",
+     "causal_claim": "The technique repurposed, priced on its merits: the parent's own definition names the descent ('LOCOS-type'), and the process step is LOCOS entire - nitride-masked selective oxidation - with its purpose inverted (not oxide between devices on a wafer, but oxide under islands to make the wafer's own crystal an SOI layer). Against a pass, the exp-519 import pricing: a technique hosted for a new object, however exactly taken over, is the import's engineering - LOCOS's substance (the oxidation selectivity) is neither revised nor generalised by being aimed downward. The technique: partial. Graph grepped first: no LOCOS node exists.",
+     "source_title": "The technique the process repurposes: LOCOS (Local Oxidation of Silicon, Appels & Verkuil, Philips, 1970) - growing a thick field oxide selectively where a patterned nitride mask blocks oxidation, the standard isolation of the planar CMOS era; Kubota's Hitachi process takes exactly this selective oxidation and turns it from isolating devices laterally to creating the insulator UNDER patterned silicon islands - the same nitride-masked selective oxidation, aimed at a new object (an SOI layer that remains bulk crystal), as the parent's own definition states ('selective (LOCOS-type) oxidation')",
+     "source_url": "https://www.sciencedirect.com/science/article/pii/0026269270900640"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "locos-isolation-appels-verkuil-1970-1970",
+      "candidate": {
+       "name": "LOCOS isolation (Appels & Verkuil, 1970)",
+       "year": 1970,
+       "domain": "semiconductor processes",
+       "lens": "L5",
+       "type": "technique",
+       "definition": "LOCOS (1970): local oxidation of silicon through a patterned nitride mask - selective growth of thick field oxide, the planar era's standard device isolation.",
+       "causal_claim": "The technique repurposed, priced on its merits: the parent's own definition names the descent ('LOCOS-type'), and the process step is LOCOS entire - nitride-masked selective oxidation - with its purpose inverted (not oxide between devices on a wafer, but oxide under islands to make the wafer's own crystal an SOI layer). Against a pass, the exp-519 import pricing: a technique hosted for a new object, however exactly taken over, is the import's engineering - LOCOS's substance (the oxidation selectivity) is neither revised nor generalised by being aimed downward. The technique: partial. Graph grepped first: no LOCOS node exists.",
+       "source_title": "The technique the process repurposes: LOCOS (Local Oxidation of Silicon, Appels & Verkuil, Philips, 1970) - growing a thick field oxide selectively where a patterned nitride mask blocks oxidation, the standard isolation of the planar CMOS era; Kubota's Hitachi process takes exactly this selective oxidation and turns it from isolating devices laterally to creating the insulator UNDER patterned silicon islands - the same nitride-masked selective oxidation, aimed at a new object (an SOI layer that remains bulk crystal), as the parent's own definition states ('selective (LOCOS-type) oxidation')",
+       "source_url": "https://www.sciencedirect.com/science/article/pii/0026269270900640"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "LOCOS isolation (Appels & Verkuil, 1970)"
       ],
       "matched_node_id": null,
       "pending_judge": false
