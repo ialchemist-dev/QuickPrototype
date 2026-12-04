@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T10:41:26+00:00",
-  "expansions_done": 523,
-  "raw_candidates_seen": 11951,
+  "updated_at": "2026-12-04T10:43:10+00:00",
+  "expansions_done": 524,
+  "raw_candidates_seen": 11952,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -51144,6 +51144,12 @@
     "name": "ALGOL 60 (1960)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T10:39:27+00:00"
+   },
+   {
+    "parent_id": "http-1-0-rfc-1945-1996-1996",
+    "name": "World Wide Web (Berners-Lee, 1991)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T10:43:10+00:00"
    }
   ]
  },
@@ -70484,7 +70490,7 @@
    "prior_state": "Before 1945, HTTP was what the servers did; after it, HTTP was a text - and texts can be revised.",
    "status": "verified",
    "depth": 6,
-   "expanded": false,
+   "expanded": true,
    "priority": 6.0,
    "sources": [
     {
@@ -570926,6 +570932,57 @@
        "HTTP/1.0 (RFC 1945, 1996)"
       ],
       "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "http-1-0-rfc-1945-1996-1996": {
+   "raw_candidates": [
+    {
+     "name": "World Wide Web (Berners-Lee, 1991)",
+     "year": 1991,
+     "domain": "internet protocols",
+     "lens": "L2",
+     "type": "system",
+     "definition": "The World Wide Web (Berners-Lee, 1991): the hypertext system whose transfer protocol, in daily use from its first day, RFC 1945 documented five years later.",
+     "causal_claim": "The documented system, priced on its merits: the specification's entire content is the Web's working protocol (Berners-Lee first author, documenting his own system's practice) - dependence total and declared. Against a pass, the documentation pricing (the exp-506/495 shape in standards dress): an as-practised RFC records a system's behaviour; it does not develop the system, and the system's design (URLs, HTML, the hypertext idea) is not the specification's content - the specification is the system's minute, not its parent or its child in the design line. The system documented: partial.",
+     "source_title": "The system the specification documents: the World Wide Web as Berners-Lee built and released it (1990-91, CERN) - HTTP existed from the Web's first day as its transfer protocol (the 0.9 form: a single GET, no headers), grew headers and status codes in the NCSA/CERN practice of 1992-95, and is that practice - the Web's own working protocol - that RFC 1945 wrote down in 1996; Berners-Lee is 1945's first author, carrying his own system's protocol into the standards record",
+     "source_url": "https://www.w3.org/Protocols/HTTP/AsImplemented.html",
+     "link_existing_id": "world-wide-web-berners-lee-1991-1991"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "world-wide-web-berners-lee-1991-1991",
+      "candidate": {
+       "name": "World Wide Web (Berners-Lee, 1991)",
+       "year": 1991,
+       "domain": "internet protocols",
+       "lens": "L2",
+       "type": "system",
+       "definition": "The World Wide Web (Berners-Lee, 1991): the hypertext system whose transfer protocol, in daily use from its first day, RFC 1945 documented five years later.",
+       "causal_claim": "The documented system, priced on its merits: the specification's entire content is the Web's working protocol (Berners-Lee first author, documenting his own system's practice) - dependence total and declared. Against a pass, the documentation pricing (the exp-506/495 shape in standards dress): an as-practised RFC records a system's behaviour; it does not develop the system, and the system's design (URLs, HTML, the hypertext idea) is not the specification's content - the specification is the system's minute, not its parent or its child in the design line. The system documented: partial.",
+       "source_title": "The system the specification documents: the World Wide Web as Berners-Lee built and released it (1990-91, CERN) - HTTP existed from the Web's first day as its transfer protocol (the 0.9 form: a single GET, no headers), grew headers and status codes in the NCSA/CERN practice of 1992-95, and is that practice - the Web's own working protocol - that RFC 1945 wrote down in 1996; Berners-Lee is 1945's first author, carrying his own system's protocol into the standards record",
+       "source_url": "https://www.w3.org/Protocols/HTTP/AsImplemented.html",
+       "link_existing_id": "world-wide-web-berners-lee-1991-1991"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "World Wide Web (Berners-Lee, 1991)"
+      ],
+      "matched_node_id": "world-wide-web-berners-lee-1991-1991",
       "pending_judge": false
      }
     ],
