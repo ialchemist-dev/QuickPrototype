@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T13:50:15+00:00",
-  "expansions_done": 617,
-  "raw_candidates_seen": 12046,
+  "updated_at": "2026-12-04T13:51:53+00:00",
+  "expansions_done": 618,
+  "raw_candidates_seen": 12047,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -51666,6 +51666,12 @@
     "name": "The Chicago Manual of Style (1906)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T13:50:15+00:00"
+   },
+   {
+    "parent_id": "stein-on-sequences-of-experiments-1948-1948",
+    "name": "Wald, Statistical Decision Functions which Minimize the Maximum Risk (1945)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T13:51:53+00:00"
    }
   ]
  },
@@ -63140,7 +63146,7 @@
    "prior_state": "Wald's 1945/1947 framework, in which the stochastic process is given and only the decisions are chosen.",
    "status": "provisional",
    "depth": 8,
-   "expanded": false,
+   "expanded": true,
    "priority": 3.5,
    "sources": [
     {
@@ -577030,6 +577036,57 @@
        "The Chicago Manual of Style (1906)"
       ],
       "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "stein-on-sequences-of-experiments-1948-1948": {
+   "raw_candidates": [
+    {
+     "name": "Wald, Statistical Decision Functions which Minimize the Maximum Risk (1945)",
+     "year": 1945,
+     "domain": "statistics",
+     "lens": "L1",
+     "type": "formalism",
+     "definition": "Wald's decision functions (1945): the minimax decision frame - states, actions, risk - inside which Stein's model adds the design of experimentation as a chosen part of the problem.",
+     "causal_claim": "The framework extended, priced on its merits: Stein's model is Wald's decision problem with one joint loosened (the experiment itself chosen, not given) - the frame's form is Wald's entire, and the parent's prior_state names it as the ground. Against a pass, the framework pricing (exp-522/578/617): extending a frame at one joint is the extension's own act; the frame supplies the problem's form, priced below the formulation that enlarges it. Partial. The candidate carries the live node's exact name and id, read directly from the graph this expansion (the node was expanded at exp-476, where von Neumann's minimax was priced PASS facing it - a different edge: the theorem generalised INTO the framework, vs the framework extended here; edge-scoped, consistent).",
+     "source_title": "The framework extended: Wald's statistical decision functions (1945) - the decision-theoretic frame (states, actions, risk, minimax) inside which Stein's 1948 model works, and which Stein extends at exactly one joint: Wald's process is GIVEN (the parent's own prior_state: 'Wald's 1945/1947 framework, in which the stochastic process is given and only the decisions are chosen'), Stein makes the choice of what to observe itself a decision - the frame supplying the problem's form, the extension supplying its new degree of freedom",
+     "source_url": "https://www.jstor.org/stable/2235788",
+     "link_existing_id": "wald-statistical-decision-functions-which-minimize-the-maxim-1945"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "wald-statistical-decision-functions-which-minimize-the-maxim-1945",
+      "candidate": {
+       "name": "Wald, Statistical Decision Functions which Minimize the Maximum Risk (1945)",
+       "year": 1945,
+       "domain": "statistics",
+       "lens": "L1",
+       "type": "formalism",
+       "definition": "Wald's decision functions (1945): the minimax decision frame - states, actions, risk - inside which Stein's model adds the design of experimentation as a chosen part of the problem.",
+       "causal_claim": "The framework extended, priced on its merits: Stein's model is Wald's decision problem with one joint loosened (the experiment itself chosen, not given) - the frame's form is Wald's entire, and the parent's prior_state names it as the ground. Against a pass, the framework pricing (exp-522/578/617): extending a frame at one joint is the extension's own act; the frame supplies the problem's form, priced below the formulation that enlarges it. Partial. The candidate carries the live node's exact name and id, read directly from the graph this expansion (the node was expanded at exp-476, where von Neumann's minimax was priced PASS facing it - a different edge: the theorem generalised INTO the framework, vs the framework extended here; edge-scoped, consistent).",
+       "source_title": "The framework extended: Wald's statistical decision functions (1945) - the decision-theoretic frame (states, actions, risk, minimax) inside which Stein's 1948 model works, and which Stein extends at exactly one joint: Wald's process is GIVEN (the parent's own prior_state: 'Wald's 1945/1947 framework, in which the stochastic process is given and only the decisions are chosen'), Stein makes the choice of what to observe itself a decision - the frame supplying the problem's form, the extension supplying its new degree of freedom",
+       "source_url": "https://www.jstor.org/stable/2235788",
+       "link_existing_id": "wald-statistical-decision-functions-which-minimize-the-maxim-1945"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Wald, Statistical Decision Functions which Minimize the Maximum Risk (1945)"
+      ],
+      "matched_node_id": "wald-statistical-decision-functions-which-minimize-the-maxim-1945",
       "pending_judge": false
      }
     ],
