@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T12:42:26+00:00",
-  "expansions_done": 592,
-  "raw_candidates_seen": 12021,
+  "updated_at": "2026-12-04T12:44:12+00:00",
+  "expansions_done": 593,
+  "raw_candidates_seen": 12022,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -51522,6 +51522,12 @@
     "name": "OpenAI",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T12:42:26+00:00"
+   },
+   {
+    "parent_id": "coordinated-vulnerability-disclosure-responsible-disclosure-2000",
+    "name": "The full-disclosure movement (Bugtraq, 1993)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T12:44:12+00:00"
    }
   ]
  },
@@ -56256,7 +56262,7 @@
    "prior_state": "Full-and-immediate disclosure versus indefinite secrecy, contested case by case in 1990s security practice.",
    "status": "provisional",
    "depth": 3,
-   "expanded": false,
+   "expanded": true,
    "priority": 3.5,
    "sources": [
     {
@@ -575547,6 +575553,55 @@
      "note": "gray-zone band 0.80-0.92; adjudicate SAME / DIFFERENT / SUBTYPE"
     }
    ],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "coordinated-vulnerability-disclosure-responsible-disclosure-2000": {
+   "raw_candidates": [
+    {
+     "name": "The full-disclosure movement (Bugtraq, 1993)",
+     "year": 1993,
+     "domain": "computer security",
+     "lens": "L19",
+     "type": "practice",
+     "definition": "Full disclosure (from 1993): the Bugtraq-era practice of publishing vulnerabilities immediately and completely - the pole whose pressure produced the coordinated-disclosure settlement.",
+     "causal_claim": "The pole mediated, priced on its merits: coordinated disclosure is the full-disclosure movement's victory in negotiated form - its end (complete eventual publication) retained, its means (immediacy) traded for coordination; the norm is unintelligible without the movement's decade of pressure, which the parent's prior_state records as one side of the standing binary. Against a pass, the settlement pricing: the norm's substance (timing as a defensive instrument, vendor coordination, embargo windows) is precisely what the movement opposed and the settlement invented - descent through a negotiated negation is priced partial throughout this run (exp-513/534). The mediated pole: partial. Graph grepped first by topic variants: no Bugtraq node exists.",
+     "source_title": "The pole mediated: the full-disclosure movement (Bugtraq, founded 1993; the disclosure debates of the 1990s) - the practice of publishing vulnerabilities immediately and completely, on the argument that secrecy protects vendors, not users; the parent's prior_state names the binary it created ('Full-and-immediate disclosure versus indefinite secrecy, contested case by case in 1990s security practice'), and coordinated disclosure is the settlement the binary forced: it keeps full disclosure's end (eventual complete publication) and changes only its timing - an institution built out of the movement's pressure, against the vendors' secrecy pole",
+     "source_url": "https://www.bugtraq.org/"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "the-full-disclosure-movement-bugtraq-1993-1993",
+      "candidate": {
+       "name": "The full-disclosure movement (Bugtraq, 1993)",
+       "year": 1993,
+       "domain": "computer security",
+       "lens": "L19",
+       "type": "practice",
+       "definition": "Full disclosure (from 1993): the Bugtraq-era practice of publishing vulnerabilities immediately and completely - the pole whose pressure produced the coordinated-disclosure settlement.",
+       "causal_claim": "The pole mediated, priced on its merits: coordinated disclosure is the full-disclosure movement's victory in negotiated form - its end (complete eventual publication) retained, its means (immediacy) traded for coordination; the norm is unintelligible without the movement's decade of pressure, which the parent's prior_state records as one side of the standing binary. Against a pass, the settlement pricing: the norm's substance (timing as a defensive instrument, vendor coordination, embargo windows) is precisely what the movement opposed and the settlement invented - descent through a negotiated negation is priced partial throughout this run (exp-513/534). The mediated pole: partial. Graph grepped first by topic variants: no Bugtraq node exists.",
+       "source_title": "The pole mediated: the full-disclosure movement (Bugtraq, founded 1993; the disclosure debates of the 1990s) - the practice of publishing vulnerabilities immediately and completely, on the argument that secrecy protects vendors, not users; the parent's prior_state names the binary it created ('Full-and-immediate disclosure versus indefinite secrecy, contested case by case in 1990s security practice'), and coordinated disclosure is the settlement the binary forced: it keeps full disclosure's end (eventual complete publication) and changes only its timing - an institution built out of the movement's pressure, against the vendors' secrecy pole",
+       "source_url": "https://www.bugtraq.org/"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "The full-disclosure movement (Bugtraq, 1993)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
    "judgments_applied": true,
    "stage": "evaluated"
   }
