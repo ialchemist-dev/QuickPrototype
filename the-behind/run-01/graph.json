@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T10:32:56+00:00",
-  "expansions_done": 519,
-  "raw_candidates_seen": 11947,
+  "updated_at": "2026-12-04T10:36:09+00:00",
+  "expansions_done": 520,
+  "raw_candidates_seen": 11948,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -51126,6 +51126,12 @@
     "name": "Robbins & Monro's stochastic approximation (1951)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T10:32:56+00:00"
+   },
+   {
+    "parent_id": "a-convex-smooth-and-invertible-contact-model-for-trajectory-2011",
+    "name": "The LCP formulation of rigid-body contact (Stewart & Trinkle, 1996)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T10:36:09+00:00"
    }
   ]
  },
@@ -64467,7 +64473,7 @@
    "prior_state": "LCP and spring-damper contact models.",
    "status": "provisional",
    "depth": 5,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.0,
    "sources": [
     {
@@ -570510,6 +570516,55 @@
       ],
       "member_names": [
        "Robbins & Monro's stochastic approximation (1951)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "a-convex-smooth-and-invertible-contact-model-for-trajectory-2011": {
+   "raw_candidates": [
+    {
+     "name": "The LCP formulation of rigid-body contact (Stewart & Trinkle, 1996)",
+     "year": 1996,
+     "domain": "robotics",
+     "lens": "L4",
+     "type": "formalism",
+     "definition": "The LCP contact formulation (1996): contact and friction as a linear complementarity problem - the standard mathematical treatment of rigid-body contact in simulation, with non-penetration and friction cones as complementarity constraints.",
+     "causal_claim": "The displaced framework, priced on its merits: Todorov's paper defines itself against the LCP treatment - its three advertised properties are the LCP's three defects negated - and the problem it solves (contact forces under friction cones and non-penetration) is the LCP formulation's problem, inherited whole. Against a pass, the exp-492 foil pricing: the convex formulation consumes the PROBLEM (cones, non-penetration) but none of the LCP's machinery - the solution concept is replaced, not developed. The problem's formulator: partial.",
+     "source_title": "The displaced framework, from the record of rigid-body simulation: the linear complementarity problem (LCP) formulation of contact (Stewart & Trinkle 1996; Anitescu & Potra) - friction and non-penetration as complementarity constraints solved as an LCP - was the field's standard contact mathematics, and its known defects (non-smoothness, non-uniqueness, no inverse) are exactly the three properties Todorov's title advertises against it (convex, smooth, invertible); the 2011 paper positions its convex-optimisation formulation as the replacement for the LCP treatment in trajectory optimisation, where gradients and inverses are the currency",
+     "source_url": "https://www.cs.rice.edu/~stewart-trinkle/"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "the-lcp-formulation-of-rigid-body-contact-stewart-trinkle-19-1996",
+      "candidate": {
+       "name": "The LCP formulation of rigid-body contact (Stewart & Trinkle, 1996)",
+       "year": 1996,
+       "domain": "robotics",
+       "lens": "L4",
+       "type": "formalism",
+       "definition": "The LCP contact formulation (1996): contact and friction as a linear complementarity problem - the standard mathematical treatment of rigid-body contact in simulation, with non-penetration and friction cones as complementarity constraints.",
+       "causal_claim": "The displaced framework, priced on its merits: Todorov's paper defines itself against the LCP treatment - its three advertised properties are the LCP's three defects negated - and the problem it solves (contact forces under friction cones and non-penetration) is the LCP formulation's problem, inherited whole. Against a pass, the exp-492 foil pricing: the convex formulation consumes the PROBLEM (cones, non-penetration) but none of the LCP's machinery - the solution concept is replaced, not developed. The problem's formulator: partial.",
+       "source_title": "The displaced framework, from the record of rigid-body simulation: the linear complementarity problem (LCP) formulation of contact (Stewart & Trinkle 1996; Anitescu & Potra) - friction and non-penetration as complementarity constraints solved as an LCP - was the field's standard contact mathematics, and its known defects (non-smoothness, non-uniqueness, no inverse) are exactly the three properties Todorov's title advertises against it (convex, smooth, invertible); the 2011 paper positions its convex-optimisation formulation as the replacement for the LCP treatment in trajectory optimisation, where gradients and inverses are the currency",
+       "source_url": "https://www.cs.rice.edu/~stewart-trinkle/"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "The LCP formulation of rigid-body contact (Stewart & Trinkle, 1996)"
       ],
       "matched_node_id": null,
       "pending_judge": false
