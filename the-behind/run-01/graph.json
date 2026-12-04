@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T11:41:51+00:00",
-  "expansions_done": 559,
-  "raw_candidates_seen": 11987,
+  "updated_at": "2026-12-04T11:44:37+00:00",
+  "expansions_done": 560,
+  "raw_candidates_seen": 11989,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -51336,6 +51336,12 @@
     "name": "Generalised file routines at GE Hanford and peer sites (c. 1956)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T11:41:51+00:00"
+   },
+   {
+    "parent_id": "corbet-the-distribution-of-butterflies-in-the-malay-peninsul-1941",
+    "name": "Yule's mathematical theory of evolution (1924)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T11:44:37+00:00"
    }
   ]
  },
@@ -62293,7 +62299,7 @@
    "prior_state": "Species known from collections as lists and descriptions; abundance treated qualitatively (rare/common), with no stated relation between species counts and specimen counts.",
    "status": "provisional",
    "depth": 8,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.0,
    "sources": [
     {
@@ -573389,6 +573395,81 @@
     "judge_queue": [],
     "auto_merges": [],
     "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "corbet-the-distribution-of-butterflies-in-the-malay-peninsul-1941": {
+   "raw_candidates": [
+    {
+     "name": "The Malayan butterfly collection series (to 1941)",
+     "year": 1941,
+     "domain": "ecology",
+     "lens": "L12",
+     "type": "dataset",
+     "definition": "The Malayan butterfly collection series (to 1941): the accumulated specimen collection whose species-by-specimen frequency counts the 1941 paper publishes - a series dominated by rare species, half of them singletons or near it.",
+     "causal_claim": "The quarry, priced on its merits (the exp-515 pricing): the relation is the collection's counts stated as a law - the data determine the phenomenon entirely (a differently-shaped collection yields a different 'law'), yet the paper's contribution is the stating (the harmonic form, the fitted exponent), which the specimens do not perform. A dataset authors its result's matter, not its form. The quarry: partial. The candidate's year equals the parent's (the series closes with the paper) - if the resolver's year bound drops it, that is a mechanical event to be recorded, not evaded (the exp-422/479 rule); the census files it at the record's date regardless. Graph grepped first: no collection node exists.",
+     "source_title": "The data the relation is read from: the Malayan butterfly collection series - the large specimen collection (Corbet's own collecting and the accumulated Malayan material) whose species-by-specimen counts the 1941 paper tabulates; the harmonic relation is a property first OF that series - its long tail of singleton species is the phenomenon - and the paper's act is to state the counts as a law (S = C/n with the harmonic form) rather than as a list, the statement Fisher's 1943 theory (the child node's work, with Corbet and Williams) then derives from a distribution",
+     "source_url": "https://www.cambridge.org/core/journals/proceedings-of-the-royal-entomological-society-of-london-series-a-general-entomology"
+    },
+    {
+     "name": "Yule's mathematical theory of evolution (1924)",
+     "year": 1924,
+     "domain": "biostatistics",
+     "lens": "L4",
+     "type": "model",
+     "definition": "Yule's mathematical theory of evolution (1924): the derivation of the hollow-curve (harmonic-type) distribution of species within genera - the first mathematical frequency law for taxonomic abundance.",
+     "causal_claim": "The form's prior statement, priced on its merits: Yule's law and Corbet's series share the harmonic shape (the long tail of rarity in fixed proportion), and Yule's is its first mathematical form for biological taxa. Against a pass: the two laws count different things (species per genus vs species per specimen-count), Corbet's is an empirical fit where Yule's is a derivation from a growth process, and the record shows shape-priority, not Corbet's derivation from Yule - the form at priority remove (the exp-544 pricing). The form: partial. Graph grepped first: no Yule node exists.",
+     "source_title": "The frequency-law form's first statement for taxa: Yule's 'A mathematical theory of evolution' (Phil. Trans. R. Soc. 1924, building on Willis's Age and Area data) - deriving the hollow-curve distribution of species among genera (the Yule-Willis distribution), a harmonic-type frequency law in which most genera hold one species and few hold many - the mathematical shape (many rare, few common, in a power/harmonic progression) that Corbet's butterfly series exhibits empirically for species among specimen counts seventeen years later",
+     "source_url": "https://royalsocietypublishing.org/doi/10.1098/rstb.1924.0007"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "yule-s-mathematical-theory-of-evolution-1924-1924",
+      "candidate": {
+       "name": "Yule's mathematical theory of evolution (1924)",
+       "year": 1924,
+       "domain": "biostatistics",
+       "lens": "L4",
+       "type": "model",
+       "definition": "Yule's mathematical theory of evolution (1924): the derivation of the hollow-curve (harmonic-type) distribution of species within genera - the first mathematical frequency law for taxonomic abundance.",
+       "causal_claim": "The form's prior statement, priced on its merits: Yule's law and Corbet's series share the harmonic shape (the long tail of rarity in fixed proportion), and Yule's is its first mathematical form for biological taxa. Against a pass: the two laws count different things (species per genus vs species per specimen-count), Corbet's is an empirical fit where Yule's is a derivation from a growth process, and the record shows shape-priority, not Corbet's derivation from Yule - the form at priority remove (the exp-544 pricing). The form: partial. Graph grepped first: no Yule node exists.",
+       "source_title": "The frequency-law form's first statement for taxa: Yule's 'A mathematical theory of evolution' (Phil. Trans. R. Soc. 1924, building on Willis's Age and Area data) - deriving the hollow-curve distribution of species among genera (the Yule-Willis distribution), a harmonic-type frequency law in which most genera hold one species and few hold many - the mathematical shape (many rare, few common, in a power/harmonic progression) that Corbet's butterfly series exhibits empirically for species among specimen counts seventeen years later",
+       "source_url": "https://royalsocietypublishing.org/doi/10.1098/rstb.1924.0007"
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "Yule's mathematical theory of evolution (1924)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [
+     {
+      "candidate": {
+       "name": "The Malayan butterfly collection series (to 1941)",
+       "year": 1941,
+       "domain": "ecology",
+       "lens": "L12",
+       "type": "dataset",
+       "definition": "The Malayan butterfly collection series (to 1941): the accumulated specimen collection whose species-by-specimen frequency counts the 1941 paper publishes - a series dominated by rare species, half of them singletons or near it.",
+       "causal_claim": "The quarry, priced on its merits (the exp-515 pricing): the relation is the collection's counts stated as a law - the data determine the phenomenon entirely (a differently-shaped collection yields a different 'law'), yet the paper's contribution is the stating (the harmonic form, the fitted exponent), which the specimens do not perform. A dataset authors its result's matter, not its form. The quarry: partial. The candidate's year equals the parent's (the series closes with the paper) - if the resolver's year bound drops it, that is a mechanical event to be recorded, not evaded (the exp-422/479 rule); the census files it at the record's date regardless. Graph grepped first: no collection node exists.",
+       "source_title": "The data the relation is read from: the Malayan butterfly collection series - the large specimen collection (Corbet's own collecting and the accumulated Malayan material) whose species-by-specimen counts the 1941 paper tabulates; the harmonic relation is a property first OF that series - its long tail of singleton species is the phenomenon - and the paper's act is to state the counts as a law (S = C/n with the harmonic form) rather than as a list, the statement Fisher's 1943 theory (the child node's work, with Corbet and Williams) then derives from a distribution",
+       "source_url": "https://www.cambridge.org/core/journals/proceedings-of-the-royal-entomological-society-of-london-series-a-general-entomology"
+      },
+      "reason": "dated on/after parent year 1941"
+     }
+    ],
     "prefiltered": []
    },
    "judge_queue": [],
