@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T13:44:20+00:00",
-  "expansions_done": 614,
-  "raw_candidates_seen": 12043,
+  "updated_at": "2026-12-04T13:46:10+00:00",
+  "expansions_done": 615,
+  "raw_candidates_seen": 12044,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -51648,6 +51648,12 @@
     "name": "Lisp",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T13:44:20+00:00"
+   },
+   {
+    "parent_id": "logo-1967",
+    "name": "Lisp",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T13:46:10+00:00"
    }
   ]
  },
@@ -56131,7 +56137,7 @@
    "prior_state": "Drill-and-practice computer-aided instruction; BASIC in a few schools.",
    "status": "provisional",
    "depth": 8,
-   "expanded": false,
+   "expanded": true,
    "priority": 3.5,
    "sources": [],
    "verification": {
@@ -576851,6 +576857,57 @@
        "definition": "LISP (McCarthy, 1960): the list-processing language whose free-storage list and garbage collection first gave allocated structure an existence independent of its creator - the reclamation tradition Dahl's free store transplants to ALGOL blocks.",
        "causal_claim": "The reclamation tradition imported, priced on its merits: Dahl's package's machinery (free-list allocation, automatic reclamation by a garbage collector) is LISP's 1960 regime, and the conceptual break it performs (allocated things outlive their activation) is LISP's founding storage idea. Against a pass, the import pricing (exp-519/548): the parent's substance is the transplant's engineering - two-dimensional free-area lists for block instances, reference counts as the primary reclaim with GC as last resort, all inside ALGOL's block structure, whose stack discipline is the specific constraint broken; LISP, having no stack discipline to break, supplies the tradition, not the construction. The tradition: partial. The candidate carries the live node's exact name and id, read directly from the graph this expansion. (The LISP node is also the subject of owed link #3, PLANNER-facing, exp-431 - a different edge, unaffected.)",
        "source_title": "The reclamation tradition imported: LISP's memory management (McCarthy, 1960) - the free-storage list and mark-sweep garbage collection of the 1960 LISP system, the first working regime in which allocated structure outlived its creator and was reclaimed automatically - the tradition Dahl's package draws on (free-area list allocation, reference counts, a garbage collector as last resort) and transplants from symbolic lists to ALGOL block instances, freeing them from the stack discipline LISP never had",
+       "source_url": "https://dl.acm.org/doi/10.1145/367177.367199",
+       "link_existing_id": "lisp-1960"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Lisp"
+      ],
+      "matched_node_id": "lisp-1960",
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "logo-1967": {
+   "raw_candidates": [
+    {
+     "name": "Lisp",
+     "year": 1960,
+     "domain": "programming languages",
+     "lens": "L5",
+     "type": "system",
+     "definition": "LISP (McCarthy, 1960): the interactive symbolic language of which Logo is the child-facing dialect - list processing, recursion and the interpreter culture Logo inherits.",
+     "causal_claim": "The substrate language, priced on its merits: Logo is, mechanically, LISP simplified - same lists, same recursion, same interactive interpreter, built by a LISP group at BBN. Against a pass, the substrate pricing (exp-501/555/563): the parent's identity, by its own node's definition, is the AUDIENCE and the pedagogy - children programming as a medium for learning, turtle geometry as the iconic entry - and none of that is in LISP, whose contribution is the machinery the pedagogy rides on. A substrate supplies what the work runs on, not what the work IS. Partial. The candidate carries the live node's exact name and id, read directly from the graph this expansion. (LISP's pricings are edge-scoped: partial facing PLANNER via the owed matcher link, partial facing Dahl at exp-615, partial here - three different relations, consistently priced.)",
+     "source_title": "The substrate language: LISP (McCarthy, 1960) - Logo was designed and implemented at BBN as a child-facing dialect of LISP (Feurzeig's group worked in LISP; Logo keeps its list processing, recursion and interactive interpreter, shedding the parentheses and the professional apparatus) - the language Logo simplifies, its interactive read-eval-print culture and its symbolic machinery inherited entire, the child's medium being LISP re-faced for a new audience",
+     "source_url": "https://dl.acm.org/doi/10.1145/367177.367199",
+     "link_existing_id": "lisp-1960"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "lisp-1960",
+      "candidate": {
+       "name": "Lisp",
+       "year": 1960,
+       "domain": "programming languages",
+       "lens": "L5",
+       "type": "system",
+       "definition": "LISP (McCarthy, 1960): the interactive symbolic language of which Logo is the child-facing dialect - list processing, recursion and the interpreter culture Logo inherits.",
+       "causal_claim": "The substrate language, priced on its merits: Logo is, mechanically, LISP simplified - same lists, same recursion, same interactive interpreter, built by a LISP group at BBN. Against a pass, the substrate pricing (exp-501/555/563): the parent's identity, by its own node's definition, is the AUDIENCE and the pedagogy - children programming as a medium for learning, turtle geometry as the iconic entry - and none of that is in LISP, whose contribution is the machinery the pedagogy rides on. A substrate supplies what the work runs on, not what the work IS. Partial. The candidate carries the live node's exact name and id, read directly from the graph this expansion. (LISP's pricings are edge-scoped: partial facing PLANNER via the owed matcher link, partial facing Dahl at exp-615, partial here - three different relations, consistently priced.)",
+       "source_title": "The substrate language: LISP (McCarthy, 1960) - Logo was designed and implemented at BBN as a child-facing dialect of LISP (Feurzeig's group worked in LISP; Logo keeps its list processing, recursion and interactive interpreter, shedding the parentheses and the professional apparatus) - the language Logo simplifies, its interactive read-eval-print culture and its symbolic machinery inherited entire, the child's medium being LISP re-faced for a new audience",
        "source_url": "https://dl.acm.org/doi/10.1145/367177.367199",
        "link_existing_id": "lisp-1960"
       },
