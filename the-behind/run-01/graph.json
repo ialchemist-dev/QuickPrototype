@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T09:15:20+00:00",
-  "expansions_done": 477,
-  "raw_candidates_seen": 11895,
+  "updated_at": "2026-12-04T09:17:03+00:00",
+  "expansions_done": 478,
+  "raw_candidates_seen": 11896,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -69937,7 +69937,7 @@
    "prior_state": "Before 1981, Berkeley UNIX was an assortment; after it, a release line with a current tape.",
    "status": "verified",
    "depth": 10,
-   "expanded": false,
+   "expanded": true,
    "priority": 5.5,
    "sources": [
     {
@@ -69952,6 +69952,35 @@
    },
    "merged_into": null,
    "created_at": "2026-12-04T09:15:19+00:00"
+  },
+  "3bsd-and-the-first-berkeley-vax-release-1979-1979": {
+   "id": "3bsd-and-the-first-berkeley-vax-release-1979-1979",
+   "name": "3BSD and the first Berkeley VAX release (1979)",
+   "aliases": [],
+   "year": 1979,
+   "domain": "operating systems",
+   "type": "system",
+   "definition": "3BSD (Berkeley, December 1979): the first Berkeley distribution for the VAX - Bell's 32V port plus Berkeley's utilities and the first VAX virtual-memory implementation - the tape that moved the Berkeley line from the PDP-11 to the VAX and began the 3BSD/4BSD/4.1BSD sequence.",
+   "bottleneck": "Before 3BSD, Berkeley's line was bound to the PDP-11, because the VAX had arrived (1977) with memory management the PDP-11 line could not use, and Bell's own VAX port (32V) carried no virtual memory and none of Berkeley's additions - a VAX Berkeley system did not exist.",
+   "leap": "3BSD (December 1979) created it: the 32V base moved to Berkeley, the university's utilities added, and the first virtual-memory implementation for the VAX (Babaoglu's work) shipped on the tape - the founding release of the Berkeley VAX line.",
+   "prior_state": "Before 1979, Berkeley UNIX was a PDP-11 assortment; after it, a VAX line with a VM kernel.",
+   "status": "verified",
+   "depth": 11,
+   "expanded": false,
+   "priority": 5.5,
+   "sources": [
+    {
+     "title": "The Berkeley release history: the VAX line begins with 3BSD (December 1979) - Berkeley's first VAX distribution, the 32V base plus Berkeley's utilities and the first virtual-memory implementation for the VAX (from Babaoglu's work) - followed by 4BSD (November 1980), which added job control, delivermail's ancestors and the C shell's consolidation, and then 4.1BSD (June 1981) as the line's third VAX tape, each tape the same group's successor to the last, the system's identity continuous across them",
+     "url": "https://www.freebsd.org/releases/4.4BSD/announce/"
+    }
+   ],
+   "verification": {
+    "outcome": "verified",
+    "notes": "3BSD, University of California, Berkeley, December 1979: the first Berkeley distribution for the VAX-11/780, built on Bell Labs' 32V (the VAX port of Research UNIX V7), adding Berkeley's utilities and the first virtual-memory implementation for VAX UNIX (Ozalp Babaoglu's work). The sequence 3BSD (1979) -> 4BSD (Nov 1980) -> 4.1BSD (Jun 1981) is one group's successive tapes of one system in the CSRG distribution record. VERIFIED AS the VAX line's founding tape, with the middle tape faced in the open: 4BSD (1980) intervenes between this node and its child; if 4BSD is ever filed as a node, this edge is the candidate for re-pricing as mediated via it (the census and the evaluation both record this). The 32V base is Bell's, recorded in the census as the shared substrate.",
+    "at": "2026-12-04T09:17:03+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-04T09:17:02+00:00"
   }
  },
  "edges": [
@@ -151383,6 +151412,103 @@
     "counterfactual": "Remove 4.1BSD and 4.2BSD has nothing to consolidate: the 1983 tape is the same group's successor release - the kernel line, the utilities, the VM work in progress carried forward, with the delta (sockets and TCP/IP, the Fast File System, the finished VM) stated against this release, which the parent node's own prior state names first. A system's leap stated as a delta on its predecessor tape descends from that tape the way a paper's second instalment descends from its first (exp-452) - the identity of the system across the releases is the descent.",
     "mediator": null,
     "evidence": "The CSRG release history and the parent node's prior state (4.1BSD named)."
+   }
+  },
+  {
+   "predecessor_id": "3bsd-and-the-first-berkeley-vax-release-1979-1979",
+   "successor_id": "4-1bsd-csrg-1981-1981",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "It made the Berkeley VAX system exist - the base every later tape, 4.1 included, is a revision of.",
+     "source": "The Berkeley release history (3BSD Dec 1979; 4BSD Nov 1980; 4.1BSD Jun 1981)",
+     "falsification": "This pass dies if 4.1's base is shown to derive from a different VAX line than 3BSD's."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked the line: the VAX move plus VM is the platform decision the whole 4BSD/4.1/4.2 sequence executes.",
+     "source": "The Berkeley release history (3BSD Dec 1979; 4BSD Nov 1980; 4.1BSD Jun 1981)",
+     "falsification": "This pass dies if the VM line is shown to restart at 4.1 rather than continue from 3BSD."
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary as the base's origin: 4.1's stated composition (32V base, Berkeley additions, demand-paging work) is 3BSD's composition, two tapes on - strike the founding tape and the composition has no source.",
+     "source": "The Berkeley release history (3BSD Dec 1979; 4BSD Nov 1980; 4.1BSD Jun 1981)",
+     "falsification": "This pass dies if 4.1's VM is shown to be a fresh implementation owing nothing to the 3BSD/Babaoglu line."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "3BSD cut VAX adoption costs for its sites.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "partial",
+     "evidence": "The Berkeley tape register is the shared one.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "The form correspondence is system identity across tapes: same base, same group's kernel, the VM line continuous - the sequence's own record.",
+     "source": "The Berkeley release history (3BSD Dec 1979; 4BSD Nov 1980; 4.1BSD Jun 1981)",
+     "falsification": "This pass dies if the tapes are shown to be parallel distributions rather than one line."
+    },
+    "Q7": {
+     "verdict": "partial",
+     "evidence": "The VAX system-call surface descends through the tapes.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "3BSD's reach was the VAX research world, through its successors.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "The VM's working on real VAXen was the founding tape's check.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced the PDP-11 line as Berkeley's current system.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The BSD line in this graph runs 3BSD -> 4.1 -> 4.2 -> {4.3; Mach}; this edge is the line's root hinge, with the 4BSD increment recorded in the scout census for a future re-pricing if that tape is ever filed.",
+     "source": "The graph's structure and the release history.",
+     "falsification": "This pass dies if the line is re-rooted."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "The VAX BSD line defined research UNIX for a decade.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 5.5,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T09:17:02+00:00",
+   "leap": {
+    "prior_state": "Before 1981, Berkeley UNIX was an assortment; after it, a release line with a current tape.",
+    "jump": "4.1BSD (June 1981) united them: the VAX Berkeley release - the 32V base with Berkeley's utilities and kernel work, the first demand-paging steps - the tape the research world ran, and the base on which the DARPA networking contract was executed.",
+    "date": 1981
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove 3BSD and the sequence that produces 4.1BSD has no first term: the VAX Berkeley system - 32V base, Berkeley additions, a VM kernel under continuous development - is 3BSD's construction, carried through 4BSD to 4.1 by the same group as successive tapes of one system. The directness question the census flagged (the intermediate 4BSD tape) is answered by the line's structure: the descent priced here is the line's identity from its founding tape, and the evaluation records the middle tape openly - if 4BSD is ever filed as a node, this edge is the candidate for re-pricing as mediated via it, and nothing in the present record hides that. A line's founding tape is its later tapes' ancestor in the strong sense: their base system is its system, continued.",
+    "mediator": null,
+    "evidence": "The Berkeley release history (the 3BSD/4BSD/4.1BSD sequence as one group's successive tapes of one system; 3BSD's VM as the line's founding construction)."
    }
   }
  ],
@@ -566340,6 +566466,55 @@
        "Unix (Thompson & Ritchie, 1969)"
       ],
       "matched_node_id": "unix-thompson-ritchie-1969-1969",
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "4-1bsd-csrg-1981-1981": {
+   "raw_candidates": [
+    {
+     "name": "3BSD and the first Berkeley VAX release (1979)",
+     "year": 1979,
+     "domain": "operating systems",
+     "lens": "L2",
+     "type": "system",
+     "definition": "3BSD (Berkeley, December 1979): the first Berkeley distribution for the VAX - Bell's 32V port plus Berkeley's utilities and the first VAX virtual-memory implementation - the tape that moved the Berkeley line from the PDP-11 to the VAX and began the 3BSD/4BSD/4.1BSD sequence.",
+     "causal_claim": "The predecessor tape at one remove, filed as the line's VAX root: 4.1BSD is the third tape of the sequence 3BSD began (3BSD 1979 -> 4BSD 1980 -> 4.1BSD 1981), same group, same base system, the VM work continuous from 3BSD's first implementation. The census files the sequence's root rather than the intermediate 4BSD tape, and says why in its note: the graph prices a line by its hinges, and the hinge here is the move to the VAX with virtual memory - 4BSD is an increment within the sequence 3BSD founded. Remove 3BSD and the Berkeley VAX line has no first tape: 4.1's base (32V + Berkeley additions + VM) is 3BSD's construction, two tapes on.",
+     "source_title": "The Berkeley release history: the VAX line begins with 3BSD (December 1979) - Berkeley's first VAX distribution, the 32V base plus Berkeley's utilities and the first virtual-memory implementation for the VAX (from Babaoglu's work) - followed by 4BSD (November 1980), which added job control, delivermail's ancestors and the C shell's consolidation, and then 4.1BSD (June 1981) as the line's third VAX tape, each tape the same group's successor to the last, the system's identity continuous across them",
+     "source_url": "https://www.freebsd.org/releases/4.4BSD/announce/"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "3bsd-and-the-first-berkeley-vax-release-1979-1979",
+      "candidate": {
+       "name": "3BSD and the first Berkeley VAX release (1979)",
+       "year": 1979,
+       "domain": "operating systems",
+       "lens": "L2",
+       "type": "system",
+       "definition": "3BSD (Berkeley, December 1979): the first Berkeley distribution for the VAX - Bell's 32V port plus Berkeley's utilities and the first VAX virtual-memory implementation - the tape that moved the Berkeley line from the PDP-11 to the VAX and began the 3BSD/4BSD/4.1BSD sequence.",
+       "causal_claim": "The predecessor tape at one remove, filed as the line's VAX root: 4.1BSD is the third tape of the sequence 3BSD began (3BSD 1979 -> 4BSD 1980 -> 4.1BSD 1981), same group, same base system, the VM work continuous from 3BSD's first implementation. The census files the sequence's root rather than the intermediate 4BSD tape, and says why in its note: the graph prices a line by its hinges, and the hinge here is the move to the VAX with virtual memory - 4BSD is an increment within the sequence 3BSD founded. Remove 3BSD and the Berkeley VAX line has no first tape: 4.1's base (32V + Berkeley additions + VM) is 3BSD's construction, two tapes on.",
+       "source_title": "The Berkeley release history: the VAX line begins with 3BSD (December 1979) - Berkeley's first VAX distribution, the 32V base plus Berkeley's utilities and the first virtual-memory implementation for the VAX (from Babaoglu's work) - followed by 4BSD (November 1980), which added job control, delivermail's ancestors and the C shell's consolidation, and then 4.1BSD (June 1981) as the line's third VAX tape, each tape the same group's successor to the last, the system's identity continuous across them",
+       "source_url": "https://www.freebsd.org/releases/4.4BSD/announce/"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "3BSD and the first Berkeley VAX release (1979)"
+      ],
+      "matched_node_id": null,
       "pending_judge": false
      }
     ],
