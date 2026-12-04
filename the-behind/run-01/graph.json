@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T08:35:08+00:00",
-  "expansions_done": 455,
-  "raw_candidates_seen": 11865,
+  "updated_at": "2026-12-04T08:36:55+00:00",
+  "expansions_done": 456,
+  "raw_candidates_seen": 11867,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -50816,6 +50816,12 @@
     "name": "Associative-memory psychology of the 1950s (word-association tradition)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T08:35:08+00:00"
+   },
+   {
+    "parent_id": "sigmund-theory-of-sputtering-1969-1969",
+    "name": "Thompson's energy spectrum of sputtered atoms (1968)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T08:36:43+00:00"
    }
   ]
  },
@@ -59012,7 +59018,7 @@
    "prior_state": "Sputtering yields as laboratory folklore: measured case by case, with momentum-transfer pictures but no formula a process designer could use.",
    "status": "provisional",
    "depth": 7,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.5,
    "sources": [
     {
@@ -69574,6 +69580,35 @@
    },
    "merged_into": null,
    "created_at": "2026-12-04T08:29:39+00:00"
+  },
+  "lss-theory-of-ion-penetration-and-stopping-lindhard-scharff-1963": {
+   "id": "lss-theory-of-ion-penetration-and-stopping-lindhard-scharff-1963",
+   "name": "LSS theory of ion penetration and stopping (Lindhard, Scharff & Schiott, 1963)",
+   "aliases": [],
+   "year": 1963,
+   "domain": "atomic collisions in solids",
+   "type": "theory",
+   "definition": "LSS theory (Lindhard, Nielsen, Scharff & Thomsen; Lindhard, Scharff & Schiott, 1963-68): the systematic theory of how energetic ions lose energy in matter - the screened-Coulomb scattering cross sections from the Thomas-Fermi atom, the nuclear and electronic stopping powers S_n(E) and S_e(E), and range theory - the quantitative science of atomic collisions in solids built at Aarhus in the 1960s.",
+   "bottleneck": "Before LSS, an ion's passage through matter was a patchwork, because stopping had separate empirical rules for separate regimes and no unified scattering theory connected the atomic potential to energy loss, range and damage - each phenomenon was fitted on its own.",
+   "leap": "LSS theory (1963-68) unified the patchwork: from the Thomas-Fermi atom's screened potential, universal nuclear and electronic stopping cross sections and a range theory - the quantitative grammar in which ion-solid interactions are still written.",
+   "prior_state": "Before 1963, stopping power was a table, not a theory.",
+   "status": "verified",
+   "depth": 8,
+   "expanded": false,
+   "priority": 5.0,
+   "sources": [
+    {
+     "title": "Mark T. Robinson, 'The Physics of Ion Sputtering', ORNL / Second International Symposium on Resonance Ionization Spectroscopy (1984): 'Sigmund's (1969, 1981) theory of sputtering is based on a systematic analysis of atomic scattering (Bohr 1948, Lindhard et al. 1963, 1968). The scattering is described by a screened Coulomb potential with an approximate screening function based on the Thomas-Fermi model of the atom... Sigmund uses Lindhard's cross section to construct a linearized Boltzmann transport theory of the sputtering of structureless monatomic media')",
+     "url": "https://www.osti.gov/servlets/purl/6901435"
+    }
+   ],
+   "verification": {
+    "outcome": "verified",
+    "notes": "Filed from Robinson's ORNL review and the NIFS yield compilation.",
+    "at": "2026-12-04T08:36:55+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-04T08:36:43+00:00"
   }
  },
  "edges": [
@@ -149453,6 +149488,103 @@
     "counterfactual": "Remove the 1924 paper and the 1928 paper loses its question and its quantities: the archive record sets the two side by side as one argument - 1924 proposes the pulse limit (twice the bandwidth) and the levels trade; 1928 'uses Fourier analysis to demonstrate that the maximum signaling rate of a channel with bandwidth W is 2W' and adds the distortionless criteria. The parent node's own leap is dated '1924-1928' and states both halves, the 1924 half being this candidate verbatim (W = K log m). An author's second instalment, presupposing the first's framing in every term it uses, descends from it directly - the graph's own precedent is the BLAS ladder (exp-439/440), where each level is its successor's parent on the same reasoning.",
     "mediator": null,
     "evidence": "The archive catalogue's paired descriptions; the parent node's leap text itself (dated 1924-1928, stating the 1924 relation)."
+   }
+  },
+  {
+   "predecessor_id": "lss-theory-of-ion-penetration-and-stopping-lindhard-scharff-1963",
+   "successor_id": "sigmund-theory-of-sputtering-1969-1969",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "It made energy loss in matter a theory - stopping as computable cross sections rather than fitted tables; the parent's whole quantitative kind begins here.",
+     "source": "Robinson, 'The Physics of Ion Sputtering' (ORNL, 1984)",
+     "falsification": "This pass dies if Sigmund's cross sections are shown to derive from a different source than Lindhard's analysis."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked the parent directly: transport theory needs something to transport, and LSS supplied the cascade's collision statistics and stopping powers in closed form.",
+     "source": "Robinson, 'The Physics of Ion Sputtering' (ORNL, 1984)",
+     "falsification": "This pass dies if the 1969 paper is shown to construct its scattering independently (its own potential and cross sections)."
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary in the input sense: the yield is a function OF S_n(E); strike the LSS stopping theory and the formula has no argument.",
+     "source": "Energy Dependence of Ion-Induced Sputtering Yields (IPPJ-AM-52, 1987)",
+     "falsification": "This pass dies if the formula's S_n is shown to be a generic placeholder any stopping table could fill without the LSS framework (the universal scaling says otherwise)."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "LSS cut the cost of ion-beam design across implantation and analysis.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "partial",
+     "evidence": "The reduced-variable formalism (epsilon, rho) was the field's register - Sigmund writes in it.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "The form correspondence is in the formula: the parent's yield is LSS's stopping cross section, transported to a surface and divided by a binding energy - the same S_n, the same Thomas-Fermi screening, the same universal functions.",
+     "source": "Energy Dependence of Ion-Induced Sputtering Yields (IPPJ-AM-52, 1987); Robinson, 'The Physics of Ion Sputtering' (ORNL, 1984)",
+     "falsification": "This pass dies if the correspondence is shown to be notational only."
+    },
+    "Q7": {
+     "verdict": "fail",
+     "evidence": "No interface kind.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "LSS's reach was all of ion-solid science, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "Universal cross sections made sputtering yields checkable across laboratories - the standard the parent inherits.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced regime-by-regime stopping empiricism.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The ion-solid line runs LSS -> Sigmund -> Coburn & Winters in this graph (the parent's child prices the yield as its physical term); this edge is the line's root link, documented by the field's own reviewer.",
+     "source": "The graph's structure (Sigmund as parent of Coburn & Winters, 1979).",
+     "falsification": "This pass dies if the line is re-rooted."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "LSS stopping remains the substrate of the SRIM-era practice.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 5.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T08:36:43+00:00",
+   "leap": {
+    "prior_state": "Sputtering yields as laboratory folklore: measured case by case, with momentum-transfer pictures but no formula a process designer could use.",
+    "jump": "Sigmund's linear-cascade theory made sputtering a quantitative science: collision cascades in a random medium give the yield Y(E,theta) from nuclear stopping and surface binding energy - the physical term of every later ion-assisted process accounting, including the parent's synergy ratio.",
+    "date": 1969
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove LSS and Sigmund's theory has no machinery: Robinson's review states the construction in terms - the theory 'is based on a systematic analysis of atomic scattering (Bohr 1948, Lindhard et al. 1963, 1968)', and 'Sigmund uses Lindhard's cross section to construct a linearized Boltzmann transport theory of the sputtering'. The yield formula itself is the receipt: Y proportional to alpha times S_n(E) - Lindhard's nuclear stopping cross section - over U_s. Sigmund's contribution is the transport solution and the cascade picture; every quantity transported is LSS's. A theory whose inputs are another theory's outputs, by its reviewers' plain statement, descends from it directly.",
+    "mediator": null,
+    "evidence": "Robinson's review (the basis statement; the cross-section construction); the NIFS compilation (the yield formula with S_n; the theory 'based on the theory of nuclear stopping and radiation damage developed by Lindhard et al.')."
    }
   }
  ],
@@ -563034,6 +563166,88 @@
       ],
       "member_names": [
        "Associative-memory psychology of the 1950s (word-association tradition)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "sigmund-theory-of-sputtering-1969-1969": {
+   "raw_candidates": [
+    {
+     "name": "LSS theory of ion penetration and stopping (Lindhard, Scharff & Schiott, 1963)",
+     "year": 1963,
+     "domain": "atomic collisions in solids",
+     "lens": "L1",
+     "type": "theory",
+     "definition": "LSS theory (Lindhard, Nielsen, Scharff & Thomsen; Lindhard, Scharff & Schiott, 1963-68): the systematic theory of how energetic ions lose energy in matter - the screened-Coulomb scattering cross sections from the Thomas-Fermi atom, the nuclear and electronic stopping powers S_n(E) and S_e(E), and range theory - the quantitative science of atomic collisions in solids built at Aarhus in the 1960s.",
+     "causal_claim": "The foundation the parent is built from, in the review literature's own words: 'Sigmund's theory of sputtering is based on a systematic analysis of atomic scattering (Bohr 1948, Lindhard et al. 1963, 1968)... Sigmund uses Lindhard's cross section to construct a linearized Boltzmann transport theory of the sputtering'. The parent's yield formula wears the descent on its face - Y proportional to S_n(E), Lindhard's nuclear stopping cross section, divided by the surface binding energy. Remove LSS and Sigmund has no cross sections, no stopping powers, and no cascade statistics to transport: the theory's every quantitative input is LSS's output.",
+     "source_title": "Mark T. Robinson, 'The Physics of Ion Sputtering', ORNL / Second International Symposium on Resonance Ionization Spectroscopy (1984): 'Sigmund's (1969, 1981) theory of sputtering is based on a systematic analysis of atomic scattering (Bohr 1948, Lindhard et al. 1963, 1968). The scattering is described by a screened Coulomb potential with an approximate screening function based on the Thomas-Fermi model of the atom... Sigmund uses Lindhard's cross section to construct a linearized Boltzmann transport theory of the sputtering of structureless monatomic media')",
+     "source_url": "https://www.osti.gov/servlets/purl/6901435"
+    },
+    {
+     "name": "Thompson's energy spectrum of sputtered atoms (1968)",
+     "year": 1968,
+     "domain": "atomic collisions in solids",
+     "lens": "L2",
+     "type": "theory",
+     "definition": "Thompson's energy spectrum (M. W. Thompson, 1968): the distribution of energies of sputtered atoms, proportional to E/(E+U_s)^3 - peaking at half the surface binding energy and falling as E^-2 - proposed from collision-cascade reasoning and experiment, and thereafter the empirical law (the 'Thompson distribution') any sputtering theory must reproduce.",
+     "causal_claim": "The companion result the parent theory explains and is named with: the literature calls the framework the 'Sigmund-Thompson theory', and Thompson's spectrum is the theory's most-tested output. Priced on its merits: the spectrum is a near-simultaneous, partly independent derivation (Thompson's cascade argument precedes Sigmund's transport solution by a year and stands as its own result) - the theory's partner and target rather than its input; the transport machinery that derives it is Sigmund's, from LSS.",
+     "source_title": "Energy Dependence of Ion-Induced Sputtering Yields of Monatomic Solids in the Low Energy Region, IPPJ-AM-52, Nagoya (1987): 'The Sigmund-Thompson theory based on the theory of nuclear stopping and radiation damage developed by Lindhard et al. provides the best theoretical framework to explain the basic aspects of the sputtering process... An ion impinging on a random homogeneous solid generates a collision cascade, and recoiling atoms in the cascade will be sputtered when they reach the surface with sufficient energy to overcome the surface potential barrier Us'; the Sigmund yield Y = 0.042 alpha S_n(E)/U_s, with S_n the nuclear stopping cross section)",
+     "source_url": "https://nifs-repository.repo.nii.ac.jp/record/2001660/files/ippj-am-52.pdf"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "lss-theory-of-ion-penetration-and-stopping-lindhard-scharff-1963",
+      "candidate": {
+       "name": "LSS theory of ion penetration and stopping (Lindhard, Scharff & Schiott, 1963)",
+       "year": 1963,
+       "domain": "atomic collisions in solids",
+       "lens": "L1",
+       "type": "theory",
+       "definition": "LSS theory (Lindhard, Nielsen, Scharff & Thomsen; Lindhard, Scharff & Schiott, 1963-68): the systematic theory of how energetic ions lose energy in matter - the screened-Coulomb scattering cross sections from the Thomas-Fermi atom, the nuclear and electronic stopping powers S_n(E) and S_e(E), and range theory - the quantitative science of atomic collisions in solids built at Aarhus in the 1960s.",
+       "causal_claim": "The foundation the parent is built from, in the review literature's own words: 'Sigmund's theory of sputtering is based on a systematic analysis of atomic scattering (Bohr 1948, Lindhard et al. 1963, 1968)... Sigmund uses Lindhard's cross section to construct a linearized Boltzmann transport theory of the sputtering'. The parent's yield formula wears the descent on its face - Y proportional to S_n(E), Lindhard's nuclear stopping cross section, divided by the surface binding energy. Remove LSS and Sigmund has no cross sections, no stopping powers, and no cascade statistics to transport: the theory's every quantitative input is LSS's output.",
+       "source_title": "Mark T. Robinson, 'The Physics of Ion Sputtering', ORNL / Second International Symposium on Resonance Ionization Spectroscopy (1984): 'Sigmund's (1969, 1981) theory of sputtering is based on a systematic analysis of atomic scattering (Bohr 1948, Lindhard et al. 1963, 1968). The scattering is described by a screened Coulomb potential with an approximate screening function based on the Thomas-Fermi model of the atom... Sigmund uses Lindhard's cross section to construct a linearized Boltzmann transport theory of the sputtering of structureless monatomic media')",
+       "source_url": "https://www.osti.gov/servlets/purl/6901435"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "LSS theory of ion penetration and stopping (Lindhard, Scharff & Schiott, 1963)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "thompson-s-energy-spectrum-of-sputtered-atoms-1968-1968",
+      "candidate": {
+       "name": "Thompson's energy spectrum of sputtered atoms (1968)",
+       "year": 1968,
+       "domain": "atomic collisions in solids",
+       "lens": "L2",
+       "type": "theory",
+       "definition": "Thompson's energy spectrum (M. W. Thompson, 1968): the distribution of energies of sputtered atoms, proportional to E/(E+U_s)^3 - peaking at half the surface binding energy and falling as E^-2 - proposed from collision-cascade reasoning and experiment, and thereafter the empirical law (the 'Thompson distribution') any sputtering theory must reproduce.",
+       "causal_claim": "The companion result the parent theory explains and is named with: the literature calls the framework the 'Sigmund-Thompson theory', and Thompson's spectrum is the theory's most-tested output. Priced on its merits: the spectrum is a near-simultaneous, partly independent derivation (Thompson's cascade argument precedes Sigmund's transport solution by a year and stands as its own result) - the theory's partner and target rather than its input; the transport machinery that derives it is Sigmund's, from LSS.",
+       "source_title": "Energy Dependence of Ion-Induced Sputtering Yields of Monatomic Solids in the Low Energy Region, IPPJ-AM-52, Nagoya (1987): 'The Sigmund-Thompson theory based on the theory of nuclear stopping and radiation damage developed by Lindhard et al. provides the best theoretical framework to explain the basic aspects of the sputtering process... An ion impinging on a random homogeneous solid generates a collision cascade, and recoiling atoms in the cascade will be sputtered when they reach the surface with sufficient energy to overcome the surface potential barrier Us'; the Sigmund yield Y = 0.042 alpha S_n(E)/U_s, with S_n the nuclear stopping cross section)",
+       "source_url": "https://nifs-repository.repo.nii.ac.jp/record/2001660/files/ippj-am-52.pdf"
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "Thompson's energy spectrum of sputtered atoms (1968)"
       ],
       "matched_node_id": null,
       "pending_judge": false
