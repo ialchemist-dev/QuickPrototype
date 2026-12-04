@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T10:30:50+00:00",
-  "expansions_done": 518,
-  "raw_candidates_seen": 11946,
+  "updated_at": "2026-12-04T10:32:56+00:00",
+  "expansions_done": 519,
+  "raw_candidates_seen": 11947,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -51120,6 +51120,12 @@
     "name": "Lin's experience replay (1992)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T10:30:50+00:00"
+   },
+   {
+    "parent_id": "simulation-based-optimization-of-markov-reward-processes-mar-1998",
+    "name": "Robbins & Monro's stochastic approximation (1951)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T10:32:56+00:00"
    }
   ]
  },
@@ -64171,7 +64177,7 @@
    "prior_state": "Gradient estimation for Markov reward processes without the distribution-free expression.",
    "status": "provisional",
    "depth": 4,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.0,
    "sources": [
     {
@@ -570455,6 +570461,55 @@
       ],
       "member_names": [
        "Lin's experience replay (1992)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "simulation-based-optimization-of-markov-reward-processes-mar-1998": {
+   "raw_candidates": [
+    {
+     "name": "Robbins & Monro's stochastic approximation (1951)",
+     "year": 1951,
+     "domain": "statistics",
+     "lens": "L5",
+     "type": "algorithm",
+     "definition": "Robbins & Monro's stochastic approximation (1951): root-finding and optimisation by noisy successive approximations - the iteration whose convergence theory underwrites every simulation-based optimiser that climbs a gradient it can only estimate.",
+     "causal_claim": "The convergence engine, priced on its merits: the paper's algorithms ARE stochastic-approximation iterations (the frame is declared in its analysis), and the descent is documentary. Against a pass, the engine pricing with the exp-490 contrast: Kruskal's solver was fungible across correct MST procedures; stochastic approximation is likewise the standard engine any noisy-gradient method of the era runs on - the paper's content is the gradient IDENTITY (distribution-free, average-reward), which is not Robbins-Monro's. The engine room: partial.",
+     "source_title": "The paper's machinery, from the paper itself (IEEE Trans. Automatic Control, 2001 version of the 1998 work): the gradient estimates are likelihood-ratio (score-function) estimates computed from a single simulated trajectory, and the optimisation runs them through stochastic approximation - the Robbins-Monro scheme (1951) whose convergence theory (with the Kiefer-Wolfowitz and Blum extensions, and the ODE method) is the paper's analytical frame: the algorithms are stochastic-approximation iterations whose gradient oracle is the score-function identity the paper derives for the average-reward case",
+     "source_url": "https://ieeexplore.ieee.org/document/940926"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "robbins-monro-s-stochastic-approximation-1951-1951",
+      "candidate": {
+       "name": "Robbins & Monro's stochastic approximation (1951)",
+       "year": 1951,
+       "domain": "statistics",
+       "lens": "L5",
+       "type": "algorithm",
+       "definition": "Robbins & Monro's stochastic approximation (1951): root-finding and optimisation by noisy successive approximations - the iteration whose convergence theory underwrites every simulation-based optimiser that climbs a gradient it can only estimate.",
+       "causal_claim": "The convergence engine, priced on its merits: the paper's algorithms ARE stochastic-approximation iterations (the frame is declared in its analysis), and the descent is documentary. Against a pass, the engine pricing with the exp-490 contrast: Kruskal's solver was fungible across correct MST procedures; stochastic approximation is likewise the standard engine any noisy-gradient method of the era runs on - the paper's content is the gradient IDENTITY (distribution-free, average-reward), which is not Robbins-Monro's. The engine room: partial.",
+       "source_title": "The paper's machinery, from the paper itself (IEEE Trans. Automatic Control, 2001 version of the 1998 work): the gradient estimates are likelihood-ratio (score-function) estimates computed from a single simulated trajectory, and the optimisation runs them through stochastic approximation - the Robbins-Monro scheme (1951) whose convergence theory (with the Kiefer-Wolfowitz and Blum extensions, and the ODE method) is the paper's analytical frame: the algorithms are stochastic-approximation iterations whose gradient oracle is the score-function identity the paper derives for the average-reward case",
+       "source_url": "https://ieeexplore.ieee.org/document/940926"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Robbins & Monro's stochastic approximation (1951)"
       ],
       "matched_node_id": null,
       "pending_judge": false
