@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T10:28:46+00:00",
-  "expansions_done": 517,
-  "raw_candidates_seen": 11945,
+  "updated_at": "2026-12-04T10:30:50+00:00",
+  "expansions_done": 518,
+  "raw_candidates_seen": 11946,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -51114,6 +51114,12 @@
     "name": "IBM's POWER architecture (1990)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T10:28:46+00:00"
+   },
+   {
+    "parent_id": "real-time-reinforcement-learning-by-sequential-actor-critics-2009",
+    "name": "Lin's experience replay (1992)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T10:30:50+00:00"
    }
   ]
  },
@@ -60214,7 +60220,7 @@
    "prior_state": "Single-pass online actor-critic updates with no replay and no advantage averaging.",
    "status": "provisional",
    "depth": 4,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.0,
    "sources": [
     {
@@ -570400,6 +570406,55 @@
       ],
       "member_names": [
        "IBM's POWER architecture (1990)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "real-time-reinforcement-learning-by-sequential-actor-critics-2009": {
+   "raw_candidates": [
+    {
+     "name": "Lin's experience replay (1992)",
+     "year": 1992,
+     "domain": "reinforcement learning",
+     "lens": "L5",
+     "type": "technique",
+     "definition": "Lin's experience replay (1992): storing an agent's transitions and retraining on them repeatedly to break correlation and reuse data - the sample-efficiency device of connectionist reinforcement learning.",
+     "causal_claim": "The imported device, priced on its merits: Wawrzynski's paper is an augmentation BY replay of a host (sequential actor-critics) - replay is the paper's named addition, taken over from Lin as a known technique with its rationale intact. Against a pass, the import pricing (the exp-476 minimax shape, distinguished there by the theorem's role as the child's own generalisation target): here the child does not generalise replay - it corrects its distribution mismatch (truncated importance sampling) for a new host, which is engineering of the import, not descent of the paper's content from Lin's; the paper's estimator is its own. The device's inventor: partial.",
+     "source_title": "The imported technique's source: Long-Ji Lin's experience replay (1992, CMU thesis and the 1993 Machine Learning paper) - storing transitions and retraining on them repeatedly, proposed for connectionist RL (the self-organising neural net work) - is the device Wawrzynski's 2009 paper imports into sequential actor-critics, its own contribution being the combination's analysis: truncated importance sampling to correct the replayed data's distribution and the exponentially weighted advantage estimator the GAE paper later cited as a prior proposal",
+     "source_url": "https://link.springer.com/article/10.1023/A:1022628806385"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "lin-s-experience-replay-1992-1992",
+      "candidate": {
+       "name": "Lin's experience replay (1992)",
+       "year": 1992,
+       "domain": "reinforcement learning",
+       "lens": "L5",
+       "type": "technique",
+       "definition": "Lin's experience replay (1992): storing an agent's transitions and retraining on them repeatedly to break correlation and reuse data - the sample-efficiency device of connectionist reinforcement learning.",
+       "causal_claim": "The imported device, priced on its merits: Wawrzynski's paper is an augmentation BY replay of a host (sequential actor-critics) - replay is the paper's named addition, taken over from Lin as a known technique with its rationale intact. Against a pass, the import pricing (the exp-476 minimax shape, distinguished there by the theorem's role as the child's own generalisation target): here the child does not generalise replay - it corrects its distribution mismatch (truncated importance sampling) for a new host, which is engineering of the import, not descent of the paper's content from Lin's; the paper's estimator is its own. The device's inventor: partial.",
+       "source_title": "The imported technique's source: Long-Ji Lin's experience replay (1992, CMU thesis and the 1993 Machine Learning paper) - storing transitions and retraining on them repeatedly, proposed for connectionist RL (the self-organising neural net work) - is the device Wawrzynski's 2009 paper imports into sequential actor-critics, its own contribution being the combination's analysis: truncated importance sampling to correct the replayed data's distribution and the exponentially weighted advantage estimator the GAE paper later cited as a prior proposal",
+       "source_url": "https://link.springer.com/article/10.1023/A:1022628806385"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Lin's experience replay (1992)"
       ],
       "matched_node_id": null,
       "pending_judge": false
