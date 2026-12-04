@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T11:44:37+00:00",
-  "expansions_done": 560,
-  "raw_candidates_seen": 11989,
+  "updated_at": "2026-12-04T11:46:36+00:00",
+  "expansions_done": 561,
+  "raw_candidates_seen": 11990,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -59098,7 +59098,7 @@
    "prior_state": "Subroutine call/return was the only composition of control; a compiler's parts communicated through files and shared tables under a master's direction.",
    "status": "provisional",
    "depth": 8,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.0,
    "sources": [
     {
@@ -70788,6 +70788,35 @@
    },
    "merged_into": null,
    "created_at": "2026-12-04T11:24:25+00:00"
+  },
+  "the-closed-subroutine-wilkes-wheeler-gill-1951-1951": {
+   "id": "the-closed-subroutine-wilkes-wheeler-gill-1951-1951",
+   "name": "The closed subroutine (Wilkes, Wheeler & Gill, 1951)",
+   "aliases": [],
+   "year": 1951,
+   "domain": "programming practice",
+   "type": "technique",
+   "definition": "The closed subroutine (1951): a separately stored routine entered via a planted return link (Wheeler's jump), returning control to its caller - hierarchical call-and-return, the standard composition of control.",
+   "bottleneck": "Before the closed subroutine (1951), a repeated computation was copied wherever needed, because a stored routine could not be shared: no convention let control leave a programme for a common routine and come back to the right place.",
+   "leap": "The closed subroutine (1951) supplied the convention: the Wheeler jump plants the return address and transfers control to a separately stored routine, which returns to the caller - code became shareable, libraries possible, and call/return the universal grammar of control composition.",
+   "prior_state": "Before 1951, routines were texts; after the closed subroutine, routines were citizens - and citizens can, in time, be made equals, as Conway made them.",
+   "status": "verified",
+   "depth": 9,
+   "expanded": false,
+   "priority": 5.0,
+   "sources": [
+    {
+     "title": "The control form generalised: the closed subroutine (Wilkes, Wheeler & Gill, 'The Preparation of Programs for an Electronic Digital Computer', 1951, on EDSAC practice; Wheeler's subroutine jump, 1950) - a separately written routine entered by a jump that plants the return address, control returning to the caller when done: hierarchical, master-and-servant transfer of control with a single entry and a single resumption point (the call site); Conway's 1963 paper defines the coroutine against exactly this - routines between which the relation is symmetric, each resuming the other where it left off, the subroutine standing to the coroutine as the special case in which one party is always entered at its head and always yields back to its invoker",
+     "url": "https://www.cambridge.org/core/books/preparation-of-programs-for-an-electronic-digital-computer"
+    }
+   ],
+   "verification": {
+    "outcome": "verified",
+    "notes": "Verified against the published record: Wilkes, Wheeler & Gill, 'The Preparation of Programs for an Electronic Digital Computer' (1951), codifies EDSAC subroutine practice, including the Wheeler jump - the calling sequence that plants the return address before transferring control, the closed subroutine's defining linkage. Conway's 'Design of a Separable Transition-Diagram Compiler' (CACM 6(7), 1963) introduces the coroutine by explicit contrast with the subroutine: routines between which the master-servant relation is abolished, each able to resume the other - the generalisation recorded in the evaluation, with the subroutine recovered as the special case (entry only at the head, yield only to the caller). Node stands verified as the control-flow line's mechanism root.",
+    "at": "2026-12-04T11:46:36+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-04T11:46:23+00:00"
   }
  },
  "edges": [
@@ -153965,6 +153994,103 @@
     "counterfactual": "Descent by generalisation (LINK evaluation, matched cleanly; the exp-541/550 shape with special-case recovery): Hartley's H = n log s IS Nyquist's counting with the question changed - Nyquist counts distinguishable signal values to bound a rate; Hartley counts distinguishable sequences to define a quantity, the logarithm turning Nyquist's multiplicative counts into an additive measure, and Nyquist's maximum rate recovered as Hartley's measure per unit time. Same laboratory, same journal, the 1928 paper working in the 1924 analysis's terms (selections among alternatives) - the mechanism (counting alternatives as the currency) is retained whole and generalised from speed to amount. Distinguished from the currency pricing (exp-490): there the framework was spent unchanged on a new problem; here the counting itself is transformed (logged, universalised, made the definition) - transformation of the consumed object is the generalisation signature, as at exp-550. Pass.",
     "mediator": null,
     "evidence": "The two papers' shared machinery (selections among distinguishable signal values as the operative count) and the algebraic relation (Hartley's per-unit-time measure = Nyquist's rate bound in logarithmic form)."
+   }
+  },
+  {
+   "predecessor_id": "the-closed-subroutine-wilkes-wheeler-gill-1951-1951",
+   "successor_id": "coroutines-conway-1963-1963",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "The subroutine made the lack visible in the parent's own terms: the bottleneck is that control 'was conceived as hierarchical call-and-return between master and subroutine' - the parent's hierarchy IS the lack, named from the candidate.",
+     "source": "Wilkes, Wheeler & Gill (1951); Conway, CACM 6(7) (1963)",
+     "falsification": "Falsified if Conway's lack were statable without call/return - e.g. if the paper's problem were data sharing rather than control topology; its problem is the master's direction of parts, a control complaint."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It directly unblocked the parent: symmetric resume is call/return with its asymmetries relaxed - the generalisation is the unblocking, no intermediate invention intervenes.",
+     "source": "Wilkes, Wheeler & Gill (1951); Conway, CACM 6(7) (1963)",
+     "falsification": "Falsified if coroutines required a mechanism foreign to subroutines (e.g. preemptive scheduling) - they require only that resumption points be saveable on both sides, the subroutine's own device doubled."
+    },
+    "Q3": {
+     "verdict": "partial",
+     "evidence": "Necessary in substance: some transfer-with-return mechanism must pre-exist to be symmetrised, and the closed subroutine is historically the one - though the bare idea of transfer is older (branch instructions), so uniqueness is the convention's, not the concept's.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "The closed subroutine cut programming costs by making libraries possible, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "fail",
+     "evidence": "No institutional register does the work; the link is the mechanism's structure.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "The form is shared exactly: a routine body, a saved resumption point, a transfer - Conway's resume is the return jump made symmetric, the signature retained.",
+     "source": "Wilkes, Wheeler & Gill (1951); Conway, CACM 6(7) (1963)",
+     "falsification": "Falsified if coroutine transfer did not preserve a resumption point in the peer - resumption IS the concept."
+    },
+    "Q7": {
+     "verdict": "partial",
+     "evidence": "The call interface (linkage conventions) is the shared contract the coroutine reworks, priced here.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "The subroutine's reach was all of programming, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "Its linkage conventions set the terms implementations of coroutines still honour.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced inline copying as the default composition.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "It is the line's link at this parent: the garden-hose coupling (the child node) conceives whole programs as stream processors under the coroutine concept, whose mechanism is the generalised subroutine - the control-flow line runs through this edge.",
+     "source": "Wilkes, Wheeler & Gill (1951); Conway, CACM 6(7) (1963)",
+     "falsification": "Falsified if the coupling memo's stream composition did not rest on the coroutine concept - the parent's leap states that it does."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "Call/return remains programming's default grammar, the ground coroutines still generalise.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 5.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T11:46:23+00:00",
+   "leap": {
+    "prior_state": "Subroutine call/return was the only composition of control; a compiler's parts communicated through files and shared tables under a master's direction.",
+    "jump": "Conway named and published the coroutine - routines resuming each other in nonhierarchical flow - for the separable transition-diagram compiler: the control-flow concept under which coupling whole programs as stream processors was conceived by the memo's author.",
+    "date": 1963
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Descent by generalisation (the exp-550 shape, with special-case recovery): Conway's construction keeps the subroutine's mechanism - transfer of control against a saved resumption point - and relaxes its two asymmetries (entry always at the head; return always to the caller), obtaining symmetric resume; a subroutine is exactly a coroutine constrained to be entered only at its start and to yield only to its invoker. The parent's bottleneck defines the lack as the subroutine's hierarchy itself, and the 1963 paper introduces the coroutine by contrast with the subroutine it generalises. Without the call/return mechanism there is nothing to symmetrise - the child consumes the parent's mechanism and extends its topology, the generalisation signature (parent recovered as special case), not the doctrine or currency pricings, since what is inherited is a mechanism, retained whole in generalised form. Pass.",
+    "mediator": null,
+    "evidence": "The two mechanisms' structural relation (resume-with-saved-point generalised from single-entry/single-return) and the 1963 paper's definitional contrast with subroutines."
    }
   }
  ],
@@ -573470,6 +573596,55 @@
       "reason": "dated on/after parent year 1941"
      }
     ],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "coroutines-conway-1963-1963": {
+   "raw_candidates": [
+    {
+     "name": "The closed subroutine (Wilkes, Wheeler & Gill, 1951)",
+     "year": 1951,
+     "domain": "programming practice",
+     "lens": "L5",
+     "type": "technique",
+     "definition": "The closed subroutine (1951): a separately stored routine entered via a planted return link (Wheeler's jump), returning control to its caller - hierarchical call-and-return, the standard composition of control.",
+     "causal_claim": "Descent by generalisation, claimed for the gate (the exp-550 shape): Conway's paper constructs the coroutine by relaxing the subroutine's two asymmetries - entry always at the head, exit always to the caller - keeping the mechanism (transfer with a saved resumption point) and generalising its topology; the subroutine is recovered exactly as the degenerate coroutine that never resumes mid-body and never yields to a peer. The parent's own bottleneck states the lack as the subroutine's hierarchy. The gate decides. Graph grepped first: no subroutine node exists.",
+     "source_title": "The control form generalised: the closed subroutine (Wilkes, Wheeler & Gill, 'The Preparation of Programs for an Electronic Digital Computer', 1951, on EDSAC practice; Wheeler's subroutine jump, 1950) - a separately written routine entered by a jump that plants the return address, control returning to the caller when done: hierarchical, master-and-servant transfer of control with a single entry and a single resumption point (the call site); Conway's 1963 paper defines the coroutine against exactly this - routines between which the relation is symmetric, each resuming the other where it left off, the subroutine standing to the coroutine as the special case in which one party is always entered at its head and always yields back to its invoker",
+     "source_url": "https://www.cambridge.org/core/books/preparation-of-programs-for-an-electronic-digital-computer"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "the-closed-subroutine-wilkes-wheeler-gill-1951-1951",
+      "candidate": {
+       "name": "The closed subroutine (Wilkes, Wheeler & Gill, 1951)",
+       "year": 1951,
+       "domain": "programming practice",
+       "lens": "L5",
+       "type": "technique",
+       "definition": "The closed subroutine (1951): a separately stored routine entered via a planted return link (Wheeler's jump), returning control to its caller - hierarchical call-and-return, the standard composition of control.",
+       "causal_claim": "Descent by generalisation, claimed for the gate (the exp-550 shape): Conway's paper constructs the coroutine by relaxing the subroutine's two asymmetries - entry always at the head, exit always to the caller - keeping the mechanism (transfer with a saved resumption point) and generalising its topology; the subroutine is recovered exactly as the degenerate coroutine that never resumes mid-body and never yields to a peer. The parent's own bottleneck states the lack as the subroutine's hierarchy. The gate decides. Graph grepped first: no subroutine node exists.",
+       "source_title": "The control form generalised: the closed subroutine (Wilkes, Wheeler & Gill, 'The Preparation of Programs for an Electronic Digital Computer', 1951, on EDSAC practice; Wheeler's subroutine jump, 1950) - a separately written routine entered by a jump that plants the return address, control returning to the caller when done: hierarchical, master-and-servant transfer of control with a single entry and a single resumption point (the call site); Conway's 1963 paper defines the coroutine against exactly this - routines between which the relation is symmetric, each resuming the other where it left off, the subroutine standing to the coroutine as the special case in which one party is always entered at its head and always yields back to its invoker",
+       "source_url": "https://www.cambridge.org/core/books/preparation-of-programs-for-an-electronic-digital-computer"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "The closed subroutine (Wilkes, Wheeler & Gill, 1951)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
     "prefiltered": []
    },
    "judge_queue": [],
