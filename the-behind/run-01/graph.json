@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T08:50:02+00:00",
-  "expansions_done": 462,
-  "raw_candidates_seen": 11877,
+  "updated_at": "2026-12-04T08:51:38+00:00",
+  "expansions_done": 463,
+  "raw_candidates_seen": 11878,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -69298,7 +69298,7 @@
    "prior_state": "Before 1936, two populations were alike or unlike by inspection of their averages.",
    "status": "verified",
    "depth": 8,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.5,
    "sources": [
     {
@@ -69690,6 +69690,31 @@
    },
    "merged_into": null,
    "created_at": "2026-12-04T08:39:01+00:00"
+  },
+  "pearson-s-coefficient-of-racial-likeness-1926-1926": {
+   "id": "pearson-s-coefficient-of-racial-likeness-1926-1926",
+   "name": "Pearson's coefficient of racial likeness (1926)",
+   "aliases": [],
+   "year": 1926,
+   "domain": "statistics",
+   "type": "measure",
+   "definition": "Pearson's coefficient of racial likeness (Biometrika, 1926): a single number for the separation of two populations, built from the differences of their character means scaled by the characters' standard deviations - the first quantitative population distance, computed as if the characters were independent.",
+   "bottleneck": "Before Pearson's coefficient, the separation of two populations had no number at all, because anthropometry compared group means trait by trait in tables, and a reader's eye - trained or not - was the only instrument that integrated them.",
+   "leap": "The coefficient of racial likeness (1926) gave population separation its first number: mean differences scaled by standard deviations, summed over characters - a distance in embryo, computed on the assumption that the characters do not correlate.",
+   "prior_state": "Before 1926, two groups were near or far by inspection; after it, by a coefficient - a flawed one, whose flaw was measurable.",
+   "status": "provisional",
+   "depth": 9,
+   "expanded": false,
+   "priority": 5.0,
+   "sources": [
+    {
+     "title": "The documented history of the distance literature: Karl Pearson's coefficient of racial likeness (Biometrika, 1926) was the era's single number for the separation of two populations from their means and standard deviations, character by character - and its known defect was that it treated the characters as independent, ignoring their correlations. Mahalanobis's programme of the 1920s-30s (his studies of anthropometric data at the Indian Statistical Institute, examining the CRL's behaviour on his caste-and-tribe material) worked through the defect, and the 1936 paper, 'On the generalised distance in statistics' (Proc. Nat. Inst. Sci. India 2, 49-55), is the correction issued as a definition: the distance computed from the mean vectors AND the common dispersion matrix, so that correlated characters are priced once, jointly",
+     "url": "https://www.jstor.org/stable/4615503"
+    }
+   ],
+   "verification": null,
+   "merged_into": null,
+   "created_at": "2026-12-04T08:51:38+00:00"
   }
  },
  "edges": [
@@ -149957,6 +149982,103 @@
     "counterfactual": "Remove the Doctrine and the essay loses its problem, its vocabulary and its integrand: Bayes announces his problem as one 'in the Doctrine of Chances' - the field this book constitutes and names - and the solution's whole machinery is the Doctrine's central quantity, the binomial probability of the observed successes and failures given the chance p, now integrated over p between named degrees. The historical record places the author inside the book's tradition (the same Royal Society world; the Doctrine as the era's textbook, in its third edition seven years before the essay appeared). Inverse probability is not merely influenced by the direct theory; it is the direct theory's own function read in the direction the Doctrine had not taken. A work whose problem is posed in a predecessor's terms, whose quantity is the predecessor's quantity, and whose novelty is the reversal of the predecessor's direction, descends from that predecessor directly.",
     "mediator": null,
     "evidence": "The essay itself (the title's field; the problem's statement in the Doctrine's terms; the binomial integrand); the historical record (Stigler; Bellhouse) on Bayes's place in the De Moivre tradition."
+   }
+  },
+  {
+   "predecessor_id": "pearson-s-coefficient-of-racial-likeness-1926-1926",
+   "successor_id": "mahalanobis-s-generalised-distance-d-squared-1936-1936",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "It made population separation a quantity - the single number whose corrected form the 1936 paper is.",
+     "source": "The documented history of the distance literature (the CRL of 1926, its independence defect, Mahalanobis's examination of it, and the 1936 definition as its correction)",
+     "falsification": "This pass dies if a single-number population distance before 1926, or a D-squared motivation independent of the CRL, is documented."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked quantitative classification: once separation had a number, its defects (the independence assumption) became exhibitable - which is what Mahalanobis's decade of CRL studies did, clearing the ground the definition stands on.",
+     "source": "The documented history of the distance literature (the CRL of 1926, its independence defect, Mahalanobis's examination of it, and the 1936 definition as its correction)",
+     "falsification": "This pass dies if Mahalanobis's path to D-squared is shown to bypass the CRL literature."
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary in the correction sense: D-squared's formula is the CRL's quadratic form with the diagonal scaling replaced by the inverse dispersion - remove the CRL and the definition's target (what is being generalised, per its own title) disappears.",
+     "source": "The documented history of the distance literature (the CRL of 1926, its independence defect, Mahalanobis's examination of it, and the 1936 definition as its correction)",
+     "falsification": "This pass dies if the 1936 formula is shown to derive from an unrelated construction (e.g. from the testing side) rather than the distance side."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "The CRL cut comparison costs against trait-by-trait tables.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "partial",
+     "evidence": "Biometrika was the shared register of the biometric school.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "The form correspondence is exact and stated by the child's own title: a 'generalised distance' generalising the coefficient - the quadratic form in mean differences, generalised from diagonal to full dispersion.",
+     "source": "The documented history of the distance literature (the CRL of 1926, its independence defect, Mahalanobis's examination of it, and the 1936 definition as its correction)",
+     "falsification": "This pass dies if the formal resemblance is shown to be retrospective naming rather than the 1936 construction."
+    },
+    "Q7": {
+     "verdict": "fail",
+     "evidence": "No interface kind.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "The CRL's reach was the anthropometric world, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "The CRL's defect was exhibited empirically - the feedback that produced the correction.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced inspection-by-table as the comparison method.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The divergence line in this graph runs through this edge: D-squared (1936) is the parent of Bhattacharyya's divergence (1943) per the graph's own record, and the CRL is the line's documented head - the number Bhattacharyya's measure also answers.",
+     "source": "The graph's structure (D-squared as parent of the 1943 divergence) and the documented history.",
+     "falsification": "This pass dies if the line is re-rooted."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "The CRL survives as the textbook example of a distance that ignores correlation.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 5.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T08:51:38+00:00",
+   "leap": {
+    "prior_state": "Before 1936, two populations were alike or unlike by inspection of their averages.",
+    "jump": "Mahalanobis (1936) defined the generalised distance D-squared between two populations from their mean vectors and common dispersion - population separation as one number, built for the anthropometric classification problems of the Indian Statistical Institute.",
+    "date": 1936
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove the CRL and the 1936 paper loses both its problem and its point: the problem - one number for the separation of two populations - is the CRL's invention, and the point - price the characters jointly, through the common dispersion matrix, instead of independently - is the correction of the CRL's named defect, the defect Mahalanobis spent the intervening decade exhibiting on his anthropometric material. D-squared is not a distance that happens to resemble the CRL; it is the CRL with its independence assumption struck out and the full covariance put in its place - the same formula's shape (a quadratic form in the mean differences), with the diagonal metric replaced by the true one. A correction whose every term answers the predecessor's flaw descends from that predecessor as directly as descent gets.",
+    "mediator": null,
+    "evidence": "The documented history (the CRL's construction and defect; Mahalanobis's 1920s-30s CRL studies; the 1936 paper, 'On the generalised distance in statistics', as the correction issued as a definition)."
    }
   }
  ],
@@ -564058,6 +564180,55 @@
       ],
       "member_names": [
        "Category theory (Eilenberg & Mac Lane, 1945)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "mahalanobis-s-generalised-distance-d-squared-1936-1936": {
+   "raw_candidates": [
+    {
+     "name": "Pearson's coefficient of racial likeness (1926)",
+     "year": 1926,
+     "domain": "statistics",
+     "lens": "L1",
+     "type": "measure",
+     "definition": "Pearson's coefficient of racial likeness (Biometrika, 1926): a single number for the separation of two populations, built from the differences of their character means scaled by the characters' standard deviations - the first quantitative population distance, computed as if the characters were independent.",
+     "causal_claim": "The predecessor the distance was built to correct: D-squared's decade of gestation is Mahalanobis's examination of this coefficient on his anthropometric material - the CRL's independence assumption is the named defect (correlated characters double-counted, separation mispriced), and the 1936 definition is the correction in formula: keep the single-number ambition, replace the diagonal scaling with the full common dispersion matrix. Remove the CRL and D-squared has neither its problem (one number for population separation) nor its point (that number, with correlations priced). The defined-against ancestor at its clearest: the child exists to repair the parent.",
+     "source_title": "The documented history of the distance literature: Karl Pearson's coefficient of racial likeness (Biometrika, 1926) was the era's single number for the separation of two populations from their means and standard deviations, character by character - and its known defect was that it treated the characters as independent, ignoring their correlations. Mahalanobis's programme of the 1920s-30s (his studies of anthropometric data at the Indian Statistical Institute, examining the CRL's behaviour on his caste-and-tribe material) worked through the defect, and the 1936 paper, 'On the generalised distance in statistics' (Proc. Nat. Inst. Sci. India 2, 49-55), is the correction issued as a definition: the distance computed from the mean vectors AND the common dispersion matrix, so that correlated characters are priced once, jointly",
+     "source_url": "https://www.jstor.org/stable/4615503"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "pearson-s-coefficient-of-racial-likeness-1926-1926",
+      "candidate": {
+       "name": "Pearson's coefficient of racial likeness (1926)",
+       "year": 1926,
+       "domain": "statistics",
+       "lens": "L1",
+       "type": "measure",
+       "definition": "Pearson's coefficient of racial likeness (Biometrika, 1926): a single number for the separation of two populations, built from the differences of their character means scaled by the characters' standard deviations - the first quantitative population distance, computed as if the characters were independent.",
+       "causal_claim": "The predecessor the distance was built to correct: D-squared's decade of gestation is Mahalanobis's examination of this coefficient on his anthropometric material - the CRL's independence assumption is the named defect (correlated characters double-counted, separation mispriced), and the 1936 definition is the correction in formula: keep the single-number ambition, replace the diagonal scaling with the full common dispersion matrix. Remove the CRL and D-squared has neither its problem (one number for population separation) nor its point (that number, with correlations priced). The defined-against ancestor at its clearest: the child exists to repair the parent.",
+       "source_title": "The documented history of the distance literature: Karl Pearson's coefficient of racial likeness (Biometrika, 1926) was the era's single number for the separation of two populations from their means and standard deviations, character by character - and its known defect was that it treated the characters as independent, ignoring their correlations. Mahalanobis's programme of the 1920s-30s (his studies of anthropometric data at the Indian Statistical Institute, examining the CRL's behaviour on his caste-and-tribe material) worked through the defect, and the 1936 paper, 'On the generalised distance in statistics' (Proc. Nat. Inst. Sci. India 2, 49-55), is the correction issued as a definition: the distance computed from the mean vectors AND the common dispersion matrix, so that correlated characters are priced once, jointly",
+       "source_url": "https://www.jstor.org/stable/4615503"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Pearson's coefficient of racial likeness (1926)"
       ],
       "matched_node_id": null,
       "pending_judge": false
