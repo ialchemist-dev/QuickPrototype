@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T11:03:47+00:00",
-  "expansions_done": 537,
-  "raw_candidates_seen": 11965,
+  "updated_at": "2026-12-04T11:05:40+00:00",
+  "expansions_done": 538,
+  "raw_candidates_seen": 11966,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -51222,6 +51222,12 @@
     "name": "Thorndike's law of effect (1911)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T11:03:47+00:00"
+   },
+   {
+    "parent_id": "bitblt-1975",
+    "name": "Alto",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T11:05:40+00:00"
    }
   ]
  },
@@ -54640,7 +54646,7 @@
    "prior_state": "Per-pixel display code; character-cell and vector displays without a raster transfer primitive.",
    "status": "provisional",
    "depth": 6,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.0,
    "sources": [
     {
@@ -571830,6 +571836,57 @@
        "Thorndike's law of effect (1911)"
       ],
       "matched_node_id": "thorndike-s-law-of-effect-1911-1911",
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "bitblt-1975": {
+   "raw_candidates": [
+    {
+     "name": "Alto",
+     "year": 1973,
+     "domain": "personal computing",
+     "lens": "L2",
+     "type": "system",
+     "definition": "The Xerox Alto (1973): the bitmap-display personal computer whose framebuffer-in-memory architecture made the screen an array of bits, and whose Smalltalk environment BitBlt was built to serve.",
+     "causal_claim": "The hosting machine, priced on its merits: BitBlt is unintelligible without the Alto - the framebuffer architecture is the primitive's premise (transfer between memory arrays IS drawing only on such a machine), the work was done at PARC for the Alto's environment, and the machine's constraints (a modest CPU, a large framebuffer) dictate the design (one fast primitive, everything composed from it). Against a pass, the exp-501 substrate pricing: the machine hosts the primitive without supplying its design - the combination-rule generality, the form abstraction, the composition of the whole display repertoire from one operation are Ingalls's, and another framebuffer machine (there was effectively one) would have hosted a different kernel. The host: partial.",
+     "source_title": "The machine the primitive was built for: the Xerox Alto (1973) - the personal computer whose memory-mapped bitmap display (a full-screen framebuffer in main memory, refreshed by microcode) made the screen a rectangular array of bits in RAM, so that drawing BECAME array transfer; Ingalls designed BitBlt at PARC for the Alto/Smalltalk environment, where the machine's modest processor and the framebuffer's size made one optimised transfer primitive, rather than per-pixel code, the only economical graphics kernel",
+     "source_url": "https://www.computerhistory.org/revolution/input-output/14/347",
+     "link_existing_id": "alto-1973"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "alto-1973",
+      "candidate": {
+       "name": "Alto",
+       "year": 1973,
+       "domain": "personal computing",
+       "lens": "L2",
+       "type": "system",
+       "definition": "The Xerox Alto (1973): the bitmap-display personal computer whose framebuffer-in-memory architecture made the screen an array of bits, and whose Smalltalk environment BitBlt was built to serve.",
+       "causal_claim": "The hosting machine, priced on its merits: BitBlt is unintelligible without the Alto - the framebuffer architecture is the primitive's premise (transfer between memory arrays IS drawing only on such a machine), the work was done at PARC for the Alto's environment, and the machine's constraints (a modest CPU, a large framebuffer) dictate the design (one fast primitive, everything composed from it). Against a pass, the exp-501 substrate pricing: the machine hosts the primitive without supplying its design - the combination-rule generality, the form abstraction, the composition of the whole display repertoire from one operation are Ingalls's, and another framebuffer machine (there was effectively one) would have hosted a different kernel. The host: partial.",
+       "source_title": "The machine the primitive was built for: the Xerox Alto (1973) - the personal computer whose memory-mapped bitmap display (a full-screen framebuffer in main memory, refreshed by microcode) made the screen a rectangular array of bits in RAM, so that drawing BECAME array transfer; Ingalls designed BitBlt at PARC for the Alto/Smalltalk environment, where the machine's modest processor and the framebuffer's size made one optimised transfer primitive, rather than per-pixel code, the only economical graphics kernel",
+       "source_url": "https://www.computerhistory.org/revolution/input-output/14/347",
+       "link_existing_id": "alto-1973"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Alto"
+      ],
+      "matched_node_id": "alto-1973",
       "pending_judge": false
      }
     ],
