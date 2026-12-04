@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T07:52:47+00:00",
-  "expansions_done": 435,
-  "raw_candidates_seen": 11822,
+  "updated_at": "2026-12-04T07:54:55+00:00",
+  "expansions_done": 436,
+  "raw_candidates_seen": 11825,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -50663,6 +50663,13 @@
     "name": "Maximum likelihood estimation from incomplete data (Hartley, 1958)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T07:52:32+00:00"
+   },
+   {
+    "parent_id": "bayes-and-minimax-solutions-of-sequential-decision-problems-1949",
+    "name": "Zur Theorie der Gesellschaftsspiele (von Neumann, 1928)",
+    "reason": "mediated_via: wald-statistical-decision-functions-which-minimize-the-maxim-1945",
+    "at": "2026-12-04T07:54:43+00:00",
+    "mediated_via": "wald-statistical-decision-functions-which-minimize-the-maxim-1945"
    }
   ]
  },
@@ -54989,7 +54996,7 @@
    "prior_state": "Wald's sequential analysis for the special case of tests and stopping; no general recursive solution for sequential decisions.",
    "status": "provisional",
    "depth": 7,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.5,
    "sources": [
     {
@@ -62043,6 +62050,10 @@
     {
      "title": "Wald, Statistical Decision Functions (Wiley, 1950), full text read this session (Preface, Ch.1 incl. Sec.1.5-1.7, Ch.2 opening, complete bibliography)",
      "url": "https://gwern.net/doc/statistics/decision/1950-wald-statisticaldecisionfunctions.pdf"
+    },
+    {
+     "title": "Arrow, Blackwell & Girshick, Bayes and Minimax Solutions of Sequential Decision Problems, Econometrica 17 (1949), 213-244 (Summary: 'THE PROBLEM of statistical decisions has been formulated by Wald [1] as follows: the statistician is required to choose some action a from a class A of possible actions. He incurs a loss L(u, a), a known bounded function of his action a and an unknown state u of Nature'; the paper's problem: 'sequential choice among several actions, where at each stage the options available are to stop and take a definite action or to continue sampling for more information', with a characterisation of the optimum obtained by stage-wise construction - s.1 'Construction of Bayes Solutions: The Best Truncated Procedure; The Best Sequential Procedure')",
+     "url": "https://www.scribd.com/document/567913011/bayes-and-minimax-solutions-of-sequential-decision-problems"
     }
    ],
    "verification": {
@@ -69028,6 +69039,35 @@
    },
    "merged_into": null,
    "created_at": "2026-12-04T07:52:32+00:00"
+  },
+  "wald-s-sequential-analysis-1947-1947": {
+   "id": "wald-s-sequential-analysis-1947-1947",
+   "name": "Wald's sequential analysis (1947)",
+   "aliases": [],
+   "year": 1947,
+   "domain": "statistics",
+   "type": "method",
+   "definition": "Wald's sequential analysis (1945-1947): the sequential probability ratio test (Ann. Math. Statist. 1945), the book Sequential Analysis (1947), and 'Foundations of a general theory on sequential decision functions' (Econometrica, 1947) - decisions made as data arrive, with a cost of continuing to sample and a rule for when to stop.",
+   "bottleneck": "Before Wald's sequential analysis, a statistical procedure's sample size was fixed before data arrived, because no theory priced the option to stop early or sample on - evidence was bought in bulk, blind.",
+   "leap": "Wald (1945-1947) founded sequential analysis: the probability ratio test that stops when the evidence suffices, the 1947 book, and the Econometrica foundations of sequential decision functions - decisions staged as data arrive, with sampling itself carrying a cost.",
+   "prior_state": "Before Wald, a test was a design; after him, it was a process with an economics.",
+   "status": "verified",
+   "depth": 8,
+   "expanded": false,
+   "priority": 4.5,
+   "sources": [
+    {
+     "title": "Heritage - Control Theory and Reinforcement Learning in Finance ('1947 - Abraham Wald, Sequential Analysis. Decisions made as data arrive, with a cost of continuing to sample. Ancestor of both Bellman's dynamic programming and the optimal-stopping problem'; '1949 - Arrow, Blackwell & Girshick: Wald's sequential analysis recast as backward-induction functional equations - the explicit bridge from statistical decision theory to dynamic programming'); with Wald's 1947 Econometrica paper 'Foundations of a general theory on sequential decision functions' (Econometrica 15, 279-313) recorded as 'the beginning of sequential decision theory'",
+     "url": "https://inventory.microprediction.org/heritage.html"
+    }
+   ],
+   "verification": {
+    "outcome": "verified",
+    "notes": "Filed from the Heritage timeline, the Berkeley sequential-decision reading list, and the ABG paper's own summary.",
+    "at": "2026-12-04T07:54:55+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-04T07:54:43+00:00"
   }
  },
  "edges": [
@@ -147258,6 +147298,200 @@
     "counterfactual": "Remove Baum & Petrie and the 1970 technique estimates nothing: its parameters are the 1966 paper's transition and output probabilities, its likelihood is the 1966 likelihood, and its iteration is computed from the 1966 forward-backward quantities - the HMM literature's census runs the development as one line (1966; 1967; 1970; 1972) for this reason. A framework paper and the algorithm that operates inside it stand in direct descent.",
     "mediator": null,
     "evidence": "Sewell (the four-paper development census, with full citations); Baum's 1972 statement (the model and estimation problem restated from the 1966 framework)."
+   }
+  },
+  {
+   "predecessor_id": "wald-s-sequential-analysis-1947-1947",
+   "successor_id": "bayes-and-minimax-solutions-of-sequential-decision-problems-1949",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "It made the staged decision exist as a mathematical object - sample, price the next observation, stop or continue - the object ABG's recursion optimises.",
+     "source": "Heritage - Control Theory and Reinforcement Learning in Finance; Arrow, Blackwell & Girshick, Econometrica 17 (1949), Summary and s.1",
+     "falsification": "This pass dies if the staged stop-or-sample problem is shown to originate elsewhere (e.g. in Barnard's group, with a documented channel to Cowles)."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked sequential statistics and, through this very paper, dynamic programming - the heritage line runs Wald 1947 through ABG 1949 to Bellman.",
+     "source": "Heritage - Control Theory and Reinforcement Learning in Finance",
+     "falsification": "This pass dies if the DP bridge is re-founded on another paper."
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary on this record: ABG's sections construct solutions FOR the sequential problem as Wald posed it; a fixed-sample world gives their recursion nothing to recurse over.",
+     "source": "Arrow, Blackwell & Girshick, Econometrica 17 (1949), Summary and s.1",
+     "falsification": "This pass dies if the paper is shown to pose its problem independently of Wald's staging."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "Sequential designs cut sampling cost wherever evidence arrives early - the wartime efficiency that motivated the theory.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "fail",
+     "evidence": "No register.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "Stage-wise choice under a cost of information is the shared model-form: ABG keep Wald's stages and change only the solution method, to backward recursion.",
+     "source": "Arrow, Blackwell & Girshick, Econometrica 17 (1949), Summary and s.1",
+     "falsification": "This pass dies if ABG's staging is shown to differ structurally from Wald's."
+    },
+    "Q7": {
+     "verdict": "fail",
+     "evidence": "No interface.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "Sequential analysis's reach was all of statistics within five years, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "A stopping rule made evidence-gathering itself an auditable decision.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced fixed-sample designs in its problem classes.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The DP line runs Wald's sequential analysis through ABG to Bellman's monograph (this parent's child in the graph) - Bellman cites ABG as the recursion's earliest literature form; this edge is the line's root link.",
+     "source": "The graph's structure (Bellman 1957 as this parent's child); the parent node's definition (Bellman's citation).",
+     "falsification": "This pass dies if the line is re-rooted."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "Sequential analysis never left statistics.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 4.5,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T07:54:43+00:00",
+   "leap": {
+    "prior_state": "Wald's sequential analysis for the special case of tests and stopping; no general recursive solution for sequential decisions.",
+    "jump": "Arrow, Blackwell & Girshick (1949) solve sequential decision problems by backward recursion over decision regions - the DP recursion operating in the statistical setting, eight years before the monograph.",
+    "date": 1949
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove sequential analysis and ABG's problem does not exist: their paper generalises Wald's staged problem - at each stage, stop and take a definite action or continue sampling - from hypothesis tests to arbitrary actions under Wald's loss frame, and solves it by the backward construction. The heritage record states the filiation in terms ('Wald's sequential analysis recast as backward-induction functional equations - the explicit bridge from statistical decision theory to dynamic programming'), and ABG's own summary adopts Wald's formulation as its starting point. Problem and staging descend directly.",
+    "mediator": null,
+    "evidence": "Heritage timeline (the recasting stated in terms; Wald 1947 as ancestor of DP and optimal stopping); ABG Summary (the stop-or-sample problem statement)."
+   }
+  },
+  {
+   "predecessor_id": "wald-statistical-decision-functions-which-minimize-the-maxim-1945",
+   "successor_id": "bayes-and-minimax-solutions-of-sequential-decision-problems-1949",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "It made the decision function exist as the theory's object - a complete strategy judged by its risk function; ABG's sequential decision functions are that object staged.",
+     "source": "Arrow, Blackwell & Girshick, Econometrica 17 (1949), Summary and s.1",
+     "falsification": "This pass dies if ABG's frame is shown to derive from another formulation (e.g. Neyman's) rather than Wald's."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked statistical decision theory as a field - the field of which the 1949 paper is an early summit.",
+     "source": "Arrow, Blackwell & Girshick, Econometrica 17 (1949), Summary and s.1",
+     "falsification": "This pass dies if the field is re-founded."
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary on this record: the paper's own first paragraph makes Wald's formulation its premise; both solution concepts in its title are Wald-frame concepts.",
+     "source": "Arrow, Blackwell & Girshick, Econometrica 17 (1949), Summary and s.1",
+     "falsification": "This pass dies if the adoption is shown to be a courtesy citation over an independent frame."
+    },
+    "Q4": {
+     "verdict": "fail",
+     "evidence": "No cost effect.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "fail",
+     "evidence": "No register.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "States, actions, loss, risk: ABG's model is Wald's model with a time index - the paper's construction presupposes the frame at every step.",
+     "source": "Arrow, Blackwell & Girshick, Econometrica 17 (1949), Summary and s.1",
+     "falsification": "This pass dies if the structural identity is denied."
+    },
+    "Q7": {
+     "verdict": "fail",
+     "evidence": "No interface.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "Wald's frame's reach was all of statistics and economics, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "Risk functions made procedures comparable - the audit the sequential theory inherits.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced ad-hoc criteria as the field's court of appeal.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The decision-theory line runs Wald 1945 through ABG to Bellman and modern sequential decision-making (this parent's children include the 1957 monograph line); this edge is a load-bearing link.",
+     "source": "The graph's structure (Bellman 1957 and Arrow-Harris-Marschak 1951 as this parent's children).",
+     "falsification": "This pass dies if the line is re-rooted."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "The decision frame never left statistics.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 4.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T07:54:43+00:00",
+   "leap": {
+    "prior_state": "Wald's sequential analysis for the special case of tests and stopping; no general recursive solution for sequential decisions.",
+    "jump": "Arrow, Blackwell & Girshick (1949) solve sequential decision problems by backward recursion over decision regions - the DP recursion operating in the statistical setting, eight years before the monograph.",
+    "date": 1949
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove Wald's decision functions and ABG's paper loses its language and both its criteria: the paper's first paragraph adopts Wald's formulation as its own ('The problem of statistical decisions has been formulated by Wald as follows: the statistician is required to choose some action a from a class A... He incurs a loss L(u, a), a known bounded function of his action a and an unknown state u of Nature'), its Bayes solutions are that frame under a prior, and its minimax solutions are Wald's maximum-risk criterion - the 1945 paper's criterion - made sequential. Frame, vocabulary and solution concepts all descend directly; the adoption is textual, not inferential.",
+    "mediator": null,
+    "evidence": "ABG Summary (the Wald formulation quoted as the paper's foundation); the 1945 paper's place in the graph's Wald cluster."
    }
   }
  ],
@@ -559025,6 +559259,125 @@
        "Maximum likelihood estimation from incomplete data (Hartley, 1958)"
       ],
       "matched_node_id": "maximum-likelihood-estimation-from-incomplete-data-hartley-1-1958",
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "bayes-and-minimax-solutions-of-sequential-decision-problems-1949": {
+   "raw_candidates": [
+    {
+     "name": "Wald's sequential analysis (1947)",
+     "year": 1947,
+     "domain": "statistics",
+     "lens": "L1",
+     "type": "method",
+     "definition": "Wald's sequential analysis (1945-1947): the sequential probability ratio test (Ann. Math. Statist. 1945), the book Sequential Analysis (1947), and 'Foundations of a general theory on sequential decision functions' (Econometrica, 1947) - decisions made as data arrive, with a cost of continuing to sample and a rule for when to stop.",
+     "causal_claim": "The parent's problem and staging: ABG's question - at each stage, stop and act or pay to sample more - is Wald's sequential problem generalised from two-hypothesis tests to arbitrary actions and losses, and the heritage record states the descent in terms ('Wald's sequential analysis recast as backward-induction functional equations'). Remove sequential analysis and there is no staged problem for the backward construction to solve.",
+     "source_title": "Heritage - Control Theory and Reinforcement Learning in Finance ('1947 - Abraham Wald, Sequential Analysis. Decisions made as data arrive, with a cost of continuing to sample. Ancestor of both Bellman's dynamic programming and the optimal-stopping problem'; '1949 - Arrow, Blackwell & Girshick: Wald's sequential analysis recast as backward-induction functional equations - the explicit bridge from statistical decision theory to dynamic programming'); with Wald's 1947 Econometrica paper 'Foundations of a general theory on sequential decision functions' (Econometrica 15, 279-313) recorded as 'the beginning of sequential decision theory'",
+     "source_url": "https://inventory.microprediction.org/heritage.html"
+    },
+    {
+     "name": "Wald, Statistical Decision Functions which Minimize the Maximum Risk (1945)",
+     "year": 1945,
+     "domain": "statistics",
+     "lens": "L2",
+     "type": "theory",
+     "definition": "Wald's minimax decision theory (1945): statistical decision functions judged by their maximum risk over states of nature, with the minimax criterion imported from game theory into statistics - the decision-theoretic frame (states, actions, loss, risk) that Wald's 1950 book would codify.",
+     "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. The parent's frame and its minimax half: ABG's paper opens by adopting Wald's formulation verbatim in structure ('The problem of statistical decisions has been formulated by Wald as follows: the statistician is required to choose some action a... He incurs a loss L(u, a)... of his action a and an unknown state u of Nature'), and its minimax solutions are Wald's maximum-risk criterion made sequential. The Bayes half is the same frame under a prior. Remove Wald's decision functions and the 1949 paper has neither its vocabulary nor its criteria.",
+     "source_title": "Arrow, Blackwell & Girshick, Bayes and Minimax Solutions of Sequential Decision Problems, Econometrica 17 (1949), 213-244 (Summary: 'THE PROBLEM of statistical decisions has been formulated by Wald [1] as follows: the statistician is required to choose some action a from a class A of possible actions. He incurs a loss L(u, a), a known bounded function of his action a and an unknown state u of Nature'; the paper's problem: 'sequential choice among several actions, where at each stage the options available are to stop and take a definite action or to continue sampling for more information', with a characterisation of the optimum obtained by stage-wise construction - s.1 'Construction of Bayes Solutions: The Best Truncated Procedure; The Best Sequential Procedure')",
+     "source_url": "https://www.scribd.com/document/567913011/bayes-and-minimax-solutions-of-sequential-decision-problems",
+     "link_existing_id": "wald-statistical-decision-functions-which-minimize-the-maxim-1945"
+    },
+    {
+     "name": "Zur Theorie der Gesellschaftsspiele (von Neumann, 1928)",
+     "year": 1928,
+     "domain": "mathematics",
+     "lens": "L19",
+     "type": "theory",
+     "definition": "Von Neumann's minimax theorem (1928): every finite two-person zero-sum game has a value in mixed strategies - the theorem that made 'minimise the maximum loss' a solvable programme rather than a counsel of prudence.",
+     "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. Filed as the minimax criterion's source - at one remove the graph itself documents: Wald's 1945 generalisation of von Neumann's theorem to zero-sum games against Nature (a live sibling node) is the channel through which minimax reached statistical decision theory, and ABG consume it inside Wald's frame. The evaluator prices whether the theorem at the root of the criterion is a direct parent of its sequential application, or the mediated ancestor the chain suggests.",
+     "source_title": "Heritage - Control Theory and Reinforcement Learning in Finance ('1947 - Abraham Wald, Sequential Analysis. Decisions made as data arrive, with a cost of continuing to sample. Ancestor of both Bellman's dynamic programming and the optimal-stopping problem'; '1949 - Arrow, Blackwell & Girshick: Wald's sequential analysis recast as backward-induction functional equations - the explicit bridge from statistical decision theory to dynamic programming'); with Wald's 1947 Econometrica paper 'Foundations of a general theory on sequential decision functions' (Econometrica 15, 279-313) recorded as 'the beginning of sequential decision theory'",
+     "source_url": "https://inventory.microprediction.org/heritage.html",
+     "link_existing_id": "zur-theorie-der-gesellschaftsspiele-von-neumann-1928-1928"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "wald-s-sequential-analysis-1947-1947",
+      "candidate": {
+       "name": "Wald's sequential analysis (1947)",
+       "year": 1947,
+       "domain": "statistics",
+       "lens": "L1",
+       "type": "method",
+       "definition": "Wald's sequential analysis (1945-1947): the sequential probability ratio test (Ann. Math. Statist. 1945), the book Sequential Analysis (1947), and 'Foundations of a general theory on sequential decision functions' (Econometrica, 1947) - decisions made as data arrive, with a cost of continuing to sample and a rule for when to stop.",
+       "causal_claim": "The parent's problem and staging: ABG's question - at each stage, stop and act or pay to sample more - is Wald's sequential problem generalised from two-hypothesis tests to arbitrary actions and losses, and the heritage record states the descent in terms ('Wald's sequential analysis recast as backward-induction functional equations'). Remove sequential analysis and there is no staged problem for the backward construction to solve.",
+       "source_title": "Heritage - Control Theory and Reinforcement Learning in Finance ('1947 - Abraham Wald, Sequential Analysis. Decisions made as data arrive, with a cost of continuing to sample. Ancestor of both Bellman's dynamic programming and the optimal-stopping problem'; '1949 - Arrow, Blackwell & Girshick: Wald's sequential analysis recast as backward-induction functional equations - the explicit bridge from statistical decision theory to dynamic programming'); with Wald's 1947 Econometrica paper 'Foundations of a general theory on sequential decision functions' (Econometrica 15, 279-313) recorded as 'the beginning of sequential decision theory'",
+       "source_url": "https://inventory.microprediction.org/heritage.html"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Wald's sequential analysis (1947)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "wald-statistical-decision-functions-which-minimize-the-maxim-1945",
+      "candidate": {
+       "name": "Wald, Statistical Decision Functions which Minimize the Maximum Risk (1945)",
+       "year": 1945,
+       "domain": "statistics",
+       "lens": "L2",
+       "type": "theory",
+       "definition": "Wald's minimax decision theory (1945): statistical decision functions judged by their maximum risk over states of nature, with the minimax criterion imported from game theory into statistics - the decision-theoretic frame (states, actions, loss, risk) that Wald's 1950 book would codify.",
+       "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. The parent's frame and its minimax half: ABG's paper opens by adopting Wald's formulation verbatim in structure ('The problem of statistical decisions has been formulated by Wald as follows: the statistician is required to choose some action a... He incurs a loss L(u, a)... of his action a and an unknown state u of Nature'), and its minimax solutions are Wald's maximum-risk criterion made sequential. The Bayes half is the same frame under a prior. Remove Wald's decision functions and the 1949 paper has neither its vocabulary nor its criteria.",
+       "source_title": "Arrow, Blackwell & Girshick, Bayes and Minimax Solutions of Sequential Decision Problems, Econometrica 17 (1949), 213-244 (Summary: 'THE PROBLEM of statistical decisions has been formulated by Wald [1] as follows: the statistician is required to choose some action a from a class A of possible actions. He incurs a loss L(u, a), a known bounded function of his action a and an unknown state u of Nature'; the paper's problem: 'sequential choice among several actions, where at each stage the options available are to stop and take a definite action or to continue sampling for more information', with a characterisation of the optimum obtained by stage-wise construction - s.1 'Construction of Bayes Solutions: The Best Truncated Procedure; The Best Sequential Procedure')",
+       "source_url": "https://www.scribd.com/document/567913011/bayes-and-minimax-solutions-of-sequential-decision-problems",
+       "link_existing_id": "wald-statistical-decision-functions-which-minimize-the-maxim-1945"
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "Wald, Statistical Decision Functions which Minimize the Maximum Risk (1945)"
+      ],
+      "matched_node_id": "wald-statistical-decision-functions-which-minimize-the-maxim-1945",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "zur-theorie-der-gesellschaftsspiele-von-neumann-1928-1928",
+      "candidate": {
+       "name": "Zur Theorie der Gesellschaftsspiele (von Neumann, 1928)",
+       "year": 1928,
+       "domain": "mathematics",
+       "lens": "L19",
+       "type": "theory",
+       "definition": "Von Neumann's minimax theorem (1928): every finite two-person zero-sum game has a value in mixed strategies - the theorem that made 'minimise the maximum loss' a solvable programme rather than a counsel of prudence.",
+       "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. Filed as the minimax criterion's source - at one remove the graph itself documents: Wald's 1945 generalisation of von Neumann's theorem to zero-sum games against Nature (a live sibling node) is the channel through which minimax reached statistical decision theory, and ABG consume it inside Wald's frame. The evaluator prices whether the theorem at the root of the criterion is a direct parent of its sequential application, or the mediated ancestor the chain suggests.",
+       "source_title": "Heritage - Control Theory and Reinforcement Learning in Finance ('1947 - Abraham Wald, Sequential Analysis. Decisions made as data arrive, with a cost of continuing to sample. Ancestor of both Bellman's dynamic programming and the optimal-stopping problem'; '1949 - Arrow, Blackwell & Girshick: Wald's sequential analysis recast as backward-induction functional equations - the explicit bridge from statistical decision theory to dynamic programming'); with Wald's 1947 Econometrica paper 'Foundations of a general theory on sequential decision functions' (Econometrica 15, 279-313) recorded as 'the beginning of sequential decision theory'",
+       "source_url": "https://inventory.microprediction.org/heritage.html",
+       "link_existing_id": "zur-theorie-der-gesellschaftsspiele-von-neumann-1928-1928"
+      },
+      "members": [
+       2
+      ],
+      "member_names": [
+       "Zur Theorie der Gesellschaftsspiele (von Neumann, 1928)"
+      ],
+      "matched_node_id": "zur-theorie-der-gesellschaftsspiele-von-neumann-1928-1928",
       "pending_judge": false
      }
     ],
