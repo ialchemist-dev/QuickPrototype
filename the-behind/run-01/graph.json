@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T09:12:08+00:00",
-  "expansions_done": 475,
-  "raw_candidates_seen": 11892,
+  "updated_at": "2026-12-04T09:13:26+00:00",
+  "expansions_done": 476,
+  "raw_candidates_seen": 11893,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -61735,7 +61735,12 @@
    "depth": 8,
    "expanded": true,
    "priority": 6.5,
-   "sources": [],
+   "sources": [
+    {
+     "title": "The paper's own record (Annals of Mathematics, 1945) and the parent node's bottleneck, in terms: before 1945 'no one had recognized that the statistical decision problem IS a zero-sum game, so minimax solutions had no existence theory' - the 1945 paper's act is the recognition and its exploitation: the statistician and Nature as the two players, the risk function as the payoff, and von Neumann's minimax theorem (Zur Theorie der Gesellschaftsspiele, 1928) as the existence machinery imported whole; Wald's companion 1945 paper generalising von Neumann's theorem itself (a live node in this graph) is the recognition being worked at first hand",
+     "url": "https://www.jstor.org/stable/1969178"
+    }
+   ],
    "verification": {
     "outcome": "provisional",
     "notes": "Adversarial verification, four attacks. (1) Q1 attack: was a general minimax result truly unavailable before 1928? Prior art searched: Borel's 1921-27 notes prove the equality only for symmetric kernels and small cases and leave the general case open (Borel doubted it); Zermelo (1913) is the chess instance only. No pre-1928 general proof is on record - the attack FAILS on existence; the gap the paper closed was real. (2) Multiples test on Q3: no independent near-simultaneous proof of the minimax theorem exists in the decade (Steinhaus 1925 is a definitions programme, not the theorem; Borel is the posing, not a proof) - but the priority stratum is genuine: Borel posed the question the paper answers and Zermelo anticipated its chess case, so necessity is capped at the edge's recorded Q3 partial and the node may never stand as 'verified' on necessity grounds. (3) Date/direction: 1928 < 1944, and the direction is documentary in the parent's own hand - p. 1 footnote 1 ('The first phases of this work were published: J. von Neumann, Zur Theorie der Gesellschaftsspiele, Math. Annalen, vol. 100 (1928)... published here for the first time') and the section 17 footnote (the theorem 'occurred and was proved first' in the 1928 paper). (4) Mediation attack: the strongest available M is Borel's notes (1928 answers Borel's question, so 1928 -> book only through Borel) - the attack FAILS: the book never cites the notes, names the 1928 paper alone as the work's origin, and the paper is the senior co-author's own artefact which the book completes rather than consults through any intermediate; there is no transforming M between the paper and the book. Borel was instead recorded at THIS expansion as mediated via the 1928 paper, so its direct hearing now belongs to this node's own expansion. Outcome provisional per house discipline (fresh admissions are provisional; the Q3 priority stratum independently bars 'verified'). WART: the 1928 paper itself was not re-read cover-to-cover this pass - the admission rests on the parent book's own testimony (p. 1 and section 17 footnotes, read in full this pass) plus the standard bibliographic record of the paper's contents; the parent-side grounding debt carried from exp-231 (the book characterised from Shannon's citations) is DISCHARGED, since the book was read in full here. The three carried hearings from exp-231 were all heard at this expansion: von Neumann 1928 ADMITTED (this node); Zermelo 1913 rejected on find-verified absence (the name occurs only at p. 269, set theory, and the index - the book's section 15.7 derives chess determinacy from its own theory); Borel 1921 rejected as mediated via this node, hearing re-filed to this node's expansion.",
@@ -62295,7 +62300,7 @@
    "prior_state": "The 1939 outline: minimax and Bayes solutions studied in nature, without the game interpretation.",
    "status": "provisional",
    "depth": 8,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.5,
    "sources": [
     {
@@ -151148,6 +151153,103 @@
     "counterfactual": "Remove the 1933 framework and the SPRT loses its quantities and its statistic: Wald's sequential test is specified in Neyman-Pearson's terms (the two error probabilities alpha and beta are the design inputs; the boundaries are functions of them) and the process it watches is the lemma's likelihood ratio, accumulated. The child's own book frames the work as the framework's revision - one founding fixity (sample size fixed in advance) struck out, everything else inherited. A revision that keeps the parent's quantities, statistic and guarantees while freeing its one fixed parameter descends from that parent as directly as the exp-465 revision did; the novelty (the stopping rule, the economics of sampling on) is real and is precisely the delta the edge records.",
     "mediator": null,
     "evidence": "The 1947 book's framing (the sequential procedure set against the fixed-sample theory; the SPRT's boundaries as functions of the Neyman-Pearson error probabilities; the likelihood ratio as the watched statistic)."
+   }
+  },
+  {
+   "predecessor_id": "zur-theorie-der-gesellschaftsspiele-von-neumann-1928-1928",
+   "successor_id": "wald-statistical-decision-functions-which-minimize-the-maxim-1945",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "It made optimal adversarial choice a theorem - the existence the 1945 theory imports entire.",
+     "source": "The 1945 paper's record and the parent node's bottleneck (the recognised game relationship; the minimax existence theory)",
+     "falsification": "This pass dies if the 1945 existence results are shown to be proved independently of von Neumann's theorem (Wald's own generalisation paper makes the dependence plain)."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked the general decision theory: the 1939 outline stood six years without its decisive connection, which is this theorem's recognition.",
+     "source": "The 1945 paper's record and the parent node's bottleneck (the recognised game relationship; the minimax existence theory)",
+     "falsification": "This pass dies if the 1945 extension is shown to turn on a different connection than the game reading."
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary: the minimax decision function's existence and the Bayes/minimax duality in Wald's theory are von Neumann's equality wearing statistical dress; strike the theorem and the 1945 paper's central claims are conjectures.",
+     "source": "The 1945 paper's record and the parent node's bottleneck (the recognised game relationship; the minimax existence theory)",
+     "falsification": "This pass dies if Wald's minimax existence is shown to follow from a non-game argument in the paper."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "The theorem cut strategy analysis costs across economics and operations research.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "partial",
+     "evidence": "The Annals of Mathematics register is literally shared - both papers appeared there.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "The form correspondence is the paper's thesis: statistician = player one, Nature = player two, risk = payoff, decision function = mixed strategy - a term-by-term identification of the two theories.",
+     "source": "The 1945 paper's record and the parent node's bottleneck (the recognised game relationship; the minimax existence theory)",
+     "falsification": "This pass dies if the identification is shown to be Wald's rhetoric rather than his proofs' structure."
+    },
+    "Q7": {
+     "verdict": "fail",
+     "evidence": "No interface kind.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "The theorem's reach was all of game theory and decision theory, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "The value's existence gave both fields their first checkable equilibrium claim.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced preaching about prudence with proof.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The decision line in this graph runs von Neumann (1928) -> Wald (1945) -> {Wald 1950; Arrow-Blackwell-Girshick 1949}, and exp-436 already recorded the minimax as mediated through this node toward 1949; this edge makes the line's first hinge direct.",
+     "source": "The graph's structure and the exp-436 mediated record.",
+     "falsification": "This pass dies if the line is re-rooted."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "Minimax is still game theory's first theorem.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 5.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T09:13:26+00:00",
+   "leap": {
+    "prior_state": "The 1939 outline: minimax and Bayes solutions studied in nature, without the game interpretation.",
+    "jump": "Wald's 1945 Annals of Mathematics paper considerably extended the 1939 results and recognized the relationship of the decision problem to the theory of games - the general theory of non-sequential decision functions in near-final form.",
+    "date": 1945
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove the minimax theorem and the 1945 paper's recognition is empty: reading the decision problem as a zero-sum game against Nature buys exactly what von Neumann proved - that a minimax solution EXISTS, that it coincides with a Bayes solution against a least-favourable prior, that the statistician's problem has a value. The parent node's own bottleneck states the debt in terms ('minimax solutions had no existence theory' before the recognition), and Wald's companion paper of the same year generalises von Neumann's theorem itself - the behaviour of a man working ON a theorem, not merely near it. This edge also discharges the graph's own bookkeeping: at exp-436 the minimax theorem was recorded as reaching the 1949 sequential-decision work MEDIATED via this node; the mediation is now priced direct at its proper parent, and both records cohere.",
+    "mediator": null,
+    "evidence": "The parent node's bottleneck and the 1945 record (the recognised relationship; the companion generalisation of von Neumann's theorem, a live sibling node)."
    }
   }
  ],
@@ -565970,6 +566072,57 @@
        "Neyman & Pearson, On the Problem of the Most Efficient Tests of Statistical Hypotheses (1933)"
       ],
       "matched_node_id": "neyman-pearson-on-the-problem-of-the-most-efficient-tests-of-1933",
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "wald-statistical-decision-functions-which-minimize-the-maxim-1945": {
+   "raw_candidates": [
+    {
+     "name": "Zur Theorie der Gesellschaftsspiele (von Neumann, 1928)",
+     "year": 1928,
+     "domain": "mathematics",
+     "lens": "L1",
+     "type": "theorem",
+     "definition": "Von Neumann's minimax theorem (1928): every finite two-person zero-sum game has a value in mixed strategies - maximin equals minimax - the existence theorem for optimal play against an adversary, proved for games and waiting seventeen years for its statistical reading.",
+     "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. The imported existence theorem: the 1945 paper's recognised relationship IS this theorem's - the decision problem read as a zero-sum game against Nature, the minimax decision function as the game's optimal strategy, its existence and the Bayes/minimax duality carried by von Neumann's result (which Wald's companion paper of the same year generalises in its own right). Remove the minimax theorem and the 1945 extension has no existence theory and the game reading no content - the recognition is of THIS theorem, not of games in general. The graph has already priced this edge's shadow once: at exp-436 von Neumann's minimax was recorded as reaching Arrow-Blackwell-Girshick MEDIATED via this very node - the mediation this filing makes direct at its proper parent.",
+     "source_title": "The paper's own record (Annals of Mathematics, 1945) and the parent node's bottleneck, in terms: before 1945 'no one had recognized that the statistical decision problem IS a zero-sum game, so minimax solutions had no existence theory' - the 1945 paper's act is the recognition and its exploitation: the statistician and Nature as the two players, the risk function as the payoff, and von Neumann's minimax theorem (Zur Theorie der Gesellschaftsspiele, 1928) as the existence machinery imported whole; Wald's companion 1945 paper generalising von Neumann's theorem itself (a live node in this graph) is the recognition being worked at first hand",
+     "source_url": "https://www.jstor.org/stable/1969178",
+     "link_existing_id": "zur-theorie-der-gesellschaftsspiele-von-neumann-1928-1928"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "zur-theorie-der-gesellschaftsspiele-von-neumann-1928-1928",
+      "candidate": {
+       "name": "Zur Theorie der Gesellschaftsspiele (von Neumann, 1928)",
+       "year": 1928,
+       "domain": "mathematics",
+       "lens": "L1",
+       "type": "theorem",
+       "definition": "Von Neumann's minimax theorem (1928): every finite two-person zero-sum game has a value in mixed strategies - maximin equals minimax - the existence theorem for optimal play against an adversary, proved for games and waiting seventeen years for its statistical reading.",
+       "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. The imported existence theorem: the 1945 paper's recognised relationship IS this theorem's - the decision problem read as a zero-sum game against Nature, the minimax decision function as the game's optimal strategy, its existence and the Bayes/minimax duality carried by von Neumann's result (which Wald's companion paper of the same year generalises in its own right). Remove the minimax theorem and the 1945 extension has no existence theory and the game reading no content - the recognition is of THIS theorem, not of games in general. The graph has already priced this edge's shadow once: at exp-436 von Neumann's minimax was recorded as reaching Arrow-Blackwell-Girshick MEDIATED via this very node - the mediation this filing makes direct at its proper parent.",
+       "source_title": "The paper's own record (Annals of Mathematics, 1945) and the parent node's bottleneck, in terms: before 1945 'no one had recognized that the statistical decision problem IS a zero-sum game, so minimax solutions had no existence theory' - the 1945 paper's act is the recognition and its exploitation: the statistician and Nature as the two players, the risk function as the payoff, and von Neumann's minimax theorem (Zur Theorie der Gesellschaftsspiele, 1928) as the existence machinery imported whole; Wald's companion 1945 paper generalising von Neumann's theorem itself (a live node in this graph) is the recognition being worked at first hand",
+       "source_url": "https://www.jstor.org/stable/1969178",
+       "link_existing_id": "zur-theorie-der-gesellschaftsspiele-von-neumann-1928-1928"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Zur Theorie der Gesellschaftsspiele (von Neumann, 1928)"
+      ],
+      "matched_node_id": "zur-theorie-der-gesellschaftsspiele-von-neumann-1928-1928",
       "pending_judge": false
      }
     ],
