@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T11:55:19+00:00",
-  "expansions_done": 566,
-  "raw_candidates_seen": 11995,
+  "updated_at": "2026-12-04T11:56:55+00:00",
+  "expansions_done": 567,
+  "raw_candidates_seen": 11996,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -51372,6 +51372,12 @@
     "name": "The Markov property (Markov, 1906)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T11:55:19+00:00"
+   },
+   {
+    "parent_id": "cook-stochastic-sampling-in-computer-graphics-1986-1986",
+    "name": "Distributed ray tracing (Cook, 1984)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T11:56:55+00:00"
    }
   ]
  },
@@ -57458,7 +57464,7 @@
    "prior_state": "Regular sampling; ray tracers integrating blur at prohibitive cost; scanline renderers without blur.",
    "status": "provisional",
    "depth": 9,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.0,
    "sources": [
     {
@@ -573916,6 +573922,55 @@
       ],
       "member_names": [
        "The Markov property (Markov, 1906)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "cook-stochastic-sampling-in-computer-graphics-1986-1986": {
+   "raw_candidates": [
+    {
+     "name": "Distributed ray tracing (Cook, 1984)",
+     "year": 1984,
+     "domain": "computer graphics",
+     "lens": "L5",
+     "type": "technique",
+     "definition": "Distributed ray tracing (1984): stochastic distribution of rays over time, lens and direction - depth of field, motion blur and gloss integrated by sampling, Cook's construction the 1986 paper generalises.",
+     "causal_claim": "The author's own prior instalment, priced on its merits: the 1986 paper is the 1984 construction's principle extracted and theorised - dependence total, same author, the child paper's framing (sampling as the integrator) already the parent's practice. Against a pass, the instalment pricing (exp-499/564): the author's own earlier work, developed without revision - the 1986 paper corrects nothing in 1984; it generalises its setting (from ray tracing to rendering) while the sampled-effects content is continuous. Development without revision is priced partial, for self-descent as elsewhere. The instalment: partial. Graph grepped first: no distributed-ray-tracing node exists.",
+     "source_title": "The author's own prior instalment: Cook's distributed ray tracing (SIGGRAPH 1984) - rays distributed stochastically over lens area, time and reflection directions to render depth of field, motion blur and glossy reflection in one framework; the 1986 paper is that programme's general statement, extracting the sampling principle (jittered Monte Carlo samples as the integrator of all image effects) from the ray-tracing construction and giving it its theory (sample placement, spectra, the Poisson-disc ideal) for rendering generally - same author, two years, the second paper explicitly the first's principle made general",
+     "source_url": "https://www.cs.rice.edu/~jwarren/360/DistributedRT.pdf"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "distributed-ray-tracing-cook-1984-1984",
+      "candidate": {
+       "name": "Distributed ray tracing (Cook, 1984)",
+       "year": 1984,
+       "domain": "computer graphics",
+       "lens": "L5",
+       "type": "technique",
+       "definition": "Distributed ray tracing (1984): stochastic distribution of rays over time, lens and direction - depth of field, motion blur and gloss integrated by sampling, Cook's construction the 1986 paper generalises.",
+       "causal_claim": "The author's own prior instalment, priced on its merits: the 1986 paper is the 1984 construction's principle extracted and theorised - dependence total, same author, the child paper's framing (sampling as the integrator) already the parent's practice. Against a pass, the instalment pricing (exp-499/564): the author's own earlier work, developed without revision - the 1986 paper corrects nothing in 1984; it generalises its setting (from ray tracing to rendering) while the sampled-effects content is continuous. Development without revision is priced partial, for self-descent as elsewhere. The instalment: partial. Graph grepped first: no distributed-ray-tracing node exists.",
+       "source_title": "The author's own prior instalment: Cook's distributed ray tracing (SIGGRAPH 1984) - rays distributed stochastically over lens area, time and reflection directions to render depth of field, motion blur and glossy reflection in one framework; the 1986 paper is that programme's general statement, extracting the sampling principle (jittered Monte Carlo samples as the integrator of all image effects) from the ray-tracing construction and giving it its theory (sample placement, spectra, the Poisson-disc ideal) for rendering generally - same author, two years, the second paper explicitly the first's principle made general",
+       "source_url": "https://www.cs.rice.edu/~jwarren/360/DistributedRT.pdf"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Distributed ray tracing (Cook, 1984)"
       ],
       "matched_node_id": null,
       "pending_judge": false
