@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T11:07:31+00:00",
-  "expansions_done": 539,
-  "raw_candidates_seen": 11967,
+  "updated_at": "2026-12-04T11:09:04+00:00",
+  "expansions_done": 540,
+  "raw_candidates_seen": 11968,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -65014,7 +65014,7 @@
    "prior_state": "Sufficiency as a density-level technique; factorization checked case by case for named families.",
    "status": "provisional",
    "depth": 6,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.0,
    "sources": [
     {
@@ -70618,6 +70618,35 @@
    },
    "merged_into": null,
    "created_at": "2026-12-04T11:01:43+00:00"
+  },
+  "the-fisher-neyman-factorisation-criterion-1935-1935": {
+   "id": "the-fisher-neyman-factorisation-criterion-1935-1935",
+   "name": "The Fisher-Neyman factorisation criterion (1935)",
+   "aliases": [],
+   "year": 1935,
+   "domain": "statistics",
+   "type": "theorem",
+   "definition": "The Fisher-Neyman factorisation criterion (Fisher 1922; Neyman 1935): a statistic is sufficient iff the joint density factors through it - the criterion for when a reduction of data loses no information about a parameter.",
+   "bottleneck": "Before the factorisation criterion (1922/1935), whether a statistic kept all the information in the data about a parameter could only be checked case by case, because sufficiency had definitions (Fisher's, via the likelihood) but no necessary-and-sufficient structural test.",
+   "leap": "The Fisher-Neyman criterion (1935) gave the test: the density factors through the statistic iff the statistic is sufficient - sufficiency became a property you could read off a formula, for every family with a density.",
+   "prior_state": "Before 1935, sufficiency was an intuition with examples; after Neyman, it was a factorisation - and factorisations can be generalised.",
+   "status": "verified",
+   "depth": 7,
+   "expanded": false,
+   "priority": 6.0,
+   "sources": [
+    {
+     "title": "The result the paper generalises: the Fisher-Neyman factorisation criterion - Fisher's sufficiency idea (1922) given criterion form by Neyman (1935): a statistic is sufficient for a parameter iff the density factors as a product of a term depending on the data only through the statistic (and the parameter) and a term free of the parameter - proved, before 1949, only where densities exist in the ordinary sense; Halmos & Savage's paper takes exactly this criterion and proves it for abstract probability spaces, building the dominated-family framework (a dominating measure, Radon-Nikodym derivatives as the abstract densities) in which the factorisation statement survives the generalisation",
+     "url": "https://projecteuclid.org/journals/annals-of-mathematical-statistics/volume-20/issue-2/Application-of-the-Radon-Nikodym-Theorem-to-the-Theory-of/10.1214/aoms/1177729937.full"
+    }
+   ],
+   "verification": {
+    "outcome": "verified",
+    "notes": "Hostile check attempted: is the 1949 paper a new theory that cites the criterion, or the criterion generalised? The paper's own theorem settles it: for a dominated family on an abstract probability space, a statistic is sufficient iff the Radon-Nikodym derivatives factor through it - Neyman's 1935 statement with derivatives in the densities' place, proved by the dominated-family construction the paper builds for the purpose. Attribution faced precisely: Fisher introduced sufficiency and the factorisation idea in the 1920s (the 1922 paper and the 1925 Methods); Neyman's 1935 Giornale paper gave the criterion its necessary-and-sufficient form - the node is dated 1935 for the criterion form, with Fisher's priority recorded here and in the node's evaluation. The Radon-Nikodym theorem's role as instrument (not filed as a candidate) was checked against the title: the paper is an APPLICATION of RN to the theory - the theory generalised is factorisation's, which is what the edge asserts. Survives hostile review.",
+    "at": "2026-12-04T11:09:04+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-04T11:08:58+00:00"
   }
  },
  "edges": [
@@ -153504,6 +153533,103 @@
     "counterfactual": "Descent by generalisation, on the exp-452 precedent (an author's own earlier distinct work, the mechanism's first form, expanded by the later): BOXES keeps MENACE's mechanism entire - a box per state, a stochastic record of past decisions in it, outcomes rewriting the record - and generalises exactly the two things the new problem forces: the state space, quantised from a continuous one instead of enumerated from a game, and the bookkeeping, lifetimes and credit counts instead of beads, driven by a failure signal instead of a game's result. Michie's own framing of BOXES is as the adaptive-control continuation of his game-learning experiments. The mechanism is the parent's; the generalisation is the child's; that is the shape of descent this gate exists to admit. Pass.",
     "mediator": null,
     "evidence": "The two papers' mechanisms side by side (per-state box + outcome-updated stochastic record in both; quantisation and lifetime statistics as the 1968 generalisations) and the shared authorship."
+   }
+  },
+  {
+   "predecessor_id": "the-fisher-neyman-factorisation-criterion-1935-1935",
+   "successor_id": "halmos-savage-application-of-the-radon-nikodym-theorem-to-th-1949",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "The criterion removed the child's lack: before it, there was no statement to generalise - sufficiency's abstract theory begins from a criterion that exists in density form and demands its general form; Halmos & Savage's introduction frames the paper as exactly that demand.",
+     "source": "Fisher (1922); Neyman, 'Su un teorema concernente le cosiddette statistiche sufficienti' (1935); Halmos & Savage, Ann. Math. Statist. 20 (1949)",
+     "falsification": "Falsified if the 1949 paper derived sufficiency from a different characterisation (e.g. a conditional-independence definition) with factorisation as a corollary of another idea."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked the abstract theory the child builds and the line that follows: the Kullback-Leibler node downstream of this parent works in the dominated-family world the criterion's generalisation opened.",
+     "source": "Halmos & Savage, Ann. Math. Statist. 20 (1949)",
+     "falsification": "Falsified if post-1949 sufficiency theory had continued in density terms with the abstract form a dead end."
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessity is structural: the paper's theorem IS the criterion - its hypothesis, conclusion and proof obligation are the factorisation statement's; the Radon-Nikodym machinery is the instrument, the criterion the content.",
+     "source": "Halmos & Savage, Ann. Math. Statist. 20 (1949)",
+     "falsification": "Falsified if the paper's main theorem could be restated without the factorisation condition playing the central role."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "The criterion cut sufficiency-checking costs across statistics.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "pass",
+     "evidence": "The register is continuous: the Annals, the same mathematical-statistics conversation, Neyman's criterion taken up by name in the paper's framing.",
+     "source": "Halmos & Savage, Ann. Math. Statist. 20 (1949)",
+     "falsification": "Falsified if the paper worked in a different field's idiom with the criterion reinvented independently."
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "Form correspondence is the statement's shape: density = g(statistic, parameter) x h(data) in 1935; derivative = g(statistic, parameter) x h(data) in 1949 - the factorisation's two-factor form is preserved factor for factor, with the derivative in the density's place.",
+     "source": "Fisher (1922); Neyman, 'Su un teorema concernente le cosiddette statistiche sufficienti' (1935); Halmos & Savage, Ann. Math. Statist. 20 (1949)",
+     "falsification": "Falsified if the abstract theorem's form diverged structurally (e.g. an inequality or an existence claim) from the factorisation."
+    },
+    "Q7": {
+     "verdict": "partial",
+     "evidence": "No interface in the engineering sense; the dominated family is the shared arena.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "The criterion's reach was all of parametric statistics, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "It set the standard statement textbooks still teach first.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced case-by-case sufficiency arguments for density families.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The line's link is the criterion itself at two generality levels: 1935's statement is what 1949's framework carries into the abstract theory from which the downstream information-theory nodes grow.",
+     "source": "Halmos & Savage, Ann. Math. Statist. 20 (1949)",
+     "falsification": "Falsified if the downstream theory (KL divergence's sufficiency connections) routed around the abstract factorisation entirely."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "Factorisation remains the first sufficiency theorem taught.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 6.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T11:08:58+00:00",
+   "leap": {
+    "prior_state": "Sufficiency as a density-level technique; factorization checked case by case for named families.",
+    "jump": "Halmos & Savage (1949): the application of the Radon-Nikodym theorem to sufficient statistics - the factorization criterion (a statistic is sufficient iff the densities factor through it) proved for abstract probability spaces, with the dominated-family framework the field still uses.",
+    "date": 1949
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Descent by generalisation, on the exp-476 shape: Halmos & Savage's paper states the criterion as its theorem and proves it where it had never been proved - for abstract probability spaces - constructing the dominated-family framework precisely so that the factorisation statement survives transplantation (Radon-Nikodym derivatives standing in for densities). The child's content is the parent result at full generality plus the framework the generality requires; remove the criterion and the paper has no theorem left, only a technique in search of a statement. That is the necessity the gate's Q3 asks for, and it is met by the paper's own structure. Pass.",
+    "mediator": null,
+    "evidence": "The 1949 paper's theorem (the factorisation criterion for dominated families on abstract spaces) against the 1935 statement (the same criterion for densities)."
    }
   }
  ],
@@ -571944,6 +572070,55 @@
        "World Wide Web (Berners-Lee, 1991)"
       ],
       "matched_node_id": "world-wide-web-berners-lee-1991-1991",
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "halmos-savage-application-of-the-radon-nikodym-theorem-to-th-1949": {
+   "raw_candidates": [
+    {
+     "name": "The Fisher-Neyman factorisation criterion (1935)",
+     "year": 1935,
+     "domain": "statistics",
+     "lens": "L4",
+     "type": "theorem",
+     "definition": "The Fisher-Neyman factorisation criterion (Fisher 1922; Neyman 1935): a statistic is sufficient iff the joint density factors through it - the criterion for when a reduction of data loses no information about a parameter.",
+     "causal_claim": "Descent by generalisation, claimed for the gate (the exp-476 shape, Wald facing von Neumann, which passed as a LINK in this graph's earlier record): Halmos & Savage's paper is the criterion's abstract proof - the same statement, the domain widened from density cases to abstract probability spaces, the dominated-family framework built to carry it; the child's identity is the parent result at full generality, not a new result on the parent's problem. The Radon-Nikodym theorem is the paper's instrument, recorded in the census, not filed. The gate decides.",
+     "source_title": "The result the paper generalises: the Fisher-Neyman factorisation criterion - Fisher's sufficiency idea (1922) given criterion form by Neyman (1935): a statistic is sufficient for a parameter iff the density factors as a product of a term depending on the data only through the statistic (and the parameter) and a term free of the parameter - proved, before 1949, only where densities exist in the ordinary sense; Halmos & Savage's paper takes exactly this criterion and proves it for abstract probability spaces, building the dominated-family framework (a dominating measure, Radon-Nikodym derivatives as the abstract densities) in which the factorisation statement survives the generalisation",
+     "source_url": "https://projecteuclid.org/journals/annals-of-mathematical-statistics/volume-20/issue-2/Application-of-the-Radon-Nikodym-Theorem-to-the-Theory-of/10.1214/aoms/1177729937.full"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "the-fisher-neyman-factorisation-criterion-1935-1935",
+      "candidate": {
+       "name": "The Fisher-Neyman factorisation criterion (1935)",
+       "year": 1935,
+       "domain": "statistics",
+       "lens": "L4",
+       "type": "theorem",
+       "definition": "The Fisher-Neyman factorisation criterion (Fisher 1922; Neyman 1935): a statistic is sufficient iff the joint density factors through it - the criterion for when a reduction of data loses no information about a parameter.",
+       "causal_claim": "Descent by generalisation, claimed for the gate (the exp-476 shape, Wald facing von Neumann, which passed as a LINK in this graph's earlier record): Halmos & Savage's paper is the criterion's abstract proof - the same statement, the domain widened from density cases to abstract probability spaces, the dominated-family framework built to carry it; the child's identity is the parent result at full generality, not a new result on the parent's problem. The Radon-Nikodym theorem is the paper's instrument, recorded in the census, not filed. The gate decides.",
+       "source_title": "The result the paper generalises: the Fisher-Neyman factorisation criterion - Fisher's sufficiency idea (1922) given criterion form by Neyman (1935): a statistic is sufficient for a parameter iff the density factors as a product of a term depending on the data only through the statistic (and the parameter) and a term free of the parameter - proved, before 1949, only where densities exist in the ordinary sense; Halmos & Savage's paper takes exactly this criterion and proves it for abstract probability spaces, building the dominated-family framework (a dominating measure, Radon-Nikodym derivatives as the abstract densities) in which the factorisation statement survives the generalisation",
+       "source_url": "https://projecteuclid.org/journals/annals-of-mathematical-statistics/volume-20/issue-2/Application-of-the-Radon-Nikodym-Theorem-to-the-Theory-of/10.1214/aoms/1177729937.full"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "The Fisher-Neyman factorisation criterion (1935)"
+      ],
+      "matched_node_id": null,
       "pending_judge": false
      }
     ],
