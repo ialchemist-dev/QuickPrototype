@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T10:59:58+00:00",
-  "expansions_done": 535,
-  "raw_candidates_seen": 11963,
+  "updated_at": "2026-12-04T11:01:50+00:00",
+  "expansions_done": 536,
+  "raw_candidates_seen": 11964,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -64909,7 +64909,7 @@
    "prior_state": "Designed feedback control laws; learning control with models or supervised targets.",
    "status": "provisional",
    "depth": 6,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.0,
    "sources": [
     {
@@ -70571,6 +70571,35 @@
    },
    "merged_into": null,
    "created_at": "2026-12-04T10:41:18+00:00"
+  },
+  "menace-michie-1961-1961": {
+   "id": "menace-michie-1961-1961",
+   "name": "MENACE (Michie, 1961)",
+   "aliases": [],
+   "year": 1961,
+   "domain": "reinforcement learning",
+   "type": "system",
+   "definition": "MENACE (Michie, 1961): the matchbox learning machine for noughts and crosses - one box per board state, bead populations as learned stochastic policies, outcomes reinforcing or punishing the played moves.",
+   "bottleneck": "Before MENACE (1961), reinforcement learning existed as animal psychology and as Samuel's program-internal weight tuning, because no one had built a learning machine whose policy was a physical, inspectable population of chances per state - the idea of learning as per-state stochastic bookkeeping had no artefact.",
+   "leap": "MENACE (1961) built it: 304 matchboxes, one per reachable board position, beads for moves, outcomes adding and removing beads - a complete reinforcement learner whose entire policy could be held in the hand, state by state, and whose bookkeeping rule is the ancestor of every per-state value table since.",
+   "prior_state": "Before 1961, a learned policy was a program's innards; after MENACE, a learned policy was a population of beads per state - countable, transferable, and generalisable to any state space you can box.",
+   "status": "verified",
+   "depth": 7,
+   "expanded": false,
+   "priority": 6.0,
+   "sources": [
+    {
+     "title": "The mechanism BOXES generalises: Michie's MENACE (1961, 'Experiments on the mechanization of game-learning') - the Matchbox Educable Noughts and Crosses Engine, 304 matchboxes, one per board position, each holding coloured beads for the legal moves; a bead drawn at random chooses the move, and the game's outcome adds or removes beads of the played colours, so each box's bead population becomes a learned stochastic policy over its state; BOXES (1968) is Michie's own transfer of exactly this bookkeeping to control: the cart-pole state space quantised into boxes, each box keeping statistics over its decisions, updated from the failure signal - the game position become a region of a continuous state space, the beads become lifetime and credit counts",
+     "url": "https://people.csail.mit.edu/brooks/idocs/MichieThompsonTrial.pdf"
+    }
+   ],
+   "verification": {
+    "outcome": "verified",
+    "notes": "Hostile check attempted: is the MENACE -> BOXES edge a historian's resemblance rather than descent? Three independent anchors hold. (1) Authorship and programme: both are Donald Michie's, seven years apart, the second published in the Machine Intelligence series Michie edited as the continuation of his game-learning experiments into adaptive control. (2) Mechanism identity, checkable in both papers: a box per state; inside it a stochastic record over the available decisions; the decision drawn from the record; the outcome (win/loss/draw; failure lifetime) rewriting the record. BOXES' two departures are generalisations forced by the problem change (quantised continuous state space; lifetime/credit statistics for beads), not a different rule. (3) The counterfactual bites: delete MENACE's rule and BOXES retains a problem and a partition but no learner. Precisions faced: MENACE's bead rule operates on game outcomes over episodes, BOXES' statistics on decision lifetimes - the verification records this as the generalisation's content, not a discrepancy. The 304-boxes figure is the standard count for the first MENACE build. Survives hostile review.",
+    "at": "2026-12-04T11:01:50+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-04T11:01:43+00:00"
   }
  },
  "edges": [
@@ -153360,6 +153389,103 @@
     "counterfactual": "Descent by revision, on the documents' own testimony: RFC 2616 presents itself as the update of RFC 2068, 'which was a revision of RFC 1945'; Fielding authored 1945 and edited 2616. The child inherits the parent's substance entire (the request/response model, methods, status codes, header framework are 1.0's, carried into 1.1's text) and revises the layer this node is defined by - the connection semantics, inverted from close-by-default to persistent-by-default, with caching and negotiation formalised on the inherited frame. The exp-465 shape: the child's content is the parent's corrected continuation by an overlapping hand, not a successor erected on the parent's problem (contrast exp-521's LCP, where the solution concept was discarded; here the protocol IS the solution concept, kept and amended). Pass.",
     "mediator": null,
     "evidence": "RFC 2616's revision statement (update of 2068, a revision of 1945) and the shared editorship; the inherited protocol core visible section by section in both texts."
+   }
+  },
+  {
+   "predecessor_id": "menace-michie-1961-1961",
+   "successor_id": "boxes-michie-chambers-1968-1968",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "MENACE removed the child's lack: before it, per-state reinforcement bookkeeping had no working artefact - BOXES' design begins from a mechanism that already existed and had already learned a game to competence.",
+     "source": "Michie, 'Experiments on the mechanization of game-learning' (1961); Michie & Chambers, 'BOXES: An experiment in adaptive control', Machine Intelligence 2 (1968)",
+     "falsification": "Falsified if BOXES' bookkeeping were shown to derive from a different source (e.g. a control-theory estimator) with the matchbox resemblance coincidental."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked the transfer the child performs: learning from outcome alone, demonstrated on a game, is what BOXES carries into adaptive control - the 1968 paper's claim to novelty is the transfer and generalisation of an existing learner, not a first learner.",
+     "source": "Michie & Chambers, 'BOXES: An experiment in adaptive control', Machine Intelligence 2 (1968)",
+     "falsification": "Falsified if the 1968 paper presented its learning rule as unprecedented, with no continuity from the game-learning work."
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessity at the mechanism level: remove MENACE's rule - per-state records rewritten by outcome - and BOXES has no learning rule left; its remaining content (the pole, the quantisation) is a problem and a partition in search of exactly that rule.",
+     "source": "Michie, 'Experiments on the mechanization of game-learning' (1961); Michie & Chambers, 'BOXES: An experiment in adaptive control', Machine Intelligence 2 (1968)",
+     "falsification": "Falsified if a BOXES variant with a wholly different update rule (model-based, supervised) were the paper's actual algorithm."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "MENACE cut no industrial costs; its economy was demonstrational.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "pass",
+     "evidence": "The register is one man's programme: both papers are Michie's, in the same Edinburgh experimental idiom, the second in the series (Machine Intelligence) he himself edited.",
+     "source": "Michie, 'Experiments on the mechanization of game-learning' (1961); Michie & Chambers, 'BOXES: An experiment in adaptive control', Machine Intelligence 2 (1968)",
+     "falsification": "Falsified if the two works belonged to separate communities with the resemblance imposed by later historians."
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "Form correspondence is the mechanism's shape: box-per-state, a population/count record per box, a draw for the decision, an outcome-driven rewrite - MENACE's four-part form is BOXES' four-part form, with beads generalised to statistics.",
+     "source": "Michie, 'Experiments on the mechanization of game-learning' (1961); Michie & Chambers, 'BOXES: An experiment in adaptive control', Machine Intelligence 2 (1968)",
+     "falsification": "Falsified if the correspondence required forcing - e.g. if BOXES' boxes held models or plans rather than decision statistics."
+    },
+    "Q7": {
+     "verdict": "partial",
+     "evidence": "No external interface; the shared form is internal.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "MENACE's reach was the British machine-learning circle, transitively the RL field's memory.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "Its demonstrated competence (learning to draw against humans) set the credibility the control claim borrowed.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced hand-coded game strategy as the demonstration of machine learning in its niche.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The line's link is literal: this graph's edge from BOXES toward the adaptive heuristic critic (1983) continues a programme whose previous artefact is MENACE - Barto's generation learned the per-state-bookkeeping idea from this British line, Michie's two machines its bookends.",
+     "source": "Michie & Chambers, 'BOXES: An experiment in adaptive control', Machine Intelligence 2 (1968)",
+     "falsification": "Falsified if the AHC's lineage were shown to bypass the Michie line entirely, making MENACE a parallel curiosity rather than the previous link."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "MENACE is still rebuilt and taught as RL's first physical artefact.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 6.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T11:01:43+00:00",
+   "leap": {
+    "prior_state": "Designed feedback control laws; learning control with models or supervised targets.",
+    "jump": "BOXES (Michie & Chambers, 1968): the adaptive pole-balancing controller - the cart-pole state space quantized into boxes, each box keeping statistics (lifetimes and credit counts) over the decisions made in it, learning to balance from the failure signal alone (Machine Intelligence 2).",
+    "date": 1968
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Descent by generalisation, on the exp-452 precedent (an author's own earlier distinct work, the mechanism's first form, expanded by the later): BOXES keeps MENACE's mechanism entire - a box per state, a stochastic record of past decisions in it, outcomes rewriting the record - and generalises exactly the two things the new problem forces: the state space, quantised from a continuous one instead of enumerated from a game, and the bookkeeping, lifetimes and credit counts instead of beads, driven by a failure signal instead of a game's result. Michie's own framing of BOXES is as the adaptive-control continuation of his game-learning experiments. The mechanism is the parent's; the generalisation is the child's; that is the shape of descent this gate exists to admit. Pass.",
+    "mediator": null,
+    "evidence": "The two papers' mechanisms side by side (per-state box + outcome-updated stochastic record in both; quantisation and lifetime statistics as the 1968 generalisations) and the shared authorship."
    }
   }
  ],
@@ -571598,6 +571724,55 @@
        "Klopf's hedonistic neuron theory (Klopf, 1972)"
       ],
       "matched_node_id": "klopf-s-hedonistic-neuron-theory-klopf-1972-1972",
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "boxes-michie-chambers-1968-1968": {
+   "raw_candidates": [
+    {
+     "name": "MENACE (Michie, 1961)",
+     "year": 1961,
+     "domain": "reinforcement learning",
+     "lens": "L2",
+     "type": "system",
+     "definition": "MENACE (Michie, 1961): the matchbox learning machine for noughts and crosses - one box per board state, bead populations as learned stochastic policies, outcomes reinforcing or punishing the played moves.",
+     "causal_claim": "Descent by generalisation, claimed for the gate (the exp-452 same-author precedent): same author, documented lineage, and the mechanism itself carried across and developed - per-state stochastic bookkeeping updated by outcome is MENACE's invention, and BOXES is that bookkeeping with the state space quantised for a continuous task and the update driven by failure lifetimes; the child's problem (control) is new, its learning mechanism is the parent's, generalised. The gate decides.",
+     "source_title": "The mechanism BOXES generalises: Michie's MENACE (1961, 'Experiments on the mechanization of game-learning') - the Matchbox Educable Noughts and Crosses Engine, 304 matchboxes, one per board position, each holding coloured beads for the legal moves; a bead drawn at random chooses the move, and the game's outcome adds or removes beads of the played colours, so each box's bead population becomes a learned stochastic policy over its state; BOXES (1968) is Michie's own transfer of exactly this bookkeeping to control: the cart-pole state space quantised into boxes, each box keeping statistics over its decisions, updated from the failure signal - the game position become a region of a continuous state space, the beads become lifetime and credit counts",
+     "source_url": "https://people.csail.mit.edu/brooks/idocs/MichieThompsonTrial.pdf"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "menace-michie-1961-1961",
+      "candidate": {
+       "name": "MENACE (Michie, 1961)",
+       "year": 1961,
+       "domain": "reinforcement learning",
+       "lens": "L2",
+       "type": "system",
+       "definition": "MENACE (Michie, 1961): the matchbox learning machine for noughts and crosses - one box per board state, bead populations as learned stochastic policies, outcomes reinforcing or punishing the played moves.",
+       "causal_claim": "Descent by generalisation, claimed for the gate (the exp-452 same-author precedent): same author, documented lineage, and the mechanism itself carried across and developed - per-state stochastic bookkeeping updated by outcome is MENACE's invention, and BOXES is that bookkeeping with the state space quantised for a continuous task and the update driven by failure lifetimes; the child's problem (control) is new, its learning mechanism is the parent's, generalised. The gate decides.",
+       "source_title": "The mechanism BOXES generalises: Michie's MENACE (1961, 'Experiments on the mechanization of game-learning') - the Matchbox Educable Noughts and Crosses Engine, 304 matchboxes, one per board position, each holding coloured beads for the legal moves; a bead drawn at random chooses the move, and the game's outcome adds or removes beads of the played colours, so each box's bead population becomes a learned stochastic policy over its state; BOXES (1968) is Michie's own transfer of exactly this bookkeeping to control: the cart-pole state space quantised into boxes, each box keeping statistics over its decisions, updated from the failure signal - the game position become a region of a continuous state space, the beads become lifetime and credit counts",
+       "source_url": "https://people.csail.mit.edu/brooks/idocs/MichieThompsonTrial.pdf"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "MENACE (Michie, 1961)"
+      ],
+      "matched_node_id": null,
       "pending_judge": false
      }
     ],
