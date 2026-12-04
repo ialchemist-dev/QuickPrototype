@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T08:27:53+00:00",
-  "expansions_done": 451,
-  "raw_candidates_seen": 11860,
+  "updated_at": "2026-12-04T08:29:55+00:00",
+  "expansions_done": 452,
+  "raw_candidates_seen": 11861,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -69071,7 +69071,7 @@
    "prior_state": "Before Nyquist, a channel's capacity was whatever the last experiment survived.",
    "status": "verified",
    "depth": 7,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.5,
    "sources": [
     {
@@ -69521,6 +69521,35 @@
    },
    "merged_into": null,
    "created_at": "2026-12-04T08:26:06+00:00"
+  },
+  "nyquist-s-certain-factors-affecting-telegraph-speed-1924-1924": {
+   "id": "nyquist-s-certain-factors-affecting-telegraph-speed-1924-1924",
+   "name": "Nyquist's Certain Factors Affecting Telegraph Speed (1924)",
+   "aliases": [],
+   "year": 1924,
+   "domain": "communication theory",
+   "type": "theory",
+   "definition": "Nyquist's 'Certain Factors Affecting Telegraph Speed' (Trans. AIEE, 1924): the first theoretical treatment of signalling rate - the number of independent pulses a telegraph channel can carry per unit time is limited to twice the channel's bandwidth, and speed trades against the number of current levels (the W = K log m relation) - telegraphy as a theory rather than an art.",
+   "bottleneck": "Before 1924, telegraph speed was set by trial, because no one had stated what limits it - not the line's materials, not the relays' speed, but (as it turned out) the channel's bandwidth and the alphabet of current values - so engineers drove lines until distortion stopped them and called the result a specification.",
+   "leap": "Nyquist's Certain Factors (1924) stated the limits: the number of independent pulses per unit time is bounded by twice the bandwidth, and speed is bought with signal levels by W = K log m - the first quantitative theory of a channel, and the frame (bandwidth as currency, pulses as units, levels as trade) inside which the 1928 paper then proves its theorem.",
+   "prior_state": "Before 1924, a channel's capacity was whatever the last experiment survived - the parent node's own prior state, which this paper is what ended.",
+   "status": "verified",
+   "depth": 8,
+   "expanded": false,
+   "priority": 5.0,
+   "sources": [
+    {
+     "title": "Freeman's auction catalogue, Communications Theory archive (Nyquist, 'Certain Factors Affecting Telegraph Speed', Trans. AIEE Vol. 43, 1924: 'Nyquist proposes that the number of independent pulses that can be transmitted through a telegraph channel per unit time is limited to twice the channel's bandwidth. This expanded version was cited by Shannon'; Nyquist, 'Certain Topics in Telegraph Transmission Theory', Trans. AIEE Vol. 47 No. 2, April 1928: 'Nyquist uses Fourier analysis to demonstrate that the maximum signaling rate of a channel with bandwidth W is 2W and proposes three criteria for distortionless signal transmission. Cited by Shannon in Communication in the Presence of Noise')",
+     "url": "https://freemansauction.com/auction/6493-books-and-manuscripts-including-americana/lot/25"
+    }
+   ],
+   "verification": {
+    "outcome": "verified",
+    "notes": "Filed from the Freeman's archive catalogue and the encyclopedia biography.",
+    "at": "2026-12-04T08:29:55+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-04T08:29:39+00:00"
   }
  },
  "edges": [
@@ -149303,6 +149332,103 @@
     "counterfactual": "Remove the responsive-environment work and the 1969 chapter loses its referent and its evidence: the chapter's own abstract states the sequence - principles set out after 'discussing theoretical systems out of which they emerged', then applied, with 'the talking typewriter' as the clarifying environment's illustrative example - and the parent node's record, from the Dynabook side, calls the typewriter the principles' 'crystallization into a device'. Each principle is the machine's behaviour stated generally: autotelic (the child explores freely, unprompted - Moore cautioned assistants against even hinting), productive (typing becomes reading becomes the children's own newspaper), personalization (the machine responsive to the learner, who gains 'a reflexive view of himself as a learner'), perspectives (the roles the booth's activities afford). The theory is the practice, abstracted by the practitioner. No mediator stands between the machine and its principles.",
     "mediator": null,
     "evidence": "The chapter's ERIC abstract (the four principles; the emergence-and-application sequence; the typewriter as illustrative example); the ERE product record (the machine's 1960 origin and operating discipline; Moore's 'responsive device' statement)."
+   }
+  },
+  {
+   "predecessor_id": "nyquist-s-certain-factors-affecting-telegraph-speed-1924-1924",
+   "successor_id": "nyquist-s-telegraph-transmission-theory-1928-1928",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "It made the channel a theoretical object - bandwidth, pulses and levels as quantities with laws; before 1924 telegraphy had practice and no theory, as the parent's bottleneck states.",
+     "source": "Freeman's Communications Theory archive catalogue (the two Nyquist papers)",
+     "falsification": "This pass dies if an earlier theoretical treatment of signalling rate (a stated bandwidth limit) is produced."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked the 1928 paper directly: the sampling statement is the 1924 pulse limit read in the frequency domain, and the distortion criteria answer the 1924 paper's open question of what 'independent' requires.",
+     "source": "Freeman's Communications Theory archive catalogue (the two Nyquist papers); Nyquist, Harry (Encyclopedia.com)",
+     "falsification": "This pass dies if the 1928 paper is shown to re-derive its frame independently of the 1924 paper (its author's own silence about his earlier work would be evidence against, and none is recorded)."
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary as a presupposition: the 1928 results are stated IN the 1924 vocabulary - a reader without the first paper lacks the definitions the second one's theorems quantify over.",
+     "source": "Freeman's Communications Theory archive catalogue (the two Nyquist papers)",
+     "falsification": "This pass dies if the 1928 paper is shown to be self-contained in its definitions (a full re-statement of the frame would weaken, though not erase, the descent)."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "The levels trade (W = K log m) priced multi-level signalling for every later line design.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "partial",
+     "evidence": "The AIEE Transactions are the register - both papers in the same journal, four years apart.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "The form correspondence is the argument's skeleton shared whole: bandwidth bound, pulse independence, level trade - the 1928 paper adds the proof machinery and the sampling reading to the 1924 frame, it does not replace it.",
+     "source": "Freeman's Communications Theory archive catalogue (the two Nyquist papers)",
+     "falsification": "This pass dies if the correspondence is shown to be a cataloguer's compression rather than the papers' actual relation."
+    },
+    "Q7": {
+     "verdict": "fail",
+     "evidence": "No interface kind.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "The 1924 paper's reach runs through the 1928 paper to Shannon, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "A stated limit is a checkable claim - the theory's falsifiability is its gift to the practice.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced trial-and-error line rating as the discipline's method.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The information-theory line runs 1924 -> 1928 -> Shannon (1948) in this graph (the 1928 node admitted at exp-432 as Shannon's parent); this edge completes the line's root, on the same instalment logic as the BLAS ladder.",
+     "source": "The graph's structure (exp-432).",
+     "falsification": "This pass dies if the line is re-rooted."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "The 2W bound and the log-m trade are still the first page of every channel treatment.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 5.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T08:29:39+00:00",
+   "leap": {
+    "prior_state": "Before Nyquist, a channel's capacity was whatever the last experiment survived.",
+    "jump": "Nyquist (1924-1928) gave telegraphy its theory: W = K log m relating transmission speed to the number of current levels (1924), and the sampling theorem - a band-limited channel carries 2W independent samples per second (1928).",
+    "date": 1928
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove the 1924 paper and the 1928 paper loses its question and its quantities: the archive record sets the two side by side as one argument - 1924 proposes the pulse limit (twice the bandwidth) and the levels trade; 1928 'uses Fourier analysis to demonstrate that the maximum signaling rate of a channel with bandwidth W is 2W' and adds the distortionless criteria. The parent node's own leap is dated '1924-1928' and states both halves, the 1924 half being this candidate verbatim (W = K log m). An author's second instalment, presupposing the first's framing in every term it uses, descends from it directly - the graph's own precedent is the BLAS ladder (exp-439/440), where each level is its successor's parent on the same reasoning.",
+    "mediator": null,
+    "evidence": "The archive catalogue's paired descriptions; the parent node's leap text itself (dated 1924-1928, stating the 1924 relation)."
    }
   }
  ],
@@ -562655,6 +562781,55 @@
       ],
       "member_names": [
        "Skinner's teaching machine and programmed learning (1954)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "nyquist-s-telegraph-transmission-theory-1928-1928": {
+   "raw_candidates": [
+    {
+     "name": "Nyquist's Certain Factors Affecting Telegraph Speed (1924)",
+     "year": 1924,
+     "domain": "communication theory",
+     "lens": "L1",
+     "type": "theory",
+     "definition": "Nyquist's 'Certain Factors Affecting Telegraph Speed' (Trans. AIEE, 1924): the first theoretical treatment of signalling rate - the number of independent pulses a telegraph channel can carry per unit time is limited to twice the channel's bandwidth, and speed trades against the number of current levels (the W = K log m relation) - telegraphy as a theory rather than an art.",
+     "causal_claim": "The parent's own first instalment: the 1928 paper is this paper's expansion by its author's hand - the catalogue record describes the 1924 result (independent pulses limited to twice the bandwidth) and the 1928 development (the 2W maximum signalling rate proved by Fourier analysis, with the three criteria for distortionless transmission) as one continuous argument, and the parent node's own leap already spans 'Nyquist (1924-1928)'. The 1928 paper presupposes the 1924 framing - bandwidth as the currency, pulses as the units, levels as the trade - and adds the sampling statement and the distortion criteria. Remove the 1924 paper and the 1928 paper has neither its question nor its quantities.",
+     "source_title": "Freeman's auction catalogue, Communications Theory archive (Nyquist, 'Certain Factors Affecting Telegraph Speed', Trans. AIEE Vol. 43, 1924: 'Nyquist proposes that the number of independent pulses that can be transmitted through a telegraph channel per unit time is limited to twice the channel's bandwidth. This expanded version was cited by Shannon'; Nyquist, 'Certain Topics in Telegraph Transmission Theory', Trans. AIEE Vol. 47 No. 2, April 1928: 'Nyquist uses Fourier analysis to demonstrate that the maximum signaling rate of a channel with bandwidth W is 2W and proposes three criteria for distortionless signal transmission. Cited by Shannon in Communication in the Presence of Noise')",
+     "source_url": "https://freemansauction.com/auction/6493-books-and-manuscripts-including-americana/lot/25"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "nyquist-s-certain-factors-affecting-telegraph-speed-1924-1924",
+      "candidate": {
+       "name": "Nyquist's Certain Factors Affecting Telegraph Speed (1924)",
+       "year": 1924,
+       "domain": "communication theory",
+       "lens": "L1",
+       "type": "theory",
+       "definition": "Nyquist's 'Certain Factors Affecting Telegraph Speed' (Trans. AIEE, 1924): the first theoretical treatment of signalling rate - the number of independent pulses a telegraph channel can carry per unit time is limited to twice the channel's bandwidth, and speed trades against the number of current levels (the W = K log m relation) - telegraphy as a theory rather than an art.",
+       "causal_claim": "The parent's own first instalment: the 1928 paper is this paper's expansion by its author's hand - the catalogue record describes the 1924 result (independent pulses limited to twice the bandwidth) and the 1928 development (the 2W maximum signalling rate proved by Fourier analysis, with the three criteria for distortionless transmission) as one continuous argument, and the parent node's own leap already spans 'Nyquist (1924-1928)'. The 1928 paper presupposes the 1924 framing - bandwidth as the currency, pulses as the units, levels as the trade - and adds the sampling statement and the distortion criteria. Remove the 1924 paper and the 1928 paper has neither its question nor its quantities.",
+       "source_title": "Freeman's auction catalogue, Communications Theory archive (Nyquist, 'Certain Factors Affecting Telegraph Speed', Trans. AIEE Vol. 43, 1924: 'Nyquist proposes that the number of independent pulses that can be transmitted through a telegraph channel per unit time is limited to twice the channel's bandwidth. This expanded version was cited by Shannon'; Nyquist, 'Certain Topics in Telegraph Transmission Theory', Trans. AIEE Vol. 47 No. 2, April 1928: 'Nyquist uses Fourier analysis to demonstrate that the maximum signaling rate of a channel with bandwidth W is 2W and proposes three criteria for distortionless signal transmission. Cited by Shannon in Communication in the Presence of Noise')",
+       "source_url": "https://freemansauction.com/auction/6493-books-and-manuscripts-including-americana/lot/25"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Nyquist's Certain Factors Affecting Telegraph Speed (1924)"
       ],
       "matched_node_id": null,
       "pending_judge": false
