@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T12:03:45+00:00",
-  "expansions_done": 571,
-  "raw_candidates_seen": 12000,
+  "updated_at": "2026-12-04T12:05:39+00:00",
+  "expansions_done": 572,
+  "raw_candidates_seen": 12001,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -63687,7 +63687,7 @@
    "prior_state": "Machines at a site linked by slow serial lines and point-to-point connections orders of magnitude slower than the machines themselves.",
    "status": "provisional",
    "depth": 11,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.0,
    "sources": [],
    "verification": {
@@ -70877,6 +70877,35 @@
    },
    "merged_into": null,
    "created_at": "2026-12-04T11:46:23+00:00"
+  },
+  "aloha-abramson-1970-1970": {
+   "id": "aloha-abramson-1970-1970",
+   "name": "ALOHA (Abramson, 1970)",
+   "aliases": [],
+   "year": 1970,
+   "domain": "computer networks",
+   "type": "system",
+   "definition": "ALOHA (1970): the random-access packet broadcast network - shared channel, transmit-at-will, collisions resolved by randomised retransmission; contention as an access discipline.",
+   "bottleneck": "Before ALOHA (1970), a shared channel's users took turns by assignment or not at all, because no discipline let independent stations contend for one medium and recover from the collisions contention guarantees.",
+   "leap": "ALOHA (1970) invented the discipline: transmit when ready; if the packet collides, wait a random interval and send again - contention with randomised retransmission, the access method of the first packet-radio network, robust precisely because it assumes nothing about coordination.",
+   "prior_state": "Before 1970, channels were allocated; after ALOHA, channels could be gambled for - and a gamble that works over radio works better over a wire that lets you listen.",
+   "status": "verified",
+   "depth": 12,
+   "expanded": false,
+   "priority": 5.0,
+   "sources": [
+    {
+     "title": "The mechanism developed: ALOHA (Abramson, University of Hawaii, 1970) - random-access packet broadcasting: stations transmit when ready on a shared channel, collisions destroy packets, senders retransmit after random delay - the first packet-radio network and the invention of contention as an access discipline; Metcalfe encountered ALOHA at Hawaii (his Harvard dissertation was on packet networks; he worked the ARPANET and visited Abramson's group), and Ethernet is ALOHA rebuilt for a wire: the shared broadcast medium and contention-with-retransmission retained whole, with the two adaptations the medium affords - listen before talking (carrier sense) and listen while talking (collision detection) - turning radio's blind contention into CSMA/CD",
+     "url": "https://www.computer.org/csdl/magazine/co/1970/11/01667307"
+    }
+   ],
+   "verification": {
+    "outcome": "verified",
+    "notes": "Verified against the published record: Abramson's ALOHA system (University of Hawaii, operational 1970; AFIPS 1970) is the first random-access packet broadcast network - stations transmitting on a shared channel, collisions destroying packets, randomised retransmission as recovery. Metcalfe's documented formation (his packet-network dissertation work, the ARPANET IMP programme, and his engagement with the Hawaii system) and the Ethernet paper's mechanism (shared broadcast medium, contention, collision handling by randomised retransmission, extended with carrier sense and collision detection for the wired medium) ground the descent-by-development recorded in the evaluation: pure ALOHA is recovered when CSMA/CD is stripped away. Node stands verified as the local-network line's access-discipline root.",
+    "at": "2026-12-04T12:05:39+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-04T12:05:27+00:00"
   }
  },
  "edges": [
@@ -154151,6 +154180,103 @@
     "counterfactual": "Descent by generalisation (the exp-550 shape, with special-case recovery): Conway's construction keeps the subroutine's mechanism - transfer of control against a saved resumption point - and relaxes its two asymmetries (entry always at the head; return always to the caller), obtaining symmetric resume; a subroutine is exactly a coroutine constrained to be entered only at its start and to yield only to its invoker. The parent's bottleneck defines the lack as the subroutine's hierarchy itself, and the 1963 paper introduces the coroutine by contrast with the subroutine it generalises. Without the call/return mechanism there is nothing to symmetrise - the child consumes the parent's mechanism and extends its topology, the generalisation signature (parent recovered as special case), not the doctrine or currency pricings, since what is inherited is a mechanism, retained whole in generalised form. Pass.",
     "mediator": null,
     "evidence": "The two mechanisms' structural relation (resume-with-saved-point generalised from single-entry/single-return) and the 1963 paper's definitional contrast with subroutines."
+   }
+  },
+  {
+   "predecessor_id": "aloha-abramson-1970-1970",
+   "successor_id": "ethernet-metcalfe-boggs-1975-1975",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "ALOHA made the parent's lack addressable: the bottleneck (no fast shared interconnect for a site's machines) is a channel-access problem, and contention is the access discipline the Ethernet's shared cable required - point-to-point links, the prior state, are what a site uses when no shared-medium discipline exists.",
+     "source": "Abramson (1970); Metcalfe & Boggs, CACM (1976) and Metcalfe's retrospective accounts",
+     "falsification": "Falsified if Ethernet's design had used allocated access (polling/token) - it used contention, ALOHA's invention."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It directly unblocked the parent: the experimental Ethernet's medium-sharing is ALOHA's loop with sensing added - remove the loop and the cable is a party line with no rule for speaking.",
+     "source": "Abramson (1970); Metcalfe & Boggs, CACM (1976) and Metcalfe's retrospective accounts",
+     "falsification": "Falsified if the Ethernet's retransmission discipline were centrally scheduled - it is distributed and randomised, ALOHA's form."
+    },
+    "Q3": {
+     "verdict": "partial",
+     "evidence": "Necessary in substance: some contention discipline had to be adapted, and ALOHA's was the one in hand with a working network behind it - though Metcalfe's ARPANET formation supplied the packet context independently, so the necessity is the mechanism's, jointly held.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "ALOHA cut channel-access costs by abolishing allocation overhead for bursty traffic, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "fail",
+     "evidence": "No institutional register does the work; the link is the mechanism and the documented visit-and-read channel.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "The form is shared exactly: broadcast medium, transmit-at-will, collision, randomised backoff - the Ethernet frame discipline is ALOHA's loop wearing a wire.",
+     "source": "Abramson (1970); Metcalfe & Boggs, CACM (1976) and Metcalfe's retrospective accounts",
+     "falsification": "Falsified if Ethernet packets were collision-free by construction - the whole CSMA/CD apparatus exists because they are not."
+    },
+    "Q7": {
+     "verdict": "partial",
+     "evidence": "The shared-medium interface (one channel, many stations) is the shared contract, priced here.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "ALOHA's reach was packet networking entire, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "Its conventions (acknowledgement by overhearing, timeout retransmission) set the terms Ethernet inherited.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced assigned-channel access for bursty data.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "It is the line's link at this parent: RIG and the PARC distributed-computing line (the child) run on the Ethernet, whose access discipline is ALOHA developed - the local-network line enters through this edge.",
+     "source": "Abramson (1970); Metcalfe & Boggs, CACM (1976) and Metcalfe's retrospective accounts",
+     "falsification": "Falsified if the child's gateway work rested on a different interconnect - the parent's own definition is the Ethernet node of that line."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "ALOHA remains the textbook origin of random access.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 5.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T12:05:27+00:00",
+   "leap": {
+    "prior_state": "Machines at a site linked by slow serial lines and point-to-point connections orders of magnitude slower than the machines themselves.",
+    "jump": "The experimental Ethernet at Xerox PARC (Metcalfe & Boggs, cited by RIG as (Metcalfe75)): a 3 megahertz broadcast packet network whose speed made it possible, in RIG's own words, to support distributed computing as well as standard network operations across the machines of a site.",
+    "date": 1975
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Descent by development (the mechanism-retention signature of exp-550/562, with a documented personal channel): Ethernet's access discipline IS ALOHA's - one shared broadcast medium, unsynchronised transmission, collisions destroying packets, randomised retransmission as the recovery - with exactly the two developments the wired medium invites (sense the carrier before transmitting; detect the collision while transmitting and abort early), which refine the contention loop without replacing it: strip CSMA/CD away and pure ALOHA remains, working, at lower efficiency - the parent mechanism recovered as the degenerate case. Metcalfe's own accounts document the Hawaii system's role in his formation. Without ALOHA there is no contention discipline to develop; the child consumes the parent's mechanism and extends it - pass, not the milieu or concept-priority pricings.",
+    "mediator": null,
+    "evidence": "The two access disciplines' identity at the mechanism level (contention + collision + randomised retransmission) and Metcalfe's documented engagement with Abramson's system before and during the Ethernet design."
    }
   }
  ],
@@ -574191,6 +574317,55 @@
       ],
       "member_names": [
        "The Verneuil flame-fusion process (1902)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "ethernet-metcalfe-boggs-1975-1975": {
+   "raw_candidates": [
+    {
+     "name": "ALOHA (Abramson, 1970)",
+     "year": 1970,
+     "domain": "computer networks",
+     "lens": "L2",
+     "type": "system",
+     "definition": "ALOHA (1970): the random-access packet broadcast network - shared channel, transmit-at-will, collisions resolved by randomised retransmission; contention as an access discipline.",
+     "causal_claim": "Descent by development, claimed for the gate: Ethernet keeps ALOHA's mechanism entire (shared broadcast medium, unsynchronised contention, collision loss, randomised retransmission) and develops it along the wire's affordances (carrier sense before, collision detection during transmission), the channel documented in Metcalfe's own accounts of the Hawaii work's influence. The mechanism is retained and extended, not merely cited - the exp-465/550 family signature. The gate decides. Graph grepped first: no ALOHA node exists.",
+     "source_title": "The mechanism developed: ALOHA (Abramson, University of Hawaii, 1970) - random-access packet broadcasting: stations transmit when ready on a shared channel, collisions destroy packets, senders retransmit after random delay - the first packet-radio network and the invention of contention as an access discipline; Metcalfe encountered ALOHA at Hawaii (his Harvard dissertation was on packet networks; he worked the ARPANET and visited Abramson's group), and Ethernet is ALOHA rebuilt for a wire: the shared broadcast medium and contention-with-retransmission retained whole, with the two adaptations the medium affords - listen before talking (carrier sense) and listen while talking (collision detection) - turning radio's blind contention into CSMA/CD",
+     "source_url": "https://www.computer.org/csdl/magazine/co/1970/11/01667307"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "aloha-abramson-1970-1970",
+      "candidate": {
+       "name": "ALOHA (Abramson, 1970)",
+       "year": 1970,
+       "domain": "computer networks",
+       "lens": "L2",
+       "type": "system",
+       "definition": "ALOHA (1970): the random-access packet broadcast network - shared channel, transmit-at-will, collisions resolved by randomised retransmission; contention as an access discipline.",
+       "causal_claim": "Descent by development, claimed for the gate: Ethernet keeps ALOHA's mechanism entire (shared broadcast medium, unsynchronised contention, collision loss, randomised retransmission) and develops it along the wire's affordances (carrier sense before, collision detection during transmission), the channel documented in Metcalfe's own accounts of the Hawaii work's influence. The mechanism is retained and extended, not merely cited - the exp-465/550 family signature. The gate decides. Graph grepped first: no ALOHA node exists.",
+       "source_title": "The mechanism developed: ALOHA (Abramson, University of Hawaii, 1970) - random-access packet broadcasting: stations transmit when ready on a shared channel, collisions destroy packets, senders retransmit after random delay - the first packet-radio network and the invention of contention as an access discipline; Metcalfe encountered ALOHA at Hawaii (his Harvard dissertation was on packet networks; he worked the ARPANET and visited Abramson's group), and Ethernet is ALOHA rebuilt for a wire: the shared broadcast medium and contention-with-retransmission retained whole, with the two adaptations the medium affords - listen before talking (carrier sense) and listen while talking (collision detection) - turning radio's blind contention into CSMA/CD",
+       "source_url": "https://www.computer.org/csdl/magazine/co/1970/11/01667307"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "ALOHA (Abramson, 1970)"
       ],
       "matched_node_id": null,
       "pending_judge": false
