@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T11:16:48+00:00",
-  "expansions_done": 545,
-  "raw_candidates_seen": 11973,
+  "updated_at": "2026-12-04T11:18:24+00:00",
+  "expansions_done": 546,
+  "raw_candidates_seen": 11974,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -51264,6 +51264,12 @@
     "name": "Lashley's Brain Mechanisms and Intelligence (1929)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T11:16:48+00:00"
+   },
+   {
+    "parent_id": "ports-for-dynamic-interprogram-communication-balzer-1971-1971",
+    "name": "The ARPANET socket (NCP, 1970)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T11:18:24+00:00"
    }
   ]
  },
@@ -64841,7 +64847,7 @@
    "prior_state": "Interprogram communication by shared memory, files and fixed operating-system channels; endpoints not objects.",
    "status": "provisional",
    "depth": 6,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.0,
    "sources": [
     {
@@ -572392,6 +572398,55 @@
       ],
       "member_names": [
        "Lashley's Brain Mechanisms and Intelligence (1929)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "ports-for-dynamic-interprogram-communication-balzer-1971-1971": {
+   "raw_candidates": [
+    {
+     "name": "The ARPANET socket (NCP, 1970)",
+     "year": 1970,
+     "domain": "computer networks",
+     "lens": "L2",
+     "type": "mechanism",
+     "definition": "The ARPANET socket (1970): the named conversation endpoint of the Network Control Program - connections made between numbered sockets, programs conversing through named ends rather than through the network at large.",
+     "causal_claim": "The concept's prior embodiment, priced on its merits: ports are the socket idea generalised - named endpoints for program conversations, lifted from inter-host connections to a dynamic, job-control mechanism - in the same institutional milieu (RAND on the ARPANET) a year later. Against a pass: the generalisation changes the concept's scope and nature (static host-pair endpoints vs dynamically created manipulable objects), and the record grounds milieu and priority rather than a citation channel from the NCP documents to the RAND paper - concept-priority at the exp-544 remove. The embodiment: partial. Graph grepped first: no socket/NCP node exists.",
+     "source_title": "The endpoint concept's prior embodiment: the ARPANET socket (Network Control Program, 1970) - the named endpoint (a socket number identifying a conversation's end, with connections established between sockets on different hosts) through which programs on the early ARPANET conducted conversations; RAND was an ARPANET institution and Balzer's ports paper works in that milieu, generalising the named-endpoint idea from inter-host connections to dynamic interprogram communication and job control within and between systems, endpoints becoming creatable, manipulable objects",
+     "source_url": "https://www.rfc-editor.org/rfc/rfc33"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "the-arpanet-socket-ncp-1970-1970",
+      "candidate": {
+       "name": "The ARPANET socket (NCP, 1970)",
+       "year": 1970,
+       "domain": "computer networks",
+       "lens": "L2",
+       "type": "mechanism",
+       "definition": "The ARPANET socket (1970): the named conversation endpoint of the Network Control Program - connections made between numbered sockets, programs conversing through named ends rather than through the network at large.",
+       "causal_claim": "The concept's prior embodiment, priced on its merits: ports are the socket idea generalised - named endpoints for program conversations, lifted from inter-host connections to a dynamic, job-control mechanism - in the same institutional milieu (RAND on the ARPANET) a year later. Against a pass: the generalisation changes the concept's scope and nature (static host-pair endpoints vs dynamically created manipulable objects), and the record grounds milieu and priority rather than a citation channel from the NCP documents to the RAND paper - concept-priority at the exp-544 remove. The embodiment: partial. Graph grepped first: no socket/NCP node exists.",
+       "source_title": "The endpoint concept's prior embodiment: the ARPANET socket (Network Control Program, 1970) - the named endpoint (a socket number identifying a conversation's end, with connections established between sockets on different hosts) through which programs on the early ARPANET conducted conversations; RAND was an ARPANET institution and Balzer's ports paper works in that milieu, generalising the named-endpoint idea from inter-host connections to dynamic interprogram communication and job control within and between systems, endpoints becoming creatable, manipulable objects",
+       "source_url": "https://www.rfc-editor.org/rfc/rfc33"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "The ARPANET socket (NCP, 1970)"
       ],
       "matched_node_id": null,
       "pending_judge": false
