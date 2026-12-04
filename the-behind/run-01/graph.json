@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T08:14:17+00:00",
-  "expansions_done": 444,
-  "raw_candidates_seen": 11845,
+  "updated_at": "2026-12-04T08:16:06+00:00",
+  "expansions_done": 445,
+  "raw_candidates_seen": 11847,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -50725,6 +50725,18 @@
     "name": "Magnetic-core memory (Forrester, 1951)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T08:14:02+00:00"
+   },
+   {
+    "parent_id": "regitz-and-karp-s-three-transistor-dram-cell-1969-1969",
+    "name": "Karp's dynamic clocking scheme (1968)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T08:16:06+00:00"
+   },
+   {
+    "parent_id": "regitz-and-karp-s-three-transistor-dram-cell-1969-1969",
+    "name": "Magnetic-core memory (Forrester, 1951)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T08:16:06+00:00"
    }
   ]
  },
@@ -69294,7 +69306,7 @@
    "prior_state": "Before 1969, dynamic memory was a laboratory economy that did not close.",
    "status": "verified",
    "depth": 8,
-   "expanded": false,
+   "expanded": true,
    "priority": 5.0,
    "sources": [
     {
@@ -561419,6 +561431,152 @@
    },
    "judge_queue": [],
    "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "regitz-and-karp-s-three-transistor-dram-cell-1969-1969": {
+   "raw_candidates": [
+    {
+     "name": "Karp's dynamic clocking scheme (1968)",
+     "year": 1968,
+     "domain": "semiconductor memory",
+     "lens": "L1",
+     "type": "method",
+     "definition": "Karp's dynamic clocking scheme (conceived at GMe, c. 1968): Joel Karp's clocking discipline for dynamic MOS circuits - the timed precharge/evaluate/refresh sequencing that makes charge-based storage and logic practical; Lee Boysel adapted it to build the first DRAMs at Fairchild (1968) and Four Phase (1969).",
+     "causal_claim": "The discipline the parent operates under: a three-transistor dynamic cell holds its bit as charge on a gate and is a memory only inside a clocking regime that writes, reads and refreshes it in sequence - and the scheme's author is the cell's own implementer, Karp, who had conceived the clocking before Regitz's cell reached him. Priced on its merits: the record ties the scheme to Boysel's parts in terms, and to the cell only through their shared author and shared dynamic principle.",
+     "source_title": "1970: MOS Dynamic RAM Competes with Magnetic Core Memory on Price, Computer History Museum, The Silicon Engine ('To reduce chip size Joel Karp of GMe conceived a dynamic clocking scheme that Lee Boysel adapted to build 256-bit dynamic RAMs at Fairchild in 1968 and 1024 and 2048-bit devices at Four Phase Systems in 1969'; 'Honeywell's Bill Regitz proposed a 3-transistor cell that was implemented by Karp in Intel's p-channel silicon gate process'; John Reed's account: 'in approximately 1969, William Regitz of Honeywell canvassed the semiconductor companies of the U.S. looking for someone to share in the development of a dynamic memory circuit based on a novel three-transistor cell which he - or one of his co-workers - had invented')",
+     "source_url": "https://www.computerhistory.org/siliconengine/mos-dynamic-ram-competes-with-magnetic-core-memory-on-price/"
+    },
+    {
+     "name": "Magnetic-core memory (Forrester, 1951)",
+     "year": 1951,
+     "domain": "computer memory",
+     "lens": "L7",
+     "type": "device",
+     "definition": "Magnetic-core memory (Forrester, 1951): coincident-current ferrite core planes - the dominant main memory of the 1950s-60s, whose price per bit every semiconductor memory programme of the late 1960s, Honeywell's included, was briefed to beat.",
+     "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. The requirement that commissioned the parent: Regitz was Honeywell's man, and Honeywell wanted a semiconductor replacement for the core in its machines - the canvass of 1969 exists because core's price was the brief. A customer's requirement is the design's motive, not its mechanism. Priced on its merits (it was priced partial facing the finished chip at exp-444 on the same reasoning).",
+     "source_title": "1970: MOS Dynamic RAM Competes with Magnetic Core Memory on Price, Computer History Museum, The Silicon Engine ('To reduce chip size Joel Karp of GMe conceived a dynamic clocking scheme that Lee Boysel adapted to build 256-bit dynamic RAMs at Fairchild in 1968 and 1024 and 2048-bit devices at Four Phase Systems in 1969'; 'Honeywell's Bill Regitz proposed a 3-transistor cell that was implemented by Karp in Intel's p-channel silicon gate process'; John Reed's account: 'in approximately 1969, William Regitz of Honeywell canvassed the semiconductor companies of the U.S. looking for someone to share in the development of a dynamic memory circuit based on a novel three-transistor cell which he - or one of his co-workers - had invented')",
+     "source_url": "https://www.computerhistory.org/siliconengine/mos-dynamic-ram-competes-with-magnetic-core-memory-on-price/",
+     "link_existing_id": "magnetic-core-memory-forrester-1951-1951"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "karp-s-dynamic-clocking-scheme-1968-1968",
+      "candidate": {
+       "name": "Karp's dynamic clocking scheme (1968)",
+       "year": 1968,
+       "domain": "semiconductor memory",
+       "lens": "L1",
+       "type": "method",
+       "definition": "Karp's dynamic clocking scheme (conceived at GMe, c. 1968): Joel Karp's clocking discipline for dynamic MOS circuits - the timed precharge/evaluate/refresh sequencing that makes charge-based storage and logic practical; Lee Boysel adapted it to build the first DRAMs at Fairchild (1968) and Four Phase (1969).",
+       "causal_claim": "The discipline the parent operates under: a three-transistor dynamic cell holds its bit as charge on a gate and is a memory only inside a clocking regime that writes, reads and refreshes it in sequence - and the scheme's author is the cell's own implementer, Karp, who had conceived the clocking before Regitz's cell reached him. Priced on its merits: the record ties the scheme to Boysel's parts in terms, and to the cell only through their shared author and shared dynamic principle.",
+       "source_title": "1970: MOS Dynamic RAM Competes with Magnetic Core Memory on Price, Computer History Museum, The Silicon Engine ('To reduce chip size Joel Karp of GMe conceived a dynamic clocking scheme that Lee Boysel adapted to build 256-bit dynamic RAMs at Fairchild in 1968 and 1024 and 2048-bit devices at Four Phase Systems in 1969'; 'Honeywell's Bill Regitz proposed a 3-transistor cell that was implemented by Karp in Intel's p-channel silicon gate process'; John Reed's account: 'in approximately 1969, William Regitz of Honeywell canvassed the semiconductor companies of the U.S. looking for someone to share in the development of a dynamic memory circuit based on a novel three-transistor cell which he - or one of his co-workers - had invented')",
+       "source_url": "https://www.computerhistory.org/siliconengine/mos-dynamic-ram-competes-with-magnetic-core-memory-on-price/"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Karp's dynamic clocking scheme (1968)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": true
+     },
+     {
+      "cand_id": "magnetic-core-memory-forrester-1951-1951",
+      "candidate": {
+       "name": "Magnetic-core memory (Forrester, 1951)",
+       "year": 1951,
+       "domain": "computer memory",
+       "lens": "L7",
+       "type": "device",
+       "definition": "Magnetic-core memory (Forrester, 1951): coincident-current ferrite core planes - the dominant main memory of the 1950s-60s, whose price per bit every semiconductor memory programme of the late 1960s, Honeywell's included, was briefed to beat.",
+       "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. The requirement that commissioned the parent: Regitz was Honeywell's man, and Honeywell wanted a semiconductor replacement for the core in its machines - the canvass of 1969 exists because core's price was the brief. A customer's requirement is the design's motive, not its mechanism. Priced on its merits (it was priced partial facing the finished chip at exp-444 on the same reasoning).",
+       "source_title": "1970: MOS Dynamic RAM Competes with Magnetic Core Memory on Price, Computer History Museum, The Silicon Engine ('To reduce chip size Joel Karp of GMe conceived a dynamic clocking scheme that Lee Boysel adapted to build 256-bit dynamic RAMs at Fairchild in 1968 and 1024 and 2048-bit devices at Four Phase Systems in 1969'; 'Honeywell's Bill Regitz proposed a 3-transistor cell that was implemented by Karp in Intel's p-channel silicon gate process'; John Reed's account: 'in approximately 1969, William Regitz of Honeywell canvassed the semiconductor companies of the U.S. looking for someone to share in the development of a dynamic memory circuit based on a novel three-transistor cell which he - or one of his co-workers - had invented')",
+       "source_url": "https://www.computerhistory.org/siliconengine/mos-dynamic-ram-competes-with-magnetic-core-memory-on-price/",
+       "link_existing_id": "magnetic-core-memory-forrester-1951-1951"
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "Magnetic-core memory (Forrester, 1951)"
+      ],
+      "matched_node_id": "magnetic-core-memory-forrester-1951-1951",
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [
+     {
+      "pair_id": "cand-node:0:scheme-1975",
+      "kind": "cand-node",
+      "a": {
+       "cand_index": 0,
+       "card": {
+        "name": "Karp's dynamic clocking scheme (1968)",
+        "aliases": [],
+        "year": 1968,
+        "domain": "semiconductor memory",
+        "type": "method",
+        "definition": "Karp's dynamic clocking scheme (conceived at GMe, c. 1968): Joel Karp's clocking discipline for dynamic MOS circuits - the timed precharge/evaluate/refresh sequencing that makes charge-based storage and logic practical; Lee Boysel adapted it to build the first DRAMs at Fairchild (1968) and Four Phase (1969).",
+        "wikidata": null
+       }
+      },
+      "b": {
+       "node_id": "scheme-1975",
+       "card": {
+        "name": "Scheme",
+        "aliases": [],
+        "year": 1975,
+        "domain": "programming languages",
+        "type": "other",
+        "definition": "Sussman and Steele's minimalist Lisp dialect (MIT AI Memo 349, 1975), the first Lisp with lexical scoping and first-class closures as the language's foundation.",
+        "wikidata": null
+       }
+      },
+      "similarity": 0.0611,
+      "note": "gray-zone band 0.80-0.92; adjudicate SAME / DIFFERENT / SUBTYPE"
+     }
+    ],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [
+    {
+     "pair_id": "cand-node:0:scheme-1975",
+     "kind": "cand-node",
+     "a": {
+      "cand_index": 0,
+      "card": {
+       "name": "Karp's dynamic clocking scheme (1968)",
+       "aliases": [],
+       "year": 1968,
+       "domain": "semiconductor memory",
+       "type": "method",
+       "definition": "Karp's dynamic clocking scheme (conceived at GMe, c. 1968): Joel Karp's clocking discipline for dynamic MOS circuits - the timed precharge/evaluate/refresh sequencing that makes charge-based storage and logic practical; Lee Boysel adapted it to build the first DRAMs at Fairchild (1968) and Four Phase (1969).",
+       "wikidata": null
+      }
+     },
+     "b": {
+      "node_id": "scheme-1975",
+      "card": {
+       "name": "Scheme",
+       "aliases": [],
+       "year": 1975,
+       "domain": "programming languages",
+       "type": "other",
+       "definition": "Sussman and Steele's minimalist Lisp dialect (MIT AI Memo 349, 1975), the first Lisp with lexical scoping and first-class closures as the language's foundation.",
+       "wikidata": null
+      }
+     },
+     "similarity": 0.0611,
+     "note": "gray-zone band 0.80-0.92; adjudicate SAME / DIFFERENT / SUBTYPE"
+    }
+   ],
+   "judgments_applied": false,
    "stage": "evaluated"
   }
  }
