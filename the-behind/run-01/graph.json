@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T10:37:57+00:00",
-  "expansions_done": 521,
-  "raw_candidates_seen": 11949,
+  "updated_at": "2026-12-04T10:39:27+00:00",
+  "expansions_done": 522,
+  "raw_candidates_seen": 11950,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -51138,6 +51138,12 @@
     "name": "Good-Turing estimation (Good, 1953)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T10:37:57+00:00"
+   },
+   {
+    "parent_id": "funarg-problem-moses-s-analysis-1970",
+    "name": "ALGOL 60 (1960)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T10:39:27+00:00"
    }
   ]
  },
@@ -53707,7 +53713,7 @@
    "prior_state": "The FUNARG device as an opt-in repair, and implementation-specific behavior varying between interpreter and compiler.",
    "status": "provisional",
    "depth": 5,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.0,
    "sources": [
     {
@@ -570705,6 +570711,55 @@
      "note": "gray-zone band 0.80-0.92; adjudicate SAME / DIFFERENT / SUBTYPE"
     }
    ],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "funarg-problem-moses-s-analysis-1970": {
+   "raw_candidates": [
+    {
+     "name": "ALGOL 60 (1960)",
+     "year": 1960,
+     "domain": "programming languages",
+     "lens": "L2",
+     "type": "language",
+     "definition": "ALGOL 60 (1960): the block-structured language whose lexical environment discipline and call-by-name procedure parameters made the function-argument question a solved one - the standard against which LISP's funarg defect is a defect.",
+     "causal_claim": "The solved standard, priced on its merits: Moses's specification of a correct treatment is, case by case, the behaviour ALGOL's block structure legislates - the analysis's target semantics is ALGOL's, and the memo's authority derives from that comparison. Against a pass, the standard pricing (the exp-521 shape in language dress): the memo consumes the TARGET (what correct means) but none of ALGOL's machinery, and its content (the upward/downward decomposition of LISP's specific failure) is about LISP's dynamic binding, a thing ALGOL never had. The measuring standard: partial. SEARCH NOTE: checked by year+topic, not only by name (exp-522 lesson) - no ALGOL node exists in the graph.",
+     "source_title": "The discipline the analysis measures LISP against: ALGOL 60 (1960, the Revised Report 1963) - whose block structure, own/static storage discipline and call-by-name thunks made function arguments a SOLVED question in the ALGOL world (Knuth's man-or-boy test, 1964, probes exactly the funarg territory), and whose lexical environment model is the standard Moses's specification of a correct LISP treatment converges toward: the upward funarg's correct behaviour is the behaviour ALGOL's block structure gives for free; Moses's memo is LISP discovering, case by case, what ALGOL's designers had legislated a decade earlier",
+     "source_url": "https://www.masswerk.at/algol60/report.htm"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "algol-60-1960-1960",
+      "candidate": {
+       "name": "ALGOL 60 (1960)",
+       "year": 1960,
+       "domain": "programming languages",
+       "lens": "L2",
+       "type": "language",
+       "definition": "ALGOL 60 (1960): the block-structured language whose lexical environment discipline and call-by-name procedure parameters made the function-argument question a solved one - the standard against which LISP's funarg defect is a defect.",
+       "causal_claim": "The solved standard, priced on its merits: Moses's specification of a correct treatment is, case by case, the behaviour ALGOL's block structure legislates - the analysis's target semantics is ALGOL's, and the memo's authority derives from that comparison. Against a pass, the standard pricing (the exp-521 shape in language dress): the memo consumes the TARGET (what correct means) but none of ALGOL's machinery, and its content (the upward/downward decomposition of LISP's specific failure) is about LISP's dynamic binding, a thing ALGOL never had. The measuring standard: partial. SEARCH NOTE: checked by year+topic, not only by name (exp-522 lesson) - no ALGOL node exists in the graph.",
+       "source_title": "The discipline the analysis measures LISP against: ALGOL 60 (1960, the Revised Report 1963) - whose block structure, own/static storage discipline and call-by-name thunks made function arguments a SOLVED question in the ALGOL world (Knuth's man-or-boy test, 1964, probes exactly the funarg territory), and whose lexical environment model is the standard Moses's specification of a correct LISP treatment converges toward: the upward funarg's correct behaviour is the behaviour ALGOL's block structure gives for free; Moses's memo is LISP discovering, case by case, what ALGOL's designers had legislated a decade earlier",
+       "source_url": "https://www.masswerk.at/algol60/report.htm"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "ALGOL 60 (1960)"
+      ],
+      "matched_node_id": "algol-60-1960",
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
    "judgments_applied": true,
    "stage": "evaluated"
   }
