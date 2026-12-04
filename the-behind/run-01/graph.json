@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T10:46:06+00:00",
-  "expansions_done": 526,
-  "raw_candidates_seen": 11954,
+  "updated_at": "2026-12-04T10:47:36+00:00",
+  "expansions_done": 527,
+  "raw_candidates_seen": 11955,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -51162,6 +51162,12 @@
     "name": "The POMDP framework and belief-state solution (Sondik, 1971)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T10:46:06+00:00"
+   },
+   {
+    "parent_id": "naturally-annotated-web-resources-for-nlp-sun-2011-2011",
+    "name": "Distant supervision (Mintz et al., 2009)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T10:47:36+00:00"
    }
   ]
  },
@@ -64445,7 +64451,7 @@
    "prior_state": "Unlabelled web text usable only after commissioned annotation.",
    "status": "provisional",
    "depth": 5,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.0,
    "sources": [
     {
@@ -571093,6 +571099,55 @@
       ],
       "member_names": [
        "The POMDP framework and belief-state solution (Sondik, 1971)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "naturally-annotated-web-resources-for-nlp-sun-2011-2011": {
+   "raw_candidates": [
+    {
+     "name": "Distant supervision (Mintz et al., 2009)",
+     "year": 2009,
+     "domain": "natural language processing",
+     "lens": "L5",
+     "type": "technique",
+     "definition": "Distant supervision (Mintz et al., 2009): harvesting training labels by aligning an existing knowledge base with text - annotation found in the world instead of commissioned for the task.",
+     "causal_claim": "The sibling technique, priced on its merits: distant supervision established the principle Sun's proposal runs on (found labels replace commissioned ones) two years earlier, in the same field, with the same motivation - the channel is the shared research conversation, and the proposal is unintelligible as a move without the principle already in play. Against a pass, the sibling pricing (exp-503's twin shape, adapted): Sun's labels are not Mintz's - they live inside the text as communicative marks, not in an external base aligned to it; the proposal relocates the source of found annotation rather than developing Mintz's mechanism. The principle's establisher: partial. Graph grepped first: no distant-supervision node exists.",
+     "source_title": "The sibling technique the proposal generalises from: distant supervision (Mintz, Carlson, Korvold & Bhagavatula, 2009) - training relation extractors on labels harvested automatically by aligning a database (Freebase) with text, instead of commissioning annotation; it established, two years before Sun's proposal, that labels found in the world can replace labels made for the task - Sun's move is to find the labels not in an external database but in the text's own communicative marks (emoticons, hashtags, formatting, links), annotation the authors produced unintentionally while communicating",
+     "source_url": "https://www.aclweb.org/anthology/P09-1113"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "distant-supervision-mintz-et-al-2009-2009",
+      "candidate": {
+       "name": "Distant supervision (Mintz et al., 2009)",
+       "year": 2009,
+       "domain": "natural language processing",
+       "lens": "L5",
+       "type": "technique",
+       "definition": "Distant supervision (Mintz et al., 2009): harvesting training labels by aligning an existing knowledge base with text - annotation found in the world instead of commissioned for the task.",
+       "causal_claim": "The sibling technique, priced on its merits: distant supervision established the principle Sun's proposal runs on (found labels replace commissioned ones) two years earlier, in the same field, with the same motivation - the channel is the shared research conversation, and the proposal is unintelligible as a move without the principle already in play. Against a pass, the sibling pricing (exp-503's twin shape, adapted): Sun's labels are not Mintz's - they live inside the text as communicative marks, not in an external base aligned to it; the proposal relocates the source of found annotation rather than developing Mintz's mechanism. The principle's establisher: partial. Graph grepped first: no distant-supervision node exists.",
+       "source_title": "The sibling technique the proposal generalises from: distant supervision (Mintz, Carlson, Korvold & Bhagavatula, 2009) - training relation extractors on labels harvested automatically by aligning a database (Freebase) with text, instead of commissioning annotation; it established, two years before Sun's proposal, that labels found in the world can replace labels made for the task - Sun's move is to find the labels not in an external database but in the text's own communicative marks (emoticons, hashtags, formatting, links), annotation the authors produced unintentionally while communicating",
+       "source_url": "https://www.aclweb.org/anthology/P09-1113"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Distant supervision (Mintz et al., 2009)"
       ],
       "matched_node_id": null,
       "pending_judge": false
