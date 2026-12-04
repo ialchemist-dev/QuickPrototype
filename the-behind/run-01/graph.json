@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T09:17:03+00:00",
+  "updated_at": "2026-12-04T09:18:15+00:00",
   "expansions_done": 478,
-  "raw_candidates_seen": 11896,
+  "raw_candidates_seen": 11897,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -566526,6 +566526,47 @@
    "judge_queue": [],
    "judgments_applied": true,
    "stage": "evaluated"
+  },
+  "3bsd-and-the-first-berkeley-vax-release-1979-1979": {
+   "raw_candidates": [
+    {
+     "name": "32V, the VAX port of Research UNIX V7 (1979)",
+     "year": 1979,
+     "domain": "operating systems",
+     "lens": "L2",
+     "type": "system",
+     "definition": "32V (Bell Telephone Laboratories, 1979): the first UNIX for the VAX - Research UNIX V7 carried to the 32-bit VAX-11/780 essentially unchanged in design, no virtual memory (the VAX's page hardware left unused for demand paging) - the base system Berkeley took over.",
+     "causal_claim": "The base system the child completes: 3BSD's own definition is a sum in which 32V is the first term - the kernel, the file system, the utilities' core are 32V's, and Berkeley's work (its utilities, the VM) is done ON and INTO it. Remove 32V and 3BSD is a set of additions without a system: there is no VAX UNIX for the VM to extend or the utilities to join. A distribution built by completing a named base system descends from that base - the exp-469 host shape at the port level, with the completion (VM) being the child's own delta, exactly as the parent's bottleneck states.",
+     "source_title": "The 3BSD tape's documented composition (the Berkeley release history): 3BSD is Bell Labs' 32V - the VAX port of Research UNIX V7, shipped by Bell in 1979 - taken as the base system, with Berkeley's own utilities (from the PDP-11 Berkeley line) added and a virtual-memory implementation written for it; the parent node's own definition states the composition in terms ('Bell's 32V port plus Berkeley's utilities and the first VAX virtual-memory implementation'), and its bottleneck names 32V as the port that 'carried no virtual memory and none of Berkeley's additions' - i.e. the base the child completes",
+     "source_url": "https://www.freebsd.org/releases/4.4BSD/announce/"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [
+     {
+      "candidate": {
+       "name": "32V, the VAX port of Research UNIX V7 (1979)",
+       "year": 1979,
+       "domain": "operating systems",
+       "lens": "L2",
+       "type": "system",
+       "definition": "32V (Bell Telephone Laboratories, 1979): the first UNIX for the VAX - Research UNIX V7 carried to the 32-bit VAX-11/780 essentially unchanged in design, no virtual memory (the VAX's page hardware left unused for demand paging) - the base system Berkeley took over.",
+       "causal_claim": "The base system the child completes: 3BSD's own definition is a sum in which 32V is the first term - the kernel, the file system, the utilities' core are 32V's, and Berkeley's work (its utilities, the VM) is done ON and INTO it. Remove 32V and 3BSD is a set of additions without a system: there is no VAX UNIX for the VM to extend or the utilities to join. A distribution built by completing a named base system descends from that base - the exp-469 host shape at the port level, with the completion (VM) being the child's own delta, exactly as the parent's bottleneck states.",
+       "source_title": "The 3BSD tape's documented composition (the Berkeley release history): 3BSD is Bell Labs' 32V - the VAX port of Research UNIX V7, shipped by Bell in 1979 - taken as the base system, with Berkeley's own utilities (from the PDP-11 Berkeley line) added and a virtual-memory implementation written for it; the parent node's own definition states the composition in terms ('Bell's 32V port plus Berkeley's utilities and the first VAX virtual-memory implementation'), and its bottleneck names 32V as the port that 'carried no virtual memory and none of Berkeley's additions' - i.e. the base the child completes",
+       "source_url": "https://www.freebsd.org/releases/4.4BSD/announce/"
+      },
+      "reason": "dated on/after parent year 1979"
+     }
+    ],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "resolved"
   }
  }
 }
