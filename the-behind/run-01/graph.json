@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T06:49:24+00:00",
-  "expansions_done": 412,
-  "raw_candidates_seen": 11749,
+  "updated_at": "2026-12-04T06:53:00+00:00",
+  "expansions_done": 413,
+  "raw_candidates_seen": 11752,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -50435,6 +50435,20 @@
     "reason": "mediated_via: Guericke's air pump (1650)",
     "at": "2026-12-04T06:49:06+00:00",
     "mediated_via": "Guericke's air pump (1650)"
+   },
+   {
+    "parent_id": "guericke-s-air-pump-1650-1650",
+    "name": "Berti's water barometer experiment (1641)",
+    "reason": "mediated_via: Torricelli's barometer (1643)",
+    "at": "2026-12-04T06:52:44+00:00",
+    "mediated_via": "Torricelli's barometer (1643)"
+   },
+   {
+    "parent_id": "guericke-s-air-pump-1650-1650",
+    "name": "Pascal's Puy-de-Dome experiment (1648)",
+    "reason": "mediated_via: Torricelli's barometer (1643)",
+    "at": "2026-12-04T06:52:44+00:00",
+    "mediated_via": "Torricelli's barometer (1643)"
    }
   ]
  },
@@ -68230,7 +68244,7 @@
    "prior_state": "Before 1650, the vacuum was a scholastic dispute (plenists against vacuists) without an instrument to settle it.",
    "status": "provisional",
    "depth": 32,
-   "expanded": false,
+   "expanded": true,
    "priority": 5.5,
    "sources": [
     {
@@ -68274,6 +68288,35 @@
    },
    "merged_into": null,
    "created_at": "2026-12-04T06:49:06+00:00"
+  },
+  "torricelli-s-barometer-1643-1643": {
+   "id": "torricelli-s-barometer-1643-1643",
+   "name": "Torricelli's barometer (1643)",
+   "aliases": [],
+   "year": 1643,
+   "domain": "pneumatics",
+   "type": "device",
+   "definition": "Torricelli's barometer (1643): the mercury column standing in a tube with a vacuum above it - the instrument that created the Torricellian vacuum and, in Picard's hands thirty years on, the vessel in which the barometric light appeared.",
+   "bottleneck": "Before Torricelli's barometer, the vacuum was a scholastic impossibility, because no column of anything had ever stood with empty space above it for men to point at.",
+   "leap": "Torricelli (1643) inverted a mercury-filled tube into a basin and the column stood at some 76 centimetres with a vacuum above it - the barometer, and the first manufactured void.",
+   "prior_state": "Before 1643, 'nature abhors a vacuum' was a doctrine, not an observation.",
+   "status": "provisional",
+   "depth": 33,
+   "expanded": false,
+   "priority": 6.0,
+   "sources": [
+    {
+     "title": "P. A. Redhead, History of Vacuum Devices (the first experiments to produce a vacuum proposed in 1631 by Reneri of Leiden in correspondence with Descartes; the first recorded experiment c. 1641, Gasparo Berti's water barometer; Torricelli's mercury experiment of 1643; 'a few years after these initial experiments the first vacuum pumps were created by Otto von Guericke... this is when the history of vacuum devices begins'; Guericke's first pumps 'essentially water pumps being worked backwards' - a caulked barrel of water pumped out, then a copper sphere pumped directly, collapsing until made accurately spherical)",
+     "url": "https://silo.tips/download/history-of-vacuum-devices"
+    }
+   ],
+   "verification": {
+    "outcome": "provisional",
+    "notes": "",
+    "at": "2026-12-04T06:53:00+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-04T06:52:44+00:00"
   }
  },
  "edges": [
@@ -143594,6 +143637,103 @@
     "counterfactual": "Remove Schott's book and the Boyle-Hooke pump is not commissioned: the DNB's narrative is a chain with no slack - Boyle, 'reading in 1657, in Schott's Mechanica hydraulico-pneumatica, of Guericke's invention for exhausting the air in a closed vessel, set Hooke to contrive a method less clumsy'. Guericke had published nothing of his own (his treatise is 1672, thirteen years after this parent); Schott's report is the sole documented route by which the pump reached the one man in England positioned to rebuild it. A book that is a machine's only road to its re-maker is a direct enabler of the re-making - the same pricing this run gives documented reading at exp-403 (Aepinus) and exp-410 (Peregrinus).",
     "mediator": null,
     "evidence": "Dictionary of National Biography, Boyle (the 1657 reading and its sequel); Redhead, History of Vacuum Devices ('the news of von Guericke's experiments was spread through Europe by Schott's book and the next improved pump was designed by Robert Boyle')."
+   }
+  },
+  {
+   "predecessor_id": "torricelli-s-barometer-1643-1643",
+   "successor_id": "guericke-s-air-pump-1650-1650",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "It made the manufactured void exist as a repeatable object: before 1643 the vacuum is a doctrine's negation; after it, a space at the top of a tube that any experimenter can produce and point at - the object every pump thereafter manufactures.",
+     "source": "Redhead, History of Vacuum Devices",
+     "falsification": "This pass dies if an earlier repeatable manufactured vacuum in the shared record is produced."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked pneumatics as a space: the column's height varying with weather and altitude turned 'the air's weight' into a measurable research programme - the programme Guericke's pump and hemispheres execute.",
+     "source": "Redhead, History of Vacuum Devices (the barometer experiments opening the vacuum line)",
+     "falsification": "This pass dies if the pump programme is shown to descend from a non-barometric vacuum tradition."
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary on this record: Redhead's sequence is explicit - the barometer experiments, then 'a few years after' the first pumps; no other vacuum-making practice existed for Guericke to mechanise.",
+     "source": "Redhead, History of Vacuum Devices",
+     "falsification": "This pass dies if Guericke's pump is shown to predate or ignore the Torricellian experiment."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "Mercury made the void cheap and bench-sized against Berti's eleven-metre water column - the cost cut that made the phenomenon portable, transitively inherited by the pump.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "pass",
+     "evidence": "The mercury column IS the period's pressure register: height as the measure of the atmosphere's weight - the quantity Guericke's hemispheres dramatise and his pump's trials presuppose; every vacuum experiment of the century reads its state off a column.",
+     "source": "Redhead, History of Vacuum Devices; Encyclopaedia Britannica, Ninth Edition, Pneumatics",
+     "falsification": "This pass dies if Guericke's pump programme is shown to use no column-based measure of its product."
+    },
+    "Q6": {
+     "verdict": "partial",
+     "evidence": "The sea-of-air model is Torricelli's frame, inherited by the whole line.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q7": {
+     "verdict": "partial",
+     "evidence": "The sealed tube with a void is the first vacuum vessel - the interface the pump generalises to any receiver.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "Its reach, through the pumps, is all of pneumatics, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "A repeatable void made vacuum claims checkable - the loop the pump industrialises.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "pass",
+     "evidence": "It displaced the horror vacui doctrine with an exhibit: a standing column and an empty space, reproducible in any workshop - the displacement Guericke's hemispheres then staged for princes.",
+     "source": "Redhead, History of Vacuum Devices",
+     "falsification": "This pass dies if the doctrine's fall is re-dated before 1643."
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The vacuum line's root for this whole branch: barometer to pump to Boyle-Hooke to Hauksbee to the phosphorus light - now traced in the graph across five expansions.",
+     "source": "The graph's structure (exp-409..413); Redhead, History of Vacuum Devices",
+     "falsification": "This pass dies if the branch is re-rooted."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "The manufactured vacuum never left physics.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 6.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T06:52:44+00:00",
+   "leap": {
+    "prior_state": "Before 1650, the vacuum was a scholastic dispute (plenists against vacuists) without an instrument to settle it, and a vacuum could be had only as the crown of a liquid column in a sealed tube.",
+    "jump": "Guericke (c. 1650) built the first vacuum pump - a piston machine with valves drawing air out of closed vessels, kept tight under water - and with the Magdeburg hemispheres turned the vacuum from a column's accident into a manufactured, demonstrable quantity.",
+    "date": 1650
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove Torricelli's experiment and this parent has no phenomenon to mechanise: the pump exists to manufacture, inside any vessel, the void the barometer first displayed as a column's crown - and Guericke's whole public programme (the hemispheres resisting teams of horses, the weighing of air) is the Torricellian claim - the atmosphere has weight and the void is real - pursued with a machine instead of a tube. The chronological order (1643, then 'a few years after these initial experiments the first vacuum pumps were created', Redhead) and the conceptual identity of the product (a held vacuum) make the dependence direct: the pump is the barometer's void, industrialised.",
+    "mediator": null,
+    "evidence": "Redhead, History of Vacuum Devices (Berti c. 1641, Torricelli 1643, 'a few years after these initial experiments the first vacuum pumps were created by Otto von Guericke')."
    }
   }
  ],
@@ -552552,6 +552692,121 @@
       ],
       "member_names": [
        "Torricelli's barometer (1643)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "guericke-s-air-pump-1650-1650": {
+   "raw_candidates": [
+    {
+     "name": "Torricelli's barometer (1643)",
+     "year": 1643,
+     "domain": "pneumatics",
+     "lens": "L1",
+     "type": "device",
+     "definition": "Torricelli's barometer (1643): the mercury column standing in a tube with a vacuum above it - the instrument that created the Torricellian vacuum and, in Picard's hands thirty years on, the vessel in which the barometric light appeared.",
+     "causal_claim": "The parent's reason for existing, filed for its direct hearing (mediated into three later parents through this pump at exp-409/411/412): Guericke's pump manufactures, inside any vessel, the void Torricelli's tube first displayed as a column's crown - and Guericke's public programme (the hemispheres, the weighed air) is the Torricellian question pursued with a machine: what does the atmosphere's weight do when the void is made at will? Remove the barometer and there is no void to mechanise, no phenomenon for a pump to be FOR.",
+     "source_title": "P. A. Redhead, History of Vacuum Devices (the first experiments to produce a vacuum proposed in 1631 by Reneri of Leiden in correspondence with Descartes; the first recorded experiment c. 1641, Gasparo Berti's water barometer; Torricelli's mercury experiment of 1643; 'a few years after these initial experiments the first vacuum pumps were created by Otto von Guericke... this is when the history of vacuum devices begins'; Guericke's first pumps 'essentially water pumps being worked backwards' - a caulked barrel of water pumped out, then a copper sphere pumped directly, collapsing until made accurately spherical)",
+     "source_url": "https://silo.tips/download/history-of-vacuum-devices"
+    },
+    {
+     "name": "Berti's water barometer experiment (1641)",
+     "year": 1641,
+     "domain": "pneumatics",
+     "lens": "L17",
+     "type": "discovery",
+     "definition": "Berti's water barometer experiment (c. 1641): Gasparo Berti's tall water column in Rome, raised to test whether water would follow a pump's suction beyond a certain height - the first recorded experiment to produce a vacuum, leaving an empty space at the tube's top.",
+     "causal_claim": "Filed as the barometer's immediate predecessor, with its routing stated: Berti's Roman experiment is the trial Torricelli's mercury version perfected and explained (the void made small, stable and demonstrable), and whatever of Berti reaches Guericke's pump arrives inside the Torricellian experiment the pump mechanises. The mediation (through Torricelli's barometer) is stated for the gate.",
+     "source_title": "P. A. Redhead, History of Vacuum Devices (the first experiments to produce a vacuum proposed in 1631 by Reneri of Leiden in correspondence with Descartes; the first recorded experiment c. 1641, Gasparo Berti's water barometer; Torricelli's mercury experiment of 1643; 'a few years after these initial experiments the first vacuum pumps were created by Otto von Guericke... this is when the history of vacuum devices begins'; Guericke's first pumps 'essentially water pumps being worked backwards' - a caulked barrel of water pumped out, then a copper sphere pumped directly, collapsing until made accurately spherical)",
+     "source_url": "https://silo.tips/download/history-of-vacuum-devices"
+    },
+    {
+     "name": "Pascal's Puy-de-Dome experiment (1648)",
+     "year": 1648,
+     "domain": "pneumatics",
+     "lens": "L17",
+     "type": "discovery",
+     "definition": "Pascal's Puy-de-Dome experiment (1648): the barometer carried up a mountain, its column falling as the air thins - the public proof that the column is held up by the atmosphere's weight and that the void above it is real.",
+     "causal_claim": "Filed as the barometer's great publicist, with the channel question stated: Pascal's proof (1648) stands two years before Guericke's pump (c. 1650) and answers the same question Guericke's hemispheres dramatise - but no document obtained in this run shows Guericke taking the pump from Pascal's result, and Pascal's experiment is itself a barometer experiment, the Torricellian instrument carried uphill. The evaluator prices whether Pascal reaches the pump directly or as the barometer's amplifier, through Torricelli.",
+     "source_title": "P. A. Redhead, History of Vacuum Devices (the first experiments to produce a vacuum proposed in 1631 by Reneri of Leiden in correspondence with Descartes; the first recorded experiment c. 1641, Gasparo Berti's water barometer; Torricelli's mercury experiment of 1643; 'a few years after these initial experiments the first vacuum pumps were created by Otto von Guericke... this is when the history of vacuum devices begins'; Guericke's first pumps 'essentially water pumps being worked backwards' - a caulked barrel of water pumped out, then a copper sphere pumped directly, collapsing until made accurately spherical)",
+     "source_url": "https://silo.tips/download/history-of-vacuum-devices"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "torricelli-s-barometer-1643-1643",
+      "candidate": {
+       "name": "Torricelli's barometer (1643)",
+       "year": 1643,
+       "domain": "pneumatics",
+       "lens": "L1",
+       "type": "device",
+       "definition": "Torricelli's barometer (1643): the mercury column standing in a tube with a vacuum above it - the instrument that created the Torricellian vacuum and, in Picard's hands thirty years on, the vessel in which the barometric light appeared.",
+       "causal_claim": "The parent's reason for existing, filed for its direct hearing (mediated into three later parents through this pump at exp-409/411/412): Guericke's pump manufactures, inside any vessel, the void Torricelli's tube first displayed as a column's crown - and Guericke's public programme (the hemispheres, the weighed air) is the Torricellian question pursued with a machine: what does the atmosphere's weight do when the void is made at will? Remove the barometer and there is no void to mechanise, no phenomenon for a pump to be FOR.",
+       "source_title": "P. A. Redhead, History of Vacuum Devices (the first experiments to produce a vacuum proposed in 1631 by Reneri of Leiden in correspondence with Descartes; the first recorded experiment c. 1641, Gasparo Berti's water barometer; Torricelli's mercury experiment of 1643; 'a few years after these initial experiments the first vacuum pumps were created by Otto von Guericke... this is when the history of vacuum devices begins'; Guericke's first pumps 'essentially water pumps being worked backwards' - a caulked barrel of water pumped out, then a copper sphere pumped directly, collapsing until made accurately spherical)",
+       "source_url": "https://silo.tips/download/history-of-vacuum-devices"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Torricelli's barometer (1643)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "berti-s-water-barometer-experiment-1641-1641",
+      "candidate": {
+       "name": "Berti's water barometer experiment (1641)",
+       "year": 1641,
+       "domain": "pneumatics",
+       "lens": "L17",
+       "type": "discovery",
+       "definition": "Berti's water barometer experiment (c. 1641): Gasparo Berti's tall water column in Rome, raised to test whether water would follow a pump's suction beyond a certain height - the first recorded experiment to produce a vacuum, leaving an empty space at the tube's top.",
+       "causal_claim": "Filed as the barometer's immediate predecessor, with its routing stated: Berti's Roman experiment is the trial Torricelli's mercury version perfected and explained (the void made small, stable and demonstrable), and whatever of Berti reaches Guericke's pump arrives inside the Torricellian experiment the pump mechanises. The mediation (through Torricelli's barometer) is stated for the gate.",
+       "source_title": "P. A. Redhead, History of Vacuum Devices (the first experiments to produce a vacuum proposed in 1631 by Reneri of Leiden in correspondence with Descartes; the first recorded experiment c. 1641, Gasparo Berti's water barometer; Torricelli's mercury experiment of 1643; 'a few years after these initial experiments the first vacuum pumps were created by Otto von Guericke... this is when the history of vacuum devices begins'; Guericke's first pumps 'essentially water pumps being worked backwards' - a caulked barrel of water pumped out, then a copper sphere pumped directly, collapsing until made accurately spherical)",
+       "source_url": "https://silo.tips/download/history-of-vacuum-devices"
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "Berti's water barometer experiment (1641)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "pascal-s-puy-de-dome-experiment-1648-1648",
+      "candidate": {
+       "name": "Pascal's Puy-de-Dome experiment (1648)",
+       "year": 1648,
+       "domain": "pneumatics",
+       "lens": "L17",
+       "type": "discovery",
+       "definition": "Pascal's Puy-de-Dome experiment (1648): the barometer carried up a mountain, its column falling as the air thins - the public proof that the column is held up by the atmosphere's weight and that the void above it is real.",
+       "causal_claim": "Filed as the barometer's great publicist, with the channel question stated: Pascal's proof (1648) stands two years before Guericke's pump (c. 1650) and answers the same question Guericke's hemispheres dramatise - but no document obtained in this run shows Guericke taking the pump from Pascal's result, and Pascal's experiment is itself a barometer experiment, the Torricellian instrument carried uphill. The evaluator prices whether Pascal reaches the pump directly or as the barometer's amplifier, through Torricelli.",
+       "source_title": "P. A. Redhead, History of Vacuum Devices (the first experiments to produce a vacuum proposed in 1631 by Reneri of Leiden in correspondence with Descartes; the first recorded experiment c. 1641, Gasparo Berti's water barometer; Torricelli's mercury experiment of 1643; 'a few years after these initial experiments the first vacuum pumps were created by Otto von Guericke... this is when the history of vacuum devices begins'; Guericke's first pumps 'essentially water pumps being worked backwards' - a caulked barrel of water pumped out, then a copper sphere pumped directly, collapsing until made accurately spherical)",
+       "source_url": "https://silo.tips/download/history-of-vacuum-devices"
+      },
+      "members": [
+       2
+      ],
+      "member_names": [
+       "Pascal's Puy-de-Dome experiment (1648)"
       ],
       "matched_node_id": null,
       "pending_judge": false
