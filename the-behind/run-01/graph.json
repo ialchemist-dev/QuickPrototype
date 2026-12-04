@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T09:18:15+00:00",
-  "expansions_done": 478,
-  "raw_candidates_seen": 11897,
+  "updated_at": "2026-12-04T09:20:13+00:00",
+  "expansions_done": 479,
+  "raw_candidates_seen": 11898,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -69734,7 +69734,7 @@
    "prior_state": "Before 1948, stopping was measured; it was not yet understood as one problem.",
    "status": "verified",
    "depth": 9,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.5,
    "sources": [
     {
@@ -69981,6 +69981,35 @@
    },
    "merged_into": null,
    "created_at": "2026-12-04T09:17:02+00:00"
+  },
+  "bohr-s-theory-of-the-decrease-of-velocity-of-electrified-par-1913": {
+   "id": "bohr-s-theory-of-the-decrease-of-velocity-of-electrified-par-1913",
+   "name": "Bohr's theory of the decrease of velocity of electrified particles (1913)",
+   "aliases": [],
+   "year": 1913,
+   "domain": "atomic physics",
+   "type": "theory",
+   "definition": "Bohr's stopping theory of 1913 (Phil. Mag. 25, 10-31): the first systematic classical treatment of energy loss - a charged particle's collisions with atomic electrons divided by impact parameter, the stopping formula with its logarithmic term - written before the Bohr atom itself, from Rutherford's Manchester.",
+   "bottleneck": "Before Bohr's 1913 paper, the slowing of alpha and beta particles in matter was an experimental curve without a mechanism, because no treatment had yet divided the projectile's collisions by impact parameter and summed their energy transfers into a stopping law.",
+   "leap": "Bohr's 1913 theory supplied the mechanism: the classical stopping analysis - collisions with atomic electrons divided into distant and close by impact parameter, the energy loss summed to the stopping formula with its logarithmic term - the first theory of penetration, written from Rutherford's Manchester before the atomic model itself.",
+   "prior_state": "Before 1913, penetration was a range table; after it, a collision theory with a formula.",
+   "status": "verified",
+   "depth": 10,
+   "expanded": false,
+   "priority": 5.0,
+   "sources": [
+    {
+     "title": "The 1948 treatise's documented place in Bohr's own sequence: Bohr's first published work on the subject is 'On the theory of the decrease of velocity of moving electrified particles on passing through matter' (Phil. Mag., 1913), written from his Manchester period with Rutherford's alpha-scattering programme around him - the classical stopping formula of 1913 (with its logarithmic term) is the seed the 1948 treatise resumes, corrects and systematises after thirty-five years, a continuity Bohr's treatise itself acknowledges by building its classical analysis on the 1913 treatment's frame (free and bound collisions, the impact-parameter division); the 1948 paper is universally cited as the mature statement of the programme the 1913 paper opened",
+     "url": "https://www.tandfonline.com/doi/abs/10.1080/14786441308635272"
+    }
+   ],
+   "verification": {
+    "outcome": "verified",
+    "notes": "Niels Bohr, 'On the theory of the decrease of velocity of moving electrified particles on passing through matter', Philosophical Magazine 25 (1913), 10-31: the classical stopping theory - impact-parameter division of collisions with atomic electrons, the stopping formula with its logarithmic dependence - written at Manchester in Rutherford's laboratory, months before the atomic-model paper. The 1948 treatise (Kgl. Danske Videnskab. Selskab, Mat.-Fys. Medd. 18, no. 8) resumes this frame as its classical core. VERIFIED AS the programme's first instalment, with the sibling wing faced: Bethe's quantum stopping theory (1930-32) developed the high-energy side in parallel and is NOT this node's channel (the treatise's classical analysis is 1913's, corrected - the correction's sources include the quantum results, recorded here rather than filed, consistently with exp-457's pricing of Bethe as the sibling wing).",
+    "at": "2026-12-04T09:20:13+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-04T09:20:12+00:00"
   }
  },
  "edges": [
@@ -151509,6 +151538,103 @@
     "counterfactual": "Remove 3BSD and the sequence that produces 4.1BSD has no first term: the VAX Berkeley system - 32V base, Berkeley additions, a VM kernel under continuous development - is 3BSD's construction, carried through 4BSD to 4.1 by the same group as successive tapes of one system. The directness question the census flagged (the intermediate 4BSD tape) is answered by the line's structure: the descent priced here is the line's identity from its founding tape, and the evaluation records the middle tape openly - if 4BSD is ever filed as a node, this edge is the candidate for re-pricing as mediated via it, and nothing in the present record hides that. A line's founding tape is its later tapes' ancestor in the strong sense: their base system is its system, continued.",
     "mediator": null,
     "evidence": "The Berkeley release history (the 3BSD/4BSD/4.1BSD sequence as one group's successive tapes of one system; 3BSD's VM as the line's founding construction)."
+   }
+  },
+  {
+   "predecessor_id": "bohr-s-theory-of-the-decrease-of-velocity-of-electrified-par-1913",
+   "successor_id": "bohr-s-theory-of-the-penetration-of-atomic-particles-through-1948",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "It made stopping a theory - the collision analysis the 1948 treatise resumes and completes.",
+     "source": "The stopping literature's citation arc (Bohr 1913, Phil. Mag. 25, 10-31; the 1948 treatise as its resumption)",
+     "falsification": "This pass dies if the treatise's classical analysis is shown to be rebuilt on a different frame than 1913's (e.g. wholly on Bethe's)."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked the whole penetration programme: the 1913 formula was the quantity three decades of measurement refined, and the treatise is that refinement's summation.",
+     "source": "The stopping literature's citation arc (Bohr 1913, Phil. Mag. 25, 10-31; the 1948 treatise as its resumption)",
+     "falsification": "This pass dies if the treatise is shown to address a disconnected set of problems from the 1913 paper's."
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary as the frame: the treatise's free/bound collision division and stopping integral are the 1913 constructions; strike them and the treatise's classical chapters have no skeleton.",
+     "source": "The stopping literature's citation arc (Bohr 1913, Phil. Mag. 25, 10-31; the 1948 treatise as its resumption)",
+     "falsification": "This pass dies if the correspondence is shown to be only topical (same subject) rather than structural (same frame)."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "The 1913 formula cut range-estimation costs for the radioactivity era.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "partial",
+     "evidence": "The Phil. Mag./academy-memoir register is the shared one across the arc.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "The form correspondence is the analysis itself: impact parameters, the logarithmic stopping term, the collision division - the 1948 text's machinery is the 1913 machinery, extended.",
+     "source": "The stopping literature's citation arc (Bohr 1913, Phil. Mag. 25, 10-31; the 1948 treatise as its resumption)",
+     "falsification": "This pass dies if the machinery is shown to have been replaced rather than extended."
+    },
+    "Q7": {
+     "verdict": "fail",
+     "evidence": "No interface kind.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "The 1913 paper's reach was the whole stopping field, through this child.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "Range measurements were the frame's standing check for thirty-five years.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced pure range tables with a mechanism.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The stopping line in this graph runs Bohr (1913) -> Bohr (1948) -> LSS (1963) -> Sigmund (1969); this edge is the line's root hinge, and exp-457 already priced the 1948 treatise as LSS's programme-parent - the line now has its first term.",
+     "source": "The graph's structure (the 1948 treatise as parent of LSS, 1963).",
+     "falsification": "This pass dies if the line is re-rooted."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "The 1913 formula's logarithm still opens stopping lectures.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 5.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T09:20:12+00:00",
+   "leap": {
+    "prior_state": "Before 1948, stopping was measured; it was not yet understood as one problem.",
+    "jump": "Bohr's penetration theory (1948) made the passage one subject: a systematic classical analysis of energy loss, treating the projectile's collisions with nuclei and with the atomic electrons in one frame, with the statistical reasoning that turned penetration from a catalogue into a theory - the programme and the concepts (stopping as a cross-section science) that the postwar generation, Lindhard at Bohr's own institute first among them, inherited.",
+    "date": 1948
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove the 1913 paper and the 1948 treatise's classical core is sourceless: the treatise's analysis IS the 1913 frame resumed - the impact-parameter division, the classical stopping integral, the free/bound collision distinction - corrected where the intervening decades (and Bethe's quantum wing) had shown its limits, extended to capture-and-loss and nuclear stopping, and systematised into one subject. The stopping literature cites the pair as one arc, and the author is the same: this is the instalment relation at treatise scale (exp-452's Nyquist shape), where the later work's identity is the earlier programme brought to completion. A programme's mature statement descends from its opening statement when the frame is continuous, and here the frame is the treatise's own skeleton.",
+    "mediator": null,
+    "evidence": "The citation arc and the treatise's classical frame (the 1913 impact-parameter division as its skeleton), per the record obtained."
    }
   }
  ],
@@ -566567,6 +566693,55 @@
    "judge_queue": [],
    "judgments_applied": true,
    "stage": "resolved"
+  },
+  "bohr-s-theory-of-the-penetration-of-atomic-particles-through-1948": {
+   "raw_candidates": [
+    {
+     "name": "Bohr's theory of the decrease of velocity of electrified particles (1913)",
+     "year": 1913,
+     "domain": "atomic physics",
+     "lens": "L1",
+     "type": "theory",
+     "definition": "Bohr's stopping theory of 1913 (Phil. Mag. 25, 10-31): the first systematic classical treatment of energy loss - a charged particle's collisions with atomic electrons divided by impact parameter, the stopping formula with its logarithmic term - written before the Bohr atom itself, from Rutherford's Manchester.",
+     "causal_claim": "The same author's first instalment, resumed after thirty-five years: the 1948 treatise's classical analysis is the 1913 frame (the impact-parameter division of collisions, the classical stopping integral) corrected, extended to capture-and-loss and nuclear stopping, and systematised - the later work presents itself as the programme's continuation, and the stopping literature cites the two as one arc. Remove the 1913 paper and the 1948 treatise's classical core has no source: it is not a fresh start but a return, by the same hand, to the frame the hand built first. The instalment logic of exp-452 (Nyquist 1924 -> 1928) at treatise scale.",
+     "source_title": "The 1948 treatise's documented place in Bohr's own sequence: Bohr's first published work on the subject is 'On the theory of the decrease of velocity of moving electrified particles on passing through matter' (Phil. Mag., 1913), written from his Manchester period with Rutherford's alpha-scattering programme around him - the classical stopping formula of 1913 (with its logarithmic term) is the seed the 1948 treatise resumes, corrects and systematises after thirty-five years, a continuity Bohr's treatise itself acknowledges by building its classical analysis on the 1913 treatment's frame (free and bound collisions, the impact-parameter division); the 1948 paper is universally cited as the mature statement of the programme the 1913 paper opened",
+     "source_url": "https://www.tandfonline.com/doi/abs/10.1080/14786441308635272"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "bohr-s-theory-of-the-decrease-of-velocity-of-electrified-par-1913",
+      "candidate": {
+       "name": "Bohr's theory of the decrease of velocity of electrified particles (1913)",
+       "year": 1913,
+       "domain": "atomic physics",
+       "lens": "L1",
+       "type": "theory",
+       "definition": "Bohr's stopping theory of 1913 (Phil. Mag. 25, 10-31): the first systematic classical treatment of energy loss - a charged particle's collisions with atomic electrons divided by impact parameter, the stopping formula with its logarithmic term - written before the Bohr atom itself, from Rutherford's Manchester.",
+       "causal_claim": "The same author's first instalment, resumed after thirty-five years: the 1948 treatise's classical analysis is the 1913 frame (the impact-parameter division of collisions, the classical stopping integral) corrected, extended to capture-and-loss and nuclear stopping, and systematised - the later work presents itself as the programme's continuation, and the stopping literature cites the two as one arc. Remove the 1913 paper and the 1948 treatise's classical core has no source: it is not a fresh start but a return, by the same hand, to the frame the hand built first. The instalment logic of exp-452 (Nyquist 1924 -> 1928) at treatise scale.",
+       "source_title": "The 1948 treatise's documented place in Bohr's own sequence: Bohr's first published work on the subject is 'On the theory of the decrease of velocity of moving electrified particles on passing through matter' (Phil. Mag., 1913), written from his Manchester period with Rutherford's alpha-scattering programme around him - the classical stopping formula of 1913 (with its logarithmic term) is the seed the 1948 treatise resumes, corrects and systematises after thirty-five years, a continuity Bohr's treatise itself acknowledges by building its classical analysis on the 1913 treatment's frame (free and bound collisions, the impact-parameter division); the 1948 paper is universally cited as the mature statement of the programme the 1913 paper opened",
+       "source_url": "https://www.tandfonline.com/doi/abs/10.1080/14786441308635272"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Bohr's theory of the decrease of velocity of electrified particles (1913)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
   }
  }
 }
