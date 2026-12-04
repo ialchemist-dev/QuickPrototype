@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T09:35:14+00:00",
-  "expansions_done": 488,
-  "raw_candidates_seen": 11909,
+  "updated_at": "2026-12-04T09:36:53+00:00",
+  "expansions_done": 489,
+  "raw_candidates_seen": 11911,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -50934,6 +50934,18 @@
     "name": "Weierstrass's critique of Dirichlet's principle (1870)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T09:35:14+00:00"
+   },
+   {
+    "parent_id": "dependence-trees-chow-liu-1968-1968",
+    "name": "Shannon, A Mathematical Theory of Communication (1948)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T09:36:53+00:00"
+   },
+   {
+    "parent_id": "dependence-trees-chow-liu-1968-1968",
+    "name": "Kruskal's minimum spanning tree algorithm (1956)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T09:36:53+00:00"
    }
   ]
  },
@@ -59737,7 +59749,7 @@
    "prior_state": "Distributions modelled either in full (intractable) or by independence assumptions chosen by hand.",
    "status": "provisional",
    "depth": 9,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.5,
    "sources": [],
    "verification": {
@@ -568002,6 +568014,90 @@
       ],
       "member_names": [
        "Weierstrass's critique of Dirichlet's principle (1870)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "dependence-trees-chow-liu-1968-1968": {
+   "raw_candidates": [
+    {
+     "name": "Shannon, A Mathematical Theory of Communication (1948)",
+     "year": 1948,
+     "domain": "information theory",
+     "lens": "L1",
+     "type": "theory",
+     "definition": "Shannon's theory (1948): entropy and mutual information as the measures of information - the quantities in which dependence between variables is priced, and the currency of the paper's whole construction.",
+     "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. The currency, priced on its merits: the Chow-Liu weights ARE mutual informations and the objective is a KL divergence - the paper is unintelligible outside Shannon's quantities, and it appears in Shannon's journal as a construction inside his theory. Against a pass: the paper's act - the decomposition theorem that turns best-tree-approximation into a spanning-tree maximisation - is not in Shannon; mutual information is spent here, not minted, and a currency is equipment of the theory kind (the exp-457 instrument pricing). Partial.",
+     "source_title": "Chow & Liu, 'Approximating discrete probability distributions with dependence trees', IEEE Trans. Information Theory 14(3) (1968), 462-467, in the paper's own construction: the KL divergence between the true distribution and a tree-structured approximation decomposes so that minimising it is maximising the sum of the tree's pairwise MUTUAL INFORMATIONS - Shannon's quantity (1948) as the edge weight - and the maximising tree is found as a maximum-weight spanning tree, the combinatorial object whose greedy construction Kruskal's algorithm (1956) supplies; the theorem (the decomposition that reduces distribution-approximation to spanning-tree maximisation) is the paper's own",
+     "source_url": "https://ieeexplore.ieee.org/document/1054142",
+     "link_existing_id": "shannon-a-mathematical-theory-of-communication-1948-1948"
+    },
+    {
+     "name": "Kruskal's minimum spanning tree algorithm (1956)",
+     "year": 1956,
+     "domain": "combinatorial optimisation",
+     "lens": "L5",
+     "type": "algorithm",
+     "definition": "Kruskal's algorithm (1956): the greedy construction of a minimum (dually, maximum) weight spanning tree of a weighted graph - add edges in weight order, skipping any that closes a cycle - the standard engine for the optimisation the Chow-Liu theorem prescribes.",
+     "causal_claim": "The engine, priced as engines are priced (the exp-473 BCJR contrast faced: there the engine was the child's mechanism itself; here the mechanism is the REDUCTION to a spanning tree, and Kruskal is the standard solver the reduction hands the problem to - the paper's theorem would stand with any correct MST procedure, and its surprise is the reduction, not the solving). Necessary equipment with a documented seat in the construction, and still the solver, not the insight. Partial.",
+     "source_title": "Chow & Liu, 'Approximating discrete probability distributions with dependence trees', IEEE Trans. Information Theory 14(3) (1968), 462-467, in the paper's own construction: the KL divergence between the true distribution and a tree-structured approximation decomposes so that minimising it is maximising the sum of the tree's pairwise MUTUAL INFORMATIONS - Shannon's quantity (1948) as the edge weight - and the maximising tree is found as a maximum-weight spanning tree, the combinatorial object whose greedy construction Kruskal's algorithm (1956) supplies; the theorem (the decomposition that reduces distribution-approximation to spanning-tree maximisation) is the paper's own",
+     "source_url": "https://ieeexplore.ieee.org/document/1054142"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "shannon-a-mathematical-theory-of-communication-1948-1948",
+      "candidate": {
+       "name": "Shannon, A Mathematical Theory of Communication (1948)",
+       "year": 1948,
+       "domain": "information theory",
+       "lens": "L1",
+       "type": "theory",
+       "definition": "Shannon's theory (1948): entropy and mutual information as the measures of information - the quantities in which dependence between variables is priced, and the currency of the paper's whole construction.",
+       "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. The currency, priced on its merits: the Chow-Liu weights ARE mutual informations and the objective is a KL divergence - the paper is unintelligible outside Shannon's quantities, and it appears in Shannon's journal as a construction inside his theory. Against a pass: the paper's act - the decomposition theorem that turns best-tree-approximation into a spanning-tree maximisation - is not in Shannon; mutual information is spent here, not minted, and a currency is equipment of the theory kind (the exp-457 instrument pricing). Partial.",
+       "source_title": "Chow & Liu, 'Approximating discrete probability distributions with dependence trees', IEEE Trans. Information Theory 14(3) (1968), 462-467, in the paper's own construction: the KL divergence between the true distribution and a tree-structured approximation decomposes so that minimising it is maximising the sum of the tree's pairwise MUTUAL INFORMATIONS - Shannon's quantity (1948) as the edge weight - and the maximising tree is found as a maximum-weight spanning tree, the combinatorial object whose greedy construction Kruskal's algorithm (1956) supplies; the theorem (the decomposition that reduces distribution-approximation to spanning-tree maximisation) is the paper's own",
+       "source_url": "https://ieeexplore.ieee.org/document/1054142",
+       "link_existing_id": "shannon-a-mathematical-theory-of-communication-1948-1948"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Shannon, A Mathematical Theory of Communication (1948)"
+      ],
+      "matched_node_id": "shannon-a-mathematical-theory-of-communication-1948-1948",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "kruskal-s-minimum-spanning-tree-algorithm-1956-1956",
+      "candidate": {
+       "name": "Kruskal's minimum spanning tree algorithm (1956)",
+       "year": 1956,
+       "domain": "combinatorial optimisation",
+       "lens": "L5",
+       "type": "algorithm",
+       "definition": "Kruskal's algorithm (1956): the greedy construction of a minimum (dually, maximum) weight spanning tree of a weighted graph - add edges in weight order, skipping any that closes a cycle - the standard engine for the optimisation the Chow-Liu theorem prescribes.",
+       "causal_claim": "The engine, priced as engines are priced (the exp-473 BCJR contrast faced: there the engine was the child's mechanism itself; here the mechanism is the REDUCTION to a spanning tree, and Kruskal is the standard solver the reduction hands the problem to - the paper's theorem would stand with any correct MST procedure, and its surprise is the reduction, not the solving). Necessary equipment with a documented seat in the construction, and still the solver, not the insight. Partial.",
+       "source_title": "Chow & Liu, 'Approximating discrete probability distributions with dependence trees', IEEE Trans. Information Theory 14(3) (1968), 462-467, in the paper's own construction: the KL divergence between the true distribution and a tree-structured approximation decomposes so that minimising it is maximising the sum of the tree's pairwise MUTUAL INFORMATIONS - Shannon's quantity (1948) as the edge weight - and the maximising tree is found as a maximum-weight spanning tree, the combinatorial object whose greedy construction Kruskal's algorithm (1956) supplies; the theorem (the decomposition that reduces distribution-approximation to spanning-tree maximisation) is the paper's own",
+       "source_url": "https://ieeexplore.ieee.org/document/1054142"
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "Kruskal's minimum spanning tree algorithm (1956)"
       ],
       "matched_node_id": null,
       "pending_judge": false
