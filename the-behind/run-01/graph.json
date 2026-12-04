@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T14:46:03+00:00",
-  "expansions_done": 647,
-  "raw_candidates_seen": 12076,
+  "updated_at": "2026-12-04T14:47:56+00:00",
+  "expansions_done": 648,
+  "raw_candidates_seen": 12077,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -51840,6 +51840,12 @@
     "name": "XML-Data (Microsoft et al., 1998)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T14:46:03+00:00"
+   },
+   {
+    "parent_id": "linear-programming-dantzig-1947-1947",
+    "name": "Kantorovich's linear programming (1939)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T14:47:56+00:00"
    }
   ]
  },
@@ -61027,7 +61033,7 @@
    "prior_state": "Hand-built feasibility arguments and problem-specific solvers.",
    "status": "provisional",
    "depth": 4,
-   "expanded": false,
+   "expanded": true,
    "priority": 2.5,
    "sources": [
     {
@@ -578869,6 +578875,55 @@
        "XML-Data (Microsoft et al., 1998)"
       ],
       "matched_node_id": "xml-data-microsoft-et-al-1998-1998",
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "linear-programming-dantzig-1947-1947": {
+   "raw_candidates": [
+    {
+     "name": "Kantorovich's linear programming (1939)",
+     "year": 1939,
+     "domain": "optimisation",
+     "lens": "L4",
+     "type": "formulation",
+     "definition": "Kantorovich (1939): linear programming formulated for production planning, with resolving multipliers - the problem's first statement, eight years before Dantzig's independent creation.",
+     "causal_claim": "The prior formulation, priced on its merits: the problem - optimise a linear objective over linear constraints, multipliers carrying the duality - is Kantorovich's, stated entire in 1939. Against a pass, the priority pricing under independence (exp-483/544, sharpened): there is no channel - Dantzig did not read the Leningrad pamphlet; a parent edge asserts descent, and independent re-creation, however junior in priority, is not descent. What Dantzig made (the simplex method, the general problem's solution machinery, the field) is his own. Priority without descent: partial, and the weakest form of it the run prices. The graph was READ directly this expansion: no Kantorovich node exists.",
+     "source_title": "The prior formulation: Kantorovich, Mathematical Methods of Organizing and Planning Production (Leningrad, 1939) - linear programming stated entire (objective, linear constraints, resolving multipliers - duality in embryo) for production planning, eight years before Dantzig, in a literature the wartime West did not read: Dantzig's 1947 creation was independent - the simplex algorithm, the Air Force planning problem (Project SCOOP) and the field's founding are his - but the problem's first formulation is Kantorovich's, acknowledged by Dantzig himself once the work surfaced",
+     "source_url": "https://www.nobelprize.org/prizes/economic-sciences/1975/kantorovich/facts/"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "kantorovich-s-linear-programming-1939-1939",
+      "candidate": {
+       "name": "Kantorovich's linear programming (1939)",
+       "year": 1939,
+       "domain": "optimisation",
+       "lens": "L4",
+       "type": "formulation",
+       "definition": "Kantorovich (1939): linear programming formulated for production planning, with resolving multipliers - the problem's first statement, eight years before Dantzig's independent creation.",
+       "causal_claim": "The prior formulation, priced on its merits: the problem - optimise a linear objective over linear constraints, multipliers carrying the duality - is Kantorovich's, stated entire in 1939. Against a pass, the priority pricing under independence (exp-483/544, sharpened): there is no channel - Dantzig did not read the Leningrad pamphlet; a parent edge asserts descent, and independent re-creation, however junior in priority, is not descent. What Dantzig made (the simplex method, the general problem's solution machinery, the field) is his own. Priority without descent: partial, and the weakest form of it the run prices. The graph was READ directly this expansion: no Kantorovich node exists.",
+       "source_title": "The prior formulation: Kantorovich, Mathematical Methods of Organizing and Planning Production (Leningrad, 1939) - linear programming stated entire (objective, linear constraints, resolving multipliers - duality in embryo) for production planning, eight years before Dantzig, in a literature the wartime West did not read: Dantzig's 1947 creation was independent - the simplex algorithm, the Air Force planning problem (Project SCOOP) and the field's founding are his - but the problem's first formulation is Kantorovich's, acknowledged by Dantzig himself once the work surfaced",
+       "source_url": "https://www.nobelprize.org/prizes/economic-sciences/1975/kantorovich/facts/"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Kantorovich's linear programming (1939)"
+      ],
+      "matched_node_id": null,
       "pending_judge": false
      }
     ],
