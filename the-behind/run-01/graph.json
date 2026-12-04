@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T10:53:57+00:00",
-  "expansions_done": 531,
-  "raw_candidates_seen": 11959,
+  "updated_at": "2026-12-04T10:55:26+00:00",
+  "expansions_done": 532,
+  "raw_candidates_seen": 11960,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -51192,6 +51192,12 @@
     "name": "Thorndike's law of effect (1911)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T10:53:57+00:00"
+   },
+   {
+    "parent_id": "wmt-2015-shared-task-bojar-et-al-2015-2015",
+    "name": "BLEU (Papineni et al., 2002)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T10:55:26+00:00"
    }
   ]
  },
@@ -54755,7 +54761,7 @@
    "prior_state": "Per-lab corpora, private test sets and incomparable system claims.",
    "status": "provisional",
    "depth": 5,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.0,
    "sources": [
     {
@@ -571374,6 +571380,55 @@
        "Thorndike's law of effect (1911)"
       ],
       "matched_node_id": "thorndike-s-law-of-effect-1911-1911",
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "wmt-2015-shared-task-bojar-et-al-2015-2015": {
+   "raw_candidates": [
+    {
+     "name": "BLEU (Papineni et al., 2002)",
+     "year": 2002,
+     "domain": "machine translation",
+     "lens": "L5",
+     "type": "metric",
+     "definition": "BLEU (2002): the automatic translation-quality metric - modified n-gram precision against references with a brevity penalty - that made large-scale comparative MT evaluation cheap and repeatable.",
+     "causal_claim": "The arena's instrument, priced on its merits: the shared task's defining property (comparable claims on common ground) is operationally BLEU's - the official number in which the field's results are stated - and the dependence is constitutive at the comparison level. Against a pass, the exp-514 instrument pricing: a ruler's maker does not author what is measured with it - the arena (corpora, test sets, administration, the participant field) is the organisers' construction, and BLEU, for all its necessity, supplies the scoring, not the institution. The instrument: partial. Graph grepped first: no BLEU node exists.",
+     "source_title": "The instrument that made the administered arena possible: BLEU (Papineni, Roukos, Ward & Zhu, 2002) - the automatic metric (modified n-gram precision against reference translations, with brevity penalty) whose cheap, repeatable scoring let a shared task compare dozens of systems on common test sets without human judging of every output; WMT's official rankings ran on BLEU (with human evaluation as the check) from the task's early editions, and the 2015 arena's comparability - the property this node is defined by - is BLEU's gift: a common number every participant's claim is stated in",
+     "source_url": "https://aclanthology.org/P02-1040"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "bleu-papineni-et-al-2002-2002",
+      "candidate": {
+       "name": "BLEU (Papineni et al., 2002)",
+       "year": 2002,
+       "domain": "machine translation",
+       "lens": "L5",
+       "type": "metric",
+       "definition": "BLEU (2002): the automatic translation-quality metric - modified n-gram precision against references with a brevity penalty - that made large-scale comparative MT evaluation cheap and repeatable.",
+       "causal_claim": "The arena's instrument, priced on its merits: the shared task's defining property (comparable claims on common ground) is operationally BLEU's - the official number in which the field's results are stated - and the dependence is constitutive at the comparison level. Against a pass, the exp-514 instrument pricing: a ruler's maker does not author what is measured with it - the arena (corpora, test sets, administration, the participant field) is the organisers' construction, and BLEU, for all its necessity, supplies the scoring, not the institution. The instrument: partial. Graph grepped first: no BLEU node exists.",
+       "source_title": "The instrument that made the administered arena possible: BLEU (Papineni, Roukos, Ward & Zhu, 2002) - the automatic metric (modified n-gram precision against reference translations, with brevity penalty) whose cheap, repeatable scoring let a shared task compare dozens of systems on common test sets without human judging of every output; WMT's official rankings ran on BLEU (with human evaluation as the check) from the task's early editions, and the 2015 arena's comparability - the property this node is defined by - is BLEU's gift: a common number every participant's claim is stated in",
+       "source_url": "https://aclanthology.org/P02-1040"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "BLEU (Papineni et al., 2002)"
+      ],
+      "matched_node_id": null,
       "pending_judge": false
      }
     ],
