@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T12:47:33+00:00",
-  "expansions_done": 595,
-  "raw_candidates_seen": 12024,
+  "updated_at": "2026-12-04T12:49:25+00:00",
+  "expansions_done": 596,
+  "raw_candidates_seen": 12025,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -51540,6 +51540,12 @@
     "name": "SGML (ISO 8879, 1986)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T12:47:33+00:00"
+   },
+   {
+    "parent_id": "roy-roth-2017-allarith-corpus-and-unit-dependency-graph-solv-2017",
+    "name": "Roy & Roth, Solving General Arithmetic Word Problems (2015)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T12:49:25+00:00"
    }
   ]
  },
@@ -60520,7 +60526,7 @@
    "prior_state": "Corpora compared by size; solver accuracy taken at face value; diversity discussed qualitatively, never isolated as a variable.",
    "status": "provisional",
    "depth": 4,
-   "expanded": false,
+   "expanded": true,
    "priority": 3.5,
    "sources": [
     {
@@ -575705,6 +575711,55 @@
        "SGML (ISO 8879, 1986)"
       ],
       "matched_node_id": "sgml-iso-8879-1986-1986",
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "roy-roth-2017-allarith-corpus-and-unit-dependency-graph-solv-2017": {
+   "raw_candidates": [
+    {
+     "name": "Roy & Roth, Solving General Arithmetic Word Problems (2015)",
+     "year": 2015,
+     "domain": "natural language processing",
+     "lens": "L5",
+     "type": "method",
+     "definition": "Roy & Roth (2015): arithmetic word problems solved by learning to map problem text to expression trees over its quantities - the solver framework the 2017 UnitDep work extends.",
+     "causal_claim": "The authors' own prior instalment, priced on its merits: the 2017 paper runs on the 2015 framework (expression trees, learned scoring) and consolidates its corpora - the descent of machinery is direct and documented. Against a pass, the instalment pricing (exp-499/564): the 2017 paper's identity in this graph is the decontamination FINDING (scores collapse when near-duplicates are removed), which is not in the 2015 work - the instalment supplies the apparatus the finding is about, and an apparatus is priced below the finding made with it. The prior instalment: partial. Graph read directly this expansion: no Roy-Roth-2015 node exists (related nodes are GSM8K and the parent itself).",
+     "source_title": "The authors' own prior instalment: Roy & Roth, 'Solving General Arithmetic Word Problems' (EMNLP 2015) - the expression-tree solver framework (problems mapped to expression trees over quantities, learned scoring of candidate trees) that the 2017 paper's UnitDep solver extends with unit-dependency graphs and whose corpora the AllArith release consolidates; the 2017 paper's decontamination finding is run on the 2015 line's solvers and datasets, the instalment structure explicit in the pair's shared authorship and machinery",
+     "source_url": "https://aclanthology.org/D15-1202/"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "roy-roth-solving-general-arithmetic-word-problems-2015-2015",
+      "candidate": {
+       "name": "Roy & Roth, Solving General Arithmetic Word Problems (2015)",
+       "year": 2015,
+       "domain": "natural language processing",
+       "lens": "L5",
+       "type": "method",
+       "definition": "Roy & Roth (2015): arithmetic word problems solved by learning to map problem text to expression trees over its quantities - the solver framework the 2017 UnitDep work extends.",
+       "causal_claim": "The authors' own prior instalment, priced on its merits: the 2017 paper runs on the 2015 framework (expression trees, learned scoring) and consolidates its corpora - the descent of machinery is direct and documented. Against a pass, the instalment pricing (exp-499/564): the 2017 paper's identity in this graph is the decontamination FINDING (scores collapse when near-duplicates are removed), which is not in the 2015 work - the instalment supplies the apparatus the finding is about, and an apparatus is priced below the finding made with it. The prior instalment: partial. Graph read directly this expansion: no Roy-Roth-2015 node exists (related nodes are GSM8K and the parent itself).",
+       "source_title": "The authors' own prior instalment: Roy & Roth, 'Solving General Arithmetic Word Problems' (EMNLP 2015) - the expression-tree solver framework (problems mapped to expression trees over quantities, learned scoring of candidate trees) that the 2017 paper's UnitDep solver extends with unit-dependency graphs and whose corpora the AllArith release consolidates; the 2017 paper's decontamination finding is run on the 2015 line's solvers and datasets, the instalment structure explicit in the pair's shared authorship and machinery",
+       "source_url": "https://aclanthology.org/D15-1202/"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Roy & Roth, Solving General Arithmetic Word Problems (2015)"
+      ],
+      "matched_node_id": null,
       "pending_judge": false
      }
     ],
