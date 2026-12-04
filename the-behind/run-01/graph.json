@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T08:58:06+00:00",
-  "expansions_done": 466,
-  "raw_candidates_seen": 11882,
+  "updated_at": "2026-12-04T08:59:37+00:00",
+  "expansions_done": 467,
+  "raw_candidates_seen": 11883,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -69488,7 +69488,7 @@
    "prior_state": "Before 1968, an MOS memory was a promise the process could not keep at price.",
    "status": "verified",
    "depth": 8,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.5,
    "sources": [
     {
@@ -69764,6 +69764,35 @@
    },
    "merged_into": null,
    "created_at": "2026-12-04T08:56:33+00:00"
+  },
+  "the-mos-transistor-kahng-atalla-1960-1960": {
+   "id": "the-mos-transistor-kahng-atalla-1960-1960",
+   "name": "The MOS transistor (Kahng & Atalla, 1960)",
+   "aliases": [],
+   "year": 1960,
+   "domain": "semiconductor devices",
+   "type": "device",
+   "definition": "The MOS transistor (Kahng & Atalla, Bell Labs, demonstrated 1959-60): a field-effect device in which a gate electrode over an oxide layer controls a channel between source and drain - the device architecture (metal gate, oxide, channel, threshold) that every MOS process of the 1960s fabricated and that silicon gate would re-fabricate better.",
+   "bottleneck": "Before the MOS transistor, the field-effect idea was thirty years of paper, because Lilienfeld's patents (1926-28) described a device no one could build - the surface states of real semiconductors swallowed the field effect whole, and the working transistor of 1947 was the bipolar point-contact device instead.",
+   "leap": "Kahng and Atalla's MOS transistor (Bell Labs, 1959-60) made the field effect work: a gate over a thermally grown oxide controlling an inversion channel between source and drain - the surface passivated by the oxide itself (Atalla's insight), the device architecture every MOS process since has fabricated.",
+   "prior_state": "Before 1960, 'field-effect transistor' was a patent claim; after it, a device with a threshold, a channel and a future.",
+   "status": "verified",
+   "depth": 9,
+   "expanded": false,
+   "priority": 5.0,
+   "sources": [
+    {
+     "title": "The Computer History Museum's Silicon Engine record of the process and its device: the MOS transistor itself - the metal-oxide-semiconductor field-effect device demonstrated by Kahng and Atalla at Bell Labs (1959-60, patented 1963) - was for its first decade fabricated with METAL gates laid down after the diffusions, the misalignment the parent node's bottleneck describes; the silicon-gate process (Fairchild, 1968: Faggin with Klein and Vadasz) is a fabrication innovation ON that device - the device architecture (source, drain, gate over the channel, threshold behaviour) is inherited entire, and what changes is the gate material and the process order it enables",
+     "url": "https://www.computerhistory.org/siliconengine/metal-oxide-semiconductor-mos-transistor-demonstrated/"
+    }
+   ],
+   "verification": {
+    "outcome": "verified",
+    "notes": "Dawon Kahng and Mohamed Atalla, Bell Telephone Laboratories: the MOS transistor demonstrated 1959-60 (IRE Solid-State Device Research Conference, 1960; US Patent 3,102,230, filed 1960, granted 1963). Atalla's surface-passivation work (thermal SiO2) is what made the field effect observable in silicon - the device's enabling insight as well as its structure. The child's relation is fabrication descent: Fairchild's silicon-gate process (Faggin, Klein & Vadasz, 1968) fabricates this device with a polysilicon self-aligned gate; the architecture is unchanged. VERIFIED with the anticipation faced: Lilienfeld's field-effect patents (1926-28, incl. US 1,745,175) describe the device's principle three decades early but were never reduced to practice in his hands - the graph's anticipation pricing (exp-445) assigns the parent edge to the working device, with the patents recorded in the scout census. Year 1960 = the public demonstration; the patent filing is the same year.",
+    "at": "2026-12-04T08:59:37+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-04T08:59:35+00:00"
   }
  },
  "edges": [
@@ -150322,6 +150351,103 @@
     "counterfactual": "Remove the Begriffsschrift and the 1892 paper loses its opening problem, its machinery and its occasion: the paper BEGINS by retracting the 1879 account of identity (a relation between names) as inadequate - the inadequacy IS the problem sense/reference is built to solve (identity between objects, informativeness carried by sense) - and the solution is assigned inside the 1879 function-argument framework, whose expressions the senses are senses OF. This is the exp-465 pricing's other face, and the difference is principled: facing Russell, the Begriffsschrift was an instrument in another's hand (partial); facing its own author's revision, it is the revised object - the framework whose stated defect the child exists to repair. Edge-scoped pricing, per the house's standing precedents (exp-400/402/440), keeps both records.",
     "mediator": null,
     "evidence": "The 1892 paper's opening (the express retraction of the Begriffsschrift's identity account; sense introduced as the repair)."
+   }
+  },
+  {
+   "predecessor_id": "the-mos-transistor-kahng-atalla-1960-1960",
+   "successor_id": "silicon-gate-mos-technology-1968-1968",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "It made the MOS device exist - the object whose fabrication the 1968 process re-invents.",
+     "source": "Computer History Museum, Silicon Engine (the MOS transistor's demonstration and the metal-gate decade)",
+     "falsification": "This pass dies if the silicon-gate work is shown to target a different device architecture than Kahng & Atalla's."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked the entire MOS line: only a working field-effect device with a passivated surface gives a process engineer something to perfect - the metal-gate decade's products (the first MOS ICs) are the ground the 1968 work stands on.",
+     "source": "Computer History Museum, Silicon Engine (the MOS transistor's demonstration and the metal-gate decade)",
+     "falsification": "This pass dies if MOS fabrication is shown to descend from a non-Kahng-Atalla device line."
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary: the child's problem (misalignment of the gate to source/drain) is a property of fabricating THIS device; no MOS transistor, no gate to align.",
+     "source": "Computer History Museum, Silicon Engine (the MOS transistor's demonstration and the metal-gate decade)",
+     "falsification": "This pass dies if the self-alignment problem is shown to arise independently of the MOS architecture."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "The device cut switching costs against bipolar in its niches from the start.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "partial",
+     "evidence": "The Bell Labs/Fairchild process literature is the shared register.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "The form correspondence is the device itself: the 1968 transistor IS the 1960 transistor, gate material and process order changed - the child's output is the candidate, re-fabricated.",
+     "source": "Computer History Museum, Silicon Engine (the MOS transistor's demonstration and the metal-gate decade)",
+     "falsification": "This pass dies if the silicon-gate device is shown to differ architecturally (channel or terminal structure), not merely in fabrication."
+    },
+    "Q7": {
+     "verdict": "fail",
+     "evidence": "No interface kind.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "The device's reach became all of microelectronics, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "The device's threshold behaviour gave the process its measurable target - the child's improvements are stated in the device's quantities.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced the paper field-effect device with a working one.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The MOS line in this graph runs device (1960) -> silicon gate (1968) -> 1103 (1970) -> the processor line; this edge is the line's root hinge, and the parent node's record already cites the process as the 1103's medium.",
+     "source": "The graph's structure (silicon gate as parent of the Intel 1103).",
+     "falsification": "This pass dies if the line is re-rooted."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "The MOS transistor is the most fabricated artefact in history.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 5.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T08:59:35+00:00",
+   "leap": {
+    "prior_state": "Before 1968, an MOS memory was a promise the process could not keep at price.",
+    "jump": "Silicon-gate technology (1968) made the gate itself the mask: a doped polysilicon gate deposited before diffusion, self-aligned to source and drain - overlap capacitance collapsed, thresholds fell, density and speed rose, and MOS became the process in which a 1K-bit memory die could be economical.",
+    "date": 1968
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove the MOS transistor and the 1968 process has no object: silicon gate is a fabrication generation OF this device - same source, drain, channel and threshold - and the parent node's own bottleneck is a defect list of the device in its first fabrication form (metal gate laid down after the diffusions, misalignment, overlap capacitance, high threshold). The child's every term is the device's term, and its novelty (gate material, process order, self-alignment) is defined against the device's inherited form. A process innovation whose problem statement is its predecessor device's fabrication limits descends from that device directly - the exp-411 shape (a perfected standard form of an inherited arrangement), here with the inventor line unbroken through Fairchild's MOS programme.",
+    "mediator": null,
+    "evidence": "The museum record (the device's demonstration, the metal-gate decade, the silicon-gate process as fabrication innovation on the device) and the parent node's own bottleneck, which is the device's defect list."
    }
   }
  ],
@@ -564660,6 +564786,55 @@
        "Frege, Begriffsschrift (1879)"
       ],
       "matched_node_id": "frege-begriffsschrift-1879-1879",
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "silicon-gate-mos-technology-1968-1968": {
+   "raw_candidates": [
+    {
+     "name": "The MOS transistor (Kahng & Atalla, 1960)",
+     "year": 1960,
+     "domain": "semiconductor devices",
+     "lens": "L1",
+     "type": "device",
+     "definition": "The MOS transistor (Kahng & Atalla, Bell Labs, demonstrated 1959-60): a field-effect device in which a gate electrode over an oxide layer controls a channel between source and drain - the device architecture (metal gate, oxide, channel, threshold) that every MOS process of the 1960s fabricated and that silicon gate would re-fabricate better.",
+     "causal_claim": "The device the process fabricates: silicon gate changes nothing of the MOS transistor's architecture - it is the same source, drain, channel and threshold behaviour - and everything of its fabrication, and the parent node's own bottleneck is stated as a defect OF the inherited device in its metal-gate form (the gate laid down after the diffusions it could not survive; the misalignment; the overlaps). Remove the MOS transistor and there is no process to innovate: the 1968 work is a process generation of a 1960 device, and the graph's process line (this node parents the 1103 per its record) hangs from the device it perfects.",
+     "source_title": "The Computer History Museum's Silicon Engine record of the process and its device: the MOS transistor itself - the metal-oxide-semiconductor field-effect device demonstrated by Kahng and Atalla at Bell Labs (1959-60, patented 1963) - was for its first decade fabricated with METAL gates laid down after the diffusions, the misalignment the parent node's bottleneck describes; the silicon-gate process (Fairchild, 1968: Faggin with Klein and Vadasz) is a fabrication innovation ON that device - the device architecture (source, drain, gate over the channel, threshold behaviour) is inherited entire, and what changes is the gate material and the process order it enables",
+     "source_url": "https://www.computerhistory.org/siliconengine/metal-oxide-semiconductor-mos-transistor-demonstrated/"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "the-mos-transistor-kahng-atalla-1960-1960",
+      "candidate": {
+       "name": "The MOS transistor (Kahng & Atalla, 1960)",
+       "year": 1960,
+       "domain": "semiconductor devices",
+       "lens": "L1",
+       "type": "device",
+       "definition": "The MOS transistor (Kahng & Atalla, Bell Labs, demonstrated 1959-60): a field-effect device in which a gate electrode over an oxide layer controls a channel between source and drain - the device architecture (metal gate, oxide, channel, threshold) that every MOS process of the 1960s fabricated and that silicon gate would re-fabricate better.",
+       "causal_claim": "The device the process fabricates: silicon gate changes nothing of the MOS transistor's architecture - it is the same source, drain, channel and threshold behaviour - and everything of its fabrication, and the parent node's own bottleneck is stated as a defect OF the inherited device in its metal-gate form (the gate laid down after the diffusions it could not survive; the misalignment; the overlaps). Remove the MOS transistor and there is no process to innovate: the 1968 work is a process generation of a 1960 device, and the graph's process line (this node parents the 1103 per its record) hangs from the device it perfects.",
+       "source_title": "The Computer History Museum's Silicon Engine record of the process and its device: the MOS transistor itself - the metal-oxide-semiconductor field-effect device demonstrated by Kahng and Atalla at Bell Labs (1959-60, patented 1963) - was for its first decade fabricated with METAL gates laid down after the diffusions, the misalignment the parent node's bottleneck describes; the silicon-gate process (Fairchild, 1968: Faggin with Klein and Vadasz) is a fabrication innovation ON that device - the device architecture (source, drain, gate over the channel, threshold behaviour) is inherited entire, and what changes is the gate material and the process order it enables",
+       "source_url": "https://www.computerhistory.org/siliconengine/metal-oxide-semiconductor-mos-transistor-demonstrated/"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "The MOS transistor (Kahng & Atalla, 1960)"
+      ],
+      "matched_node_id": null,
       "pending_judge": false
      }
     ],
