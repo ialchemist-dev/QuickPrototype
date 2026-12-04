@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T11:19:47+00:00",
-  "expansions_done": 547,
-  "raw_candidates_seen": 11975,
+  "updated_at": "2026-12-04T11:21:17+00:00",
+  "expansions_done": 548,
+  "raw_candidates_seen": 11976,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -51276,6 +51276,12 @@
     "name": "LOCOS isolation (Appels & Verkuil, 1970)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T11:19:47+00:00"
+   },
+   {
+    "parent_id": "singh-yee-an-upper-bound-on-the-loss-from-approximate-optima-1994",
+    "name": "Bellman optimality equations (Bellman, 1957)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T11:21:17+00:00"
    }
   ]
  },
@@ -59244,7 +59250,7 @@
    "prior_state": "Exact dynamic programming over the true value function, or greedy action selection w.r.t. approximate values with no loss guarantee.",
    "status": "verified",
    "depth": 6,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.0,
    "sources": [],
    "verification": {
@@ -572504,6 +572510,57 @@
        "LOCOS isolation (Appels & Verkuil, 1970)"
       ],
       "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "singh-yee-an-upper-bound-on-the-loss-from-approximate-optima-1994": {
+   "raw_candidates": [
+    {
+     "name": "Bellman optimality equations (Bellman, 1957)",
+     "year": 1957,
+     "domain": "decision theory",
+     "lens": "L4",
+     "type": "formalism",
+     "definition": "Bellman's optimality equations (1957): the fixed-point equations characterising optimal value functions - the apparatus defining optimal values, greedy policies and the contraction the approximation theory exploits.",
+     "causal_claim": "The apparatus bounded, priced on its merits: the theorem is unintelligible without the equations - its objects (approximate value function, greedy policy, loss against the optimal value) are the apparatus's objects and its proof runs on the operator's contraction. Against a pass, the exp-490/531 currency pricing (third Bellman-family application, each edge priced separately): the equations are the medium the theorem works in - the theorem adds a guarantee ABOUT the apparatus without revising or extending the apparatus itself. The apparatus: partial.",
+     "source_title": "The apparatus the bound is about: Bellman's optimality equations (1957) - the fixed-point characterisation of the optimal value function, against which 'approximate value function' and 'greedy policy' are defined; Singh & Yee's theorem quantifies what the apparatus's exactness costs when relaxed: the greedy policy's loss bounded by a closed-form multiple of the uniform approximation error - a result stated in the equations' own terms (value functions, greedy operators, contraction), the contraction property of Bellman's operator doing the proof's work",
+     "source_url": "https://www.rand.org/pubs/papers/P1066.html",
+     "link_existing_id": "bellman-optimality-equations-bellman-1957-1957"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "bellman-optimality-equations-bellman-1957-1957",
+      "candidate": {
+       "name": "Bellman optimality equations (Bellman, 1957)",
+       "year": 1957,
+       "domain": "decision theory",
+       "lens": "L4",
+       "type": "formalism",
+       "definition": "Bellman's optimality equations (1957): the fixed-point equations characterising optimal value functions - the apparatus defining optimal values, greedy policies and the contraction the approximation theory exploits.",
+       "causal_claim": "The apparatus bounded, priced on its merits: the theorem is unintelligible without the equations - its objects (approximate value function, greedy policy, loss against the optimal value) are the apparatus's objects and its proof runs on the operator's contraction. Against a pass, the exp-490/531 currency pricing (third Bellman-family application, each edge priced separately): the equations are the medium the theorem works in - the theorem adds a guarantee ABOUT the apparatus without revising or extending the apparatus itself. The apparatus: partial.",
+       "source_title": "The apparatus the bound is about: Bellman's optimality equations (1957) - the fixed-point characterisation of the optimal value function, against which 'approximate value function' and 'greedy policy' are defined; Singh & Yee's theorem quantifies what the apparatus's exactness costs when relaxed: the greedy policy's loss bounded by a closed-form multiple of the uniform approximation error - a result stated in the equations' own terms (value functions, greedy operators, contraction), the contraction property of Bellman's operator doing the proof's work",
+       "source_url": "https://www.rand.org/pubs/papers/P1066.html",
+       "link_existing_id": "bellman-optimality-equations-bellman-1957-1957"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Bellman optimality equations (Bellman, 1957)"
+      ],
+      "matched_node_id": "bellman-optimality-equations-bellman-1957-1957",
       "pending_judge": false
      }
     ],
