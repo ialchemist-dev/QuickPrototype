@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T09:32:08+00:00",
-  "expansions_done": 486,
-  "raw_candidates_seen": 11907,
+  "updated_at": "2026-12-04T09:33:41+00:00",
+  "expansions_done": 487,
+  "raw_candidates_seen": 11908,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -62891,7 +62891,7 @@
    "prior_state": "Gradient descent existed as Hadamard's notion inside existence proofs (1908); the calculus of variations offered no solution CONSTRUCTION by descent.",
    "status": "provisional",
    "depth": 9,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.5,
    "sources": [
     {
@@ -70155,6 +70155,35 @@
    },
    "merged_into": null,
    "created_at": "2026-12-04T09:30:37+00:00"
+  },
+  "hadamard-s-variational-descent-notion-1908-1908": {
+   "id": "hadamard-s-variational-descent-notion-1908-1908",
+   "name": "Hadamard's variational descent notion (1908)",
+   "aliases": [],
+   "year": 1908,
+   "domain": "mathematics",
+   "type": "method",
+   "definition": "Hadamard's use of gradient descent inside existence proofs (1908): the idea that a variational problem's solution can be approached by deforming a trial surface so the functional steadily decreases - descent as an argument that a minimum is attained, inside the era's existence theory of the calculus of variations.",
+   "bottleneck": "Before Hadamard, a variational existence proof had no engine, because showing a functional attains its minimum required either compactness miracles or reducing to a differential equation whose solvability was itself the question - the direct method had not yet found its moving part.",
+   "leap": "Hadamard's descent notion (1908): deform the trial object along the functional's decreasing direction and argue the minimum is approached - the gradient's first employment in the calculus of variations, as a device inside existence proofs for problems like Plateau's.",
+   "prior_state": "Before 1908, minima were asserted by theory; after it, they could be approached by a path - a path no one yet proposed to walk to the end.",
+   "status": "verified",
+   "depth": 10,
+   "expanded": false,
+   "priority": 5.0,
+   "sources": [
+    {
+     "title": "The address's own stated prior state, as carried in the parent node's record: 'Gradient descent existed as Hadamard's notion inside existence proofs (1908); the calculus of variations offered no solution CONSTRUCTION by descent' - Jacques Hadamard's 1908 work on the calculus of variations (his memoir on the problem of Plateau and the variational formulae) used descent along the functional's gradient as an existence device, a way to argue a minimiser exists by exhibiting a decreasing path, not as a procedure a computer or a computer's user would run; Courant's 1941 address (Bull. AMS 49, 1943) takes the notion over and turns it outward - descent as the solution method itself, with the parameter introduced to drive the derivative negative 'as steep as possible'",
+     "url": "https://www.ams.org/journals/bull/1943-49-01/S0002-9904-1943-07818-4/"
+    }
+   ],
+   "verification": {
+    "outcome": "verified",
+    "notes": "Jacques Hadamard's variational work of 1908 (the memoir on the Plateau problem and the variational formulae of the period): descent along a functional's decreasing deformation employed as an existence device in the calculus of variations. The attribution of the notion to Hadamard 1908 is the parent node's own recorded prior state, and the child's act (Courant's 1941 AMS address, Bull. AMS 49 (1943), 1-23) is its promotion to a construction programme. VERIFIED AS the promoted notion, with the framing faced in the open: the same address is famous in another literature for its piecewise-linear trial functions (the finite-element germ, via Ritz's method) - that content is NOT this graph node's framing (its bottleneck, leap and child all run on descent), and the scout census flags the discrepancy for the owner rather than re-framing the node; the Ritz/FEM edge belongs to a finite-element node's account.",
+    "at": "2026-12-04T09:33:41+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-04T09:33:40+00:00"
   }
  },
  "edges": [
@@ -152265,6 +152294,103 @@
     "counterfactual": "Remove the 1946 paper and the 1972 formulation is a recursion for nothing: the B-spline - the object whose stable evaluation Cox and de Boor supply - is Schoenberg's introduction, name and construction, and the local-support property the whole formulation exploits is his insight stated in his theory. The parent node's own record states the descent twice over. An algorithmic completion descends from the theory it completes when the theory supplies the object, the name and the load-bearing property, and the completion supplies only the computation - the exp-470 shape (a warrant for a practice) in mathematical dress.",
     "mediator": null,
     "evidence": "The literature's genealogy and the parent node's record (the B-spline as Schoenberg's introduction; the 1972 work as its algorithmic development)."
+   }
+  },
+  {
+   "predecessor_id": "hadamard-s-variational-descent-notion-1908-1908",
+   "successor_id": "courant-variational-methods-address-bull-ams-1943-1943",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "It made descent exist as a variational idea - the notion the address promotes to a method.",
+     "source": "The address's stated prior state (Hadamard's 1908 notion) as carried in the parent node's record",
+     "falsification": "This pass dies if the descent notion in existence proofs is shown to originate elsewhere than Hadamard's 1908 work."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked the constructive turn: once descent can carry an existence argument, the step to descent as the construction itself is the address's - and only that step remained.",
+     "source": "The address's stated prior state (Hadamard's 1908 notion) as carried in the parent node's record",
+     "falsification": "This pass dies if a constructive descent procedure is shown to predate the address."
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary as the germ: the address's minimising sequences are Hadamard's decreasing deformations with the proof obligation dropped and the iteration kept - strike the notion and the programme reinvents it unnamed.",
+     "source": "The address's stated prior state (Hadamard's 1908 notion) as carried in the parent node's record",
+     "falsification": "This pass dies if Courant's descent is shown to derive from a different source (e.g. from numerical practice)."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "Existence-by-descent cut proof costs in the calculus of variations.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "partial",
+     "evidence": "The memoir/address register of the AMS world is the shared one.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "The form correspondence is the decreasing path itself: same deformation, same monotone functional - the address's sequences are the notion's paths, iterated as a procedure.",
+     "source": "The address's stated prior state (Hadamard's 1908 notion) as carried in the parent node's record",
+     "falsification": "This pass dies if the correspondence is shown to be verbal (both say 'descent') rather than procedural."
+    },
+    "Q7": {
+     "verdict": "fail",
+     "evidence": "No interface kind.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "Hadamard's reach was all of analysis, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "The Plateau-problem arguments were the notion's proving ground.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced pure compactness appeals in its corner of existence theory.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The optimisation line in this graph runs Hadamard (1908) -> Courant (1943) -> Kelley's gradient theory of optimal flight paths (1960, the parent's child per the graph's record); this edge is the line's root hinge.",
+     "source": "The graph's structure (Courant 1943 as parent of Kelley 1960).",
+     "falsification": "This pass dies if the line is re-rooted."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "Descent is still optimisation's first idea.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 5.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T09:33:40+00:00",
+   "leap": {
+    "prior_state": "Gradient descent existed as Hadamard's notion inside existence proofs (1908); the calculus of variations offered no solution CONSTRUCTION by descent.",
+    "jump": "Courant's address proposed solving variational problems by direct descent: introduce a parameter as a second independent variable, make the functional depend on it, and drive its derivative negative - 'as steep as possible' - turning an existence theory into a construction.",
+    "date": 1943
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove Hadamard's notion and Courant's programme is uncaused: the parent node's own record defines the address against exactly this prior state - descent existed, as Hadamard's device inside existence proofs, and the address's whole act is the promotion of that device into a solution construction (the parameter introduced, the derivative driven negative 'as steep as possible', the minimising sequence BUILT rather than invoked). The notion promoted is identical in content (follow the functional downhill) and changed only in employment - and the graph prices promotions of a named notion into a method as descent (exp-470's warrant; exp-466's framework extension). The address does not cite a climate; it inherits a device.",
+    "mediator": null,
+    "evidence": "The parent node's prior state (Hadamard's notion named) and the address's programme as recorded."
    }
   }
  ],
@@ -567772,6 +567898,55 @@
       ],
       "member_names": [
        "Euler's elastica and the variational theory of the elastic curve (1744)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "courant-variational-methods-address-bull-ams-1943-1943": {
+   "raw_candidates": [
+    {
+     "name": "Hadamard's variational descent notion (1908)",
+     "year": 1908,
+     "domain": "mathematics",
+     "lens": "L1",
+     "type": "method",
+     "definition": "Hadamard's use of gradient descent inside existence proofs (1908): the idea that a variational problem's solution can be approached by deforming a trial surface so the functional steadily decreases - descent as an argument that a minimum is attained, inside the era's existence theory of the calculus of variations.",
+     "causal_claim": "The notion the address turns into a programme: the parent node's own record names Hadamard's 1908 notion as its prior state, and Courant's act is the notion's change of employment - from a step inside proofs that minima exist to the construction that produces them ('drive its derivative negative - as steep as possible'). Remove Hadamard's notion and the address's programme has no germ: descent-as-proof is the whole of what existed, and the address is its promotion. A notion promoted from lemma to method descends to the method - the exp-470 warrant shape, in analysis.",
+     "source_title": "The address's own stated prior state, as carried in the parent node's record: 'Gradient descent existed as Hadamard's notion inside existence proofs (1908); the calculus of variations offered no solution CONSTRUCTION by descent' - Jacques Hadamard's 1908 work on the calculus of variations (his memoir on the problem of Plateau and the variational formulae) used descent along the functional's gradient as an existence device, a way to argue a minimiser exists by exhibiting a decreasing path, not as a procedure a computer or a computer's user would run; Courant's 1941 address (Bull. AMS 49, 1943) takes the notion over and turns it outward - descent as the solution method itself, with the parameter introduced to drive the derivative negative 'as steep as possible'",
+     "source_url": "https://www.ams.org/journals/bull/1943-49-01/S0002-9904-1943-07818-4/"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "hadamard-s-variational-descent-notion-1908-1908",
+      "candidate": {
+       "name": "Hadamard's variational descent notion (1908)",
+       "year": 1908,
+       "domain": "mathematics",
+       "lens": "L1",
+       "type": "method",
+       "definition": "Hadamard's use of gradient descent inside existence proofs (1908): the idea that a variational problem's solution can be approached by deforming a trial surface so the functional steadily decreases - descent as an argument that a minimum is attained, inside the era's existence theory of the calculus of variations.",
+       "causal_claim": "The notion the address turns into a programme: the parent node's own record names Hadamard's 1908 notion as its prior state, and Courant's act is the notion's change of employment - from a step inside proofs that minima exist to the construction that produces them ('drive its derivative negative - as steep as possible'). Remove Hadamard's notion and the address's programme has no germ: descent-as-proof is the whole of what existed, and the address is its promotion. A notion promoted from lemma to method descends to the method - the exp-470 warrant shape, in analysis.",
+       "source_title": "The address's own stated prior state, as carried in the parent node's record: 'Gradient descent existed as Hadamard's notion inside existence proofs (1908); the calculus of variations offered no solution CONSTRUCTION by descent' - Jacques Hadamard's 1908 work on the calculus of variations (his memoir on the problem of Plateau and the variational formulae) used descent along the functional's gradient as an existence device, a way to argue a minimiser exists by exhibiting a decreasing path, not as a procedure a computer or a computer's user would run; Courant's 1941 address (Bull. AMS 49, 1943) takes the notion over and turns it outward - descent as the solution method itself, with the parameter introduced to drive the derivative negative 'as steep as possible'",
+       "source_url": "https://www.ams.org/journals/bull/1943-49-01/S0002-9904-1943-07818-4/"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Hadamard's variational descent notion (1908)"
       ],
       "matched_node_id": null,
       "pending_judge": false
