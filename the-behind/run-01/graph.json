@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T06:41:22+00:00",
-  "expansions_done": 409,
-  "raw_candidates_seen": 11738,
+  "updated_at": "2026-12-04T06:44:12+00:00",
+  "expansions_done": 410,
+  "raw_candidates_seen": 11741,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -50394,6 +50394,13 @@
     "name": "The Royal Society's experimental programme under Newton (1703)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T06:41:01+00:00"
+   },
+   {
+    "parent_id": "gilbert-s-terrella-1600-1600",
+    "name": "Hartmann's observation of magnetic dip (1544)",
+    "reason": "mediated_via: Norman's discovery of magnetic dip (1581)",
+    "at": "2026-12-04T06:43:52+00:00",
+    "mediated_via": "Norman's discovery of magnetic dip (1581)"
    }
   ]
  },
@@ -68015,7 +68022,7 @@
    "prior_state": "Before 1600, the earth's magnetism was a property of compasses and travellers' tales; no model of the planet existed to be experimented with.",
    "status": "provisional",
    "depth": 30,
-   "expanded": false,
+   "expanded": true,
    "priority": 5.5,
    "sources": [
     {
@@ -68088,6 +68095,64 @@
    },
    "merged_into": null,
    "created_at": "2026-12-04T06:41:01+00:00"
+  },
+  "norman-s-discovery-of-magnetic-dip-1581-1581": {
+   "id": "norman-s-discovery-of-magnetic-dip-1581-1581",
+   "name": "Norman's discovery of magnetic dip (1581)",
+   "aliases": [],
+   "year": 1581,
+   "domain": "magnetism",
+   "type": "discovery",
+   "definition": "Norman's discovery of magnetic dip (1581): Robert Norman's The Newe Attractive reported that a magnetised needle free to swing vertically does not stay level - in London its north end dips some 71 degrees below the horizontal - a new, measured property of the earth's magnetism with an instrument (the dip needle) built to read it.",
+   "bottleneck": "Before Norman's Newe Attractive, a compass needle's failure to lie level could not be stated as a fact of nature, because no one had built an instrument to free the needle vertically and read its slant as a measured angle.",
+   "leap": "Norman (1581) reported magnetic dip as a measured phenomenon: in London a magnetised needle free to swing vertically dips its north end some 71 degrees below the horizontal, read on a dip needle of his making and published in The Newe Attractive.",
+   "prior_state": "Before 1581, dip existed as Hartmann's unpublished letter observation (1544) - a remark without an instrument, a number or a public.",
+   "status": "provisional",
+   "depth": 31,
+   "expanded": false,
+   "priority": 5.0,
+   "sources": [
+    {
+     "title": "William Gilbert - A Thousand People (the terrella experiment narrated: a lodestone ground into a ball, a needle on a tiny stand tipping freely, flat at the 'equator', dipping more toward the 'poles', upright at the pole; Norman's 1581 dip report; 'the author of De Magnete put the two things together'; Peregrinus's 1269 letter - poles found, a lodestone shaped into a ball to locate them - 'Gilbert had read the letter and mentions him in De Magnete')",
+     "url": "https://1000.rz.deno.net/en/people/william-gilbert/index.html"
+    }
+   ],
+   "verification": {
+    "outcome": "provisional",
+    "notes": "",
+    "at": "2026-12-04T06:44:12+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-04T06:43:52+00:00"
+  },
+  "peregrinus-s-epistola-de-magnete-1269-1269": {
+   "id": "peregrinus-s-epistola-de-magnete-1269-1269",
+   "name": "Peregrinus's Epistola de magnete (1269)",
+   "aliases": [],
+   "year": 1269,
+   "domain": "magnetism",
+   "type": "discovery",
+   "definition": "Peregrinus's Epistola de magnete (1269): the first experimental treatise on magnetism - how to find a lodestone's two poles (shaping it into a ball and laying needles on it), like poles repelling and unlike attracting, a broken magnet becoming two complete magnets, and the pivoted compass.",
+   "bottleneck": "Before Peregrinus's letter, the lodestone's powers had no experimental method, because magnetism was a collection of marvels and recipes with no procedure for finding a stone's poles or testing its laws.",
+   "leap": "Peregrinus (1269) wrote the first experimental treatise on magnetism: shape a lodestone into a ball, lay needles on it to find its two poles; like poles repel, unlike attract; a broken magnet is two magnets; the pivoted compass - a complete method for interrogating a magnet.",
+   "prior_state": "Before 1269, the magnet literature was Pliny's legends and the compass's unexamined use.",
+   "status": "provisional",
+   "depth": 31,
+   "expanded": false,
+   "priority": 5.0,
+   "sources": [
+    {
+     "title": "William Gilbert - A Thousand People (the terrella experiment narrated: a lodestone ground into a ball, a needle on a tiny stand tipping freely, flat at the 'equator', dipping more toward the 'poles', upright at the pole; Norman's 1581 dip report; 'the author of De Magnete put the two things together'; Peregrinus's 1269 letter - poles found, a lodestone shaped into a ball to locate them - 'Gilbert had read the letter and mentions him in De Magnete')",
+     "url": "https://1000.rz.deno.net/en/people/william-gilbert/index.html"
+    }
+   ],
+   "verification": {
+    "outcome": "provisional",
+    "notes": "",
+    "at": "2026-12-04T06:44:12+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-04T06:43:52+00:00"
   }
  },
  "edges": [
@@ -142923,6 +142988,200 @@
     "counterfactual": "Remove Picard's observation and the phosphorus experiments have no object and no prompt: the MagLab's history states Hauksbee's electroluminescence interest 'was inspired by the work of Frenchman Jean Picard' and that on the news reaching London he set out to reproduce the mercurial glow. The phenomenon Hauksbee made reproducible is Picard's - mercury, a void, a jiggle, light - and the thirty years it slept (most barometers would not reproduce it; Picard's own lost the power) are exactly what make Hauksbee's pursuit a pursuit of THIS report rather than a free invention. (At exp-398 Picard was priced as mediated into Hauksbee's machine through this node; the direct dependence here is what that pricing presupposed.)",
     "mediator": null,
     "evidence": "National MagLab, Magnet Academy (the inspiration and the reproduction, in terms); Wikipedia, Gas-discharge lamp (Picard's observation and his own report quoted)."
+   }
+  },
+  {
+   "predecessor_id": "norman-s-discovery-of-magnetic-dip-1581-1581",
+   "successor_id": "gilbert-s-terrella-1600-1600",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "It made the parent's argument possible: dip as a public, measured phenomenon is the fact the model must match, and matching it is the terrella's entire claim - before Norman, the model's needle behaviour would have been evidence of nothing.",
+     "source": "William Gilbert - A Thousand People",
+     "falsification": "This pass dies if Gilbert's terrella argument is shown to rest on declination alone, without dip."
+    },
+    "Q2": {
+     "verdict": "partial",
+     "evidence": "It opened geomagnetic measurement as a space, beside this parent.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary on this record: the dip Gilbert reproduces is Norman's published dip (Hartmann's letter was unpublished and unmeasured - priced as mediated through Norman at this same expansion), and De Magnete's synthesis is documented.",
+     "source": "William Gilbert - A Thousand People; Knowledge Ark (the Hartmann-Norman sequence)",
+     "falsification": "This pass dies if Gilbert is shown to have measured London dip independently of Norman's publication."
+    },
+    "Q4": {
+     "verdict": "fail",
+     "evidence": "No cost collapse of its own.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "pass",
+     "evidence": "The dip needle made inclination a measurable angle with a number attached - the register the terrella's qualitative display answers to, and geomagnetism's first quantity.",
+     "source": "Knowledge Ark (Norman's careful study and publication); William Gilbert - A Thousand People (the 71-degree figure in substance)",
+     "falsification": "This pass dies if Norman's dip value is shown to be Hartmann's or another's measurement."
+    },
+    "Q6": {
+     "verdict": "partial",
+     "evidence": "Dip implied a directing power acting into the earth - a model-pressure Gilbert's magnet-earth answers.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q7": {
+     "verdict": "partial",
+     "evidence": "The dip needle became the standard geomagnetic instrument form.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "Measured dip reached navigation and chart-making, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "A published number invites checking - the terrella is itself the check.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced the level-needle assumption among compass-makers.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The explanandum-node of the model line: dip (1581) to terrella (1600) to the earth-magnet doctrine the graph's magnetic side descends from.",
+     "source": "William Gilbert - A Thousand People; the graph's structure",
+     "falsification": "This pass dies if the terrella's place in the line is re-documented."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "Dip never left geomagnetism.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 5.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T06:43:52+00:00",
+   "leap": {
+    "prior_state": "Before 1600, the earth's magnetism was a property of compasses and travellers' tales - declination and dip were mariners' numbers without a cause - and no model of the planet existed to be experimented with.",
+    "jump": "Gilbert (1600) made the terrella: a sphere of lodestone, a 'little earth', turned and probed with needles - flat at its equator, dipping more steeply toward its poles, upright at the pole itself - displaying the earth's magnetic powers in miniature and proving, by the match, that the earth itself is a great magnet.",
+    "date": 1600
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove Norman's dip and the terrella loses its proof: the model's needle lies flat at the equator, dips more toward the poles, stands upright at the pole - a display that argues 'the earth is a great magnet' only because real needles on the real earth do the same, and the measured, published fact of that behaviour is Norman's (dip at London, ~71 degrees, 1581). The Gilbert study's summary is the counterfactual in one line: 'The author of De Magnete put the two things together. The needle on the little Earth dips the way a compass needle dips on the real Earth.' Without the second thing, there is nothing to put together - the terrella is a curiosity, not a demonstration.",
+    "mediator": null,
+    "evidence": "William Gilbert - A Thousand People (Norman's report and Gilbert's synthesis, in terms)."
+   }
+  },
+  {
+   "predecessor_id": "peregrinus-s-epistola-de-magnete-1269-1269",
+   "successor_id": "gilbert-s-terrella-1600-1600",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "It made the parent's technique possible: a spherical lodestone interrogated with needles, its poles located on its surface - before Peregrinus there was no such procedure, and the terrella is unbuildable as an argument without it.",
+     "source": "William Gilbert - A Thousand People (Peregrinus's ball and pole-finding)",
+     "falsification": "This pass dies if an earlier spherical-lodestone method in the record Gilbert shared is produced."
+    },
+    "Q2": {
+     "verdict": "partial",
+     "evidence": "It opened experimental magnetism as a space, three centuries upstream.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary on this record: Gilbert's documented reading and mention, plus the procedural identity, close the counterfactual - no rival source for the ball-and-needles method exists in his world.",
+     "source": "William Gilbert - A Thousand People (the mention in De Magnete)",
+     "falsification": "This pass dies if Gilbert's terrella procedure is shown to derive from a different text."
+    },
+    "Q4": {
+     "verdict": "fail",
+     "evidence": "No cost collapse of its own.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "partial",
+     "evidence": "Pole-finding by needles is a register of a kind - the stone made to declare its own geography.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "partial",
+     "evidence": "The Epistola's laws (poles, like/unlike, the broken magnet) are the model's grammar, though the earth-conclusion is Gilbert's.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q7": {
+     "verdict": "pass",
+     "evidence": "Ball-and-needles is the interface: the form in which magnetic experiment was transmitted for three hundred years, and the terrella's literal construction.",
+     "source": "Knowledge Ark (the Epistola's contents and transmission)",
+     "falsification": "This pass dies if the ball-and-needles procedure is re-attributed."
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "The Epistola reached Roger Bacon's and the compass tradition's readers, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "A written method makes its trials repeatable by strangers - the letter's whole design.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced marvel-literature as magnetism's genre, slowly.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The floor of the magnetic line in this graph: Epistola to terrella to the sulphur globe (Guericke's modification of Gilbert) to the machine tradition.",
+     "source": "The graph's structure (exp-408); William Gilbert - A Thousand People",
+     "falsification": "This pass dies if the line is re-rooted below Peregrinus."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "Experimental method in magnetism never reverted to marvels.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 5.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T06:43:52+00:00",
+   "leap": {
+    "prior_state": "Before 1600, the earth's magnetism was a property of compasses and travellers' tales - declination and dip were mariners' numbers without a cause - and no model of the planet existed to be experimented with.",
+    "jump": "Gilbert (1600) made the terrella: a sphere of lodestone, a 'little earth', turned and probed with needles - flat at its equator, dipping more steeply toward its poles, upright at the pole itself - displaying the earth's magnetic powers in miniature and proving, by the match, that the earth itself is a great magnet.",
+    "date": 1600
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove the Epistola and the terrella loses its technique and its textual warrant: Peregrinus 'described shaping a lodestone into a ball to locate the poles', Gilbert 'had read the letter and mentions him in De Magnete', and the terrella's procedure - grind a ball, move needles over it, read the poles and the dip from their behaviour - is the Epistola's procedure with the ball reinterpreted as an earth. The reinterpretation is Gilbert's genius, but genius works on a received method here, and the receipt is documented in the receiving book itself.",
+    "mediator": null,
+    "evidence": "William Gilbert - A Thousand People (the ball-shaping, the reading, the mention in De Magnete); Knowledge Ark (the Epistola as the first experimental magnetism)."
    }
   }
  ],
@@ -551472,6 +551731,121 @@
        "The Royal Society's experimental programme under Newton (1703)"
       ],
       "matched_node_id": "the-royal-society-s-experimental-programme-under-newton-1703-1703",
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "gilbert-s-terrella-1600-1600": {
+   "raw_candidates": [
+    {
+     "name": "Peregrinus's Epistola de magnete (1269)",
+     "year": 1269,
+     "domain": "magnetism",
+     "lens": "L1",
+     "type": "discovery",
+     "definition": "Peregrinus's Epistola de magnete (1269): the first experimental treatise on magnetism - how to find a lodestone's two poles (shaping it into a ball and laying needles on it), like poles repelling and unlike attracting, a broken magnet becoming two complete magnets, and the pivoted compass.",
+     "causal_claim": "The terrella's documented source: Peregrinus 'described shaping a lodestone into a ball to locate the poles', and 'Gilbert had read the letter and mentions him in De Magnete'. Gilbert's step - the ball read as a little EARTH, its needle behaviour mapped to the planet's - is taken on Peregrinus's spherical lodestone and his pole-finding needle work. Remove the Epistola and the terrella's technique (grind a ball, find its poles with needles) has no documented origin; Gilbert's own text names the debt.",
+     "source_title": "William Gilbert - A Thousand People (the terrella experiment narrated: a lodestone ground into a ball, a needle on a tiny stand tipping freely, flat at the 'equator', dipping more toward the 'poles', upright at the pole; Norman's 1581 dip report; 'the author of De Magnete put the two things together'; Peregrinus's 1269 letter - poles found, a lodestone shaped into a ball to locate them - 'Gilbert had read the letter and mentions him in De Magnete')",
+     "source_url": "https://1000.rz.deno.net/en/people/william-gilbert/index.html"
+    },
+    {
+     "name": "Norman's discovery of magnetic dip (1581)",
+     "year": 1581,
+     "domain": "magnetism",
+     "lens": "L1",
+     "type": "discovery",
+     "definition": "Norman's discovery of magnetic dip (1581): Robert Norman's The Newe Attractive reported that a magnetised needle free to swing vertically does not stay level - in London its north end dips some 71 degrees below the horizontal - a new, measured property of the earth's magnetism with an instrument (the dip needle) built to read it.",
+     "causal_claim": "The terrella's signature explanandum: 'The author of De Magnete put the two things together. The needle on the little Earth dips the way a compass needle dips on the real Earth. So, he concluded, the Earth itself is a giant magnet.' The terrella exists, as an argument, to reproduce Norman's dip (and declination) on a model and thereby locate their cause in the earth itself. Remove Norman's measured dip and the terrella's central demonstration has nothing to explain - it is a ball with needles, not a proof.",
+     "source_title": "William Gilbert - A Thousand People (the terrella experiment narrated: a lodestone ground into a ball, a needle on a tiny stand tipping freely, flat at the 'equator', dipping more toward the 'poles', upright at the pole; Norman's 1581 dip report; 'the author of De Magnete put the two things together'; Peregrinus's 1269 letter - poles found, a lodestone shaped into a ball to locate them - 'Gilbert had read the letter and mentions him in De Magnete')",
+     "source_url": "https://1000.rz.deno.net/en/people/william-gilbert/index.html"
+    },
+    {
+     "name": "Hartmann's observation of magnetic dip (1544)",
+     "year": 1544,
+     "domain": "magnetism",
+     "lens": "L17",
+     "type": "discovery",
+     "definition": "Hartmann's observation of magnetic dip (1544): Georg Hartmann's letter reporting that a magnetised needle free to tilt does not lie level but dips downward - the first description of inclination, unpublished in his lifetime and without an instrument or a measure attached.",
+     "causal_claim": "Filed as the dip line's anticipation, with its routing stated: Hartmann's letter observation reached the published record through Norman, who studied dip carefully, built the dip needle and published the measured phenomenon in 1581 - the form in which Gilbert took it up. The mediation (through Norman's discovery) is stated for the gate.",
+     "source_title": "Knowledge Ark, History of the Magnetic Compass (Peregrinus's Epistola de magnete, 1269: 'the earliest surviving work in Europe devoted to magnetism based on experiments' - finding a lodestone's two poles, like poles repelling, the broken magnet becoming two; Hartmann in 1544 describing a needle's downward dip in a letter; Norman studying dip carefully and publishing in The Newe Attractive, 1581; Gilbert's terrella of 1600 showing a needle over it behaving 'just as needles do across the real world')",
+     "source_url": "https://www.amhsiterevival.com/knowledge-ark/compass/"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "peregrinus-s-epistola-de-magnete-1269-1269",
+      "candidate": {
+       "name": "Peregrinus's Epistola de magnete (1269)",
+       "year": 1269,
+       "domain": "magnetism",
+       "lens": "L1",
+       "type": "discovery",
+       "definition": "Peregrinus's Epistola de magnete (1269): the first experimental treatise on magnetism - how to find a lodestone's two poles (shaping it into a ball and laying needles on it), like poles repelling and unlike attracting, a broken magnet becoming two complete magnets, and the pivoted compass.",
+       "causal_claim": "The terrella's documented source: Peregrinus 'described shaping a lodestone into a ball to locate the poles', and 'Gilbert had read the letter and mentions him in De Magnete'. Gilbert's step - the ball read as a little EARTH, its needle behaviour mapped to the planet's - is taken on Peregrinus's spherical lodestone and his pole-finding needle work. Remove the Epistola and the terrella's technique (grind a ball, find its poles with needles) has no documented origin; Gilbert's own text names the debt.",
+       "source_title": "William Gilbert - A Thousand People (the terrella experiment narrated: a lodestone ground into a ball, a needle on a tiny stand tipping freely, flat at the 'equator', dipping more toward the 'poles', upright at the pole; Norman's 1581 dip report; 'the author of De Magnete put the two things together'; Peregrinus's 1269 letter - poles found, a lodestone shaped into a ball to locate them - 'Gilbert had read the letter and mentions him in De Magnete')",
+       "source_url": "https://1000.rz.deno.net/en/people/william-gilbert/index.html"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Peregrinus's Epistola de magnete (1269)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "norman-s-discovery-of-magnetic-dip-1581-1581",
+      "candidate": {
+       "name": "Norman's discovery of magnetic dip (1581)",
+       "year": 1581,
+       "domain": "magnetism",
+       "lens": "L1",
+       "type": "discovery",
+       "definition": "Norman's discovery of magnetic dip (1581): Robert Norman's The Newe Attractive reported that a magnetised needle free to swing vertically does not stay level - in London its north end dips some 71 degrees below the horizontal - a new, measured property of the earth's magnetism with an instrument (the dip needle) built to read it.",
+       "causal_claim": "The terrella's signature explanandum: 'The author of De Magnete put the two things together. The needle on the little Earth dips the way a compass needle dips on the real Earth. So, he concluded, the Earth itself is a giant magnet.' The terrella exists, as an argument, to reproduce Norman's dip (and declination) on a model and thereby locate their cause in the earth itself. Remove Norman's measured dip and the terrella's central demonstration has nothing to explain - it is a ball with needles, not a proof.",
+       "source_title": "William Gilbert - A Thousand People (the terrella experiment narrated: a lodestone ground into a ball, a needle on a tiny stand tipping freely, flat at the 'equator', dipping more toward the 'poles', upright at the pole; Norman's 1581 dip report; 'the author of De Magnete put the two things together'; Peregrinus's 1269 letter - poles found, a lodestone shaped into a ball to locate them - 'Gilbert had read the letter and mentions him in De Magnete')",
+       "source_url": "https://1000.rz.deno.net/en/people/william-gilbert/index.html"
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "Norman's discovery of magnetic dip (1581)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "hartmann-s-observation-of-magnetic-dip-1544-1544",
+      "candidate": {
+       "name": "Hartmann's observation of magnetic dip (1544)",
+       "year": 1544,
+       "domain": "magnetism",
+       "lens": "L17",
+       "type": "discovery",
+       "definition": "Hartmann's observation of magnetic dip (1544): Georg Hartmann's letter reporting that a magnetised needle free to tilt does not lie level but dips downward - the first description of inclination, unpublished in his lifetime and without an instrument or a measure attached.",
+       "causal_claim": "Filed as the dip line's anticipation, with its routing stated: Hartmann's letter observation reached the published record through Norman, who studied dip carefully, built the dip needle and published the measured phenomenon in 1581 - the form in which Gilbert took it up. The mediation (through Norman's discovery) is stated for the gate.",
+       "source_title": "Knowledge Ark, History of the Magnetic Compass (Peregrinus's Epistola de magnete, 1269: 'the earliest surviving work in Europe devoted to magnetism based on experiments' - finding a lodestone's two poles, like poles repelling, the broken magnet becoming two; Hartmann in 1544 describing a needle's downward dip in a letter; Norman studying dip carefully and publishing in The Newe Attractive, 1581; Gilbert's terrella of 1600 showing a needle over it behaving 'just as needles do across the real world')",
+       "source_url": "https://www.amhsiterevival.com/knowledge-ark/compass/"
+      },
+      "members": [
+       2
+      ],
+      "member_names": [
+       "Hartmann's observation of magnetic dip (1544)"
+      ],
+      "matched_node_id": null,
       "pending_judge": false
      }
     ],
