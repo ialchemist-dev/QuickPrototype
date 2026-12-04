@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T10:25:44+00:00",
-  "expansions_done": 515,
-  "raw_candidates_seen": 11943,
+  "updated_at": "2026-12-04T10:27:20+00:00",
+  "expansions_done": 516,
+  "raw_candidates_seen": 11944,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -51102,6 +51102,12 @@
     "name": "The Stella Atari 2600 emulator (1996)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T10:25:44+00:00"
+   },
+   {
+    "parent_id": "bookscorpus-2015",
+    "name": "Smashwords self-publishing platform and its free ebook catalogue (2008)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T10:27:20+00:00"
    }
   ]
  },
@@ -51634,7 +51640,7 @@
    "prior_state": "Sentence-shuffled news/web corpora such as One Billion Word, lacking long-range narrative structure.",
    "status": "provisional",
    "depth": 4,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.0,
    "sources": [
     {
@@ -570290,6 +570296,55 @@
       ],
       "member_names": [
        "The Stella Atari 2600 emulator (1996)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "bookscorpus-2015": {
+   "raw_candidates": [
+    {
+     "name": "Smashwords self-publishing platform and its free ebook catalogue (2008)",
+     "year": 2008,
+     "domain": "publishing",
+     "lens": "L19",
+     "type": "platform",
+     "definition": "Smashwords (2008- ): the self-publishing platform whose catalogue of free, complete ebooks - largely unpublished genre fiction - is the corpus's source mass.",
+     "causal_claim": "The source mass, priced on its merits: the corpus is an extraction of the catalogue under simple filters - its scale, completeness and narrative character are the platform's properties, and no other 2015 source offered 11,000 free complete books for the taking. Against a pass, the quarry pricing (exp-515): a source determines what a corpus CAN contain, not the corpus's design (the selection criteria, the sentence segmentation, the release as a research dataset are Zhu et al.'s). The quarry again: partial.",
+     "source_title": "The corpus's documented source: Zhu et al. (ICCV 2015, the visual-book paper that released the corpus) collected the 11,038 books from Smashwords, the self-publishing platform whose catalogue of free ebooks - unpublished, genre fiction in large part - could be harvested whole; the corpus's defining properties (complete books, long contiguous narrative, free availability) are the platform's catalogue properties, the dataset being a bulk extraction of it under length and freeness filters",
+     "source_url": "https://arxiv.org/abs/1506.06724"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "smashwords-self-publishing-platform-and-its-free-ebook-catal-2008",
+      "candidate": {
+       "name": "Smashwords self-publishing platform and its free ebook catalogue (2008)",
+       "year": 2008,
+       "domain": "publishing",
+       "lens": "L19",
+       "type": "platform",
+       "definition": "Smashwords (2008- ): the self-publishing platform whose catalogue of free, complete ebooks - largely unpublished genre fiction - is the corpus's source mass.",
+       "causal_claim": "The source mass, priced on its merits: the corpus is an extraction of the catalogue under simple filters - its scale, completeness and narrative character are the platform's properties, and no other 2015 source offered 11,000 free complete books for the taking. Against a pass, the quarry pricing (exp-515): a source determines what a corpus CAN contain, not the corpus's design (the selection criteria, the sentence segmentation, the release as a research dataset are Zhu et al.'s). The quarry again: partial.",
+       "source_title": "The corpus's documented source: Zhu et al. (ICCV 2015, the visual-book paper that released the corpus) collected the 11,038 books from Smashwords, the self-publishing platform whose catalogue of free ebooks - unpublished, genre fiction in large part - could be harvested whole; the corpus's defining properties (complete books, long contiguous narrative, free availability) are the platform's catalogue properties, the dataset being a bulk extraction of it under length and freeness filters",
+       "source_url": "https://arxiv.org/abs/1506.06724"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Smashwords self-publishing platform and its free ebook catalogue (2008)"
       ],
       "matched_node_id": null,
       "pending_judge": false
