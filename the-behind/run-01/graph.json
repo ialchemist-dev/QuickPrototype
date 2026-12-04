@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T10:36:09+00:00",
-  "expansions_done": 520,
-  "raw_candidates_seen": 11948,
+  "updated_at": "2026-12-04T10:37:57+00:00",
+  "expansions_done": 521,
+  "raw_candidates_seen": 11949,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -51132,6 +51132,12 @@
     "name": "The LCP formulation of rigid-body contact (Stewart & Trinkle, 1996)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T10:36:09+00:00"
+   },
+   {
+    "parent_id": "deleted-interpolation-jelinek-mercer-1980",
+    "name": "Good-Turing estimation (Good, 1953)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T10:37:57+00:00"
    }
   ]
  },
@@ -53821,7 +53827,7 @@
    "prior_state": "Single-order maximum-likelihood n-gram estimates with ad-hoc smoothing.",
    "status": "provisional",
    "depth": 5,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.0,
    "sources": [
     {
@@ -154749,6 +154755,18 @@
     "cosine": 0.6793
    },
    "reason": "The candidate is Torricelli's Opera geometrica (1644) itself, filed under a descriptive framing name for identity completeness; same book, same year, same author as the existing node - the vacuum channel is priced separately via the barometric-vacuum candidate."
+  },
+  {
+   "at": "2026-12-04T10:37:35+00:00",
+   "from_id": "cand:Good-Turing estimation (Good, 1953)",
+   "into_id": "good-turing-frequency-estimation-good-1953-1953",
+   "signals": [
+    "judge"
+   ],
+   "scores": {
+    "cosine": 0.3243
+   },
+   "reason": "The scouted candidate 'Good-Turing estimation (Good, 1953)' is the same work as the live node 'Good-Turing frequency estimation (Good, 1953)' (Good, Biometrika 40(3-4), 1953; the estimator Turing devised, published by Good) - already in the graph from the Katz backoff line. Judged SAME so the candidate evaluates as a LINK to the existing node; creating a second node would duplicate it (the exp-323 failure mode)."
   }
  ],
  "expansions": {
@@ -570576,6 +570594,117 @@
     "prefiltered": []
    },
    "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "deleted-interpolation-jelinek-mercer-1980": {
+   "raw_candidates": [
+    {
+     "name": "Good-Turing estimation (Good, 1953)",
+     "year": 1953,
+     "domain": "statistics",
+     "lens": "L4",
+     "type": "method",
+     "definition": "Good-Turing estimation (1953): the principled pricing of unseen events from singleton counts - the founding quantitative answer to the zero-frequency problem in frequency estimation.",
+     "causal_claim": "The problem's founder, priced on its merits: deleted interpolation exists because maximum-likelihood counts assign zero to the unseen - the problem Good-Turing first made quantitative and answerable; the channel is the shared problem across the statistics-to-speech-engineering distance. Against a pass, the exp-483/521 problem pricing: Jelinek & Mercer's mechanism (multi-order blending, held-out weights) shares no machinery with Good's estimator - the problem is inherited, the solution concept is new. The problem's founder: partial.",
+     "source_title": "The smoothing problem's founding answer: I. J. Good's 1953 paper (Biometrika, 'The population frequencies of species and the estimation of population parameters'), working from Turing's wartime frequency work - the Good-Turing estimator, which prices the probability of unseen events from the count of things seen once; it made 'what do we assign to what never occurred' a quantitative question with a principled answer, the question every smoothing method since, deleted interpolation included, is an answer to - though Jelinek & Mercer's answer (blend orders, fit the weights on held-out data) shares no machinery with Good's estimator",
+     "source_url": "https://academic.oup.com/biomet/article-abstract/40/3-4/237"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "good-turing-estimation-good-1953-1953",
+      "candidate": {
+       "name": "Good-Turing estimation (Good, 1953)",
+       "year": 1953,
+       "domain": "statistics",
+       "lens": "L4",
+       "type": "method",
+       "definition": "Good-Turing estimation (1953): the principled pricing of unseen events from singleton counts - the founding quantitative answer to the zero-frequency problem in frequency estimation.",
+       "causal_claim": "The problem's founder, priced on its merits: deleted interpolation exists because maximum-likelihood counts assign zero to the unseen - the problem Good-Turing first made quantitative and answerable; the channel is the shared problem across the statistics-to-speech-engineering distance. Against a pass, the exp-483/521 problem pricing: Jelinek & Mercer's mechanism (multi-order blending, held-out weights) shares no machinery with Good's estimator - the problem is inherited, the solution concept is new. The problem's founder: partial.",
+       "source_title": "The smoothing problem's founding answer: I. J. Good's 1953 paper (Biometrika, 'The population frequencies of species and the estimation of population parameters'), working from Turing's wartime frequency work - the Good-Turing estimator, which prices the probability of unseen events from the count of things seen once; it made 'what do we assign to what never occurred' a quantitative question with a principled answer, the question every smoothing method since, deleted interpolation included, is an answer to - though Jelinek & Mercer's answer (blend orders, fit the weights on held-out data) shares no machinery with Good's estimator",
+       "source_url": "https://academic.oup.com/biomet/article-abstract/40/3-4/237"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Good-Turing estimation (Good, 1953)"
+      ],
+      "matched_node_id": "good-turing-frequency-estimation-good-1953-1953",
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [
+     {
+      "pair_id": "cand-node:0:good-turing-frequency-estimation-good-1953-1953",
+      "kind": "cand-node",
+      "a": {
+       "cand_index": 0,
+       "card": {
+        "name": "Good-Turing estimation (Good, 1953)",
+        "aliases": [],
+        "year": 1953,
+        "domain": "statistics",
+        "type": "method",
+        "definition": "Good-Turing estimation (1953): the principled pricing of unseen events from singleton counts - the founding quantitative answer to the zero-frequency problem in frequency estimation.",
+        "wikidata": null
+       }
+      },
+      "b": {
+       "node_id": "good-turing-frequency-estimation-good-1953-1953",
+       "card": {
+        "name": "Good-Turing frequency estimation (Good, 1953)",
+        "aliases": [],
+        "year": 1953,
+        "domain": "statistics",
+        "type": "method",
+        "definition": "I. J. Good, 'The population frequencies of species and the estimation of population parameters', Biometrika 40(3-4), 1953: the estimator Turing devised (published by Good) - an event seen r times in N samples gets adjusted count r* = (r+1)n_{r+1}/n_r, so unseen events collectively hold mass n_1/N. Katz's reference [1]; his paper's mechanism sentence states the reduction 'is achieved by replacing maximum likelihood estimates for m-grams having low counts with renormalized Turing's estimates [1]', defines P_T and discounting from the formula, and derives the unseen mass from it. The deferred hearing assigned at session 55 is THIS filing.",
+        "wikidata": null
+       }
+      },
+      "similarity": 0.3243,
+      "note": "gray-zone band 0.80-0.92; adjudicate SAME / DIFFERENT / SUBTYPE"
+     }
+    ],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [
+    {
+     "pair_id": "cand-node:0:good-turing-frequency-estimation-good-1953-1953",
+     "kind": "cand-node",
+     "a": {
+      "cand_index": 0,
+      "card": {
+       "name": "Good-Turing estimation (Good, 1953)",
+       "aliases": [],
+       "year": 1953,
+       "domain": "statistics",
+       "type": "method",
+       "definition": "Good-Turing estimation (1953): the principled pricing of unseen events from singleton counts - the founding quantitative answer to the zero-frequency problem in frequency estimation.",
+       "wikidata": null
+      }
+     },
+     "b": {
+      "node_id": "good-turing-frequency-estimation-good-1953-1953",
+      "card": {
+       "name": "Good-Turing frequency estimation (Good, 1953)",
+       "aliases": [],
+       "year": 1953,
+       "domain": "statistics",
+       "type": "method",
+       "definition": "I. J. Good, 'The population frequencies of species and the estimation of population parameters', Biometrika 40(3-4), 1953: the estimator Turing devised (published by Good) - an event seen r times in N samples gets adjusted count r* = (r+1)n_{r+1}/n_r, so unseen events collectively hold mass n_1/N. Katz's reference [1]; his paper's mechanism sentence states the reduction 'is achieved by replacing maximum likelihood estimates for m-grams having low counts with renormalized Turing's estimates [1]', defines P_T and discounting from the formula, and derives the unseen mass from it. The deferred hearing assigned at session 55 is THIS filing.",
+       "wikidata": null
+      }
+     },
+     "similarity": 0.3243,
+     "note": "gray-zone band 0.80-0.92; adjudicate SAME / DIFFERENT / SUBTYPE"
+    }
+   ],
    "judgments_applied": true,
    "stage": "evaluated"
   }
