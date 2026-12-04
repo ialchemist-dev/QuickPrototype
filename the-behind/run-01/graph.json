@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T14:29:16+00:00",
-  "expansions_done": 638,
-  "raw_candidates_seen": 12067,
+  "updated_at": "2026-12-04T14:31:01+00:00",
+  "expansions_done": 639,
+  "raw_candidates_seen": 12068,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -51786,6 +51786,12 @@
     "name": "Tunnicliffe's generic coding proposal (1967)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T14:29:16+00:00"
+   },
+   {
+    "parent_id": "multics-i-o-stream-redirection-mechanism-iocall-attach-1965-1965",
+    "name": "OS/360 job control DD assignment (1964)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T14:31:01+00:00"
    }
   ]
  },
@@ -59455,7 +59461,7 @@
    "prior_state": "Programs opened their own files by name; a user could not redirect a command's terminal output to a file without modifying the program.",
    "status": "provisional",
    "depth": 7,
-   "expanded": false,
+   "expanded": true,
    "priority": 3.0,
    "sources": [
     {
@@ -578362,6 +578368,55 @@
       ],
       "member_names": [
        "Tunnicliffe's generic coding proposal (1967)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "multics-i-o-stream-redirection-mechanism-iocall-attach-1965-1965": {
+   "raw_candidates": [
+    {
+     "name": "OS/360 job control DD assignment (1964)",
+     "year": 1964,
+     "domain": "operating systems",
+     "lens": "L5",
+     "type": "mechanism",
+     "definition": "OS/360's DD statements (1964): a program's data sets assigned from outside, by name, in the job stream - external stream assignment in batch form, before Multics's dynamic attach.",
+     "causal_claim": "The concept's prior embodiment, priced on its merits: the external-assignment idea - the program names streams, someone else decides what they connect to - is OS/360's DD mechanism, in production a year earlier. Against a pass, the concept-priority pricing (exp-544/576): Multics's mechanism differs in kind of use - streams as named objects, attached and reattached dynamically by the user at the console, mid-session - where the DD assignment is static, batch-submitted and installation-mediated; the embodiment supplies the concept, the parent supplies the interactive mechanism. Partial. The graph was READ directly this expansion: no JCL node exists.",
+     "source_title": "The concept's prior embodiment: OS/360 job control language DD statements (1964) - a job's steps name their data sets by DD names in the submitted job stream, and the installation assigns actual files and devices to those names from outside the program - external assignment of a program's streams in batch form, a year before Multics makes streams named objects a user attaches dynamically, from the console, at run time",
+     "source_url": "https://www.ibm.com/docs/en/zos/2.5.0?topic=statement-dd"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "os-360-job-control-dd-assignment-1964-1964",
+      "candidate": {
+       "name": "OS/360 job control DD assignment (1964)",
+       "year": 1964,
+       "domain": "operating systems",
+       "lens": "L5",
+       "type": "mechanism",
+       "definition": "OS/360's DD statements (1964): a program's data sets assigned from outside, by name, in the job stream - external stream assignment in batch form, before Multics's dynamic attach.",
+       "causal_claim": "The concept's prior embodiment, priced on its merits: the external-assignment idea - the program names streams, someone else decides what they connect to - is OS/360's DD mechanism, in production a year earlier. Against a pass, the concept-priority pricing (exp-544/576): Multics's mechanism differs in kind of use - streams as named objects, attached and reattached dynamically by the user at the console, mid-session - where the DD assignment is static, batch-submitted and installation-mediated; the embodiment supplies the concept, the parent supplies the interactive mechanism. Partial. The graph was READ directly this expansion: no JCL node exists.",
+       "source_title": "The concept's prior embodiment: OS/360 job control language DD statements (1964) - a job's steps name their data sets by DD names in the submitted job stream, and the installation assigns actual files and devices to those names from outside the program - external assignment of a program's streams in batch form, a year before Multics makes streams named objects a user attaches dynamically, from the console, at run time",
+       "source_url": "https://www.ibm.com/docs/en/zos/2.5.0?topic=statement-dd"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "OS/360 job control DD assignment (1964)"
       ],
       "matched_node_id": null,
       "pending_judge": false
