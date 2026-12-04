@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T15:13:24+00:00",
-  "expansions_done": 660,
-  "raw_candidates_seen": 12089,
+  "updated_at": "2026-12-04T15:15:15+00:00",
+  "expansions_done": 661,
+  "raw_candidates_seen": 12090,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -51918,6 +51918,12 @@
     "name": "BERT (Devlin et al., 2018)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T15:13:24+00:00"
+   },
+   {
+    "parent_id": "program-induction-by-rationale-generation-ling-et-al-2017-2017",
+    "name": "Roy & Roth, Solving General Arithmetic Word Problems (2015)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T15:15:15+00:00"
    }
   ]
  },
@@ -60797,7 +60803,7 @@
    "prior_state": "Equation-template solvers and expression-only datasets (Kushman et al., 2014; Roy & Roth, 2015; Dolphin18K).",
    "status": "provisional",
    "depth": 3,
-   "expanded": false,
+   "expanded": true,
    "priority": 2.0,
    "sources": [],
    "verification": {
@@ -579594,6 +579600,55 @@
        "BERT (Devlin et al., 2018)"
       ],
       "matched_node_id": "bert-devlin-et-al-2018-2018",
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "program-induction-by-rationale-generation-ling-et-al-2017-2017": {
+   "raw_candidates": [
+    {
+     "name": "Roy & Roth, Solving General Arithmetic Word Problems (2015)",
+     "year": 2015,
+     "domain": "natural language processing",
+     "lens": "L2",
+     "type": "method",
+     "definition": "Roy & Roth (2015): the expression-tree word-problem solver programme - the task framing Ling et al. extend with rationale generation.",
+     "causal_claim": "The programme extended, priced on its merits: named in the parent's own prior_state - the task (problems to expressions, quantities to operations) is the 2015 programme's framing, and Ling et al. build on it entire. Against a pass, the extension pricing (exp-519/548): the parent's identity is what it adds - the rationale corpus and generation - which the framed task does not contain; framing a task is priced below the capability built on the frame throughout this run. Partial. Consistent with exp-597, where the same work was priced partial facing Roy & Roth 2017 (there as the authors' own apparatus). The graph was READ directly this expansion: no Roy & Roth 2015 node exists.",
+     "source_title": "The programme extended: Roy & Roth, Solving General Arithmetic Word Problems (EMNLP 2015) - the expression-tree solver programme (unit dependency graphs, operation inference over quantities) that defined the modern word-problem task Ling et al. take up: the parent's own prior_state names Roy & Roth 2015 among the expression-only solvers it supersedes - Ling's contribution is the rationale corpus (AQuA-RAT) and generation training laid on the task the 2015 programme framed, the equations kept, the explanation added",
+     "source_url": "https://aclanthology.org/D15-1203/"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "roy-roth-solving-general-arithmetic-word-problems-2015-2015",
+      "candidate": {
+       "name": "Roy & Roth, Solving General Arithmetic Word Problems (2015)",
+       "year": 2015,
+       "domain": "natural language processing",
+       "lens": "L2",
+       "type": "method",
+       "definition": "Roy & Roth (2015): the expression-tree word-problem solver programme - the task framing Ling et al. extend with rationale generation.",
+       "causal_claim": "The programme extended, priced on its merits: named in the parent's own prior_state - the task (problems to expressions, quantities to operations) is the 2015 programme's framing, and Ling et al. build on it entire. Against a pass, the extension pricing (exp-519/548): the parent's identity is what it adds - the rationale corpus and generation - which the framed task does not contain; framing a task is priced below the capability built on the frame throughout this run. Partial. Consistent with exp-597, where the same work was priced partial facing Roy & Roth 2017 (there as the authors' own apparatus). The graph was READ directly this expansion: no Roy & Roth 2015 node exists.",
+       "source_title": "The programme extended: Roy & Roth, Solving General Arithmetic Word Problems (EMNLP 2015) - the expression-tree solver programme (unit dependency graphs, operation inference over quantities) that defined the modern word-problem task Ling et al. take up: the parent's own prior_state names Roy & Roth 2015 among the expression-only solvers it supersedes - Ling's contribution is the rationale corpus (AQuA-RAT) and generation training laid on the task the 2015 programme framed, the equations kept, the explanation added",
+       "source_url": "https://aclanthology.org/D15-1203/"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Roy & Roth, Solving General Arithmetic Word Problems (2015)"
+      ],
+      "matched_node_id": null,
       "pending_judge": false
      }
     ],
