@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T07:57:05+00:00",
-  "expansions_done": 437,
-  "raw_candidates_seen": 11827,
+  "updated_at": "2026-12-04T07:59:25+00:00",
+  "expansions_done": 438,
+  "raw_candidates_seen": 11829,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -54307,6 +54307,10 @@
     {
      "title": "Jacobs, Jordan & Barto, COINS TR 90-27 (March 1990), abstract (connectionists announcement, 28 Mar 1990); Jacobs, Jordan, Nowlan & Hinton, Adaptive Mixtures of Local Experts, Neural Computation 3 (1991) (the modular system as 'a modular version of a multilayer supervised network')",
      "url": "https://mailman.srv.cs.cmu.edu/pipermail/connectionists/1990-March/012312.html"
+    },
+    {
+     "title": "Bilmes, Asanovic, Chin & Demmel, Using PHiPAC to Speed Error Back-Propagation Learning, Proc. ICASSP 1997, pp. 4153-4156 (abstract: 'We introduce PHiPAC, a coding methodology for developing portable high-performance numerical libraries in ANSI C... We then describe the bunch-mode back-propagation algorithm and how it can use the PHiPAC derived matrix multiply routines. Using a set of plots, we investigate the tradeoffs between bunch size, convergence rate, and training speed using a standard speech recognition data set and show how use of the PHiPAC routines can lead to a significantly faster back-propagation learning algorithm')",
+     "url": "https://explore.openaire.eu/search/publication?articleId=doi_________::e1f6e4b8f634f7cf9aea1003d621d2d0"
     }
    ],
    "verification": {
@@ -65768,7 +65772,7 @@
    "prior_state": "Backpropagation was per-example stochastic updating; mainframe-class BLAS efficiency was unreachable for NN training.",
    "status": "provisional",
    "depth": 7,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.5,
    "sources": [
     {
@@ -69103,6 +69107,35 @@
    },
    "merged_into": null,
    "created_at": "2026-12-04T07:56:53+00:00"
+  },
+  "level-3-blas-and-the-gemm-standard-dongarra-et-al-1990-1990": {
+   "id": "level-3-blas-and-the-gemm-standard-dongarra-et-al-1990-1990",
+   "name": "Level-3 BLAS and the GEMM standard (Dongarra et al., 1990)",
+   "aliases": [],
+   "year": 1990,
+   "domain": "numerical computing",
+   "type": "method",
+   "definition": "The Level-3 BLAS (Dongarra, Croz, Duff & Hammarling, 1990): the standardised set of matrix/matrix subprograms (GEMM at their head) whose O(n^3) work on O(n^2) data makes them the optimisable kernel of numerical computing - the operations vendor libraries and generators like PHiPAC target for near-peak performance.",
+   "bottleneck": "Before the level-3 BLAS, high-performance numerical code was written machine by machine, because matrix/matrix operations - the ones with enough arithmetic per datum to hide memory latency - had no standard interface a portable library could be tuned against.",
+   "leap": "Dongarra, Croz, Duff & Hammarling (1990) standardised the level-3 BLAS: matrix/matrix subprograms, GEMM at their head, specified so vendors and generators could deliver near-peak implementations against one interface - the kernel contract of numerical computing.",
+   "prior_state": "Before 1990, a fast matrix multiply was a place, not a program.",
+   "status": "verified",
+   "depth": 8,
+   "expanded": false,
+   "priority": 5.0,
+   "sources": [
+    {
+     "title": "Bilmes, Asanovic, Demmel, Lam & Chin, Optimizing Matrix Multiply using PHiPAC (LAPACK Working Note 111, 1996) ('BLAS3 operations have great potential for aggressive optimization... We report on a BLAS GEMM compatible multi-level cache-blocked matrix multiply generator which produces code that achieves performance in excess of 90% of peak'; the BLAS standard cited as [LHKK79, DCHH88, DCDH90] - the level-3 set being Dongarra, Croz, Duff & Hammarling 1990)",
+     "url": "https://library.eecs.utk.edu/files/ut-cs-96-326.pdf"
+    }
+   ],
+   "verification": {
+    "outcome": "verified",
+    "notes": "Filed from the PHiPAC paper (LAWN 111) and the ICASSP 1997 abstract.",
+    "at": "2026-12-04T07:59:25+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-04T07:59:13+00:00"
   }
  },
  "edges": [
@@ -147624,6 +147657,200 @@
     "counterfactual": "Remove D-squared and the 1943 paper loses both its question and its author: Bhattacharyya's divergence is Mahalanobis's question - the distance between two populations - re-asked at the level of the distributions themselves, freeing it from means, dispersions and normality; the parent node's own prior state states the before-picture in exactly these terms. And the channel is not inferential: Bhattacharyya joined Mahalanobis's Institute in 1939 at his invitation and taught in the department Mahalanobis headed - the divergence was written inside the D-squared research programme, by a member of it, as its generalisation. Question, programme and succession all descend directly.",
     "mediator": null,
     "evidence": "Bhattacharyya biography (the 1939 ISI joining at Mahalanobis's invitation; the department under Mahalanobis); the parent node's prior_state (the D-squared before-picture in terms)."
+   }
+  },
+  {
+   "predecessor_id": "level-3-blas-and-the-gemm-standard-dongarra-et-al-1990-1990",
+   "successor_id": "bunch-mode-training-bilmes-et-al-1997-1997",
+   "verdicts": {
+    "Q1": {
+     "verdict": "partial",
+     "evidence": "The standard made near-peak matrix multiply exist as a portable commodity - the commodity bunch mode spends.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked the whole practice of building computation as GEMM-shaped work - the space bunch mode brings neural training into, and the space all later batched/GPU training inhabits.",
+     "source": "Bilmes et al., Optimizing Matrix Multiply using PHiPAC (LAWN 111, 1996); Bilmes et al., Using PHiPAC to Speed Error Back-Propagation Learning (ICASSP 1997), abstract",
+     "falsification": "This pass dies if batched training is shown to have developed independently of the GEMM contract."
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary on this record: without standardised, tuned GEMM there is no speed to buy with the recast - the paper's speedups are measured through PHiPAC's BLAS-compatible routines specifically.",
+     "source": "Bilmes et al., Using PHiPAC to Speed Error Back-Propagation Learning (ICASSP 1997), abstract",
+     "falsification": "This pass dies if the bunch-mode speedups are shown to come from another kernel."
+    },
+    "Q4": {
+     "verdict": "pass",
+     "evidence": "The cost collapse is the paper's thesis: matrix/matrix form converts training from memory-bound matrix/vector steps to compute-bound GEMM at up to 90% of peak - an order-of-magnitude-class change in the cost of an epoch.",
+     "source": "Bilmes et al., Optimizing Matrix Multiply using PHiPAC (LAWN 111, 1996)",
+     "falsification": "This pass dies if the measured speedups are shown to be marginal."
+    },
+    "Q5": {
+     "verdict": "fail",
+     "evidence": "No register.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "partial",
+     "evidence": "Blocked, cache-resident matrix multiply is the shared computational model of the HPC culture the paper imports.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q7": {
+     "verdict": "pass",
+     "evidence": "The BLAS interface is literally an interface: bunch mode's implementation calls the standard's operations through PHiPAC's compatible routines - the contract is consumed as an API, not as an idea.",
+     "source": "Bilmes et al., Optimizing Matrix Multiply using PHiPAC (LAWN 111, 1996)",
+     "falsification": "This pass dies if the implementation is shown to use hand-rolled multiplies throughout."
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "The standard's reach was all of scientific computing, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "fail",
+     "evidence": "No loop effect.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced hand-tuned per-machine kernels as the default expectation.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The batched-training line runs the GEMM standard through bunch mode to Schwenk 2004 (this parent's child) and the entire minibatch era; this edge is its root link.",
+     "source": "The graph's structure (Schwenk 2004 as this parent's child).",
+     "falsification": "This pass dies if the line is re-rooted."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "GEMM never left numerical computing.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 5.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T07:59:13+00:00",
+   "leap": {
+    "prior_state": "Backpropagation was per-example stochastic updating; mainframe-class BLAS efficiency was unreachable for NN training.",
+    "jump": "Bunch mode training (Bilmes et al., 1997): propagating a bunch of training examples at once so training becomes matrix/matrix computation, with batched weight-update equations and the characterised convergence cost (more epochs to the same error as bunch size grows).",
+    "date": 1997
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove the level-3 standard and bunch mode's recast aims at nothing: the entire content of the 1997 paper is that backpropagation, reorganised into matrix/matrix form, can ride the tuned GEMM implementations the standard made portable - the authors' own PHiPAC work is a 'BLAS GEMM compatible' generator built to that contract, reaching 90% of peak, and the bunch-mode paper measures its speedups through those routines. The dependency is not ambient infrastructure: the paper's algorithm is shaped, equation by equation, to land on the standard's operations. A recast descends directly from the kernel contract it recasts onto.",
+    "mediator": null,
+    "evidence": "PHiPAC paper (BLAS3's optimisation potential; the GEMM-compatible generator; the BLAS citation chain to DCDH90); ICASSP abstract (bunch mode defined by its use of the PHiPAC matrix-multiply routines)."
+   }
+  },
+  {
+   "predecessor_id": "learning-representations-by-back-propagating-errors-rumelhar-1986",
+   "successor_id": "bunch-mode-training-bilmes-et-al-1997-1997",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "It made the trainable multilayer network exist - the object whose training bunch mode re-engineers; the batched update equations are RHW's equations with a bunch index.",
+     "source": "Bilmes et al., Using PHiPAC to Speed Error Back-Propagation Learning (ICASSP 1997), abstract",
+     "falsification": "This pass dies if bunch mode is shown to train by a non-backpropagation procedure."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked neural network research wholesale - the field whose training cost is the 1997 paper's problem.",
+     "source": "Bilmes et al., Using PHiPAC to Speed Error Back-Propagation Learning (ICASSP 1997), abstract",
+     "falsification": "This pass dies if the training-speed literature is shown to concern another algorithm."
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary on this record: bunch mode is defined as a mode OF backpropagation in its own paper's title and abstract.",
+     "source": "Bilmes et al., Using PHiPAC to Speed Error Back-Propagation Learning (ICASSP 1997), abstract",
+     "falsification": "This pass dies if the paper's algorithm is re-identified."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "Backpropagation cut the cost of training hidden layers from impossible to merely slow - the slowness the bunch then attacks.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "fail",
+     "evidence": "No register.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "Gradient-by-chain-rule is the shared model entire: bunching changes the linear algebra's shape, not the mathematics.",
+     "source": "Bilmes et al., Using PHiPAC to Speed Error Back-Propagation Learning (ICASSP 1997), abstract",
+     "falsification": "This pass dies if the bunch equations are shown to approximate different gradients."
+    },
+    "Q7": {
+     "verdict": "fail",
+     "evidence": "No interface.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "Backpropagation's reach was all of connectionism, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "A defined gradient made training behaviour analysable - including the bunch-size tradeoff itself.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced hand-designed features in its demonstrations.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The training line runs the delta rule through backpropagation to bunch mode and on to Schwenk's batched language-model training (this parent's child in the graph); this edge is a load-bearing link.",
+     "source": "The graph's structure (Schwenk 2004 as this parent's child; Widrow-Hoff as the RHW node's parent).",
+     "falsification": "This pass dies if the line is re-rooted."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "Backpropagation never left machine learning.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 4.5,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T07:59:13+00:00",
+   "leap": {
+    "prior_state": "Backpropagation was per-example stochastic updating; mainframe-class BLAS efficiency was unreachable for NN training.",
+    "jump": "Bunch mode training (Bilmes et al., 1997): propagating a bunch of training examples at once so training becomes matrix/matrix computation, with batched weight-update equations and the characterised convergence cost (more epochs to the same error as bunch size grows).",
+    "date": 1997
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove backpropagation and bunch mode has no referent: the ICASSP paper's title and abstract define its subject as 'the bunch-mode back-propagation algorithm' - the same gradients, the same weight updates, reorganised across a bunch of examples - and its measured tradeoff (epochs-to-convergence growing with bunch size) is a theorem-shaped fact about backpropagation's stochastic dynamics under batching. A variant procedure descends directly from the procedure it varies.",
+    "mediator": null,
+    "evidence": "ICASSP 1997 abstract (the bunch-mode back-propagation algorithm, in terms); the parent node's definition (reference [11] in Schwenk 2004 for the batched equations)."
    }
   }
  ],
@@ -559590,6 +559817,90 @@
       ],
       "member_names": [
        "Hellinger's integral and distance (1909)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "bunch-mode-training-bilmes-et-al-1997-1997": {
+   "raw_candidates": [
+    {
+     "name": "Learning representations by back-propagating errors (Rumelhart, Hinton & Williams, 1986)",
+     "year": 1986,
+     "domain": "machine learning",
+     "lens": "L1",
+     "type": "method",
+     "definition": "Backpropagation (Rumelhart, Hinton & Williams, 1986): the generalised delta rule - gradient descent on error through a multilayer network by the chain rule, in its canonical per-example (stochastic) presentation.",
+     "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. The parent's substrate entire: the ICASSP paper describes 'the bunch-mode back-propagation algorithm' - bunch mode is a re-organisation of RHW's training procedure (same gradients, same updates, batched across examples so the linear algebra becomes matrix/matrix), and its characterised cost (epochs grow with bunch size) is a fact about backpropagation's stochastic dynamics. Remove backpropagation and there is nothing to bunch.",
+     "source_title": "Bilmes, Asanovic, Chin & Demmel, Using PHiPAC to Speed Error Back-Propagation Learning, Proc. ICASSP 1997, pp. 4153-4156 (abstract: 'We introduce PHiPAC, a coding methodology for developing portable high-performance numerical libraries in ANSI C... We then describe the bunch-mode back-propagation algorithm and how it can use the PHiPAC derived matrix multiply routines. Using a set of plots, we investigate the tradeoffs between bunch size, convergence rate, and training speed using a standard speech recognition data set and show how use of the PHiPAC routines can lead to a significantly faster back-propagation learning algorithm')",
+     "source_url": "https://explore.openaire.eu/search/publication?articleId=doi_________::e1f6e4b8f634f7cf9aea1003d621d2d0",
+     "link_existing_id": "learning-representations-by-back-propagating-errors-rumelhar-1986"
+    },
+    {
+     "name": "Level-3 BLAS and the GEMM standard (Dongarra et al., 1990)",
+     "year": 1990,
+     "domain": "numerical computing",
+     "lens": "L2",
+     "type": "method",
+     "definition": "The Level-3 BLAS (Dongarra, Croz, Duff & Hammarling, 1990): the standardised set of matrix/matrix subprograms (GEMM at their head) whose O(n^3) work on O(n^2) data makes them the optimisable kernel of numerical computing - the operations vendor libraries and generators like PHiPAC target for near-peak performance.",
+     "causal_claim": "The parent's target: bunch mode exists to convert training into the operations the level-3 standard made fast - the PHiPAC paper (the bunch-mode authors' own companion work) opens on exactly this ('BLAS3 operations have great potential for aggressive optimization'; a 'BLAS GEMM compatible' generator reaching 90% of peak). Without a standard matrix/matrix kernel with tuned implementations, recasting backpropagation as matrix/matrix buys nothing. The evaluator prices whether the standardised kernel the recast aims at is a direct enabler, or infrastructure at one remove (with PHiPAC, the same group's 1996 generator, as its vehicle).",
+     "source_title": "Bilmes, Asanovic, Demmel, Lam & Chin, Optimizing Matrix Multiply using PHiPAC (LAPACK Working Note 111, 1996) ('BLAS3 operations have great potential for aggressive optimization... We report on a BLAS GEMM compatible multi-level cache-blocked matrix multiply generator which produces code that achieves performance in excess of 90% of peak'; the BLAS standard cited as [LHKK79, DCHH88, DCDH90] - the level-3 set being Dongarra, Croz, Duff & Hammarling 1990)",
+     "source_url": "https://library.eecs.utk.edu/files/ut-cs-96-326.pdf"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "learning-representations-by-back-propagating-errors-rumelhar-1986",
+      "candidate": {
+       "name": "Learning representations by back-propagating errors (Rumelhart, Hinton & Williams, 1986)",
+       "year": 1986,
+       "domain": "machine learning",
+       "lens": "L1",
+       "type": "method",
+       "definition": "Backpropagation (Rumelhart, Hinton & Williams, 1986): the generalised delta rule - gradient descent on error through a multilayer network by the chain rule, in its canonical per-example (stochastic) presentation.",
+       "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. The parent's substrate entire: the ICASSP paper describes 'the bunch-mode back-propagation algorithm' - bunch mode is a re-organisation of RHW's training procedure (same gradients, same updates, batched across examples so the linear algebra becomes matrix/matrix), and its characterised cost (epochs grow with bunch size) is a fact about backpropagation's stochastic dynamics. Remove backpropagation and there is nothing to bunch.",
+       "source_title": "Bilmes, Asanovic, Chin & Demmel, Using PHiPAC to Speed Error Back-Propagation Learning, Proc. ICASSP 1997, pp. 4153-4156 (abstract: 'We introduce PHiPAC, a coding methodology for developing portable high-performance numerical libraries in ANSI C... We then describe the bunch-mode back-propagation algorithm and how it can use the PHiPAC derived matrix multiply routines. Using a set of plots, we investigate the tradeoffs between bunch size, convergence rate, and training speed using a standard speech recognition data set and show how use of the PHiPAC routines can lead to a significantly faster back-propagation learning algorithm')",
+       "source_url": "https://explore.openaire.eu/search/publication?articleId=doi_________::e1f6e4b8f634f7cf9aea1003d621d2d0",
+       "link_existing_id": "learning-representations-by-back-propagating-errors-rumelhar-1986"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Learning representations by back-propagating errors (Rumelhart, Hinton & Williams, 1986)"
+      ],
+      "matched_node_id": "learning-representations-by-back-propagating-errors-rumelhar-1986",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "level-3-blas-and-the-gemm-standard-dongarra-et-al-1990-1990",
+      "candidate": {
+       "name": "Level-3 BLAS and the GEMM standard (Dongarra et al., 1990)",
+       "year": 1990,
+       "domain": "numerical computing",
+       "lens": "L2",
+       "type": "method",
+       "definition": "The Level-3 BLAS (Dongarra, Croz, Duff & Hammarling, 1990): the standardised set of matrix/matrix subprograms (GEMM at their head) whose O(n^3) work on O(n^2) data makes them the optimisable kernel of numerical computing - the operations vendor libraries and generators like PHiPAC target for near-peak performance.",
+       "causal_claim": "The parent's target: bunch mode exists to convert training into the operations the level-3 standard made fast - the PHiPAC paper (the bunch-mode authors' own companion work) opens on exactly this ('BLAS3 operations have great potential for aggressive optimization'; a 'BLAS GEMM compatible' generator reaching 90% of peak). Without a standard matrix/matrix kernel with tuned implementations, recasting backpropagation as matrix/matrix buys nothing. The evaluator prices whether the standardised kernel the recast aims at is a direct enabler, or infrastructure at one remove (with PHiPAC, the same group's 1996 generator, as its vehicle).",
+       "source_title": "Bilmes, Asanovic, Demmel, Lam & Chin, Optimizing Matrix Multiply using PHiPAC (LAPACK Working Note 111, 1996) ('BLAS3 operations have great potential for aggressive optimization... We report on a BLAS GEMM compatible multi-level cache-blocked matrix multiply generator which produces code that achieves performance in excess of 90% of peak'; the BLAS standard cited as [LHKK79, DCHH88, DCDH90] - the level-3 set being Dongarra, Croz, Duff & Hammarling 1990)",
+       "source_url": "https://library.eecs.utk.edu/files/ut-cs-96-326.pdf"
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "Level-3 BLAS and the GEMM standard (Dongarra et al., 1990)"
       ],
       "matched_node_id": null,
       "pending_judge": false
