@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T10:43:10+00:00",
-  "expansions_done": 524,
-  "raw_candidates_seen": 11952,
+  "updated_at": "2026-12-04T10:44:39+00:00",
+  "expansions_done": 525,
+  "raw_candidates_seen": 11953,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -51150,6 +51150,12 @@
     "name": "World Wide Web (Berners-Lee, 1991)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T10:43:10+00:00"
+   },
+   {
+    "parent_id": "language-modeling-for-speech-recognition-in-czech-mikolov-20-2007",
+    "name": "Neural probabilistic language model (Bengio et al.)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T10:44:39+00:00"
    }
   ]
  },
@@ -61037,7 +61043,7 @@
    "prior_state": "Czech ASR language modeling as adapted backoff n-grams only; NN LMs demonstrated for English and French.",
    "status": "provisional",
    "depth": 5,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.0,
    "sources": [
     {
@@ -570983,6 +570989,57 @@
        "World Wide Web (Berners-Lee, 1991)"
       ],
       "matched_node_id": "world-wide-web-berners-lee-1991-1991",
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "language-modeling-for-speech-recognition-in-czech-mikolov-20-2007": {
+   "raw_candidates": [
+    {
+     "name": "Neural probabilistic language model (Bengio et al.)",
+     "year": 2003,
+     "domain": "machine learning",
+     "lens": "L5",
+     "type": "model",
+     "definition": "Bengio et al.'s neural probabilistic language model (2003): word probability from learned distributed representations through a feedforward network - the method demonstrated on English and French that the Brno thesis transfers to Czech.",
+     "causal_claim": "The method's inventor, priced on its merits: the thesis is the method's transfer to a new language - the framework (representations + feedforward prediction) consumed whole, the thesis's own content being the two-stage projection design and the Czech results. Against a pass, the exp-519 import pricing: hosting a method in a new domain, even with an original adaptation design, is the import's engineering, not the method's development - Bengio's substance is neither revised nor generalised by being spoken Czech. The inventor: partial.",
+     "source_title": "The demonstrated method the thesis transfers: Bengio et al.'s neural probabilistic language model (2003) - distributed word representations learned jointly with a feedforward probability model - had been demonstrated for English and French (the parent's own prior_state says exactly this); Mikolov's thesis is the Brno group's transfer of that method to Czech, its own contribution the two-stage design (a bigram network's hidden layer supplying word projections to the n-gram network) and the perplexity results on an inflective language",
+     "source_url": "https://www.jmlr.org/papers/v3/bengio03a",
+     "link_existing_id": "neural-probabilistic-language-model-bengio-et-al-2003"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "neural-probabilistic-language-model-bengio-et-al-2003",
+      "candidate": {
+       "name": "Neural probabilistic language model (Bengio et al.)",
+       "year": 2003,
+       "domain": "machine learning",
+       "lens": "L5",
+       "type": "model",
+       "definition": "Bengio et al.'s neural probabilistic language model (2003): word probability from learned distributed representations through a feedforward network - the method demonstrated on English and French that the Brno thesis transfers to Czech.",
+       "causal_claim": "The method's inventor, priced on its merits: the thesis is the method's transfer to a new language - the framework (representations + feedforward prediction) consumed whole, the thesis's own content being the two-stage projection design and the Czech results. Against a pass, the exp-519 import pricing: hosting a method in a new domain, even with an original adaptation design, is the import's engineering, not the method's development - Bengio's substance is neither revised nor generalised by being spoken Czech. The inventor: partial.",
+       "source_title": "The demonstrated method the thesis transfers: Bengio et al.'s neural probabilistic language model (2003) - distributed word representations learned jointly with a feedforward probability model - had been demonstrated for English and French (the parent's own prior_state says exactly this); Mikolov's thesis is the Brno group's transfer of that method to Czech, its own contribution the two-stage design (a bigram network's hidden layer supplying word projections to the n-gram network) and the perplexity results on an inflective language",
+       "source_url": "https://www.jmlr.org/papers/v3/bengio03a",
+       "link_existing_id": "neural-probabilistic-language-model-bengio-et-al-2003"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Neural probabilistic language model (Bengio et al.)"
+      ],
+      "matched_node_id": "neural-probabilistic-language-model-bengio-et-al-2003",
       "pending_judge": false
      }
     ],
