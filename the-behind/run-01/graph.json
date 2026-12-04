@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T08:03:13+00:00",
-  "expansions_done": 440,
-  "raw_candidates_seen": 11833,
+  "updated_at": "2026-12-04T08:05:02+00:00",
+  "expansions_done": 441,
+  "raw_candidates_seen": 11835,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -50689,6 +50689,12 @@
     "name": "LINPACK (Dongarra et al., 1979)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T08:03:02+00:00"
+   },
+   {
+    "parent_id": "level-1-blas-lawson-hanson-kincaid-krogh-1979-1979",
+    "name": "EISPACK and the NATS portability project (1972)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T08:05:02+00:00"
    }
   ]
  },
@@ -69192,7 +69198,7 @@
    "prior_state": "Before 1979, a dot product was a loop in someone's program; after it, a named, tunable contract.",
    "status": "verified",
    "depth": 10,
-   "expanded": false,
+   "expanded": true,
    "priority": 5.5,
    "sources": [
     {
@@ -560338,6 +560344,81 @@
     "judge_queue": [],
     "auto_merges": [],
     "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "level-1-blas-lawson-hanson-kincaid-krogh-1979-1979": {
+   "raw_candidates": [
+    {
+     "name": "EISPACK and the NATS portability project (1972)",
+     "year": 1972,
+     "domain": "numerical computing",
+     "lens": "L1",
+     "type": "artifact",
+     "definition": "EISPACK (announced 1972; Guide 1974/1976): the NATS project's certified Fortran eigensystem package - Wilkinson's Algol algorithms converted, tested across IBM, CDC, Univac, Honeywell and PDP-10 machines, and distributed as one portable codebase - the demonstration that portable mathematical software was possible.",
+     "causal_claim": "Filed as the enabling demonstration in the BLAS authors' own retrospective: Lawson's history of the BLAS recounts NATS/EISPACK as the proof, a half-decade before, that 'carefully tested portable mathematical software' worked across machines - the premise the kernel standard generalises (portability by factoring the machine-dependent part into a small kernel set). The evaluator prices whether the demonstrated premise, from the project's own historian, is a direct parent of the standard that industrialised it, or its context.",
+     "source_title": "Charles L. Lawson, Background, Motivation, and a Retrospective View of the BLAS ('A project called NATS (National Activity for Testing Software) undertook during 1971-1972 to investigate the problems of achieving Fortran portability for mathematical software... NATS announced the availability of EISPACK in 1972... This project demonstrated the great utility of carefully tested portable mathematical software based on state of the art algorithmic research'; the BLAS authors' own setting: 'At the Jet Propulsion Laboratory (JPL), Richard Hanson, Fred Krogh, and Charles Lawson were in a numerical mathematics group that, among other tasks, developed and supported an in-house math library')",
+     "source_url": "https://history.siam.org/sup/Lawson_BLAS.pdf"
+    },
+    {
+     "name": "LINPACK (Dongarra, Bunch, Moler & Stewart, 1979)",
+     "year": 1979,
+     "domain": "numerical computing",
+     "lens": "L2",
+     "type": "artifact",
+     "definition": "LINPACK (1979): the portable dense linear algebra library developed 1976-1979 at Argonne and partner sites, written over the BLAS kernels as they were being designed - 'LINPACK was closely tied to BLAS' (Dongarra) - the kernel set's founding customer and co-designed twin.",
+     "causal_claim": "Filed knowing the year bound will likely refuse it (candidate and parent both 1979): the BLAS and LINPACK were one Argonne-centred design effort of 1976-79 - the kernels specified so the library could be written over them, the library's needs shaping the kernel set - and the honest record of that twinship belongs in this expansion's census whatever the bound does. Priced in the census as an OWED TWINSHIP if dropped, on the exp-422/428 pattern.",
+     "source_title": "Thomas Haigh, An Interview with Jack J. Dongarra (SIAM, 2004) ('From 1976 to 1979 he worked with Moler, Pete Stewart and Jim Bunch to produce LINPACK, a widely used collection of routines for linear algebra... LINPACK was closely tied to BLAS, the Basic Linear Algebra Subprograms'; Dongarra's career began in the ongoing EISPACK project at Argonne)",
+     "source_url": "http://history.siam.org/pdfs2/Dongarra_%20returned_SIAM_copy.pdf"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "eispack-and-the-nats-portability-project-1972-1972",
+      "candidate": {
+       "name": "EISPACK and the NATS portability project (1972)",
+       "year": 1972,
+       "domain": "numerical computing",
+       "lens": "L1",
+       "type": "artifact",
+       "definition": "EISPACK (announced 1972; Guide 1974/1976): the NATS project's certified Fortran eigensystem package - Wilkinson's Algol algorithms converted, tested across IBM, CDC, Univac, Honeywell and PDP-10 machines, and distributed as one portable codebase - the demonstration that portable mathematical software was possible.",
+       "causal_claim": "Filed as the enabling demonstration in the BLAS authors' own retrospective: Lawson's history of the BLAS recounts NATS/EISPACK as the proof, a half-decade before, that 'carefully tested portable mathematical software' worked across machines - the premise the kernel standard generalises (portability by factoring the machine-dependent part into a small kernel set). The evaluator prices whether the demonstrated premise, from the project's own historian, is a direct parent of the standard that industrialised it, or its context.",
+       "source_title": "Charles L. Lawson, Background, Motivation, and a Retrospective View of the BLAS ('A project called NATS (National Activity for Testing Software) undertook during 1971-1972 to investigate the problems of achieving Fortran portability for mathematical software... NATS announced the availability of EISPACK in 1972... This project demonstrated the great utility of carefully tested portable mathematical software based on state of the art algorithmic research'; the BLAS authors' own setting: 'At the Jet Propulsion Laboratory (JPL), Richard Hanson, Fred Krogh, and Charles Lawson were in a numerical mathematics group that, among other tasks, developed and supported an in-house math library')",
+       "source_url": "https://history.siam.org/sup/Lawson_BLAS.pdf"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "EISPACK and the NATS portability project (1972)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [
+     {
+      "candidate": {
+       "name": "LINPACK (Dongarra, Bunch, Moler & Stewart, 1979)",
+       "year": 1979,
+       "domain": "numerical computing",
+       "lens": "L2",
+       "type": "artifact",
+       "definition": "LINPACK (1979): the portable dense linear algebra library developed 1976-1979 at Argonne and partner sites, written over the BLAS kernels as they were being designed - 'LINPACK was closely tied to BLAS' (Dongarra) - the kernel set's founding customer and co-designed twin.",
+       "causal_claim": "Filed knowing the year bound will likely refuse it (candidate and parent both 1979): the BLAS and LINPACK were one Argonne-centred design effort of 1976-79 - the kernels specified so the library could be written over them, the library's needs shaping the kernel set - and the honest record of that twinship belongs in this expansion's census whatever the bound does. Priced in the census as an OWED TWINSHIP if dropped, on the exp-422/428 pattern.",
+       "source_title": "Thomas Haigh, An Interview with Jack J. Dongarra (SIAM, 2004) ('From 1976 to 1979 he worked with Moler, Pete Stewart and Jim Bunch to produce LINPACK, a widely used collection of routines for linear algebra... LINPACK was closely tied to BLAS, the Basic Linear Algebra Subprograms'; Dongarra's career began in the ongoing EISPACK project at Argonne)",
+       "source_url": "http://history.siam.org/pdfs2/Dongarra_%20returned_SIAM_copy.pdf"
+      },
+      "reason": "dated on/after parent year 1979"
+     }
+    ],
     "prefiltered": []
    },
    "judge_queue": [],
