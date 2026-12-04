@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T07:43:36+00:00",
-  "expansions_done": 431,
-  "raw_candidates_seen": 11809,
+  "updated_at": "2026-12-04T07:46:07+00:00",
+  "expansions_done": 432,
+  "raw_candidates_seen": 11812,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -50626,6 +50626,12 @@
     "name": "Fitch's natural deduction system (1952)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T07:43:36+00:00"
+   },
+   {
+    "parent_id": "shannon-a-mathematical-theory-of-communication-1948-1948",
+    "name": "Boltzmann's statistical entropy (1877)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T07:45:49+00:00"
    }
   ]
  },
@@ -64318,7 +64324,7 @@
    "prior_state": "Qualitative talk of messages and signals; telegraphy and telephony engineered by rule of thumb and waveform analysis.",
    "status": "provisional",
    "depth": 6,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.5,
    "sources": [
     {
@@ -68862,6 +68868,64 @@
    },
    "merged_into": null,
    "created_at": "2026-12-04T07:38:56+00:00"
+  },
+  "nyquist-s-telegraph-transmission-theory-1928-1928": {
+   "id": "nyquist-s-telegraph-transmission-theory-1928-1928",
+   "name": "Nyquist's telegraph transmission theory (1928)",
+   "aliases": [],
+   "year": 1928,
+   "domain": "electrical engineering",
+   "type": "theory",
+   "definition": "Nyquist's telegraph transmission theory (1924-1928): 'Certain Factors Affecting Telegraph Speed' (1924, with the relation W = K log m for the speed of transmission of intelligence) and 'Certain Topics in Telegraph Transmission Theory' (1928, the sampling theorem: a band-limited signal is fully determined by samples at twice its bandwidth).",
+   "bottleneck": "Before Nyquist, telegraph speed was an empirical art, because no theory related the signalling rate to the channel's bandwidth or the number of signal levels, so lines were driven by trial and their limits were unknown until hit.",
+   "leap": "Nyquist (1924-1928) gave telegraphy its theory: W = K log m relating transmission speed to the number of current levels (1924), and the sampling theorem - a band-limited channel carries 2W independent samples per second (1928).",
+   "prior_state": "Before Nyquist, a channel's capacity was whatever the last experiment survived.",
+   "status": "verified",
+   "depth": 7,
+   "expanded": false,
+   "priority": 4.5,
+   "sources": [
+    {
+     "title": "History of information theory, Wikipedia ('The most direct antecedents of Shannon's work were two papers published in the 1920s by Harry Nyquist and Ralph Hartley, who were both still research leaders at Bell Labs when Shannon arrived. Nyquist's 1924 paper... giving the relation W = K log m, where W is the speed of transmission of intelligence, m the number of different voltage levels, K a constant. Hartley's 1928 paper, called simply \"Transmission of Information\", went further by using the word information in a technical sense, and making explicitly clear that information in this context was a measurable quantity, reflecting only the receiver's ability to distinguish that one sequence of symbols had been intended rather than any other - regardless of any associated meaning')",
+     "url": "https://en.wikipedia.org/wiki/History_of_information_theory"
+    }
+   ],
+   "verification": {
+    "outcome": "verified",
+    "notes": "Filed from the History of information theory.",
+    "at": "2026-12-04T07:46:07+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-04T07:45:49+00:00"
+  },
+  "hartley-s-transmission-of-information-1928-1928": {
+   "id": "hartley-s-transmission-of-information-1928-1928",
+   "name": "Hartley's transmission of information (1928)",
+   "aliases": [],
+   "year": 1928,
+   "domain": "electrical engineering",
+   "type": "theory",
+   "definition": "Hartley's 'Transmission of Information' (1928): the first technical measure of information - a message of n symbols from an alphabet of s gives H = n log s - with information defined purely as the receiver's ability to distinguish the intended sequence from all others, meaning explicitly excluded.",
+   "bottleneck": "Before Hartley, 'information' named a meaning, not a quantity, because no one had defined a measure of what a message contains that a machine could be built against - telegraphy counted symbols and wires, not information.",
+   "leap": "Hartley (1928) defined information as a measurable quantity, H = n log s for n selections from s symbols, explicitly as the receiver's ability to distinguish the intended sequence from the alternatives, with meaning set aside.",
+   "prior_state": "Before 1928, a message's content was its sense; its amount was not a number.",
+   "status": "verified",
+   "depth": 7,
+   "expanded": false,
+   "priority": 4.0,
+   "sources": [
+    {
+     "title": "History of information theory, Wikipedia ('The most direct antecedents of Shannon's work were two papers published in the 1920s by Harry Nyquist and Ralph Hartley, who were both still research leaders at Bell Labs when Shannon arrived. Nyquist's 1924 paper... giving the relation W = K log m, where W is the speed of transmission of intelligence, m the number of different voltage levels, K a constant. Hartley's 1928 paper, called simply \"Transmission of Information\", went further by using the word information in a technical sense, and making explicitly clear that information in this context was a measurable quantity, reflecting only the receiver's ability to distinguish that one sequence of symbols had been intended rather than any other - regardless of any associated meaning')",
+     "url": "https://en.wikipedia.org/wiki/History_of_information_theory"
+    }
+   ],
+   "verification": {
+    "outcome": "verified",
+    "notes": "Filed from the History of information theory (Hartley and Nyquist named 'the most direct antecedents' of Shannon's work).",
+    "at": "2026-12-04T07:46:07+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-04T07:45:49+00:00"
   }
  },
  "edges": [
@@ -146413,6 +146477,200 @@
     "counterfactual": "Remove Farley and Clark and the hedonistic neuron loses its technical genre: Klopf's 1972 document is an Air Force research report proposing a neuron-level learning rule for adaptive systems, and it is received, assessed and built on (Barto's postdoc, per Sutton) inside the literature Farley and Clark founded - simulated networks of reinforcement-learning elements. The physiologist's hypothesis becomes an engineering research programme because the simulation thread had made 'an element that learns from consequences' a constructible, testable object eighteen years earlier. Genre-founding is direct enablement for a work whose afterlife is entirely inside the genre.",
     "mediator": null,
     "evidence": "Sutton, Connections (Farley and Clark 1954 as the first RL neural-net simulation; Klopf's hypothesis entering the same literature through Barto's assessment)."
+   }
+  },
+  {
+   "predecessor_id": "nyquist-s-telegraph-transmission-theory-1928-1928",
+   "successor_id": "shannon-a-mathematical-theory-of-communication-1948-1948",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "It made the channel a countable object: bandwidth into symbols per second - the discretisation every statement of Shannon's theory presupposes.",
+     "source": "History of information theory, Wikipedia",
+     "falsification": "This pass dies if Shannon's capacity is shown to be derivable with no sampling step."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked transmission theory as mathematics - the programme the 1948 paper completes.",
+     "source": "History of information theory, Wikipedia",
+     "falsification": "This pass dies if transmission theory is shown to begin elsewhere."
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary on this record: the capacity theorem's per-second form and its logarithm both descend from Nyquist's two results; remove them and the theorem has neither units nor shape.",
+     "source": "History of information theory, Wikipedia",
+     "falsification": "This pass dies if the descent is shown to be a later textbook gloss."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "The sampling theorem cut the cost of channel analysis from experiment to computation.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "fail",
+     "evidence": "No register.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "W = K log m is capacity's skeleton: Shannon keeps the form and adds the noise term Nyquist's noiseless setting lacked.",
+     "source": "History of information theory, Wikipedia",
+     "falsification": "This pass dies if the formal continuity is denied."
+    },
+    "Q7": {
+     "verdict": "fail",
+     "evidence": "No interface.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "Nyquist's reach was the whole Bell System, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "A stated limit made line performance a checkable claim.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced empirical line-driving in its domain.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The information line's channel side runs Nyquist through Shannon to every capacity result since; this edge is its root link.",
+     "source": "History of information theory, Wikipedia",
+     "falsification": "This pass dies if the line is re-rooted."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "The sampling theorem never left engineering.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 4.5,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T07:45:49+00:00",
+   "leap": {
+    "prior_state": "Qualitative talk of messages and signals; telegraphy and telephony engineered by rule of thumb and waveform analysis.",
+    "jump": "Shannon (1948): 'A Mathematical Theory of Communication' - entropy and the log-ratio as the measure of information, the source coding and channel capacity theorems; information made a measurable quantity for finite discrete systems.",
+    "date": 1948
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove Nyquist and Shannon's channel theory has no channel: capacity is stated per second only because the sampling theorem converts bandwidth into a count of independent symbols per second, and its formula's logarithm is Nyquist's log from W = K log m - the Shannon-Hartley law is the Nyquist relation completed with noise. The history names Nyquist with Hartley as the two most direct antecedents, both Bell Labs research leaders in Shannon's arrival years. The channel half of the 1948 paper is Nyquist's theory, generalised exactly as its source half is Hartley's.",
+    "mediator": null,
+    "evidence": "History of information theory (Nyquist 1924's W = K log m; the 1928 sampling paper; the joint 'most direct antecedents' verdict)."
+   }
+  },
+  {
+   "predecessor_id": "hartley-s-transmission-of-information-1928-1928",
+   "successor_id": "shannon-a-mathematical-theory-of-communication-1948-1948",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "It made information-as-amount exist: a number attachable to a message, independent of meaning - the quantity Shannon's entropy generalises and his theorems bound.",
+     "source": "History of information theory, Wikipedia",
+     "falsification": "This pass dies if Shannon's entropy is shown to descend from a different quantity (e.g. solely from Boltzmann's form with no Hartley channel)."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked communication as a quantitative engineering science - the space of the 1948 paper and of Bell Labs' research programme.",
+     "source": "History of information theory, Wikipedia",
+     "falsification": "This pass dies if quantitative communication theory is shown to begin in 1948 entire."
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary on this record: Shannon's source-coding theorem is a theorem ABOUT Hartley's quantity, generalised; without the quantity there is nothing to bound.",
+     "source": "History of information theory, Wikipedia",
+     "falsification": "This pass dies if the paper's citations and structure are shown to found the measure independently."
+    },
+    "Q4": {
+     "verdict": "fail",
+     "evidence": "No cost effect.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "fail",
+     "evidence": "No register.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "The log-of-alternatives is the model entire: Shannon keeps Hartley's function and changes only its argument, from counts to probabilities.",
+     "source": "History of information theory, Wikipedia",
+     "falsification": "This pass dies if the formal continuity (Hartley as the equiprobable special case) is denied."
+    },
+    "Q7": {
+     "verdict": "fail",
+     "evidence": "No interface.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "Hartley's reach was the Bell System's engineering culture, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "A measurable quantity made transmission claims checkable - the loop the coding theorems close.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced meaning-talk in transmission engineering.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The information line runs Hartley through Shannon to Kullback-Leibler (this parent's child in the graph) and all of coding theory; the Hartley edge is its root link.",
+     "source": "The graph's structure (KL divergence 1951 as this parent's child); History of information theory, Wikipedia",
+     "falsification": "This pass dies if the line is re-rooted."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "Hartley's measure survives inside Shannon's as its special case, permanently.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 4.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T07:45:49+00:00",
+   "leap": {
+    "prior_state": "Qualitative talk of messages and signals; telegraphy and telephony engineered by rule of thumb and waveform analysis.",
+    "jump": "Shannon (1948): 'A Mathematical Theory of Communication' - entropy and the log-ratio as the measure of information, the source coding and channel capacity theorems; information made a measurable quantity for finite discrete systems.",
+    "date": 1948
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove Hartley and Shannon's paper loses its object: the 1948 theory is the probabilistic completion of Hartley's programme - the same quantity (a logarithm of the number of distinguishable sequences), the same severance from meaning, with equal likelihood replaced by the source's probabilities, so that Hartley's H is recovered exactly when all sequences are equiprobable. The field's history names Hartley one of 'the most direct antecedents', at Shannon's own institution, in the journal tradition Shannon inherited. A measure and its generalisation stand in direct descent.",
+    "mediator": null,
+    "evidence": "History of information theory (Hartley as most direct antecedent; the measurable-quantity definition in terms)."
    }
   }
  ],
@@ -557675,6 +557933,121 @@
       ],
       "member_names": [
        "Fitch's natural deduction system (1952)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "shannon-a-mathematical-theory-of-communication-1948-1948": {
+   "raw_candidates": [
+    {
+     "name": "Hartley's transmission of information (1928)",
+     "year": 1928,
+     "domain": "electrical engineering",
+     "lens": "L1",
+     "type": "theory",
+     "definition": "Hartley's 'Transmission of Information' (1928): the first technical measure of information - a message of n symbols from an alphabet of s gives H = n log s - with information defined purely as the receiver's ability to distinguish the intended sequence from all others, meaning explicitly excluded.",
+     "causal_claim": "The parent's most direct antecedent (the history's own words): Shannon's entropy is Hartley's measure made probabilistic - where Hartley counts all sequences as equal, Shannon weights them by their probabilities, and the Hartley quantity falls out as the special case. Remove Hartley and Shannon's paper loses its stated starting point: a quantity called information, already measurable, already severed from meaning, waiting for its general form.",
+     "source_title": "History of information theory, Wikipedia ('The most direct antecedents of Shannon's work were two papers published in the 1920s by Harry Nyquist and Ralph Hartley, who were both still research leaders at Bell Labs when Shannon arrived. Nyquist's 1924 paper... giving the relation W = K log m, where W is the speed of transmission of intelligence, m the number of different voltage levels, K a constant. Hartley's 1928 paper, called simply \"Transmission of Information\", went further by using the word information in a technical sense, and making explicitly clear that information in this context was a measurable quantity, reflecting only the receiver's ability to distinguish that one sequence of symbols had been intended rather than any other - regardless of any associated meaning')",
+     "source_url": "https://en.wikipedia.org/wiki/History_of_information_theory"
+    },
+    {
+     "name": "Nyquist's telegraph transmission theory (1928)",
+     "year": 1928,
+     "domain": "electrical engineering",
+     "lens": "L2",
+     "type": "theory",
+     "definition": "Nyquist's telegraph transmission theory (1924-1928): 'Certain Factors Affecting Telegraph Speed' (1924, with the relation W = K log m for the speed of transmission of intelligence) and 'Certain Topics in Telegraph Transmission Theory' (1928, the sampling theorem: a band-limited signal is fully determined by samples at twice its bandwidth).",
+     "causal_claim": "The parent's channel-side antecedent: Shannon's channel capacity and the Shannon-Hartley law are built from Nyquist's two gifts - the logarithmic measure of signalling speed (the log in capacity is Nyquist's log) and the sampling theorem that turns a continuous channel into discrete symbols per second, the very discretisation Shannon's theory counts. The history names Nyquist with Hartley as the two most direct antecedents, both Bell Labs research leaders when Shannon arrived.",
+     "source_title": "History of information theory, Wikipedia ('The most direct antecedents of Shannon's work were two papers published in the 1920s by Harry Nyquist and Ralph Hartley, who were both still research leaders at Bell Labs when Shannon arrived. Nyquist's 1924 paper... giving the relation W = K log m, where W is the speed of transmission of intelligence, m the number of different voltage levels, K a constant. Hartley's 1928 paper, called simply \"Transmission of Information\", went further by using the word information in a technical sense, and making explicitly clear that information in this context was a measurable quantity, reflecting only the receiver's ability to distinguish that one sequence of symbols had been intended rather than any other - regardless of any associated meaning')",
+     "source_url": "https://en.wikipedia.org/wiki/History_of_information_theory"
+    },
+    {
+     "name": "Boltzmann's statistical entropy (1877)",
+     "year": 1877,
+     "domain": "physics",
+     "lens": "L19",
+     "type": "theory",
+     "definition": "Boltzmann's statistical entropy (1877): entropy as the logarithm of the number of microscopic arrangements (W) realising a macroscopic state, S = k log W - entropy as 'missing information' about the microstate, the functional form Shannon's H inherits.",
+     "causal_claim": "Filed as the form's ancestor: Shannon's H = -sum p log p is Boltzmann's logarithm-of-multiplicity generalised from equal weights to probabilities (Gibbs's 1902 form), and the reading of entropy as missing information is Boltzmann's own gloss. The evaluator prices whether the functional form and its interpretation, carried across from statistical mechanics, make Boltzmann a direct parent of a communication measure whose theorems (coding, capacity) owe physics nothing - or the cross-field ancestor priced as background.",
+     "source_title": "Verdú 1998, via the survey of Shannon's precursors ('Shannon could not have written his seminal paper without the work done by important precursors: the Bell Lab engineers Harry Nyquist (1924, 1928) and Ralph Hartley (1928); the mathematicians John von Neumann (1932) and Norbert Wiener (1942, 1948); and the physicists Ludwig Boltzmann (1896-98), J. Willard Gibbs (1876, 1878), and Leo Szilard (1929)')",
+     "source_url": "http://literariness.org/2018/07/29/claude-e-shannon-and-information-theory/"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "hartley-s-transmission-of-information-1928-1928",
+      "candidate": {
+       "name": "Hartley's transmission of information (1928)",
+       "year": 1928,
+       "domain": "electrical engineering",
+       "lens": "L1",
+       "type": "theory",
+       "definition": "Hartley's 'Transmission of Information' (1928): the first technical measure of information - a message of n symbols from an alphabet of s gives H = n log s - with information defined purely as the receiver's ability to distinguish the intended sequence from all others, meaning explicitly excluded.",
+       "causal_claim": "The parent's most direct antecedent (the history's own words): Shannon's entropy is Hartley's measure made probabilistic - where Hartley counts all sequences as equal, Shannon weights them by their probabilities, and the Hartley quantity falls out as the special case. Remove Hartley and Shannon's paper loses its stated starting point: a quantity called information, already measurable, already severed from meaning, waiting for its general form.",
+       "source_title": "History of information theory, Wikipedia ('The most direct antecedents of Shannon's work were two papers published in the 1920s by Harry Nyquist and Ralph Hartley, who were both still research leaders at Bell Labs when Shannon arrived. Nyquist's 1924 paper... giving the relation W = K log m, where W is the speed of transmission of intelligence, m the number of different voltage levels, K a constant. Hartley's 1928 paper, called simply \"Transmission of Information\", went further by using the word information in a technical sense, and making explicitly clear that information in this context was a measurable quantity, reflecting only the receiver's ability to distinguish that one sequence of symbols had been intended rather than any other - regardless of any associated meaning')",
+       "source_url": "https://en.wikipedia.org/wiki/History_of_information_theory"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Hartley's transmission of information (1928)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "nyquist-s-telegraph-transmission-theory-1928-1928",
+      "candidate": {
+       "name": "Nyquist's telegraph transmission theory (1928)",
+       "year": 1928,
+       "domain": "electrical engineering",
+       "lens": "L2",
+       "type": "theory",
+       "definition": "Nyquist's telegraph transmission theory (1924-1928): 'Certain Factors Affecting Telegraph Speed' (1924, with the relation W = K log m for the speed of transmission of intelligence) and 'Certain Topics in Telegraph Transmission Theory' (1928, the sampling theorem: a band-limited signal is fully determined by samples at twice its bandwidth).",
+       "causal_claim": "The parent's channel-side antecedent: Shannon's channel capacity and the Shannon-Hartley law are built from Nyquist's two gifts - the logarithmic measure of signalling speed (the log in capacity is Nyquist's log) and the sampling theorem that turns a continuous channel into discrete symbols per second, the very discretisation Shannon's theory counts. The history names Nyquist with Hartley as the two most direct antecedents, both Bell Labs research leaders when Shannon arrived.",
+       "source_title": "History of information theory, Wikipedia ('The most direct antecedents of Shannon's work were two papers published in the 1920s by Harry Nyquist and Ralph Hartley, who were both still research leaders at Bell Labs when Shannon arrived. Nyquist's 1924 paper... giving the relation W = K log m, where W is the speed of transmission of intelligence, m the number of different voltage levels, K a constant. Hartley's 1928 paper, called simply \"Transmission of Information\", went further by using the word information in a technical sense, and making explicitly clear that information in this context was a measurable quantity, reflecting only the receiver's ability to distinguish that one sequence of symbols had been intended rather than any other - regardless of any associated meaning')",
+       "source_url": "https://en.wikipedia.org/wiki/History_of_information_theory"
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "Nyquist's telegraph transmission theory (1928)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "boltzmann-s-statistical-entropy-1877-1877",
+      "candidate": {
+       "name": "Boltzmann's statistical entropy (1877)",
+       "year": 1877,
+       "domain": "physics",
+       "lens": "L19",
+       "type": "theory",
+       "definition": "Boltzmann's statistical entropy (1877): entropy as the logarithm of the number of microscopic arrangements (W) realising a macroscopic state, S = k log W - entropy as 'missing information' about the microstate, the functional form Shannon's H inherits.",
+       "causal_claim": "Filed as the form's ancestor: Shannon's H = -sum p log p is Boltzmann's logarithm-of-multiplicity generalised from equal weights to probabilities (Gibbs's 1902 form), and the reading of entropy as missing information is Boltzmann's own gloss. The evaluator prices whether the functional form and its interpretation, carried across from statistical mechanics, make Boltzmann a direct parent of a communication measure whose theorems (coding, capacity) owe physics nothing - or the cross-field ancestor priced as background.",
+       "source_title": "Verdú 1998, via the survey of Shannon's precursors ('Shannon could not have written his seminal paper without the work done by important precursors: the Bell Lab engineers Harry Nyquist (1924, 1928) and Ralph Hartley (1928); the mathematicians John von Neumann (1932) and Norbert Wiener (1942, 1948); and the physicists Ludwig Boltzmann (1896-98), J. Willard Gibbs (1876, 1878), and Leo Szilard (1929)')",
+       "source_url": "http://literariness.org/2018/07/29/claude-e-shannon-and-information-theory/"
+      },
+      "members": [
+       2
+      ],
+      "member_names": [
+       "Boltzmann's statistical entropy (1877)"
       ],
       "matched_node_id": null,
       "pending_judge": false
