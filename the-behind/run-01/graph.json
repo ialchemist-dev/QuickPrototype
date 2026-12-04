@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T12:56:38+00:00",
-  "expansions_done": 598,
-  "raw_candidates_seen": 12027,
+  "updated_at": "2026-12-04T13:03:28+00:00",
+  "expansions_done": 599,
+  "raw_candidates_seen": 12028,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -51558,6 +51558,12 @@
     "name": "Distributed representations (Hinton, McClelland & Rumelhart)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T12:56:38+00:00"
+   },
+   {
+    "parent_id": "change-in-value-storage-white-sofge-1990-1990",
+    "name": "Werbos's adaptive-critic designs (HDP/DHP, 1977)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T13:03:28+00:00"
    }
   ]
  },
@@ -62000,7 +62006,7 @@
    "prior_state": "Every stored-quantity scheme in the parent's taxonomy kept a single function per state or state-action pair: values V, action values Q, average-reward relatives R(x,u), or action probabilities.",
    "status": "provisional",
    "depth": 6,
-   "expanded": false,
+   "expanded": true,
    "priority": 3.5,
    "sources": [
     {
@@ -575872,6 +575878,55 @@
        "Distributed representations (Hinton, McClelland & Rumelhart)"
       ],
       "matched_node_id": "distributed-representations-hinton-mcclelland-rumelhart-1986",
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "change-in-value-storage-white-sofge-1990-1990": {
+   "raw_candidates": [
+    {
+     "name": "Werbos's adaptive-critic designs (HDP/DHP, 1977)",
+     "year": 1977,
+     "domain": "reinforcement learning",
+     "lens": "L2",
+     "type": "design family",
+     "definition": "Werbos's adaptive-critic designs (1974-77): value-function approximation storing the value's derivatives alongside the value (DHP's lambda) - the first stored-variation value schemes.",
+     "causal_claim": "The concept's prior embodiment, priced on its merits: storing a learned variation-of-value beside the value is Werbos's design idea, in print from the 1970s and the adaptive-critic field's common property by 1990; White & Sofge's scheme is its temporal form (dV/dt rather than dV/dx) inside a working control system. Against a pass, the concept-priority pricing (exp-544/576): the record grounds the concept's priority in the same conversation, not the scheme's derivation from the DHP papers, and the two-function storage as a built controller is the parent's own engineering. The prior embodiment: partial. Graph read directly this expansion: no Werbos node exists.",
+     "source_title": "The concept's prior embodiment: Paul Werbos's adaptive-critic designs (doctoral thesis, Harvard, 1974; 'Advanced forecasting methods for global crisis warning and models of intelligence', 1977; the HDP/DHP family through the 1980s) - designs storing, beside the value (J), its spatial derivatives (the lambda vector of Dual Heuristic Programming): the stored quantity a controller needs beyond value itself; White & Sofge's stored dV is the temporal member of the same idea - store the value's variation as a learned function - inside the same adaptive-critic conversation (their Handbook of Intelligent Control chapter is the designs' shared venue), the derivative-storage concept Werbos's, the change-in-time form and the working control system theirs",
+     "source_url": "https://www.werbos.com/NeuralNetworks.htm"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "werbos-s-adaptive-critic-designs-hdp-dhp-1977-1977",
+      "candidate": {
+       "name": "Werbos's adaptive-critic designs (HDP/DHP, 1977)",
+       "year": 1977,
+       "domain": "reinforcement learning",
+       "lens": "L2",
+       "type": "design family",
+       "definition": "Werbos's adaptive-critic designs (1974-77): value-function approximation storing the value's derivatives alongside the value (DHP's lambda) - the first stored-variation value schemes.",
+       "causal_claim": "The concept's prior embodiment, priced on its merits: storing a learned variation-of-value beside the value is Werbos's design idea, in print from the 1970s and the adaptive-critic field's common property by 1990; White & Sofge's scheme is its temporal form (dV/dt rather than dV/dx) inside a working control system. Against a pass, the concept-priority pricing (exp-544/576): the record grounds the concept's priority in the same conversation, not the scheme's derivation from the DHP papers, and the two-function storage as a built controller is the parent's own engineering. The prior embodiment: partial. Graph read directly this expansion: no Werbos node exists.",
+       "source_title": "The concept's prior embodiment: Paul Werbos's adaptive-critic designs (doctoral thesis, Harvard, 1974; 'Advanced forecasting methods for global crisis warning and models of intelligence', 1977; the HDP/DHP family through the 1980s) - designs storing, beside the value (J), its spatial derivatives (the lambda vector of Dual Heuristic Programming): the stored quantity a controller needs beyond value itself; White & Sofge's stored dV is the temporal member of the same idea - store the value's variation as a learned function - inside the same adaptive-critic conversation (their Handbook of Intelligent Control chapter is the designs' shared venue), the derivative-storage concept Werbos's, the change-in-time form and the working control system theirs",
+       "source_url": "https://www.werbos.com/NeuralNetworks.htm"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Werbos's adaptive-critic designs (HDP/DHP, 1977)"
+      ],
+      "matched_node_id": null,
       "pending_judge": false
      }
     ],
