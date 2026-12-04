@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T06:44:12+00:00",
-  "expansions_done": 410,
-  "raw_candidates_seen": 11741,
+  "updated_at": "2026-12-04T06:47:05+00:00",
+  "expansions_done": 411,
+  "raw_candidates_seen": 11746,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -50401,6 +50401,33 @@
     "reason": "mediated_via: Norman's discovery of magnetic dip (1581)",
     "at": "2026-12-04T06:43:52+00:00",
     "mediated_via": "Norman's discovery of magnetic dip (1581)"
+   },
+   {
+    "parent_id": "hauksbee-s-double-barrelled-air-pump-1704-1704",
+    "name": "Guericke's air pump (1650)",
+    "reason": "mediated_via: Boyle and Hooke's air pump (1659)",
+    "at": "2026-12-04T06:46:47+00:00",
+    "mediated_via": "Boyle and Hooke's air pump (1659)"
+   },
+   {
+    "parent_id": "hauksbee-s-double-barrelled-air-pump-1704-1704",
+    "name": "Schott's Mechanica hydraulico-pneumatica (1657)",
+    "reason": "mediated_via: Boyle and Hooke's air pump (1659)",
+    "at": "2026-12-04T06:46:47+00:00",
+    "mediated_via": "Boyle and Hooke's air pump (1659)"
+   },
+   {
+    "parent_id": "hauksbee-s-double-barrelled-air-pump-1704-1704",
+    "name": "Torricelli's barometer (1643)",
+    "reason": "mediated_via: Guericke's air pump (1650)",
+    "at": "2026-12-04T06:46:47+00:00",
+    "mediated_via": "Guericke's air pump (1650)"
+   },
+   {
+    "parent_id": "hauksbee-s-double-barrelled-air-pump-1704-1704",
+    "name": "The Royal Society's experimental programme under Newton (1703)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T06:46:47+00:00"
    }
   ]
  },
@@ -68051,7 +68078,7 @@
    "prior_state": "Before 1704, English vacuum work ran on the Boyle-Hooke pattern: one barrel, patient stroking, modest vacua.",
    "status": "provisional",
    "depth": 30,
-   "expanded": false,
+   "expanded": true,
    "priority": 5.5,
    "sources": [
     {
@@ -68153,6 +68180,35 @@
    },
    "merged_into": null,
    "created_at": "2026-12-04T06:43:52+00:00"
+  },
+  "boyle-and-hooke-s-air-pump-1659-1659": {
+   "id": "boyle-and-hooke-s-air-pump-1659-1659",
+   "name": "Boyle and Hooke's air pump (1659)",
+   "aliases": [],
+   "year": 1659,
+   "domain": "pneumatics",
+   "type": "device",
+   "definition": "Boyle and Hooke's air pump (1659): the pump Robert Hooke built for Robert Boyle - the engine of the New Experiments Physico-Mechanical and the standard vacuum instrument of the English tradition Hauksbee inherited.",
+   "bottleneck": "Before Boyle and Hooke's pump, vacuum experiment in England had no standard engine, because Guericke's machine was a Magdeburg spectacle reported in books, not a London bench instrument.",
+   "leap": "Boyle and Hooke (1659) built the pump of the New Experiments Physico-Mechanical - Hooke's engineering of Guericke's idea into the English tradition's standard vacuum engine, the instrument Hauksbee's shop practice descends from.",
+   "prior_state": "Before 1659, English pneumatics was reportage of German demonstrations.",
+   "status": "provisional",
+   "depth": 31,
+   "expanded": false,
+   "priority": 5.5,
+   "sources": [
+    {
+     "title": "Encyclopaedia Britannica, Ninth Edition, Pneumatics - Air-pumps (Guericke's first pump c. 1652 described; Boyle's machine 'essentially the same as Von Guericke's', with the glass receiver and rack work; 'Boyle was greatly aided by Hooke, who conceived the happy idea of using two syringes opening into the same duct from the receiver... the pistons worked by the same toothed wheel, one rising as the other falls... this improvement has recently been credited to Papin (Gerland)')",
+     "url": "https://en.wikisource.org/wiki/Page:Encyclop%C3%A6dia_Britannica,_Ninth_Edition,_v._19.djvu/256"
+    }
+   ],
+   "verification": {
+    "outcome": "provisional",
+    "notes": "",
+    "at": "2026-12-04T06:47:05+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-04T06:46:47+00:00"
   }
  },
  "edges": [
@@ -143182,6 +143238,103 @@
     "counterfactual": "Remove the Epistola and the terrella loses its technique and its textual warrant: Peregrinus 'described shaping a lodestone into a ball to locate the poles', Gilbert 'had read the letter and mentions him in De Magnete', and the terrella's procedure - grind a ball, move needles over it, read the poles and the dip from their behaviour - is the Epistola's procedure with the ball reinterpreted as an earth. The reinterpretation is Gilbert's genius, but genius works on a received method here, and the receipt is documented in the receiving book itself.",
     "mediator": null,
     "evidence": "William Gilbert - A Thousand People (the ball-shaping, the reading, the mention in De Magnete); Knowledge Ark (the Epistola as the first experimental magnetism)."
+   }
+  },
+  {
+   "predecessor_id": "boyle-and-hooke-s-air-pump-1659-1659",
+   "successor_id": "hauksbee-s-double-barrelled-air-pump-1704-1704",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "It made the bench vacuum possible as an experimental platform: a pump with a glass receiver in which objects could be placed, altered and observed - vacuum as a controlled condition rather than a spectacle; Hauksbee's daily instrument is that platform, perfected.",
+     "source": "Encyclopaedia Britannica, Ninth Edition, Pneumatics (the receiver arrangement); Redhead, History of Vacuum Devices (the pump as platform)",
+     "falsification": "This pass dies if Hauksbee's pump is shown to descend from a non-Boyle pattern."
+    },
+    "Q2": {
+     "verdict": "partial",
+     "evidence": "It unblocked English pneumatics as a space; for this parent it is the pattern itself.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary on this record: the English pump line is single (Guericke to Boyle-Hooke to the London shops), the double-barrel conception is documented inside it, and Hauksbee's milieu is that line's own institution.",
+     "source": "Encyclopaedia Britannica, Ninth Edition, Pneumatics",
+     "falsification": "This pass dies if a document shows Hauksbee designing from a continental pump pattern."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "Rack-and-pinion working collapsed the effort of each stroke - inherited by the parent's wheel.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "pass",
+     "evidence": "Boyle's pump carried the first vacuum measurement (a mercury manometer in the receiver, per Redhead) - vacuum as a quantity, the register the whole line, Hauksbee's included, works against.",
+     "source": "Redhead, History of Vacuum Devices (Boyle 'the first to make a measurement of vacuum')",
+     "falsification": "This pass dies if the manometer-in-receiver is re-attributed."
+    },
+    "Q6": {
+     "verdict": "fail",
+     "evidence": "No model passed.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q7": {
+     "verdict": "pass",
+     "evidence": "Pump, plate and receiver is the interface: the standard vacuum bench form from Boyle's flat plate and ground-rim receiver to Hauksbee's shop pumps and beyond.",
+     "source": "Encyclopaedia Britannica, Ninth Edition, Pneumatics (the plate and receiver arrangements)",
+     "falsification": "This pass dies if the bench form is shown to originate elsewhere."
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "The Boyle pump's reach was the whole New Experiments literature, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "A repeatable engine makes vacuum trials iterable - the line's shared rhythm.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced Guericke's pattern as the working standard within a decade.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The English pump line's trunk: Boyle-Hooke to Hauksbee to the phosphorus experiments and the electrical vacuum work after them.",
+     "source": "The graph's structure (exp-409); Encyclopaedia Britannica, Ninth Edition, Pneumatics",
+     "falsification": "This pass dies if the English pump descent is re-documented."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "The bench pump never left the laboratory.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 5.5,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T06:46:47+00:00",
+   "leap": {
+    "prior_state": "Before Hauksbee's pump, English vacuum work ran on the Boyle-Hooke pattern as a philosophical engine - one-off, effortful, its vacuum modest - and no standard shop-built pump existed that an experimenter could buy, mount and exhaust with daily.",
+    "jump": "Hauksbee (c. 1704) brought the double-barrelled air pump to its perfected standard form - two barrels worked by one wheel against each other, exhausting faster, deeper and with half the labour - the pump of his Giltspur Street shop, exhibited to the Royal Society at his first appearance (15 December 1703) and the exhaustion engine of the phosphorus experiments.",
+    "date": 1704
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove Boyle and Hooke's pump and Hauksbee's pump loses both its pattern and its defining arrangement: the Ninth Edition's pneumatics article describes Boyle's machine (glass receiver, rack-worked piston) and then credits Hooke, in its development, with 'the happy idea of using two syringes opening into the same duct from the receiver', the pistons 'worked by the same toothed wheel, one rising as the other falls' - the double-barrelled conception itself. Hauksbee, the Society's pump-maker two generations on, perfected that machine into its standard commercial form; there is no second line of pump descent in England for his shop to have taken. (The Papin counter-credit noted by Gerland is recorded in the census; it qualifies Hooke's priority for the conception, not the Boyle-line descent of Hauksbee's form.)",
+    "mediator": null,
+    "evidence": "Encyclopaedia Britannica, Ninth Edition, Pneumatics (Boyle's machine; Hooke's two-syringe conception); Dictionary of National Biography, Boyle (the machina Boyleana 'presenting all the essential qualities of the modern air-pump')."
    }
   }
  ],
@@ -551846,6 +551999,187 @@
        "Hartmann's observation of magnetic dip (1544)"
       ],
       "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "hauksbee-s-double-barrelled-air-pump-1704-1704": {
+   "raw_candidates": [
+    {
+     "name": "Boyle and Hooke's air pump (1659)",
+     "year": 1659,
+     "domain": "pneumatics",
+     "lens": "L2",
+     "type": "device",
+     "definition": "Boyle and Hooke's air pump (1659): the pump Robert Hooke built for Robert Boyle - the engine of the New Experiments Physico-Mechanical and the standard vacuum instrument of the English tradition Hauksbee inherited.",
+     "causal_claim": "The parent's direct ancestor, strengthened by this session's reading: the Ninth Edition's pneumatics article credits HOOKE with 'the happy idea of using two syringes opening into the same duct from the receiver', pistons 'worked by the same toothed wheel, one rising as the other falls' - the double-barrelled arrangement itself, conceived inside the Boyle pump's development. Hauksbee's pump is that arrangement perfected into the standard commercial form by the Society's own pump-maker. Filed for its direct hearing (priced as mediated into the phosphorus experiments at exp-409, through this parent).",
+     "source_title": "Encyclopaedia Britannica, Ninth Edition, Pneumatics - Air-pumps (Guericke's first pump c. 1652 described; Boyle's machine 'essentially the same as Von Guericke's', with the glass receiver and rack work; 'Boyle was greatly aided by Hooke, who conceived the happy idea of using two syringes opening into the same duct from the receiver... the pistons worked by the same toothed wheel, one rising as the other falls... this improvement has recently been credited to Papin (Gerland)')",
+     "source_url": "https://en.wikisource.org/wiki/Page:Encyclop%C3%A6dia_Britannica,_Ninth_Edition,_v._19.djvu/256"
+    },
+    {
+     "name": "Guericke's air pump (1650)",
+     "year": 1650,
+     "domain": "pneumatics",
+     "lens": "L17",
+     "type": "device",
+     "definition": "Guericke's air pump (c. 1650): the first vacuum pump - the machine of the Magdeburg hemispheres, whose demonstrations of air pressure and the vacuum made Guericke's European reputation and fill the book (Experimenta Nova, 1672) in which the sulphur globe is also described.",
+     "causal_claim": "Filed as the pump line's root, with its routing stated and now documented: Boyle read of Guericke's invention in Schott's Mechanica hydraulico-pneumatica (1657) and 'set Hooke to contrive a method less clumsy' (DNB) - Guericke reaches Hauksbee's bench through the Boyle-Hooke machine that was built to replace his. The mediation (through Boyle and Hooke's pump) is stated for the gate.",
+     "source_title": "Dictionary of National Biography, Robert Boyle ('Reading in 1657, in Schott's Mechanica hydraulico-pneumatica, of Guericke's invention for exhausting the air in a closed vessel, he set Hooke to contrive a method less clumsy, and the result was the so-called machina Boyleana, completed towards 1659, and presenting all the essential qualities of the modern air-pump')",
+     "source_url": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_06.djvu/131"
+    },
+    {
+     "name": "Schott's Mechanica hydraulico-pneumatica (1657)",
+     "year": 1657,
+     "domain": "pneumatics",
+     "lens": "L17",
+     "type": "discovery",
+     "definition": "Schott's Mechanica hydraulico-pneumatica (1657): Gaspar Schott's book reporting Guericke's Magdeburg experiments - the publication that carried the air pump out of Magdeburg into the European republic of letters, and the book Boyle read.",
+     "causal_claim": "Filed as the transmission channel, with its role stated: Redhead's history - 'the news of von Guericke's experiments was spread through Europe by Schott's book and the next improved pump was designed by Robert Boyle' - and the DNB fixes Boyle's reading of it in 1657. The book's work is exhausted by delivering Guericke to Boyle; its edge into this parent runs through the machine Boyle built from it. The mediation (through Boyle and Hooke's pump) is stated for the gate.",
+     "source_title": "P. A. Redhead, History of Vacuum Devices (Guericke's work 'first reported by Caspar Schott in 1657'; 'the news of von Guericke's experiments was spread through Europe by Schott's book and the next improved pump was designed by Robert Boyle and built by Robert Hooke in England in 1658-9', with rack and pinion; the piston pump and mercury manometer the only vacuum techniques for two centuries)",
+     "source_url": "https://silo.tips/download/history-of-vacuum-devices"
+    },
+    {
+     "name": "Torricelli's barometer (1643)",
+     "year": 1643,
+     "domain": "pneumatics",
+     "lens": "L17",
+     "type": "device",
+     "definition": "Torricelli's barometer (1643): the mercury column standing in a tube with a vacuum above it - the instrument that created the Torricellian vacuum and, in Picard's hands thirty years on, the vessel in which the barometric light appeared.",
+     "causal_claim": "Filed as the void's first manufacture, with its routing stated: every air pump exists to make Torricelli's void inside vessels of one's choosing, and Guericke's pump programme (the hemispheres, the receivers) is the barometer's void mechanised. The barometer reaches Hauksbee's pump through Guericke's, the line's first engine. The mediation (through Guericke's air pump) is stated for the gate.",
+     "source_title": "P. A. Redhead, History of Vacuum Devices (Guericke's work 'first reported by Caspar Schott in 1657'; 'the news of von Guericke's experiments was spread through Europe by Schott's book and the next improved pump was designed by Robert Boyle and built by Robert Hooke in England in 1658-9', with rack and pinion; the piston pump and mercury manometer the only vacuum techniques for two centuries)",
+     "source_url": "https://silo.tips/download/history-of-vacuum-devices"
+    },
+    {
+     "name": "The Royal Society's experimental programme under Newton (1703)",
+     "year": 1703,
+     "domain": "science institutions",
+     "lens": "L21",
+     "type": "institution",
+     "definition": "The Royal Society's experimental programme under Newton (1703): Newton's presidency turned the Society toward public experimental demonstration - Hauksbee engaged as its demonstrator - creating the repertoire and the audience for the electrical work of the next three decades.",
+     "causal_claim": "Filed with the existing node's exact name and type (institution) as a LINK candidate: Hauksbee's pump was demonstrated to this programme (his first appearance, 15 December 1703, exhibited it) and the Society's circle was his shop's market and standard-setter. The commission question is stated: the programme bought and applauded his pumps but did not commission the double-barrelled form. For the gate, on the standing-condition pricing.",
+     "source_title": "Encyclopaedia Britannica, Ninth Edition, Pneumatics - Air-pumps (Guericke's first pump c. 1652 described; Boyle's machine 'essentially the same as Von Guericke's', with the glass receiver and rack work; 'Boyle was greatly aided by Hooke, who conceived the happy idea of using two syringes opening into the same duct from the receiver... the pistons worked by the same toothed wheel, one rising as the other falls... this improvement has recently been credited to Papin (Gerland)')",
+     "source_url": "https://en.wikisource.org/wiki/Page:Encyclop%C3%A6dia_Britannica,_Ninth_Edition,_v._19.djvu/256"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "boyle-and-hooke-s-air-pump-1659-1659",
+      "candidate": {
+       "name": "Boyle and Hooke's air pump (1659)",
+       "year": 1659,
+       "domain": "pneumatics",
+       "lens": "L2",
+       "type": "device",
+       "definition": "Boyle and Hooke's air pump (1659): the pump Robert Hooke built for Robert Boyle - the engine of the New Experiments Physico-Mechanical and the standard vacuum instrument of the English tradition Hauksbee inherited.",
+       "causal_claim": "The parent's direct ancestor, strengthened by this session's reading: the Ninth Edition's pneumatics article credits HOOKE with 'the happy idea of using two syringes opening into the same duct from the receiver', pistons 'worked by the same toothed wheel, one rising as the other falls' - the double-barrelled arrangement itself, conceived inside the Boyle pump's development. Hauksbee's pump is that arrangement perfected into the standard commercial form by the Society's own pump-maker. Filed for its direct hearing (priced as mediated into the phosphorus experiments at exp-409, through this parent).",
+       "source_title": "Encyclopaedia Britannica, Ninth Edition, Pneumatics - Air-pumps (Guericke's first pump c. 1652 described; Boyle's machine 'essentially the same as Von Guericke's', with the glass receiver and rack work; 'Boyle was greatly aided by Hooke, who conceived the happy idea of using two syringes opening into the same duct from the receiver... the pistons worked by the same toothed wheel, one rising as the other falls... this improvement has recently been credited to Papin (Gerland)')",
+       "source_url": "https://en.wikisource.org/wiki/Page:Encyclop%C3%A6dia_Britannica,_Ninth_Edition,_v._19.djvu/256"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Boyle and Hooke's air pump (1659)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "guericke-s-air-pump-1650-1650",
+      "candidate": {
+       "name": "Guericke's air pump (1650)",
+       "year": 1650,
+       "domain": "pneumatics",
+       "lens": "L17",
+       "type": "device",
+       "definition": "Guericke's air pump (c. 1650): the first vacuum pump - the machine of the Magdeburg hemispheres, whose demonstrations of air pressure and the vacuum made Guericke's European reputation and fill the book (Experimenta Nova, 1672) in which the sulphur globe is also described.",
+       "causal_claim": "Filed as the pump line's root, with its routing stated and now documented: Boyle read of Guericke's invention in Schott's Mechanica hydraulico-pneumatica (1657) and 'set Hooke to contrive a method less clumsy' (DNB) - Guericke reaches Hauksbee's bench through the Boyle-Hooke machine that was built to replace his. The mediation (through Boyle and Hooke's pump) is stated for the gate.",
+       "source_title": "Dictionary of National Biography, Robert Boyle ('Reading in 1657, in Schott's Mechanica hydraulico-pneumatica, of Guericke's invention for exhausting the air in a closed vessel, he set Hooke to contrive a method less clumsy, and the result was the so-called machina Boyleana, completed towards 1659, and presenting all the essential qualities of the modern air-pump')",
+       "source_url": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_06.djvu/131"
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "Guericke's air pump (1650)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "schott-s-mechanica-hydraulico-pneumatica-1657-1657",
+      "candidate": {
+       "name": "Schott's Mechanica hydraulico-pneumatica (1657)",
+       "year": 1657,
+       "domain": "pneumatics",
+       "lens": "L17",
+       "type": "discovery",
+       "definition": "Schott's Mechanica hydraulico-pneumatica (1657): Gaspar Schott's book reporting Guericke's Magdeburg experiments - the publication that carried the air pump out of Magdeburg into the European republic of letters, and the book Boyle read.",
+       "causal_claim": "Filed as the transmission channel, with its role stated: Redhead's history - 'the news of von Guericke's experiments was spread through Europe by Schott's book and the next improved pump was designed by Robert Boyle' - and the DNB fixes Boyle's reading of it in 1657. The book's work is exhausted by delivering Guericke to Boyle; its edge into this parent runs through the machine Boyle built from it. The mediation (through Boyle and Hooke's pump) is stated for the gate.",
+       "source_title": "P. A. Redhead, History of Vacuum Devices (Guericke's work 'first reported by Caspar Schott in 1657'; 'the news of von Guericke's experiments was spread through Europe by Schott's book and the next improved pump was designed by Robert Boyle and built by Robert Hooke in England in 1658-9', with rack and pinion; the piston pump and mercury manometer the only vacuum techniques for two centuries)",
+       "source_url": "https://silo.tips/download/history-of-vacuum-devices"
+      },
+      "members": [
+       2
+      ],
+      "member_names": [
+       "Schott's Mechanica hydraulico-pneumatica (1657)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "torricelli-s-barometer-1643-1643",
+      "candidate": {
+       "name": "Torricelli's barometer (1643)",
+       "year": 1643,
+       "domain": "pneumatics",
+       "lens": "L17",
+       "type": "device",
+       "definition": "Torricelli's barometer (1643): the mercury column standing in a tube with a vacuum above it - the instrument that created the Torricellian vacuum and, in Picard's hands thirty years on, the vessel in which the barometric light appeared.",
+       "causal_claim": "Filed as the void's first manufacture, with its routing stated: every air pump exists to make Torricelli's void inside vessels of one's choosing, and Guericke's pump programme (the hemispheres, the receivers) is the barometer's void mechanised. The barometer reaches Hauksbee's pump through Guericke's, the line's first engine. The mediation (through Guericke's air pump) is stated for the gate.",
+       "source_title": "P. A. Redhead, History of Vacuum Devices (Guericke's work 'first reported by Caspar Schott in 1657'; 'the news of von Guericke's experiments was spread through Europe by Schott's book and the next improved pump was designed by Robert Boyle and built by Robert Hooke in England in 1658-9', with rack and pinion; the piston pump and mercury manometer the only vacuum techniques for two centuries)",
+       "source_url": "https://silo.tips/download/history-of-vacuum-devices"
+      },
+      "members": [
+       3
+      ],
+      "member_names": [
+       "Torricelli's barometer (1643)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "the-royal-society-s-experimental-programme-under-newton-1703-1703",
+      "candidate": {
+       "name": "The Royal Society's experimental programme under Newton (1703)",
+       "year": 1703,
+       "domain": "science institutions",
+       "lens": "L21",
+       "type": "institution",
+       "definition": "The Royal Society's experimental programme under Newton (1703): Newton's presidency turned the Society toward public experimental demonstration - Hauksbee engaged as its demonstrator - creating the repertoire and the audience for the electrical work of the next three decades.",
+       "causal_claim": "Filed with the existing node's exact name and type (institution) as a LINK candidate: Hauksbee's pump was demonstrated to this programme (his first appearance, 15 December 1703, exhibited it) and the Society's circle was his shop's market and standard-setter. The commission question is stated: the programme bought and applauded his pumps but did not commission the double-barrelled form. For the gate, on the standing-condition pricing.",
+       "source_title": "Encyclopaedia Britannica, Ninth Edition, Pneumatics - Air-pumps (Guericke's first pump c. 1652 described; Boyle's machine 'essentially the same as Von Guericke's', with the glass receiver and rack work; 'Boyle was greatly aided by Hooke, who conceived the happy idea of using two syringes opening into the same duct from the receiver... the pistons worked by the same toothed wheel, one rising as the other falls... this improvement has recently been credited to Papin (Gerland)')",
+       "source_url": "https://en.wikisource.org/wiki/Page:Encyclop%C3%A6dia_Britannica,_Ninth_Edition,_v._19.djvu/256"
+      },
+      "members": [
+       4
+      ],
+      "member_names": [
+       "The Royal Society's experimental programme under Newton (1703)"
+      ],
+      "matched_node_id": "the-royal-society-s-experimental-programme-under-newton-1703-1703",
       "pending_judge": false
      }
     ],
