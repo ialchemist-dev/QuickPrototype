@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T08:09:31+00:00",
-  "expansions_done": 443,
-  "raw_candidates_seen": 11840,
+  "updated_at": "2026-12-04T08:14:17+00:00",
+  "expansions_done": 444,
+  "raw_candidates_seen": 11845,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -50707,6 +50707,24 @@
     "name": "ISO 2022 (1973)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T08:09:31+00:00"
+   },
+   {
+    "parent_id": "intel-1103-dram-1970-1970",
+    "name": "Boysel's dynamic RAMs at Fairchild and Four Phase (1968-1969)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T08:14:02+00:00"
+   },
+   {
+    "parent_id": "intel-1103-dram-1970-1970",
+    "name": "Dennard's one-transistor DRAM cell patent (1968)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T08:14:02+00:00"
+   },
+   {
+    "parent_id": "intel-1103-dram-1970-1970",
+    "name": "Magnetic-core memory (Forrester, 1951)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T08:14:02+00:00"
    }
   ]
  },
@@ -65173,7 +65191,7 @@
    "prior_state": "Magnetic-core main memory; small semiconductor RAMs of a few hundred bits for registers and caches.",
    "status": "provisional",
    "depth": 7,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.5,
    "sources": [
     {
@@ -69262,6 +69280,64 @@
    },
    "merged_into": null,
    "created_at": "2026-12-04T08:07:18+00:00"
+  },
+  "regitz-and-karp-s-three-transistor-dram-cell-1969-1969": {
+   "id": "regitz-and-karp-s-three-transistor-dram-cell-1969-1969",
+   "name": "Regitz and Karp's three-transistor DRAM cell (1969)",
+   "aliases": [],
+   "year": 1969,
+   "domain": "semiconductor memory",
+   "type": "device",
+   "definition": "Regitz and Karp's three-transistor DRAM cell (1969-70): Honeywell's Bill Regitz proposed a 3-transistor dynamic cell (a '1X, 2Y' layout with a butted contact joining the pass transistor to the storage transistor's gate); Joel Karp implemented it in Intel's silicon-gate PMOS process, and Regitz & Karp published it as 'A three transistor-cell, 1024-bit, 500 ns MOS RAM' (ISSCC 1970).",
+   "bottleneck": "Before Regitz's cell, a dynamic memory bit cost four to six transistors, because every competing DRAM (Fairchild's, Four Phase's, AMS's) stored its bit in a 4-to-6-transistor circuit, and at that count a 1K-bit die could not reach core's price per bit.",
+   "leap": "Regitz and Karp's three-transistor cell (1969-70) cut the dynamic bit to three transistors - a butted-contact layout joining pass device to storage gate - and Karp's implementation of it in silicon-gate PMOS became the 1024-bit, 500 ns part Regitz & Karp published at ISSCC 1970: the 1103's circuit, whole.",
+   "prior_state": "Before 1969, dynamic memory was a laboratory economy that did not close.",
+   "status": "verified",
+   "depth": 8,
+   "expanded": false,
+   "priority": 5.0,
+   "sources": [
+    {
+     "title": "1970: MOS Dynamic RAM Competes with Magnetic Core Memory on Price, Computer History Museum, The Silicon Engine ('Honeywell's Bill Regitz proposed a 3-transistor cell that was implemented by Karp in Intel's p-channel silicon gate process (1968 Milestone). Improvements suggested by Ted Hoff, designed by Bob Abbott and debugged by Bob Reed resulted in the 1103. Offering much faster speed and priced at 1 cent/bit, beginning in 1970 the 1103 quickly replaced magnetic core technology for computer main memory'; 'To reduce chip size Joel Karp of GMe conceived a dynamic clocking scheme that Lee Boysel adapted to build 256-bit dynamic RAMs at Fairchild in 1968 and 1024 and 2048-bit devices at Four Phase Systems in 1969. These and competing DRAMs from Advanced Memory Systems employed 4 to 6 transistors per bit'; references: Dennard, 'Field-effect transistor memory', US Patent 3,387,286, filed July 14 1967, issued June 4 1968; Regitz & Karp, 'A three transistor-cell, 1024-bit, 500 ns MOS RAM')",
+     "url": "https://www.computerhistory.org/siliconengine/mos-dynamic-ram-competes-with-magnetic-core-memory-on-price/"
+    }
+   ],
+   "verification": {
+    "outcome": "verified",
+    "notes": "Filed from the Computer History Museum's Silicon Engine and Storage Engine accounts.",
+    "at": "2026-12-04T08:14:17+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-04T08:14:02+00:00"
+  },
+  "silicon-gate-mos-technology-1968-1968": {
+   "id": "silicon-gate-mos-technology-1968-1968",
+   "name": "Silicon-gate MOS technology (1968)",
+   "aliases": [],
+   "year": 1968,
+   "domain": "semiconductor process",
+   "type": "process",
+   "definition": "Silicon-gate MOS technology (1968): the self-aligned polysilicon gate process (Federico Faggin's work at Fairchild, carried to Intel) that replaced metal gates with doped polysilicon, cutting threshold voltage and overlap capacitance and raising density and speed - the process Intel's p-channel line used, cited by the museum record as the 1103's implementation medium ('1968 Milestone').",
+   "bottleneck": "Before silicon-gate MOS, MOS transistors carried metal gates, because the gate had to be laid down after the source and drain diffusions it could not survive, and the resulting misalignment forced large overlaps - high capacitance, high threshold voltage, low density: MOS was the slow, cheap process, not the dense one.",
+   "leap": "Silicon-gate technology (1968) made the gate itself the mask: a doped polysilicon gate deposited before diffusion, self-aligned to source and drain - overlap capacitance collapsed, thresholds fell, density and speed rose, and MOS became the process in which a 1K-bit memory die could be economical.",
+   "prior_state": "Before 1968, an MOS memory was a promise the process could not keep at price.",
+   "status": "verified",
+   "depth": 8,
+   "expanded": false,
+   "priority": 4.5,
+   "sources": [
+    {
+     "title": "1970: MOS Dynamic RAM Competes with Magnetic Core Memory on Price, Computer History Museum, The Silicon Engine ('Honeywell's Bill Regitz proposed a 3-transistor cell that was implemented by Karp in Intel's p-channel silicon gate process (1968 Milestone). Improvements suggested by Ted Hoff, designed by Bob Abbott and debugged by Bob Reed resulted in the 1103. Offering much faster speed and priced at 1 cent/bit, beginning in 1970 the 1103 quickly replaced magnetic core technology for computer main memory'; 'To reduce chip size Joel Karp of GMe conceived a dynamic clocking scheme that Lee Boysel adapted to build 256-bit dynamic RAMs at Fairchild in 1968 and 1024 and 2048-bit devices at Four Phase Systems in 1969. These and competing DRAMs from Advanced Memory Systems employed 4 to 6 transistors per bit'; references: Dennard, 'Field-effect transistor memory', US Patent 3,387,286, filed July 14 1967, issued June 4 1968; Regitz & Karp, 'A three transistor-cell, 1024-bit, 500 ns MOS RAM')",
+     "url": "https://www.computerhistory.org/siliconengine/mos-dynamic-ram-competes-with-magnetic-core-memory-on-price/"
+    }
+   ],
+   "verification": {
+    "outcome": "verified",
+    "notes": "Filed from the Computer History Museum's Silicon Engine and Storage Engine accounts.",
+    "at": "2026-12-04T08:14:17+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-04T08:14:02+00:00"
   }
  },
  "edges": [
@@ -148462,6 +148538,200 @@
     "counterfactual": "Remove JIS C 6226 and GB 2312's design loses its documented model: the teaching record states the descent in terms - JIS's set was the first multi-byte standard, organised as 94 rows by 94 cells, and 'Korean and Chinese design own JIS X 0208-like character sets: China: GB 2312' - and GB's own record confirms the shared structure ('arranged in a 94x94 grid... this structure is the same as used by other East Asian sets', quwei answering to kuten). What GB contributes is the repertoire (the simplified hanzi selection and its two levels); the coded form it arrives in is JIS's invention, adopted deliberately for regional interoperability. A transplanted design descends directly from its model.",
     "mediator": null,
     "evidence": "LMU lecture notes (the JIS-first, GB-as-JIS-like statement in terms); GB 2312 record (the shared 94x94 quwei structure)."
+   }
+  },
+  {
+   "predecessor_id": "regitz-and-karp-s-three-transistor-dram-cell-1969-1969",
+   "successor_id": "intel-1103-dram-1970-1970",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "It made a dynamic bit cost three transistors - the economy that let a semiconductor part meet core's price; the 4-to-6-transistor cells of every rival could not.",
+     "source": "1970: MOS Dynamic RAM Competes with Magnetic Core Memory on Price (Computer History Museum, Silicon Engine)",
+     "falsification": "This pass dies if a competing 3-transistor (or cheaper) production DRAM is shown to predate the Regitz-Karp part."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked semiconductor main memory as a product category: with the cell, the 1103 'quickly replaced magnetic core technology for computer main memory' and became the industry's standard part.",
+     "source": "1970: MOS Dynamic RAM Competes with Magnetic Core Memory on Price (Computer History Museum, Silicon Engine)",
+     "falsification": "This pass dies if the core replacement is shown to have been driven by a different part or process independent of this cell."
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary in the strongest sense available to a product: the parent is this design in manufacture - same cell, same designer, same programme, one continuous development from canvass to chip.",
+     "source": "1970: MOS Dynamic RAM Competes with Magnetic Core Memory on Price (Computer History Museum, Silicon Engine)",
+     "falsification": "This pass dies if Intel's production 1103 is shown to use a materially different cell from Regitz & Karp's published design."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "Three transistors per bit cut die area and cost across every memory system built on the part.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "partial",
+     "evidence": "The ISSCC paper is the cell's register - the design published in the circuit community's own venue.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "The identity is literal: the parent's definition (1K x 1 dynamic RAM) is the candidate's published specification (1024-bit, 500 ns, three-transistor cell) with a price attached.",
+     "source": "1970: MOS Dynamic RAM Competes with Magnetic Core Memory on Price (Computer History Museum, Silicon Engine)",
+     "falsification": "This pass dies if the correspondence is shown to be nominal only (a re-badged different circuit)."
+    },
+    "Q7": {
+     "verdict": "fail",
+     "evidence": "No interface kind.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "The cell's reach was the main-memory market of the early 1970s, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "A published, second-sourced design made the part's behaviour checkable by its customers.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced the 4-to-6-transistor DRAM designs and, through the parent, core itself.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The memory line runs core -> this cell (in the 1103) -> the Alto's memory and every DRAM since; this edge is the line's semiconductor root, and the cell - not the later 1-transistor design - is the root that actually shipped first.",
+     "source": "The graph's structure (1103 as parent of the Alto, 1973).",
+     "falsification": "This pass dies if the line is re-rooted."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "The 3-transistor cell itself was superseded (by Dennard's 1T at 16K), but the product form it created never left.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 5.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T08:14:02+00:00",
+   "leap": {
+    "prior_state": "Magnetic-core main memory; small semiconductor RAMs of a few hundred bits for registers and caches.",
+    "jump": "The Intel 1103 (1970): the first commercially successful 1K-bit dynamic RAM - semiconductor memory that undercut core on cost and became the industry's standard main-memory part, making memory-resident frame buffers and personal-machine memory sizes practical.",
+    "date": 1970
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove the cell and the 1103 does not exist: the museum record's chain is unbroken and personal - Regitz canvassed the industry in about 1969 with this cell, Intel took the development up (enlarging his 512-bit proposal to 1,024), Karp implemented the cell in the silicon-gate process, and Hoff's improvements on that implementation 'resulted in the 1103'. The part is the cell, manufactured; its commercial property (1 cent/bit against core) is the cell's transistor count expressed as price. No mediator stands between the proposal and the product.",
+    "mediator": null,
+    "evidence": "CHM Silicon Engine (the Regitz proposal, Karp's implementation, Hoff/Abbott/Reed, 'resulted in the 1103'); Regitz & Karp's ISSCC 1970 paper title itself ('A three transistor-cell, 1024-bit, 500 ns MOS RAM')."
+   }
+  },
+  {
+   "predecessor_id": "silicon-gate-mos-technology-1968-1968",
+   "successor_id": "intel-1103-dram-1970-1970",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "It made MOS a dense, fast process - self-alignment removed the overlap penalty that had capped MOS density since the metal-gate era.",
+     "source": "1970: MOS Dynamic RAM Competes with Magnetic Core Memory on Price (Computer History Museum, Silicon Engine)",
+     "falsification": "This pass dies if the 1103's die economics are shown to be achievable in the contemporary metal-gate process."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked MOS LSI generally - the same process carries Intel's memory line and then its processors (the 4004 is a silicon-gate part), the industry's main line for two decades.",
+     "source": "1970: MOS Dynamic RAM Competes with Magnetic Core Memory on Price (Computer History Museum, Silicon Engine)",
+     "falsification": "This pass dies if the process's adoption is shown to postdate or bypass the memory products."
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary for the parent's defining property: the record ties the implementation to this process by name, and the 1 cent/bit price is a process outcome.",
+     "source": "1970: MOS Dynamic RAM Competes with Magnetic Core Memory on Price (Computer History Museum, Silicon Engine)",
+     "falsification": "This pass dies if a metal-gate 1103-class part at the same price and date is produced."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "Self-alignment cut cost per function across every MOS product of the 1970s.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "partial",
+     "evidence": "The process had its register in the process community's milestones - the museum record cites it as the '1968 Milestone'.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "The product is specified as a silicon-gate part in both museum tellings; the form of the parent (a PMOS silicon-gate die) is the candidate's form.",
+     "source": "1970: Semiconductors compete with magnetic cores (Computer History Museum, Storage Engine)",
+     "falsification": "This pass dies if the production 1103 is shown to be a metal-gate part."
+    },
+    "Q7": {
+     "verdict": "fail",
+     "evidence": "No interface kind.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "The process's reach was all of MOS computing, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "fail",
+     "evidence": "No loop effect on the parent.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced metal-gate MOS as the industry's default within a few years.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The semiconductor line in this graph runs through process nodes as much as device nodes; this edge roots the 1103 in the process that also underlies the microprocessor line the graph carries elsewhere.",
+     "source": "The graph's structure.",
+     "falsification": "This pass dies if the line is re-rooted."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "Silicon gate remained the industry's gate material into the high-k era's doorstep.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 4.5,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T08:14:02+00:00",
+   "leap": {
+    "prior_state": "Magnetic-core main memory; small semiconductor RAMs of a few hundred bits for registers and caches.",
+    "jump": "The Intel 1103 (1970): the first commercially successful 1K-bit dynamic RAM - semiconductor memory that undercut core on cost and became the industry's standard main-memory part, making memory-resident frame buffers and personal-machine memory sizes practical.",
+    "date": 1970
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove the silicon-gate process and Karp's cell stays a schematic: the museum record names the medium as part of the invention's statement - the cell 'implemented by Karp in Intel's p-channel silicon gate process (1968 Milestone)'. The 1103's selling property is a price, and the price is a die size and a yield, which are process quantities: in metal-gate PMOS the same three transistors occupy more silicon, switch slower against their own overlap capacitance, and do not reach 1 cent/bit in 1970. A process that the record names inside the product's definition, and without which the product's defining property fails, is a direct parent, not a background condition.",
+    "mediator": null,
+    "evidence": "CHM Silicon Engine (the implementation 'in Intel's p-channel silicon gate process (1968 Milestone)'); CHM Storage Engine ('Joel Karp used an MOS silicon-gate, 3-transistor cell... to design the Intel 1103')."
    }
   }
  ],
@@ -560956,6 +561226,189 @@
        "ISO 2022 (1973)"
       ],
       "matched_node_id": "iso-2022-1973-1973",
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "intel-1103-dram-1970-1970": {
+   "raw_candidates": [
+    {
+     "name": "Regitz and Karp's three-transistor DRAM cell (1969)",
+     "year": 1969,
+     "domain": "semiconductor memory",
+     "lens": "L1",
+     "type": "device",
+     "definition": "Regitz and Karp's three-transistor DRAM cell (1969-70): Honeywell's Bill Regitz proposed a 3-transistor dynamic cell (a '1X, 2Y' layout with a butted contact joining the pass transistor to the storage transistor's gate); Joel Karp implemented it in Intel's silicon-gate PMOS process, and Regitz & Karp published it as 'A three transistor-cell, 1024-bit, 500 ns MOS RAM' (ISSCC 1970).",
+     "causal_claim": "The parent's own cell: the 1103 is this design manufactured and sold - Regitz canvassed the semiconductor industry in about 1969 for a partner to develop the cell, Intel took it up (raising his 512-bit proposal to 1,024), and Karp's implementation, with Hoff's improvements and Abbott's and Reed's work, 'resulted in the 1103' in the museum record's words. The 3-transistor count - against the 4-to-6 of every competing DRAM - is what put the die at 1 cent/bit. Remove the cell and there is no 1103, only Intel's earlier, troubled 1102 effort on a different footing.",
+     "source_title": "1970: MOS Dynamic RAM Competes with Magnetic Core Memory on Price, Computer History Museum, The Silicon Engine ('Honeywell's Bill Regitz proposed a 3-transistor cell that was implemented by Karp in Intel's p-channel silicon gate process (1968 Milestone). Improvements suggested by Ted Hoff, designed by Bob Abbott and debugged by Bob Reed resulted in the 1103. Offering much faster speed and priced at 1 cent/bit, beginning in 1970 the 1103 quickly replaced magnetic core technology for computer main memory'; 'To reduce chip size Joel Karp of GMe conceived a dynamic clocking scheme that Lee Boysel adapted to build 256-bit dynamic RAMs at Fairchild in 1968 and 1024 and 2048-bit devices at Four Phase Systems in 1969. These and competing DRAMs from Advanced Memory Systems employed 4 to 6 transistors per bit'; references: Dennard, 'Field-effect transistor memory', US Patent 3,387,286, filed July 14 1967, issued June 4 1968; Regitz & Karp, 'A three transistor-cell, 1024-bit, 500 ns MOS RAM')",
+     "source_url": "https://www.computerhistory.org/siliconengine/mos-dynamic-ram-competes-with-magnetic-core-memory-on-price/"
+    },
+    {
+     "name": "Silicon-gate MOS technology (1968)",
+     "year": 1968,
+     "domain": "semiconductor process",
+     "lens": "L10",
+     "type": "process",
+     "definition": "Silicon-gate MOS technology (1968): the self-aligned polysilicon gate process (Federico Faggin's work at Fairchild, carried to Intel) that replaced metal gates with doped polysilicon, cutting threshold voltage and overlap capacitance and raising density and speed - the process Intel's p-channel line used, cited by the museum record as the 1103's implementation medium ('1968 Milestone').",
+     "causal_claim": "The process the cell was implemented in: the museum record names the medium in the same breath as the cell ('implemented by Karp in Intel's p-channel silicon gate process'). The 3-transistor cell's density and speed at 1 cent/bit are process properties as much as circuit properties - in the older metal-gate process the same schematic is a bigger, slower, dearer die. The evaluator prices a process enabler of the first rank against the cell priced direct beside it.",
+     "source_title": "1970: MOS Dynamic RAM Competes with Magnetic Core Memory on Price, Computer History Museum, The Silicon Engine ('Honeywell's Bill Regitz proposed a 3-transistor cell that was implemented by Karp in Intel's p-channel silicon gate process (1968 Milestone). Improvements suggested by Ted Hoff, designed by Bob Abbott and debugged by Bob Reed resulted in the 1103. Offering much faster speed and priced at 1 cent/bit, beginning in 1970 the 1103 quickly replaced magnetic core technology for computer main memory'; 'To reduce chip size Joel Karp of GMe conceived a dynamic clocking scheme that Lee Boysel adapted to build 256-bit dynamic RAMs at Fairchild in 1968 and 1024 and 2048-bit devices at Four Phase Systems in 1969. These and competing DRAMs from Advanced Memory Systems employed 4 to 6 transistors per bit'; references: Dennard, 'Field-effect transistor memory', US Patent 3,387,286, filed July 14 1967, issued June 4 1968; Regitz & Karp, 'A three transistor-cell, 1024-bit, 500 ns MOS RAM')",
+     "source_url": "https://www.computerhistory.org/siliconengine/mos-dynamic-ram-competes-with-magnetic-core-memory-on-price/"
+    },
+    {
+     "name": "Boysel's dynamic RAMs at Fairchild and Four Phase (1968-1969)",
+     "year": 1969,
+     "domain": "semiconductor memory",
+     "lens": "L2",
+     "type": "device",
+     "definition": "Boysel's dynamic RAMs (1968-69): Lee Boysel adapted Joel Karp's dynamic clocking scheme (conceived at GMe) to build a 256-bit dynamic RAM at Fairchild in 1968, then 1024- and 2048-bit devices at Four Phase Systems in 1969 - the first working DRAMs, proving that periodically refreshed charge storage could serve as memory.",
+     "causal_claim": "The dynamic principle's proof, upstream of the parent: the 1103's operation - store charge, refresh before it leaks - was demonstrated at product scale by Boysel's parts before Intel's existed, and the clocking scheme itself is Karp's, the same engineer who then designed the 1103. Priced on its merits: the channel is real (one engineer's scheme, two employers) but the 1103's claim rests on its cell and price, not on the principle, which by 1970 was the whole young industry's common direction (AMS's parts likewise).",
+     "source_title": "1970: MOS Dynamic RAM Competes with Magnetic Core Memory on Price, Computer History Museum, The Silicon Engine ('Honeywell's Bill Regitz proposed a 3-transistor cell that was implemented by Karp in Intel's p-channel silicon gate process (1968 Milestone). Improvements suggested by Ted Hoff, designed by Bob Abbott and debugged by Bob Reed resulted in the 1103. Offering much faster speed and priced at 1 cent/bit, beginning in 1970 the 1103 quickly replaced magnetic core technology for computer main memory'; 'To reduce chip size Joel Karp of GMe conceived a dynamic clocking scheme that Lee Boysel adapted to build 256-bit dynamic RAMs at Fairchild in 1968 and 1024 and 2048-bit devices at Four Phase Systems in 1969. These and competing DRAMs from Advanced Memory Systems employed 4 to 6 transistors per bit'; references: Dennard, 'Field-effect transistor memory', US Patent 3,387,286, filed July 14 1967, issued June 4 1968; Regitz & Karp, 'A three transistor-cell, 1024-bit, 500 ns MOS RAM')",
+     "source_url": "https://www.computerhistory.org/siliconengine/mos-dynamic-ram-competes-with-magnetic-core-memory-on-price/"
+    },
+    {
+     "name": "Dennard's one-transistor DRAM cell patent (1968)",
+     "year": 1968,
+     "domain": "semiconductor memory",
+     "lens": "L4",
+     "type": "artifact",
+     "definition": "Dennard's one-transistor DRAM cell patent (US 3,387,286, filed 1967, issued 1968): Robert Dennard at IBM's conception of the 1-transistor/1-capacitor dynamic cell - the cell that eventually became synonymous with DRAM, adopted commercially by Mostek's MK4116 in 1976.",
+     "causal_claim": "The famous ancestor the parent does NOT use: the 1103 is a three-transistor part, and Dennard's cell enters the product line only in 1976, at a successor. Filed so the record prices the distinction - DRAM's patent of record is not this chip's parent, however often the two are conflated; the conflation is itself the thing the evaluation exists to refuse.",
+     "source_title": "1970: MOS Dynamic RAM Competes with Magnetic Core Memory on Price, Computer History Museum, The Silicon Engine ('Honeywell's Bill Regitz proposed a 3-transistor cell that was implemented by Karp in Intel's p-channel silicon gate process (1968 Milestone). Improvements suggested by Ted Hoff, designed by Bob Abbott and debugged by Bob Reed resulted in the 1103. Offering much faster speed and priced at 1 cent/bit, beginning in 1970 the 1103 quickly replaced magnetic core technology for computer main memory'; 'To reduce chip size Joel Karp of GMe conceived a dynamic clocking scheme that Lee Boysel adapted to build 256-bit dynamic RAMs at Fairchild in 1968 and 1024 and 2048-bit devices at Four Phase Systems in 1969. These and competing DRAMs from Advanced Memory Systems employed 4 to 6 transistors per bit'; references: Dennard, 'Field-effect transistor memory', US Patent 3,387,286, filed July 14 1967, issued June 4 1968; Regitz & Karp, 'A three transistor-cell, 1024-bit, 500 ns MOS RAM')",
+     "source_url": "https://www.computerhistory.org/siliconengine/mos-dynamic-ram-competes-with-magnetic-core-memory-on-price/"
+    },
+    {
+     "name": "Magnetic-core memory (Forrester, 1951)",
+     "year": 1951,
+     "domain": "computer memory",
+     "lens": "L7",
+     "type": "device",
+     "definition": "Magnetic-core memory (Forrester, 1951): coincident-current ferrite core planes - the dominant main memory of the 1950s-60s, non-volatile and random-access, hand-assembled and priced per bit at a level semiconductor memory had to beat.",
+     "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. The incumbent the parent displaced and was priced against: 'the first significant semiconductor challenge to magnetic cores', at 1 cent/bit, after which the 1103 'quickly replaced magnetic core technology for computer main memory'. Core's price and bulk define the target; nothing of core's mechanism enters the chip. Priced on its merits as the defined-against predecessor.",
+     "source_title": "1970: MOS Dynamic RAM Competes with Magnetic Core Memory on Price, Computer History Museum, The Silicon Engine ('Honeywell's Bill Regitz proposed a 3-transistor cell that was implemented by Karp in Intel's p-channel silicon gate process (1968 Milestone). Improvements suggested by Ted Hoff, designed by Bob Abbott and debugged by Bob Reed resulted in the 1103. Offering much faster speed and priced at 1 cent/bit, beginning in 1970 the 1103 quickly replaced magnetic core technology for computer main memory'; 'To reduce chip size Joel Karp of GMe conceived a dynamic clocking scheme that Lee Boysel adapted to build 256-bit dynamic RAMs at Fairchild in 1968 and 1024 and 2048-bit devices at Four Phase Systems in 1969. These and competing DRAMs from Advanced Memory Systems employed 4 to 6 transistors per bit'; references: Dennard, 'Field-effect transistor memory', US Patent 3,387,286, filed July 14 1967, issued June 4 1968; Regitz & Karp, 'A three transistor-cell, 1024-bit, 500 ns MOS RAM')",
+     "source_url": "https://www.computerhistory.org/siliconengine/mos-dynamic-ram-competes-with-magnetic-core-memory-on-price/",
+     "link_existing_id": "magnetic-core-memory-forrester-1951-1951"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "regitz-and-karp-s-three-transistor-dram-cell-1969-1969",
+      "candidate": {
+       "name": "Regitz and Karp's three-transistor DRAM cell (1969)",
+       "year": 1969,
+       "domain": "semiconductor memory",
+       "lens": "L1",
+       "type": "device",
+       "definition": "Regitz and Karp's three-transistor DRAM cell (1969-70): Honeywell's Bill Regitz proposed a 3-transistor dynamic cell (a '1X, 2Y' layout with a butted contact joining the pass transistor to the storage transistor's gate); Joel Karp implemented it in Intel's silicon-gate PMOS process, and Regitz & Karp published it as 'A three transistor-cell, 1024-bit, 500 ns MOS RAM' (ISSCC 1970).",
+       "causal_claim": "The parent's own cell: the 1103 is this design manufactured and sold - Regitz canvassed the semiconductor industry in about 1969 for a partner to develop the cell, Intel took it up (raising his 512-bit proposal to 1,024), and Karp's implementation, with Hoff's improvements and Abbott's and Reed's work, 'resulted in the 1103' in the museum record's words. The 3-transistor count - against the 4-to-6 of every competing DRAM - is what put the die at 1 cent/bit. Remove the cell and there is no 1103, only Intel's earlier, troubled 1102 effort on a different footing.",
+       "source_title": "1970: MOS Dynamic RAM Competes with Magnetic Core Memory on Price, Computer History Museum, The Silicon Engine ('Honeywell's Bill Regitz proposed a 3-transistor cell that was implemented by Karp in Intel's p-channel silicon gate process (1968 Milestone). Improvements suggested by Ted Hoff, designed by Bob Abbott and debugged by Bob Reed resulted in the 1103. Offering much faster speed and priced at 1 cent/bit, beginning in 1970 the 1103 quickly replaced magnetic core technology for computer main memory'; 'To reduce chip size Joel Karp of GMe conceived a dynamic clocking scheme that Lee Boysel adapted to build 256-bit dynamic RAMs at Fairchild in 1968 and 1024 and 2048-bit devices at Four Phase Systems in 1969. These and competing DRAMs from Advanced Memory Systems employed 4 to 6 transistors per bit'; references: Dennard, 'Field-effect transistor memory', US Patent 3,387,286, filed July 14 1967, issued June 4 1968; Regitz & Karp, 'A three transistor-cell, 1024-bit, 500 ns MOS RAM')",
+       "source_url": "https://www.computerhistory.org/siliconengine/mos-dynamic-ram-competes-with-magnetic-core-memory-on-price/"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Regitz and Karp's three-transistor DRAM cell (1969)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "silicon-gate-mos-technology-1968-1968",
+      "candidate": {
+       "name": "Silicon-gate MOS technology (1968)",
+       "year": 1968,
+       "domain": "semiconductor process",
+       "lens": "L10",
+       "type": "process",
+       "definition": "Silicon-gate MOS technology (1968): the self-aligned polysilicon gate process (Federico Faggin's work at Fairchild, carried to Intel) that replaced metal gates with doped polysilicon, cutting threshold voltage and overlap capacitance and raising density and speed - the process Intel's p-channel line used, cited by the museum record as the 1103's implementation medium ('1968 Milestone').",
+       "causal_claim": "The process the cell was implemented in: the museum record names the medium in the same breath as the cell ('implemented by Karp in Intel's p-channel silicon gate process'). The 3-transistor cell's density and speed at 1 cent/bit are process properties as much as circuit properties - in the older metal-gate process the same schematic is a bigger, slower, dearer die. The evaluator prices a process enabler of the first rank against the cell priced direct beside it.",
+       "source_title": "1970: MOS Dynamic RAM Competes with Magnetic Core Memory on Price, Computer History Museum, The Silicon Engine ('Honeywell's Bill Regitz proposed a 3-transistor cell that was implemented by Karp in Intel's p-channel silicon gate process (1968 Milestone). Improvements suggested by Ted Hoff, designed by Bob Abbott and debugged by Bob Reed resulted in the 1103. Offering much faster speed and priced at 1 cent/bit, beginning in 1970 the 1103 quickly replaced magnetic core technology for computer main memory'; 'To reduce chip size Joel Karp of GMe conceived a dynamic clocking scheme that Lee Boysel adapted to build 256-bit dynamic RAMs at Fairchild in 1968 and 1024 and 2048-bit devices at Four Phase Systems in 1969. These and competing DRAMs from Advanced Memory Systems employed 4 to 6 transistors per bit'; references: Dennard, 'Field-effect transistor memory', US Patent 3,387,286, filed July 14 1967, issued June 4 1968; Regitz & Karp, 'A three transistor-cell, 1024-bit, 500 ns MOS RAM')",
+       "source_url": "https://www.computerhistory.org/siliconengine/mos-dynamic-ram-competes-with-magnetic-core-memory-on-price/"
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "Silicon-gate MOS technology (1968)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "boysel-s-dynamic-rams-at-fairchild-and-four-phase-1968-1969-1969",
+      "candidate": {
+       "name": "Boysel's dynamic RAMs at Fairchild and Four Phase (1968-1969)",
+       "year": 1969,
+       "domain": "semiconductor memory",
+       "lens": "L2",
+       "type": "device",
+       "definition": "Boysel's dynamic RAMs (1968-69): Lee Boysel adapted Joel Karp's dynamic clocking scheme (conceived at GMe) to build a 256-bit dynamic RAM at Fairchild in 1968, then 1024- and 2048-bit devices at Four Phase Systems in 1969 - the first working DRAMs, proving that periodically refreshed charge storage could serve as memory.",
+       "causal_claim": "The dynamic principle's proof, upstream of the parent: the 1103's operation - store charge, refresh before it leaks - was demonstrated at product scale by Boysel's parts before Intel's existed, and the clocking scheme itself is Karp's, the same engineer who then designed the 1103. Priced on its merits: the channel is real (one engineer's scheme, two employers) but the 1103's claim rests on its cell and price, not on the principle, which by 1970 was the whole young industry's common direction (AMS's parts likewise).",
+       "source_title": "1970: MOS Dynamic RAM Competes with Magnetic Core Memory on Price, Computer History Museum, The Silicon Engine ('Honeywell's Bill Regitz proposed a 3-transistor cell that was implemented by Karp in Intel's p-channel silicon gate process (1968 Milestone). Improvements suggested by Ted Hoff, designed by Bob Abbott and debugged by Bob Reed resulted in the 1103. Offering much faster speed and priced at 1 cent/bit, beginning in 1970 the 1103 quickly replaced magnetic core technology for computer main memory'; 'To reduce chip size Joel Karp of GMe conceived a dynamic clocking scheme that Lee Boysel adapted to build 256-bit dynamic RAMs at Fairchild in 1968 and 1024 and 2048-bit devices at Four Phase Systems in 1969. These and competing DRAMs from Advanced Memory Systems employed 4 to 6 transistors per bit'; references: Dennard, 'Field-effect transistor memory', US Patent 3,387,286, filed July 14 1967, issued June 4 1968; Regitz & Karp, 'A three transistor-cell, 1024-bit, 500 ns MOS RAM')",
+       "source_url": "https://www.computerhistory.org/siliconengine/mos-dynamic-ram-competes-with-magnetic-core-memory-on-price/"
+      },
+      "members": [
+       2
+      ],
+      "member_names": [
+       "Boysel's dynamic RAMs at Fairchild and Four Phase (1968-1969)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "dennard-s-one-transistor-dram-cell-patent-1968-1968",
+      "candidate": {
+       "name": "Dennard's one-transistor DRAM cell patent (1968)",
+       "year": 1968,
+       "domain": "semiconductor memory",
+       "lens": "L4",
+       "type": "artifact",
+       "definition": "Dennard's one-transistor DRAM cell patent (US 3,387,286, filed 1967, issued 1968): Robert Dennard at IBM's conception of the 1-transistor/1-capacitor dynamic cell - the cell that eventually became synonymous with DRAM, adopted commercially by Mostek's MK4116 in 1976.",
+       "causal_claim": "The famous ancestor the parent does NOT use: the 1103 is a three-transistor part, and Dennard's cell enters the product line only in 1976, at a successor. Filed so the record prices the distinction - DRAM's patent of record is not this chip's parent, however often the two are conflated; the conflation is itself the thing the evaluation exists to refuse.",
+       "source_title": "1970: MOS Dynamic RAM Competes with Magnetic Core Memory on Price, Computer History Museum, The Silicon Engine ('Honeywell's Bill Regitz proposed a 3-transistor cell that was implemented by Karp in Intel's p-channel silicon gate process (1968 Milestone). Improvements suggested by Ted Hoff, designed by Bob Abbott and debugged by Bob Reed resulted in the 1103. Offering much faster speed and priced at 1 cent/bit, beginning in 1970 the 1103 quickly replaced magnetic core technology for computer main memory'; 'To reduce chip size Joel Karp of GMe conceived a dynamic clocking scheme that Lee Boysel adapted to build 256-bit dynamic RAMs at Fairchild in 1968 and 1024 and 2048-bit devices at Four Phase Systems in 1969. These and competing DRAMs from Advanced Memory Systems employed 4 to 6 transistors per bit'; references: Dennard, 'Field-effect transistor memory', US Patent 3,387,286, filed July 14 1967, issued June 4 1968; Regitz & Karp, 'A three transistor-cell, 1024-bit, 500 ns MOS RAM')",
+       "source_url": "https://www.computerhistory.org/siliconengine/mos-dynamic-ram-competes-with-magnetic-core-memory-on-price/"
+      },
+      "members": [
+       3
+      ],
+      "member_names": [
+       "Dennard's one-transistor DRAM cell patent (1968)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "magnetic-core-memory-forrester-1951-1951",
+      "candidate": {
+       "name": "Magnetic-core memory (Forrester, 1951)",
+       "year": 1951,
+       "domain": "computer memory",
+       "lens": "L7",
+       "type": "device",
+       "definition": "Magnetic-core memory (Forrester, 1951): coincident-current ferrite core planes - the dominant main memory of the 1950s-60s, non-volatile and random-access, hand-assembled and priced per bit at a level semiconductor memory had to beat.",
+       "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. The incumbent the parent displaced and was priced against: 'the first significant semiconductor challenge to magnetic cores', at 1 cent/bit, after which the 1103 'quickly replaced magnetic core technology for computer main memory'. Core's price and bulk define the target; nothing of core's mechanism enters the chip. Priced on its merits as the defined-against predecessor.",
+       "source_title": "1970: MOS Dynamic RAM Competes with Magnetic Core Memory on Price, Computer History Museum, The Silicon Engine ('Honeywell's Bill Regitz proposed a 3-transistor cell that was implemented by Karp in Intel's p-channel silicon gate process (1968 Milestone). Improvements suggested by Ted Hoff, designed by Bob Abbott and debugged by Bob Reed resulted in the 1103. Offering much faster speed and priced at 1 cent/bit, beginning in 1970 the 1103 quickly replaced magnetic core technology for computer main memory'; 'To reduce chip size Joel Karp of GMe conceived a dynamic clocking scheme that Lee Boysel adapted to build 256-bit dynamic RAMs at Fairchild in 1968 and 1024 and 2048-bit devices at Four Phase Systems in 1969. These and competing DRAMs from Advanced Memory Systems employed 4 to 6 transistors per bit'; references: Dennard, 'Field-effect transistor memory', US Patent 3,387,286, filed July 14 1967, issued June 4 1968; Regitz & Karp, 'A three transistor-cell, 1024-bit, 500 ns MOS RAM')",
+       "source_url": "https://www.computerhistory.org/siliconengine/mos-dynamic-ram-competes-with-magnetic-core-memory-on-price/",
+       "link_existing_id": "magnetic-core-memory-forrester-1951-1951"
+      },
+      "members": [
+       4
+      ],
+      "member_names": [
+       "Magnetic-core memory (Forrester, 1951)"
+      ],
+      "matched_node_id": "magnetic-core-memory-forrester-1951-1951",
       "pending_judge": false
      }
     ],
