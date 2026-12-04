@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T14:53:20+00:00",
-  "expansions_done": 651,
-  "raw_candidates_seen": 12080,
+  "updated_at": "2026-12-04T14:55:10+00:00",
+  "expansions_done": 652,
+  "raw_candidates_seen": 12081,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -51864,6 +51864,12 @@
     "name": "Project MAC (1963)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T14:53:20+00:00"
+   },
+   {
+    "parent_id": "real-time-recurrent-learning-rtrl-1989",
+    "name": "Serial-order recurrent network (Jordan, 1986)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T14:55:10+00:00"
    }
   ]
  },
@@ -55555,7 +55561,7 @@
    "prior_state": "Offline/batch gradient methods for recurrent nets; truncated approximations without exactness guarantees.",
    "status": "provisional",
    "depth": 5,
-   "expanded": false,
+   "expanded": true,
    "priority": 2.5,
    "sources": [
     {
@@ -579091,6 +579097,57 @@
        "Project MAC (1963)"
       ],
       "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "real-time-recurrent-learning-rtrl-1989": {
+   "raw_candidates": [
+    {
+     "name": "Serial-order recurrent network (Jordan, 1986)",
+     "year": 1986,
+     "domain": "neural networks",
+     "lens": "L5",
+     "type": "architecture",
+     "definition": "Jordan's serial-order recurrent network (1986): the recurrent architecture trained offline - the worked form whose training regime RTRL replaces with exact online gradient computation.",
+     "causal_claim": "The architecture's worked form, priced on its merits: Jordan's network is the recurrent net as the parent's prior_state describes its world - trained offline, by accumulated gradient - and RTRL's question only exists for such architectures. Against a pass, the concept-priority pricing (exp-544/576): an architecture supplies the object trained, not the training algorithm; RTRL (forward sensitivities, exactness online, the O(n^4) accounting) is an algorithm's construction, priced as algorithms are throughout this run. Partial. The candidate carries the live node's exact name and id, read directly from the graph this expansion. RECORDED: the graph's BPTT node is dated 1990, after the parent (1989) - filing it would be dropped at resolve by the year bound; no re-dating attempted (the exp-422/479 rule); the BPTT relation stands in the census as an owed-edge-shaped fact about node dating, for the owner's awareness, not forced here.",
+     "source_title": "The architecture's worked form: Jordan's serial-order recurrent network (1986) - plan/state units feeding a network whose outputs unfold in sequence, trained by backpropagation on accumulated runs - the recurrent architecture as the field had it when Williams & Zipser asked the question the parent answers: how to get the EXACT gradient while the network runs, without waiting for the run to end - RTRL's forward sensitivity propagation is the online counterpart of the offline training Jordan's architecture exemplifies (the parent's own prior_state: 'offline/batch gradient methods for recurrent nets')",
+     "source_url": "https://www.sciencedirect.com/science/article/pii/B9781483214490520069",
+     "link_existing_id": "serial-order-recurrent-network-jordan-1986-1986"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "serial-order-recurrent-network-jordan-1986-1986",
+      "candidate": {
+       "name": "Serial-order recurrent network (Jordan, 1986)",
+       "year": 1986,
+       "domain": "neural networks",
+       "lens": "L5",
+       "type": "architecture",
+       "definition": "Jordan's serial-order recurrent network (1986): the recurrent architecture trained offline - the worked form whose training regime RTRL replaces with exact online gradient computation.",
+       "causal_claim": "The architecture's worked form, priced on its merits: Jordan's network is the recurrent net as the parent's prior_state describes its world - trained offline, by accumulated gradient - and RTRL's question only exists for such architectures. Against a pass, the concept-priority pricing (exp-544/576): an architecture supplies the object trained, not the training algorithm; RTRL (forward sensitivities, exactness online, the O(n^4) accounting) is an algorithm's construction, priced as algorithms are throughout this run. Partial. The candidate carries the live node's exact name and id, read directly from the graph this expansion. RECORDED: the graph's BPTT node is dated 1990, after the parent (1989) - filing it would be dropped at resolve by the year bound; no re-dating attempted (the exp-422/479 rule); the BPTT relation stands in the census as an owed-edge-shaped fact about node dating, for the owner's awareness, not forced here.",
+       "source_title": "The architecture's worked form: Jordan's serial-order recurrent network (1986) - plan/state units feeding a network whose outputs unfold in sequence, trained by backpropagation on accumulated runs - the recurrent architecture as the field had it when Williams & Zipser asked the question the parent answers: how to get the EXACT gradient while the network runs, without waiting for the run to end - RTRL's forward sensitivity propagation is the online counterpart of the offline training Jordan's architecture exemplifies (the parent's own prior_state: 'offline/batch gradient methods for recurrent nets')",
+       "source_url": "https://www.sciencedirect.com/science/article/pii/B9781483214490520069",
+       "link_existing_id": "serial-order-recurrent-network-jordan-1986-1986"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Serial-order recurrent network (Jordan, 1986)"
+      ],
+      "matched_node_id": "serial-order-recurrent-network-jordan-1986-1986",
       "pending_judge": false
      }
     ],
