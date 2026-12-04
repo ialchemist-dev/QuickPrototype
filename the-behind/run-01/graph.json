@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T09:29:07+00:00",
-  "expansions_done": 484,
-  "raw_candidates_seen": 11905,
+  "updated_at": "2026-12-04T09:30:38+00:00",
+  "expansions_done": 485,
+  "raw_candidates_seen": 11906,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -70105,7 +70105,7 @@
    "prior_state": "Before 1972, a curved surface was a formula; after it, an object with a control net a designer could push.",
    "status": "verified",
    "depth": 10,
-   "expanded": false,
+   "expanded": true,
    "priority": 5.0,
    "sources": [
     {
@@ -70120,6 +70120,35 @@
    },
    "merged_into": null,
    "created_at": "2026-12-04T09:29:06+00:00"
+  },
+  "schoenberg-s-spline-theory-1946-1946": {
+   "id": "schoenberg-s-spline-theory-1946-1946",
+   "name": "Schoenberg's spline theory (1946)",
+   "aliases": [],
+   "year": 1946,
+   "domain": "approximation theory",
+   "type": "theory",
+   "definition": "Schoenberg's founding of spline theory (Quart. Appl. Math., 1946): the spline named and defined - piecewise polynomial functions joined smoothly - with the cardinal splines analysed and the B-spline (his 'basic spline') introduced as the elementary, locally supported building block from which splines are assembled.",
+   "bottleneck": "Before Schoenberg's 1946 paper, smooth piecewise-polynomial interpolation was a draftsman's practice without a theory, because the elastic spline of the shipyard had no mathematical analysis - no function class, no basis, no approximation theorems attached to the curves engineers already drew.",
+   "leap": "Schoenberg's paper (1946) founded the theory: the spline defined as a mathematical object, the cardinal splines analysed, and the B-spline introduced as the basic, locally supported element - the theory of a practice, complete with the object the next thirty years would learn to compute.",
+   "prior_state": "Before 1946, a spline was a strip of wood; after it, a function space with a basis.",
+   "status": "verified",
+   "depth": 11,
+   "expanded": false,
+   "priority": 5.0,
+   "sources": [
+    {
+     "title": "The B-spline literature's own genealogy, stated in the parent node's record ('building on Schoenberg'; 'on Schoenberg's foundation'): Isaac Schoenberg founded spline theory in 1946 ('Contributions to the problem of approximation of equidistant data by analytic functions', Quart. Appl. Math.) - the paper that named the spline, defined the cardinal spline functions, and introduced the B-spline itself (the 'basic spline') as the elementary building block; Cox's and de Boor's 1972 papers take Schoenberg's B-spline and give it the stable recursion (the Cox-de Boor recurrence) that makes it computable - de Boor's programme, by his own account across his writings, is the algorithmic development of Schoenberg's theory",
+     "url": "https://www.jstor.org/stable/43633813"
+    }
+   ],
+   "verification": {
+    "outcome": "verified",
+    "notes": "Isaac J. Schoenberg, 'Contributions to the problem of approximation of equidistant data by analytic functions', Quarterly of Applied Mathematics 4 (1946), 45-99 & 112-141: the founding paper of spline theory - the term 'spline' imported from the draftsman's instrument, cardinal splines analysed, and the B-spline introduced (as the basic spline function) with its local support. The Curry-Schoenberg paper (1966) generalised the B-spline to arbitrary knots in the founder's own programme and is recorded in the scout census as the intermediate statement. VERIFIED AS the founded theory: Cox (JIMA 10, 1972) and de Boor (JAT 6, 1972) supply the stable recurrence for Schoenberg's object - the descent is stated in the child's own record.",
+    "at": "2026-12-04T09:30:38+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-04T09:30:37+00:00"
   }
  },
  "edges": [
@@ -152133,6 +152162,103 @@
     "counterfactual": "Remove B-spline patches and the dissertation's title invention has no subject: the subdivision algorithm subdivides BICUBIC B-SPLINE patches - its recursion descends the representation's own structure (a patch split into sub-patches of the same form, control nets refining), and its stopping criterion (flatness of the patch) is a property of the representation's local geometry. The dissertation is a rendering method whose existence is owed to a representation two years old, adopted by its laboratory as the surface to render; the method and the representation are co-designed in effect - subdivision works BECAUSE B-spline patches subdivide exactly. A display algorithm whose recursion is its object's own recursion descends from that object.",
     "mediator": null,
     "evidence": "The dissertation's record (the subdivided surfaces as bicubic B-spline patches; the Cox-de Boor formulation as the programme's adopted representation)."
+   }
+  },
+  {
+   "predecessor_id": "schoenberg-s-spline-theory-1946-1946",
+   "successor_id": "b-spline-theory-cox-de-boor-1972-1972",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "It made the spline - and specifically the B-spline - a mathematical object, the thing the 1972 papers compute with.",
+     "source": "The B-spline literature's genealogy (Schoenberg 1946; Cox & de Boor 1972)",
+     "falsification": "This pass dies if the B-spline is shown to originate with another author than Schoenberg."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked the formulation by giving the object its theory: variation-diminishing and local-support properties are what a stable recursion must preserve, and they are 1946's theorems.",
+     "source": "The B-spline literature's genealogy (Schoenberg 1946; Cox & de Boor 1972)",
+     "falsification": "This pass dies if Cox/de Boor are shown to work from a different spline concept than Schoenberg's."
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary: the Cox-de Boor recurrence evaluates Schoenberg's basis; a different basis gives a different (and historically absent) formulation.",
+     "source": "The B-spline literature's genealogy (Schoenberg 1946; Cox & de Boor 1972)",
+     "falsification": "This pass dies if the recurrence is shown to define its basis independently of Schoenberg's construction."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "Spline theory cut approximation costs across numerical analysis.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "partial",
+     "evidence": "The approximation-theory register is the shared one.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "The form correspondence is identity of object: the 1972 'B-spline' is the 1946 'basic spline', renamed in the founder's own later usage (Curry-Schoenberg) and computed by the new recursion.",
+     "source": "The B-spline literature's genealogy (Schoenberg 1946; Cox & de Boor 1972)",
+     "falsification": "This pass dies if the two objects are shown to differ mathematically."
+    },
+    "Q7": {
+     "verdict": "fail",
+     "evidence": "No interface kind.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "Schoenberg's reach was all of approximation theory, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "The cardinal-spline analysis gave the theory its first checkable cases.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced ad hoc interpolation practice with a theory.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The spline line in this graph runs Schoenberg (1946) -> B-spline formulation (1972) -> Catmull (1974) -> Reyes (1987); this edge is the line's root hinge.",
+     "source": "The graph's structure (the formulation as parent of Catmull 1974).",
+     "falsification": "This pass dies if the line is re-rooted."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "Splines never left numerical analysis or design.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 5.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T09:30:37+00:00",
+   "leap": {
+    "prior_state": "Before 1972, a curved surface was a formula; after it, an object with a control net a designer could push.",
+    "jump": "The B-spline formulation (Cox & de Boor, 1972, on Schoenberg's foundation) gave the handles: basis functions defined by a stable recursion, surfaces as tensor products over control nets, local support making a control point move only its neighbourhood - the representation the graphics programme adopted as its surface.",
+    "date": 1972
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove the 1946 paper and the 1972 formulation is a recursion for nothing: the B-spline - the object whose stable evaluation Cox and de Boor supply - is Schoenberg's introduction, name and construction, and the local-support property the whole formulation exploits is his insight stated in his theory. The parent node's own record states the descent twice over. An algorithmic completion descends from the theory it completes when the theory supplies the object, the name and the load-bearing property, and the completion supplies only the computation - the exp-470 shape (a warrant for a practice) in mathematical dress.",
+    "mediator": null,
+    "evidence": "The literature's genealogy and the parent node's record (the B-spline as Schoenberg's introduction; the 1972 work as its algorithmic development)."
    }
   }
  ],
@@ -567542,6 +567668,55 @@
       ],
       "member_names": [
        "Warnock's area-subdivision hidden-surface algorithm (1969)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "b-spline-theory-cox-de-boor-1972-1972": {
+   "raw_candidates": [
+    {
+     "name": "Schoenberg's spline theory (1946)",
+     "year": 1946,
+     "domain": "approximation theory",
+     "lens": "L1",
+     "type": "theory",
+     "definition": "Schoenberg's founding of spline theory (Quart. Appl. Math., 1946): the spline named and defined - piecewise polynomial functions joined smoothly - with the cardinal splines analysed and the B-spline (his 'basic spline') introduced as the elementary, locally supported building block from which splines are assembled.",
+     "causal_claim": "The founded theory the formulation develops: the B-spline is Schoenberg's object - his name, his construction, his local-support insight - and the 1972 papers' contribution is its RECURSION, the stable computation Schoenberg's definitions lacked. The parent node's own record states the descent twice ('building on Schoenberg'; 'on Schoenberg's foundation'). Remove the 1946 paper and the 1972 formulation has no object to make computable: it is the algorithmic completion of a named predecessor theory, by the theory's own terms.",
+     "source_title": "The B-spline literature's own genealogy, stated in the parent node's record ('building on Schoenberg'; 'on Schoenberg's foundation'): Isaac Schoenberg founded spline theory in 1946 ('Contributions to the problem of approximation of equidistant data by analytic functions', Quart. Appl. Math.) - the paper that named the spline, defined the cardinal spline functions, and introduced the B-spline itself (the 'basic spline') as the elementary building block; Cox's and de Boor's 1972 papers take Schoenberg's B-spline and give it the stable recursion (the Cox-de Boor recurrence) that makes it computable - de Boor's programme, by his own account across his writings, is the algorithmic development of Schoenberg's theory",
+     "source_url": "https://www.jstor.org/stable/43633813"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "schoenberg-s-spline-theory-1946-1946",
+      "candidate": {
+       "name": "Schoenberg's spline theory (1946)",
+       "year": 1946,
+       "domain": "approximation theory",
+       "lens": "L1",
+       "type": "theory",
+       "definition": "Schoenberg's founding of spline theory (Quart. Appl. Math., 1946): the spline named and defined - piecewise polynomial functions joined smoothly - with the cardinal splines analysed and the B-spline (his 'basic spline') introduced as the elementary, locally supported building block from which splines are assembled.",
+       "causal_claim": "The founded theory the formulation develops: the B-spline is Schoenberg's object - his name, his construction, his local-support insight - and the 1972 papers' contribution is its RECURSION, the stable computation Schoenberg's definitions lacked. The parent node's own record states the descent twice ('building on Schoenberg'; 'on Schoenberg's foundation'). Remove the 1946 paper and the 1972 formulation has no object to make computable: it is the algorithmic completion of a named predecessor theory, by the theory's own terms.",
+       "source_title": "The B-spline literature's own genealogy, stated in the parent node's record ('building on Schoenberg'; 'on Schoenberg's foundation'): Isaac Schoenberg founded spline theory in 1946 ('Contributions to the problem of approximation of equidistant data by analytic functions', Quart. Appl. Math.) - the paper that named the spline, defined the cardinal spline functions, and introduced the B-spline itself (the 'basic spline') as the elementary building block; Cox's and de Boor's 1972 papers take Schoenberg's B-spline and give it the stable recursion (the Cox-de Boor recurrence) that makes it computable - de Boor's programme, by his own account across his writings, is the algorithmic development of Schoenberg's theory",
+       "source_url": "https://www.jstor.org/stable/43633813"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Schoenberg's spline theory (1946)"
       ],
       "matched_node_id": null,
       "pending_judge": false
