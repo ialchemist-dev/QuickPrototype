@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T09:27:11+00:00",
-  "expansions_done": 483,
-  "raw_candidates_seen": 11903,
+  "updated_at": "2026-12-04T09:29:07+00:00",
+  "expansions_done": 484,
+  "raw_candidates_seen": 11905,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -50916,6 +50916,12 @@
     "reason": "mediated_via: cantor-ein-beitrag-zur-mannigfaltigkeitslehre-1878-1878",
     "at": "2026-12-04T09:27:11+00:00",
     "mediated_via": "cantor-ein-beitrag-zur-mannigfaltigkeitslehre-1878-1878"
+   },
+   {
+    "parent_id": "catmull-a-subdivision-algorithm-for-computer-display-of-curv-1974",
+    "name": "Warnock's area-subdivision hidden-surface algorithm (1969)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T09:29:06+00:00"
    }
   ]
  },
@@ -56969,7 +56975,7 @@
    "prior_state": "Polygonal approximation modelled by hand; painter's and scanline visibility methods.",
    "status": "provisional",
    "depth": 9,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.5,
    "sources": [
     {
@@ -70085,6 +70091,35 @@
    },
    "merged_into": null,
    "created_at": "2026-12-04T09:23:31+00:00"
+  },
+  "b-spline-theory-cox-de-boor-1972-1972": {
+   "id": "b-spline-theory-cox-de-boor-1972-1972",
+   "name": "B-spline theory (Cox & de Boor, 1972)",
+   "aliases": [],
+   "year": 1972,
+   "domain": "computer graphics",
+   "type": "formalism",
+   "definition": "The B-spline formulation of spline surfaces (Cox 1972; de Boor 1972, building on Schoenberg): a curved surface as a tensor-product patchwork over a control net, with the recursive basis evaluation that makes a patch subdividable - the representation that became the Utah programme's standard surface.",
+   "bottleneck": "Before the B-spline formulation, a spline surface had no stable local representation, because the classical spline definitions were global (truncated-power bases, numerically treacherous) and a patch's shape could not be steered by a net of control points with local effect - curved surfaces in a computer had definitions, not handles.",
+   "leap": "The B-spline formulation (Cox & de Boor, 1972, on Schoenberg's foundation) gave the handles: basis functions defined by a stable recursion, surfaces as tensor products over control nets, local support making a control point move only its neighbourhood - the representation the graphics programme adopted as its surface.",
+   "prior_state": "Before 1972, a curved surface was a formula; after it, an object with a control net a designer could push.",
+   "status": "verified",
+   "depth": 10,
+   "expanded": false,
+   "priority": 5.0,
+   "sources": [
+    {
+     "title": "Catmull's dissertation record (University of Utah, December 1974, 'A Subdivision Algorithm for Computer Display of Curved Surfaces'): the surfaces subdivided are bicubic B-SPLINE patches - the dissertation's display method is recursive subdivision of B-spline surfaces to polygon-sized flatness, and its object exists because the B-spline formulation (the Cox-de Boor recursion, published 1972, with Schoenberg's spline theory behind it) had just made patches defined by control nets the standard curved-surface representation in the Utah programme; the visibility half of the dissertation (the z-buffer) answers the problem as the Utah school had posed it since Warnock's 1969 area-subdivision algorithm, the laboratory's reigning hidden-surface method, whose recursive window-splitting Catmull's subdivision display both resembles and replaces",
+     "url": "https://collections.lib.utah.edu/ark:/87278/s6cv7qp6"
+    }
+   ],
+   "verification": {
+    "outcome": "verified",
+    "notes": "M. G. Cox, 'The numerical evaluation of B-splines', J. Inst. Maths Applics 10 (1972), and Carl de Boor, 'On calculating with B-splines', J. Approx. Theory 6 (1972): the recursive B-spline basis, on I. J. Schoenberg's spline foundation (1946). The child's use is the dissertation's own construction (Edwin Catmull, 'A Subdivision Algorithm for Computer Display of Curved Surfaces', Univ. of Utah PhD dissertation, December 1974: recursive subdivision of bicubic B-spline patches for display). VERIFIED AS the represented object, with the era's rival faced: Bezier surfaces (1962, a live node in this graph) were the alternative patch representation and were NOT the dissertation's subject - the choice is the premise, and the passed-over rival is recorded in the scout census, not filed.",
+    "at": "2026-12-04T09:29:07+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-04T09:29:06+00:00"
   }
  },
  "edges": [
@@ -152001,6 +152036,103 @@
     "counterfactual": "Remove the Beitrag and the Grundlagen has nothing to number: the transfinite ordinals are generated as the order-types and sizes OF Mannigfaltigkeiten - objects the 1878 paper created as a mathematical subject, comparable by its equipotence criterion - and the Grundlagen's title carries the framework's name forward as its own. The 1883 work presupposes the 1878 framework at every step (its well-ordering assertion is about aggregates; its number classes stratify aggregates by the framework's sizes) and adds exactly what the framework lacked: numbers for the sizes. Same author, framework then extension - the exp-466 shape, where the earlier work is the later one's stated foundation rather than its tool.",
     "mediator": null,
     "evidence": "The works' own sequence (the Grundlagen's title and presupposed framework; the 1878 paper's founding of aggregate theory)."
+   }
+  },
+  {
+   "predecessor_id": "b-spline-theory-cox-de-boor-1972-1972",
+   "successor_id": "catmull-a-subdivision-algorithm-for-computer-display-of-curv-1974",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "It made the subdividable surface exist - the object whose rendering the dissertation founds.",
+     "source": "Catmull's dissertation record (University of Utah, December 1974)",
+     "falsification": "This pass dies if the dissertation's patches are shown to be a different representation (e.g. Bezier) than B-spline."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked patch-based rendering: a representation with exact subdivision is precisely what a display-by-subdivision method needs, and it arrived two years before the dissertation.",
+     "source": "Catmull's dissertation record (University of Utah, December 1974)",
+     "falsification": "This pass dies if exact subdivision of B-spline patches is shown to postdate the dissertation."
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary for the title invention: texture and z-buffer are representation-agnostic, but subdivision display is defined ON this representation's recursion.",
+     "source": "Catmull's dissertation record (University of Utah, December 1974)",
+     "falsification": "This pass dies if the subdivision is shown to be representation-generic in the dissertation's construction."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "B-splines cut surface-design costs across CAD and graphics.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "partial",
+     "evidence": "The Utah technical-report register is the shared one.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "The form correspondence is recursion answering recursion: the display algorithm's split is the basis's own knot-insertion structure, applied to patches.",
+     "source": "Catmull's dissertation record (University of Utah, December 1974)",
+     "falsification": "This pass dies if the algorithmic resemblance is shown to be superficial."
+    },
+    "Q7": {
+     "verdict": "fail",
+     "evidence": "No interface kind.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "B-splines' reach became all of CAD, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "Local support gave designers the checkable handle the programme needed.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced the global spline bases for surface work.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The rendering line in this graph runs B-spline (1972) -> Catmull (1974) -> Reyes (1987, the parent's child per the graph's record, whose stages the dissertation's inventions became); this edge is the line's root hinge.",
+     "source": "The graph's structure (Catmull 1974 as parent of Reyes, 1987).",
+     "falsification": "This pass dies if the line is re-rooted."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "B-spline surfaces are still the CAD standard's core.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 5.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T09:29:06+00:00",
+   "leap": {
+    "prior_state": "Polygonal approximation modelled by hand; painter's and scanline visibility methods.",
+    "jump": "Catmull (1974) founded patch-based rendering: subdivision display of curved surfaces, the z-buffer, and texture mapping - the three inventions the Reyes architecture's stages run on.",
+    "date": 1974
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove B-spline patches and the dissertation's title invention has no subject: the subdivision algorithm subdivides BICUBIC B-SPLINE patches - its recursion descends the representation's own structure (a patch split into sub-patches of the same form, control nets refining), and its stopping criterion (flatness of the patch) is a property of the representation's local geometry. The dissertation is a rendering method whose existence is owed to a representation two years old, adopted by its laboratory as the surface to render; the method and the representation are co-designed in effect - subdivision works BECAUSE B-spline patches subdivide exactly. A display algorithm whose recursion is its object's own recursion descends from that object.",
+    "mediator": null,
+    "evidence": "The dissertation's record (the subdivided surfaces as bicubic B-spline patches; the Cox-de Boor formulation as the programme's adopted representation)."
    }
   }
  ],
@@ -567330,6 +567462,88 @@
        "Cantor, Ueber eine Eigenschaft des Inbegriffes aller reellen algebraischen Zahlen (1874)"
       ],
       "matched_node_id": "cantor-ueber-eine-eigenschaft-des-inbegriffes-aller-reellen-1874",
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "catmull-a-subdivision-algorithm-for-computer-display-of-curv-1974": {
+   "raw_candidates": [
+    {
+     "name": "B-spline theory (Cox & de Boor, 1972)",
+     "year": 1972,
+     "domain": "computer graphics",
+     "lens": "L1",
+     "type": "formalism",
+     "definition": "The B-spline formulation of spline surfaces (Cox 1972; de Boor 1972, building on Schoenberg): a curved surface as a tensor-product patchwork over a control net, with the recursive basis evaluation that makes a patch subdividable - the representation that became the Utah programme's standard surface.",
+     "causal_claim": "The represented object: Catmull's algorithm is a display method FOR B-spline patches - its input is the candidate's object, its recursion mirrors the basis's own recursive structure, and the dissertation's contribution (subdivide to flatness, then shade) is meaningless for surfaces not given in this form. Remove B-spline patches and the dissertation's first invention has no subject: the other two inventions (z-buffer, texture) are general, but the thesis that names the work - subdivision display of curved surfaces - is the candidate's object rendered. A display algorithm descends from the representation it exists to display when the representation is this specific and this new.",
+     "source_title": "Catmull's dissertation record (University of Utah, December 1974, 'A Subdivision Algorithm for Computer Display of Curved Surfaces'): the surfaces subdivided are bicubic B-SPLINE patches - the dissertation's display method is recursive subdivision of B-spline surfaces to polygon-sized flatness, and its object exists because the B-spline formulation (the Cox-de Boor recursion, published 1972, with Schoenberg's spline theory behind it) had just made patches defined by control nets the standard curved-surface representation in the Utah programme; the visibility half of the dissertation (the z-buffer) answers the problem as the Utah school had posed it since Warnock's 1969 area-subdivision algorithm, the laboratory's reigning hidden-surface method, whose recursive window-splitting Catmull's subdivision display both resembles and replaces",
+     "source_url": "https://collections.lib.utah.edu/ark:/87278/s6cv7qp6"
+    },
+    {
+     "name": "Warnock's area-subdivision hidden-surface algorithm (1969)",
+     "year": 1969,
+     "domain": "computer graphics",
+     "lens": "L5",
+     "type": "algorithm",
+     "definition": "Warnock's algorithm (University of Utah, 1969): hidden-surface removal by recursive subdivision of the image window until each piece is trivially decided - the founding method of the Utah school's visibility programme and the era's reference hidden-surface algorithm.",
+     "causal_claim": "The laboratory tradition the dissertation's visibility work answers, priced on its merits: the z-buffer is a deliberate departure from the Warnock line (per-pixel depth storage instead of geometric area subdivision), made in the same laboratory, against the problem as Warnock's method had defined it - and Catmull's SURFACE subdivision echoes the recursive-splitting style while inverting its domain (object space, not image space). Influence by opposition and by style, in one institution: the defined-against senior colleague. Partial - the z-buffer's descent is from the problem Warnock posed, not from his solution, which it replaces.",
+     "source_title": "Catmull's dissertation record (University of Utah, December 1974, 'A Subdivision Algorithm for Computer Display of Curved Surfaces'): the surfaces subdivided are bicubic B-SPLINE patches - the dissertation's display method is recursive subdivision of B-spline surfaces to polygon-sized flatness, and its object exists because the B-spline formulation (the Cox-de Boor recursion, published 1972, with Schoenberg's spline theory behind it) had just made patches defined by control nets the standard curved-surface representation in the Utah programme; the visibility half of the dissertation (the z-buffer) answers the problem as the Utah school had posed it since Warnock's 1969 area-subdivision algorithm, the laboratory's reigning hidden-surface method, whose recursive window-splitting Catmull's subdivision display both resembles and replaces",
+     "source_url": "https://collections.lib.utah.edu/ark:/87278/s6cv7qp6"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "b-spline-theory-cox-de-boor-1972-1972",
+      "candidate": {
+       "name": "B-spline theory (Cox & de Boor, 1972)",
+       "year": 1972,
+       "domain": "computer graphics",
+       "lens": "L1",
+       "type": "formalism",
+       "definition": "The B-spline formulation of spline surfaces (Cox 1972; de Boor 1972, building on Schoenberg): a curved surface as a tensor-product patchwork over a control net, with the recursive basis evaluation that makes a patch subdividable - the representation that became the Utah programme's standard surface.",
+       "causal_claim": "The represented object: Catmull's algorithm is a display method FOR B-spline patches - its input is the candidate's object, its recursion mirrors the basis's own recursive structure, and the dissertation's contribution (subdivide to flatness, then shade) is meaningless for surfaces not given in this form. Remove B-spline patches and the dissertation's first invention has no subject: the other two inventions (z-buffer, texture) are general, but the thesis that names the work - subdivision display of curved surfaces - is the candidate's object rendered. A display algorithm descends from the representation it exists to display when the representation is this specific and this new.",
+       "source_title": "Catmull's dissertation record (University of Utah, December 1974, 'A Subdivision Algorithm for Computer Display of Curved Surfaces'): the surfaces subdivided are bicubic B-SPLINE patches - the dissertation's display method is recursive subdivision of B-spline surfaces to polygon-sized flatness, and its object exists because the B-spline formulation (the Cox-de Boor recursion, published 1972, with Schoenberg's spline theory behind it) had just made patches defined by control nets the standard curved-surface representation in the Utah programme; the visibility half of the dissertation (the z-buffer) answers the problem as the Utah school had posed it since Warnock's 1969 area-subdivision algorithm, the laboratory's reigning hidden-surface method, whose recursive window-splitting Catmull's subdivision display both resembles and replaces",
+       "source_url": "https://collections.lib.utah.edu/ark:/87278/s6cv7qp6"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "B-spline theory (Cox & de Boor, 1972)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "warnock-s-area-subdivision-hidden-surface-algorithm-1969-1969",
+      "candidate": {
+       "name": "Warnock's area-subdivision hidden-surface algorithm (1969)",
+       "year": 1969,
+       "domain": "computer graphics",
+       "lens": "L5",
+       "type": "algorithm",
+       "definition": "Warnock's algorithm (University of Utah, 1969): hidden-surface removal by recursive subdivision of the image window until each piece is trivially decided - the founding method of the Utah school's visibility programme and the era's reference hidden-surface algorithm.",
+       "causal_claim": "The laboratory tradition the dissertation's visibility work answers, priced on its merits: the z-buffer is a deliberate departure from the Warnock line (per-pixel depth storage instead of geometric area subdivision), made in the same laboratory, against the problem as Warnock's method had defined it - and Catmull's SURFACE subdivision echoes the recursive-splitting style while inverting its domain (object space, not image space). Influence by opposition and by style, in one institution: the defined-against senior colleague. Partial - the z-buffer's descent is from the problem Warnock posed, not from his solution, which it replaces.",
+       "source_title": "Catmull's dissertation record (University of Utah, December 1974, 'A Subdivision Algorithm for Computer Display of Curved Surfaces'): the surfaces subdivided are bicubic B-SPLINE patches - the dissertation's display method is recursive subdivision of B-spline surfaces to polygon-sized flatness, and its object exists because the B-spline formulation (the Cox-de Boor recursion, published 1972, with Schoenberg's spline theory behind it) had just made patches defined by control nets the standard curved-surface representation in the Utah programme; the visibility half of the dissertation (the z-buffer) answers the problem as the Utah school had posed it since Warnock's 1969 area-subdivision algorithm, the laboratory's reigning hidden-surface method, whose recursive window-splitting Catmull's subdivision display both resembles and replaces",
+       "source_url": "https://collections.lib.utah.edu/ark:/87278/s6cv7qp6"
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "Warnock's area-subdivision hidden-surface algorithm (1969)"
+      ],
+      "matched_node_id": null,
       "pending_judge": false
      }
     ],
