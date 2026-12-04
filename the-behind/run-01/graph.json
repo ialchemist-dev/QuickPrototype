@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T08:59:37+00:00",
-  "expansions_done": 467,
-  "raw_candidates_seen": 11883,
+  "updated_at": "2026-12-04T09:01:09+00:00",
+  "expansions_done": 468,
+  "raw_candidates_seen": 11884,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -50878,6 +50878,12 @@
     "name": "Frege, Begriffsschrift (1879)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T08:56:33+00:00"
+   },
+   {
+    "parent_id": "the-mos-transistor-kahng-atalla-1960-1960",
+    "name": "Point-contact transistor (Bardeen & Brattain, Bell Labs, 1947)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T09:01:09+00:00"
    }
   ]
  },
@@ -69778,7 +69784,7 @@
    "prior_state": "Before 1960, 'field-effect transistor' was a patent claim; after it, a device with a threshold, a channel and a future.",
    "status": "verified",
    "depth": 9,
-   "expanded": false,
+   "expanded": true,
    "priority": 5.0,
    "sources": [
     {
@@ -564835,6 +564841,57 @@
        "The MOS transistor (Kahng & Atalla, 1960)"
       ],
       "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "the-mos-transistor-kahng-atalla-1960-1960": {
+   "raw_candidates": [
+    {
+     "name": "Point-contact transistor (Bardeen & Brattain, Bell Labs, 1947)",
+     "year": 1947,
+     "domain": "semiconductor devices",
+     "lens": "L3",
+     "type": "device",
+     "definition": "The point-contact transistor (Bardeen & Brattain, 1947): the first working transistor - amplification by minority-carrier injection at a metal point contact on germanium - the device that proved solid-state amplification real and set Bell Labs' transistor programme running.",
+     "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. The sibling whose success framed the problem, priced on its merits: the 1947 device proved a transistor could work and created the laboratory, the programme and the standard the field-effect line was measured against - but its mechanism (injection at a point contact) contributes nothing to the MOS device's mechanism (field control of an inversion channel through an oxide), its inventors' line runs to the junction transistor, and the MOS device's own enabling step (Atalla's passivation) answers a problem the point-contact work never posed - the surface states that had defeated the field effect since Lilienfeld. Institution and occasion, not mechanism: partial.",
+     "source_title": "The Computer History Museum's Silicon Engine and the Bell Labs record: the field-effect principle was patented by Lilienfeld (1926-28) and pursued at Bell Labs by Shockley's group through the 1940s, failing on surface states; the working transistor of 1947 was the point-contact device (Bardeen & Brattain) - a different mechanism (minority-carrier injection at a contact, not field control of a channel) whose success redirected the laboratory; Atalla's surface-passivation research (1957-59, thermally grown SiO2 quelling the surface states) is what reopened the field-effect path, and Kahng's device (built on Atalla's passivated surface, 1959-60) is its fruit - passivation is the device programme's own enabling step, reported inside the device's own history rather than as a separate work",
+     "source_url": "https://www.computerhistory.org/siliconengine/metal-oxide-semiconductor-mos-transistor-demonstrated/",
+     "link_existing_id": "point-contact-transistor-bardeen-brattain-bell-labs-1947-1947"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "point-contact-transistor-bardeen-brattain-bell-labs-1947-1947",
+      "candidate": {
+       "name": "Point-contact transistor (Bardeen & Brattain, Bell Labs, 1947)",
+       "year": 1947,
+       "domain": "semiconductor devices",
+       "lens": "L3",
+       "type": "device",
+       "definition": "The point-contact transistor (Bardeen & Brattain, 1947): the first working transistor - amplification by minority-carrier injection at a metal point contact on germanium - the device that proved solid-state amplification real and set Bell Labs' transistor programme running.",
+       "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. The sibling whose success framed the problem, priced on its merits: the 1947 device proved a transistor could work and created the laboratory, the programme and the standard the field-effect line was measured against - but its mechanism (injection at a point contact) contributes nothing to the MOS device's mechanism (field control of an inversion channel through an oxide), its inventors' line runs to the junction transistor, and the MOS device's own enabling step (Atalla's passivation) answers a problem the point-contact work never posed - the surface states that had defeated the field effect since Lilienfeld. Institution and occasion, not mechanism: partial.",
+       "source_title": "The Computer History Museum's Silicon Engine and the Bell Labs record: the field-effect principle was patented by Lilienfeld (1926-28) and pursued at Bell Labs by Shockley's group through the 1940s, failing on surface states; the working transistor of 1947 was the point-contact device (Bardeen & Brattain) - a different mechanism (minority-carrier injection at a contact, not field control of a channel) whose success redirected the laboratory; Atalla's surface-passivation research (1957-59, thermally grown SiO2 quelling the surface states) is what reopened the field-effect path, and Kahng's device (built on Atalla's passivated surface, 1959-60) is its fruit - passivation is the device programme's own enabling step, reported inside the device's own history rather than as a separate work",
+       "source_url": "https://www.computerhistory.org/siliconengine/metal-oxide-semiconductor-mos-transistor-demonstrated/",
+       "link_existing_id": "point-contact-transistor-bardeen-brattain-bell-labs-1947-1947"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Point-contact transistor (Bardeen & Brattain, Bell Labs, 1947)"
+      ],
+      "matched_node_id": "point-contact-transistor-bardeen-brattain-bell-labs-1947-1947",
       "pending_judge": false
      }
     ],
