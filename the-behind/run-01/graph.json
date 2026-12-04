@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T09:07:15+00:00",
-  "expansions_done": 472,
-  "raw_candidates_seen": 11889,
+  "updated_at": "2026-12-04T09:09:00+00:00",
+  "expansions_done": 473,
+  "raw_candidates_seen": 11890,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -69857,7 +69857,7 @@
    "prior_state": "Before 1993, the Shannon limit was an asymptote; after it, a measurement a working decoder nearly reached - by a mechanism its inventors could not theorise.",
    "status": "verified",
    "depth": 9,
-   "expanded": false,
+   "expanded": true,
    "priority": 5.0,
    "sources": [
     {
@@ -69872,6 +69872,35 @@
    },
    "merged_into": null,
    "created_at": "2026-12-04T09:07:14+00:00"
+  },
+  "the-bcjr-algorithm-bahl-cocke-jelinek-raviv-1974-1974": {
+   "id": "the-bcjr-algorithm-bahl-cocke-jelinek-raviv-1974-1974",
+   "name": "The BCJR algorithm (Bahl, Cocke, Jelinek & Raviv, 1974)",
+   "aliases": [],
+   "year": 1974,
+   "domain": "information theory",
+   "type": "algorithm",
+   "definition": "The BCJR algorithm (1974): the forward-backward procedure computing exact per-symbol posterior probabilities on a trellis - the MAP symbol estimator for convolutional codes, minimising symbol (not sequence) error rate, little used for two decades because Viterbi's sequence estimator owned practice.",
+   "bottleneck": "Before the BCJR algorithm, a received sequence could be decoded only as a whole, because the Viterbi algorithm returns the single most likely SEQUENCE - per-symbol reliability (how sure are we of THIS bit) had no exact computation, and a decoder could not say what it merely suspected.",
+   "leap": "The BCJR algorithm (1974) computed the per-symbol posteriors exactly: a forward and a backward pass over the trellis giving each symbol's posterior probability - the MAP symbol estimator, minimising symbol error rate, and the first soft-output decoder.",
+   "prior_state": "Before 1974, a decoder announced a sequence; after it, a decoder could report graded belief about every symbol - a report no one yet had a use for.",
+   "status": "verified",
+   "depth": 10,
+   "expanded": false,
+   "priority": 5.0,
+   "sources": [
+    {
+     "title": "The turbo decoder's documented construction (Berrou, Glavieux & Thitimajshima, ICC 1993, and the coding literature's standard account): each constituent decoder is a soft-input soft-output MAP decoder for its convolutional code, and the MAP symbol estimator for a convolutional code is the BCJR algorithm (Bahl, Cocke, Jelinek & Raviv, 'Optimal decoding of linear codes for minimizing symbol error rate', IEEE Trans. Inf. Theory, 1974) - the forward-backward algorithm on the code's trellis, published nineteen years earlier for exactly this estimation and little used since, because hard-output Viterbi decoding dominated practice; the turbo architecture is what the BCJR engine was waiting for - two of them, exchanging the extrinsic part of each other's output through an interleaver",
+     "url": "https://www.inference.org.uk/mackay/turboBP.pdf"
+    }
+   ],
+   "verification": {
+    "outcome": "verified",
+    "notes": "L. R. Bahl, J. Cocke, F. Jelinek & J. Raviv, 'Optimal decoding of linear codes for minimizing symbol error rate', IEEE Trans. Information Theory 20(2) (1974), 284-287: the forward-backward computation of per-symbol posterior probabilities for codes with trellis structure. Its use as the turbo constituent decoder is the standard account of the 1993 construction (Berrou's decoders are MAP symbol estimators; the exchanged extrinsic information is defined from their posteriors). VERIFIED AS the constituent engine, with the era faced: the algorithm was little used between 1974 and 1993 (Viterbi decoding dominated), so the edge records descent of a mechanism retrieved, not of a practice continuous - the retrieval is itself part of the 1993 story. The forward-backward form's kinship with the Baum-Welch recursions (exp-435's line) is noted for the record: same recursion family, separate literatures - a twinship the graph may one day price at the BCJR node's own expansion.",
+    "at": "2026-12-04T09:09:00+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-04T09:08:59+00:00"
   }
  },
  "edges": [
@@ -150915,6 +150944,103 @@
     "counterfactual": "Remove the turbo code and the 1998 paper has no second term and no phenomenon: the identification maps THIS decoder - its two constituent decoders, its interleaver, its exchanged extrinsic information - onto Pearl's messages, and the paper exists because this artefact performed near the Shannon limit for five years with no theory of why its iteration worked. An identification descends from both its terms; this term supplies the artefact, the data and the mystery, and the paper's conjecture (general theorems about loopy propagation) is generalised FROM this decoder's behaviour. The 1998 authors did not apply Pearl to coding in the abstract - they recognised Pearl in Berrou's machine.",
     "mediator": null,
     "evidence": "The 1998 paper (its object throughout is the Berrou-Glavieux-Thitimajshima decoder) and the ICC 1993 record of the code's performance."
+   }
+  },
+  {
+   "predecessor_id": "the-bcjr-algorithm-bahl-cocke-jelinek-raviv-1974-1974",
+   "successor_id": "turbo-codes-berrou-glavieux-thitimajshima-1993-1993",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "It made soft-output decoding exist - the quantity (per-symbol posterior) whose exchange is the turbo mechanism.",
+     "source": "The turbo decoder's documented construction (ICC 1993 and the standard coding-literature account)",
+     "falsification": "This pass dies if the 1993 decoders are shown to be a different estimator than BCJR (e.g. a novel soft-output scheme of Berrou's own)."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked iterative decoding in principle nineteen years early: only a symbol-MAP engine gives two decoders something refinable to pass.",
+     "source": "The turbo decoder's documented construction (ICC 1993 and the standard coding-literature account)",
+     "falsification": "This pass dies if an alternative soft-output engine available in 1993 is shown to be what the turbo decoders used."
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary: with only sequence-MAP (Viterbi) decoding, the extrinsic exchange is undefined - the loop's algebra requires per-symbol posteriors.",
+     "source": "The turbo decoder's documented construction (ICC 1993 and the standard coding-literature account)",
+     "falsification": "This pass dies if the exchange is shown to be definable on hard outputs with the same effect."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "BCJR cut symbol-error rates against sequence decoding where it was used.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "partial",
+     "evidence": "The IEEE Transactions register is the shared one.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "The form correspondence is the decoder itself: a turbo constituent decoder IS a BCJR run, its output the BCJR posterior split into intrinsic and extrinsic parts.",
+     "source": "The turbo decoder's documented construction (ICC 1993 and the standard coding-literature account)",
+     "falsification": "This pass dies if the constituent decoder's computation is shown to differ from the forward-backward posterior computation."
+    },
+    "Q7": {
+     "verdict": "fail",
+     "evidence": "No interface kind.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "BCJR's reach became all of iterative decoding, transitively - through this child.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "The algorithm's exactness gave the exchange a well-defined quantity to circulate.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced nothing in its own era - it waited, which the record states.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The iterative-decoding line in this graph runs BCJR (1974) -> turbo codes (1993) -> the BP identification (1998); this edge is the line's root hinge, and the 1998 paper's mapping presupposes it (Pearl's messages are computed by these forward-backward passes).",
+     "source": "The graph's structure and the documented construction.",
+     "falsification": "This pass dies if the line is re-rooted."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "BCJR is still the reference MAP decoder of every coding text.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 5.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T09:08:59+00:00",
+   "leap": {
+    "prior_state": "Before 1993, the Shannon limit was an asymptote; after it, a measurement a working decoder nearly reached - by a mechanism its inventors could not theorise.",
+    "jump": "Berrou, Glavieux & Thitimajshima's turbo codes (ICC 1993) closed the gap: two recursive convolutional encoders in parallel through an interleaver, decoded by two soft decoders passing extrinsic information back and forth - performance within half a decibel of the Shannon limit, from an iteration nobody could yet explain.",
+    "date": 1993
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove the BCJR algorithm and the turbo decoder cannot iterate: the architecture's moving part is the exchange of extrinsic information, and extrinsic information is a BCJR artefact - the posterior of a symbol-MAP estimator with the prior removed. Viterbi decoders, the era's standard, emit one hard sequence; there is nothing to exchange, nothing to refine, and the two-decoder loop does not close. The 1993 paper's decoders are BCJR decoders (the literature's standard account, and the construction's own terms); the invention of 1993 is the architecture and the exchange, and it runs on the 1974 engine the way the 1103 runs on the silicon-gate process - a component the mechanism cannot operate without is a parent, not a part-list entry.",
+    "mediator": null,
+    "evidence": "The documented construction (constituent decoders as BCJR MAP estimators; the extrinsic information defined on the BCJR posterior; the ICC paper and its literature)."
    }
   }
  ],
@@ -565584,6 +565710,55 @@
       ],
       "member_names": [
        "Turbo codes (Berrou, Glavieux & Thitimajshima, 1993)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "turbo-codes-berrou-glavieux-thitimajshima-1993-1993": {
+   "raw_candidates": [
+    {
+     "name": "The BCJR algorithm (Bahl, Cocke, Jelinek & Raviv, 1974)",
+     "year": 1974,
+     "domain": "information theory",
+     "lens": "L5",
+     "type": "algorithm",
+     "definition": "The BCJR algorithm (1974): the forward-backward procedure computing exact per-symbol posterior probabilities on a trellis - the MAP symbol estimator for convolutional codes, minimising symbol (not sequence) error rate, little used for two decades because Viterbi's sequence estimator owned practice.",
+     "causal_claim": "The constituent engine: the turbo decoder is two BCJR decoders exchanging extrinsic information - the soft output the iteration passes IS the BCJR posterior with the input prior removed, a quantity only a symbol-MAP algorithm produces (Viterbi's hard sequence decisions cannot be exchanged and refined this way, which is why turbo decoding had to wait for, or rediscover, the 1974 algorithm). Remove BCJR and the 1993 architecture has no working decoder: the encoders and interleaver are inert without a soft-output estimator to iterate. The engine is a component, and the graph prices components that the child's mechanism cannot run without as parents (the exp-444 silicon-gate shape, at algorithm level).",
+     "source_title": "The turbo decoder's documented construction (Berrou, Glavieux & Thitimajshima, ICC 1993, and the coding literature's standard account): each constituent decoder is a soft-input soft-output MAP decoder for its convolutional code, and the MAP symbol estimator for a convolutional code is the BCJR algorithm (Bahl, Cocke, Jelinek & Raviv, 'Optimal decoding of linear codes for minimizing symbol error rate', IEEE Trans. Inf. Theory, 1974) - the forward-backward algorithm on the code's trellis, published nineteen years earlier for exactly this estimation and little used since, because hard-output Viterbi decoding dominated practice; the turbo architecture is what the BCJR engine was waiting for - two of them, exchanging the extrinsic part of each other's output through an interleaver",
+     "source_url": "https://www.inference.org.uk/mackay/turboBP.pdf"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "the-bcjr-algorithm-bahl-cocke-jelinek-raviv-1974-1974",
+      "candidate": {
+       "name": "The BCJR algorithm (Bahl, Cocke, Jelinek & Raviv, 1974)",
+       "year": 1974,
+       "domain": "information theory",
+       "lens": "L5",
+       "type": "algorithm",
+       "definition": "The BCJR algorithm (1974): the forward-backward procedure computing exact per-symbol posterior probabilities on a trellis - the MAP symbol estimator for convolutional codes, minimising symbol (not sequence) error rate, little used for two decades because Viterbi's sequence estimator owned practice.",
+       "causal_claim": "The constituent engine: the turbo decoder is two BCJR decoders exchanging extrinsic information - the soft output the iteration passes IS the BCJR posterior with the input prior removed, a quantity only a symbol-MAP algorithm produces (Viterbi's hard sequence decisions cannot be exchanged and refined this way, which is why turbo decoding had to wait for, or rediscover, the 1974 algorithm). Remove BCJR and the 1993 architecture has no working decoder: the encoders and interleaver are inert without a soft-output estimator to iterate. The engine is a component, and the graph prices components that the child's mechanism cannot run without as parents (the exp-444 silicon-gate shape, at algorithm level).",
+       "source_title": "The turbo decoder's documented construction (Berrou, Glavieux & Thitimajshima, ICC 1993, and the coding literature's standard account): each constituent decoder is a soft-input soft-output MAP decoder for its convolutional code, and the MAP symbol estimator for a convolutional code is the BCJR algorithm (Bahl, Cocke, Jelinek & Raviv, 'Optimal decoding of linear codes for minimizing symbol error rate', IEEE Trans. Inf. Theory, 1974) - the forward-backward algorithm on the code's trellis, published nineteen years earlier for exactly this estimation and little used since, because hard-output Viterbi decoding dominated practice; the turbo architecture is what the BCJR engine was waiting for - two of them, exchanging the extrinsic part of each other's output through an interleaver",
+       "source_url": "https://www.inference.org.uk/mackay/turboBP.pdf"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "The BCJR algorithm (Bahl, Cocke, Jelinek & Raviv, 1974)"
       ],
       "matched_node_id": null,
       "pending_judge": false
