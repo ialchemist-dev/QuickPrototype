@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T07:12:34+00:00",
-  "expansions_done": 420,
-  "raw_candidates_seen": 11777,
+  "updated_at": "2026-12-04T07:14:42+00:00",
+  "expansions_done": 421,
+  "raw_candidates_seen": 11780,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -50523,6 +50523,12 @@
     "name": "Hittorf's cathode-ray observations (1869)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T07:12:18+00:00"
+   },
+   {
+    "parent_id": "hertz-s-foil-transmission-experiments-1892-1892",
+    "name": "Crookes's radiant-matter hypothesis (1879)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T07:14:42+00:00"
    }
   ]
  },
@@ -66672,6 +66678,10 @@
     {
      "title": "Michael Fowler, Rays and Particles (University of Virginia) ('Hertz, with his student Lenard, discovered in 1891 that the rays could penetrate a thin aluminum plate, and detected them in the air just outside the tube'; Hertz had earlier failed to deflect the rays electrostatically and leaned to a wave reading; Thomson's 1897 identification closes the line the window experiments fed)",
      "url": "http://galileo.phys.virginia.edu/classes/252.old/rays_and_particles.html"
+    },
+    {
+     "title": "Michael Fowler, Rays and Particles (University of Virginia) ('Hertz, with his student Lenard, discovered in 1891 that the rays could penetrate a thin aluminum plate, and detected them in the air just outside the tube'; the sequence Geissler pump - Hittorf 1869 - Goldstein 1876 - Crookes 1879 - Hertz/Lenard foil - Thomson 1897; Hertz's earlier failure to deflect the rays electrostatically and his wave leanings)",
+     "url": "http://galileo.phys.virginia.edu/classes/252.old/rays_and_particles.html"
     }
    ],
    "verification": {
@@ -68564,6 +68574,10 @@
     {
      "title": "Michael Fowler, Rays and Particles (University of Virginia) ('The big breakthrough came in the 1850s when Geissler invented a much better (mercury) pump. In 1869, Hittorf found that in a very good vacuum (0.01 mm Hg), the Faraday dark space expanded to fill the whole tube, and the cathode emitted rays that caused the glass to glow where they hit. In 1876, Goldstein called them \"cathode rays\". In 1879, an Englishman, William Crookes, declared that they must be particles of some sort, and demonstrated that they traveled in straight lines by inserting a Maltese cross in the tube, which cast a sharp shadow')",
      "url": "http://galileo.phys.virginia.edu/classes/252.old/rays_and_particles.html"
+    },
+    {
+     "title": "Michael Fowler, Rays and Particles (University of Virginia) ('Hertz, with his student Lenard, discovered in 1891 that the rays could penetrate a thin aluminum plate, and detected them in the air just outside the tube'; the sequence Geissler pump - Hittorf 1869 - Goldstein 1876 - Crookes 1879 - Hertz/Lenard foil - Thomson 1897; Hertz's earlier failure to deflect the rays electrostatically and his wave leanings)",
+     "url": "http://galileo.phys.virginia.edu/classes/252.old/rays_and_particles.html"
     }
    ],
    "verification": {
@@ -68645,7 +68659,7 @@
    "prior_state": "Before 1892, the ray's interaction with solid matter was untested; the glass wall's stopping of the rays was taken as matter's verdict in general.",
    "status": "provisional",
    "depth": 21,
-   "expanded": false,
+   "expanded": true,
    "priority": 5.0,
    "sources": [
     {
@@ -145144,6 +145158,200 @@
     "counterfactual": "Remove the discharge tube and this parent has no rays to export: a Lenard tube is a discharge tube with one wall replaced by the window - same sealed vessel, same cathode, same induction-coil drive, same vacuum practice (the graph's tube node spans the Geissler-to-Crookes development Lenard inherited). The window is a modification OF this apparatus, and a modification's substrate is its direct parent on the pricing this run gives apparatus descent (compare the electrophorus line at exp-402/403).",
     "mediator": null,
     "evidence": "The graph's tube node record; Fowler, Rays and Particles (the tube's development as the line's apparatus)."
+   }
+  },
+  {
+   "predecessor_id": "hittorf-s-cathode-ray-observations-1869-1869",
+   "successor_id": "hertz-s-foil-transmission-experiments-1892-1892",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "It made the interceptable ray exist: a traveller with a path is the only thing a foil can transmit or stop; before 1869 there is a glow, which a foil can only dim.",
+     "source": "Michael Fowler, Rays and Particles (University of Virginia)",
+     "falsification": "This pass dies if the foil experiment is shown to be designed against a different ray picture."
+    },
+    "Q2": {
+     "verdict": "partial",
+     "evidence": "It unblocked ray physics as a space, generally; the foil is this parent's specific experiment.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary on this record: the experiment's arrangement is the shadow arrangement; no other ray phenomenology existed for Hertz to vary.",
+     "source": "Michael Fowler, Rays and Particles (University of Virginia)",
+     "falsification": "This pass dies if Hertz's 1892 paper is shown to found the test on another observable."
+    },
+    "Q4": {
+     "verdict": "fail",
+     "evidence": "No cost effect.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "fail",
+     "evidence": "No register.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "partial",
+     "evidence": "Straight-line travel is the model the foil test presupposes in its geometry.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q7": {
+     "verdict": "pass",
+     "evidence": "Obstacle-in-the-path, read by the glow beyond it, IS the interface: Hittorf invents the arrangement, Hertz varies its material - the Lenard window then inherits it from both.",
+     "source": "Michael Fowler, Rays and Particles (University of Virginia)",
+     "falsification": "This pass dies if the foil arrangement is shown to differ in structure from the shadow arrangement."
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "Its reach, through the foil and window, is the extra-tubular line, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "A shadow/transmission test is checkable in any tube - the loop the line runs on.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced the glow as the discharge's high-vacuum description.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The ray line runs Hittorf's traveller through the foil to the window to Roentgen, and this edge is the line's middle link - drawn at the experiment that varies Hittorf's own arrangement.",
+     "source": "The graph's structure (exp-418/420)",
+     "falsification": "This pass dies if the line is re-rooted."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "Rectilinear rays never left physics.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 4.5,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T07:14:42+00:00",
+   "leap": {
+    "prior_state": "Before 1892, the ray's interaction with solid matter was untested; the glass wall's stopping of the rays was taken as matter's verdict in general.",
+    "jump": "Hertz (1892) showed cathode rays pass through thin metal foils - gold leaf and aluminium - placed inside the discharge tube: the rays penetrate metal that is opaque to light.",
+    "date": 1892
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove Hittorf's observations and the foil experiment has no design: interposing a foil tests transmission only for something that travels a path and can be intercepted - and the detection itself (does the glass still glow beyond the foil?) is Hittorf's shadow arrangement with the obstacle's substance as the single varied parameter. Hertz's experiment is Hittorf's, re-run with gold leaf where the cross stood. Where the same phenomenology was priced partial at exp-420 (Lenard), the window and a decade of tube practice stood between; here nothing stands between - the foil test operationalises the 1869 facts in one step, and one-step operationalisation is direct descent on this run's pricing.",
+    "mediator": null,
+    "evidence": "Fowler, Rays and Particles (the 1869 observations and the foil experiment in one sequence)."
+   }
+  },
+  {
+   "predecessor_id": "the-crookes-geissler-cathode-ray-discharge-tube-1857-1879-1879",
+   "successor_id": "hertz-s-foil-transmission-experiments-1892-1892",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "It made cathode rays producible and observable on demand - the precondition of any interposition experiment.",
+     "source": "Michael Fowler, Rays and Particles (University of Virginia)",
+     "falsification": "This pass dies if Hertz's rays are shown to come from another apparatus class."
+    },
+    "Q2": {
+     "verdict": "partial",
+     "evidence": "It unblocked discharge physics generally.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary on this record: no other ray source or ray screen existed in 1892.",
+     "source": "The graph's tube node record",
+     "falsification": "This pass dies if an alternative apparatus for the 1892 paper is produced."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "The mature tube made the experiment a bench routine.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "fail",
+     "evidence": "No register.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "fail",
+     "evidence": "No model of its own passed.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q7": {
+     "verdict": "pass",
+     "evidence": "Sealed vessel, electrodes, phosphorescent wall: the form inside which the foil test is an arrangement, inherited entire.",
+     "source": "The graph's tube node record",
+     "falsification": "This pass dies if the 1892 apparatus is shown to depart structurally from the tube."
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "Its reach is all discharge physics, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "A standard apparatus made the result checkable across laboratories.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced the open spark as the discharge's form.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The apparatus line runs through this experiment to the window and Roentgen's tube - the graph's own chain.",
+     "source": "The graph's structure",
+     "falsification": "This pass dies if the apparatus line is re-rooted."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "The discharge tube never left physics.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 4.5,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T07:14:42+00:00",
+   "leap": {
+    "prior_state": "Before 1892, the ray's interaction with solid matter was untested; the glass wall's stopping of the rays was taken as matter's verdict in general.",
+    "jump": "Hertz (1892) showed cathode rays pass through thin metal foils - gold leaf and aluminium - placed inside the discharge tube: the rays penetrate metal that is opaque to light.",
+    "date": 1892
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove the discharge tube and the foil experiment has neither ray nor detector: Hertz's foils are interposed inside this tube, between its cathode and its glass, and transmission is read off the glass's phosphorescence beyond the foil - the tube supplies the phenomenon, the geometry and the readout in one apparatus. On the apparatus-descent pricing (exp-420), the substrate of an experiment performed inside it is a direct parent.",
+    "mediator": null,
+    "evidence": "The graph's tube node record; Fowler, Rays and Particles."
    }
   }
  ],
@@ -555163,6 +555371,127 @@
        "Hittorf's cathode-ray observations (1869)"
       ],
       "matched_node_id": "hittorf-s-cathode-ray-observations-1869-1869",
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "hertz-s-foil-transmission-experiments-1892-1892": {
+   "raw_candidates": [
+    {
+     "name": "Hittorf's cathode-ray observations (1869)",
+     "year": 1869,
+     "domain": "electricity",
+     "lens": "L1",
+     "type": "discovery",
+     "definition": "Hittorf's cathode-ray observations (1869): in a very good vacuum (0.01 mm Hg) the dark space expands to fill the tube, and something emitted from the cathode travels in straight lines, casting shadows and making the glass glow where it strikes - the rays' rectilinear propagation established.",
+     "causal_claim": "LINK candidate (live node). The foil experiment's design premise: interposing metal in the rays' path tests transmission only because the rays HAVE a path - Hittorf's straight-line traveller, which can be intercepted, shadowed and let through. Hertz's foil is Hittorf's obstacle made of metal leaf instead of a cross: the same experiment with the obstacle's substance as the variable. The evaluator prices whether the founding phenomenology, operationalised this directly, is a direct parent here (it was priced partial at exp-420 for Lenard, where the window and tube stood between; here the foil test IS a Hittorf experiment varied).",
+     "source_title": "Michael Fowler, Rays and Particles (University of Virginia) ('Hertz, with his student Lenard, discovered in 1891 that the rays could penetrate a thin aluminum plate, and detected them in the air just outside the tube'; the sequence Geissler pump - Hittorf 1869 - Goldstein 1876 - Crookes 1879 - Hertz/Lenard foil - Thomson 1897; Hertz's earlier failure to deflect the rays electrostatically and his wave leanings)",
+     "source_url": "http://galileo.phys.virginia.edu/classes/252.old/rays_and_particles.html",
+     "link_existing_id": "hittorf-s-cathode-ray-observations-1869-1869"
+    },
+    {
+     "name": "The Crookes-Geissler cathode-ray discharge tube (1857-1879)",
+     "year": 1879,
+     "domain": "electricity",
+     "lens": "L2",
+     "type": "device",
+     "definition": "The Crookes-Geissler cathode-ray discharge tube (1857-1879): the evacuated discharge tube developed from Geissler's 1857 form and driven by Crookes to extreme vacua - the apparatus in which cathode rays were discovered and their properties (shadows, heating, phosphorescence, magnetic deflection) displayed.",
+     "causal_claim": "LINK candidate (live node). The foil experiment's apparatus: Hertz's foils are interposed inside this tube, in the ray path between cathode and glass, and read off its phosphorescence. Remove the tube and there is no ray to transmit and no screen to detect transmission with.",
+     "source_title": "Michael Fowler, Rays and Particles (University of Virginia) ('Hertz, with his student Lenard, discovered in 1891 that the rays could penetrate a thin aluminum plate, and detected them in the air just outside the tube'; the sequence Geissler pump - Hittorf 1869 - Goldstein 1876 - Crookes 1879 - Hertz/Lenard foil - Thomson 1897; Hertz's earlier failure to deflect the rays electrostatically and his wave leanings)",
+     "source_url": "http://galileo.phys.virginia.edu/classes/252.old/rays_and_particles.html",
+     "link_existing_id": "the-crookes-geissler-cathode-ray-discharge-tube-1857-1879-1879"
+    },
+    {
+     "name": "Crookes's radiant-matter hypothesis (1879)",
+     "year": 1879,
+     "domain": "electricity",
+     "lens": "L19",
+     "type": "theory",
+     "definition": "Crookes's radiant-matter hypothesis (1879): cathode rays are a stream of negatively charged matter ('radiant matter') projected from the cathode - the charged-particle hypothesis Perrin's section 1 names (with J. J. Thomson) and whose untested prediction ('this electrification has not been established') his experiment was designed to test.",
+     "causal_claim": "LINK candidate (live node). Filed as the claim the foil result was enlisted against: Hertz, who had failed to deflect the rays electrostatically and leaned to the wave reading, found in foil penetration a fact a stream of charged molecules should not - in the German school's argument - exhibit; the experiment belongs to the dispute Crookes opened. The evaluator prices the defined-against relation on the standing pricing (exp-401/416/420).",
+     "source_title": "Michael Fowler, Rays and Particles (University of Virginia) ('Hertz, with his student Lenard, discovered in 1891 that the rays could penetrate a thin aluminum plate, and detected them in the air just outside the tube'; the sequence Geissler pump - Hittorf 1869 - Goldstein 1876 - Crookes 1879 - Hertz/Lenard foil - Thomson 1897; Hertz's earlier failure to deflect the rays electrostatically and his wave leanings)",
+     "source_url": "http://galileo.phys.virginia.edu/classes/252.old/rays_and_particles.html",
+     "link_existing_id": "crookes-s-radiant-matter-hypothesis-1879-1879"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "hittorf-s-cathode-ray-observations-1869-1869",
+      "candidate": {
+       "name": "Hittorf's cathode-ray observations (1869)",
+       "year": 1869,
+       "domain": "electricity",
+       "lens": "L1",
+       "type": "discovery",
+       "definition": "Hittorf's cathode-ray observations (1869): in a very good vacuum (0.01 mm Hg) the dark space expands to fill the tube, and something emitted from the cathode travels in straight lines, casting shadows and making the glass glow where it strikes - the rays' rectilinear propagation established.",
+       "causal_claim": "LINK candidate (live node). The foil experiment's design premise: interposing metal in the rays' path tests transmission only because the rays HAVE a path - Hittorf's straight-line traveller, which can be intercepted, shadowed and let through. Hertz's foil is Hittorf's obstacle made of metal leaf instead of a cross: the same experiment with the obstacle's substance as the variable. The evaluator prices whether the founding phenomenology, operationalised this directly, is a direct parent here (it was priced partial at exp-420 for Lenard, where the window and tube stood between; here the foil test IS a Hittorf experiment varied).",
+       "source_title": "Michael Fowler, Rays and Particles (University of Virginia) ('Hertz, with his student Lenard, discovered in 1891 that the rays could penetrate a thin aluminum plate, and detected them in the air just outside the tube'; the sequence Geissler pump - Hittorf 1869 - Goldstein 1876 - Crookes 1879 - Hertz/Lenard foil - Thomson 1897; Hertz's earlier failure to deflect the rays electrostatically and his wave leanings)",
+       "source_url": "http://galileo.phys.virginia.edu/classes/252.old/rays_and_particles.html",
+       "link_existing_id": "hittorf-s-cathode-ray-observations-1869-1869"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Hittorf's cathode-ray observations (1869)"
+      ],
+      "matched_node_id": "hittorf-s-cathode-ray-observations-1869-1869",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "the-crookes-geissler-cathode-ray-discharge-tube-1857-1879-1879",
+      "candidate": {
+       "name": "The Crookes-Geissler cathode-ray discharge tube (1857-1879)",
+       "year": 1879,
+       "domain": "electricity",
+       "lens": "L2",
+       "type": "device",
+       "definition": "The Crookes-Geissler cathode-ray discharge tube (1857-1879): the evacuated discharge tube developed from Geissler's 1857 form and driven by Crookes to extreme vacua - the apparatus in which cathode rays were discovered and their properties (shadows, heating, phosphorescence, magnetic deflection) displayed.",
+       "causal_claim": "LINK candidate (live node). The foil experiment's apparatus: Hertz's foils are interposed inside this tube, in the ray path between cathode and glass, and read off its phosphorescence. Remove the tube and there is no ray to transmit and no screen to detect transmission with.",
+       "source_title": "Michael Fowler, Rays and Particles (University of Virginia) ('Hertz, with his student Lenard, discovered in 1891 that the rays could penetrate a thin aluminum plate, and detected them in the air just outside the tube'; the sequence Geissler pump - Hittorf 1869 - Goldstein 1876 - Crookes 1879 - Hertz/Lenard foil - Thomson 1897; Hertz's earlier failure to deflect the rays electrostatically and his wave leanings)",
+       "source_url": "http://galileo.phys.virginia.edu/classes/252.old/rays_and_particles.html",
+       "link_existing_id": "the-crookes-geissler-cathode-ray-discharge-tube-1857-1879-1879"
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "The Crookes-Geissler cathode-ray discharge tube (1857-1879)"
+      ],
+      "matched_node_id": "the-crookes-geissler-cathode-ray-discharge-tube-1857-1879-1879",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "crookes-s-radiant-matter-hypothesis-1879-1879",
+      "candidate": {
+       "name": "Crookes's radiant-matter hypothesis (1879)",
+       "year": 1879,
+       "domain": "electricity",
+       "lens": "L19",
+       "type": "theory",
+       "definition": "Crookes's radiant-matter hypothesis (1879): cathode rays are a stream of negatively charged matter ('radiant matter') projected from the cathode - the charged-particle hypothesis Perrin's section 1 names (with J. J. Thomson) and whose untested prediction ('this electrification has not been established') his experiment was designed to test.",
+       "causal_claim": "LINK candidate (live node). Filed as the claim the foil result was enlisted against: Hertz, who had failed to deflect the rays electrostatically and leaned to the wave reading, found in foil penetration a fact a stream of charged molecules should not - in the German school's argument - exhibit; the experiment belongs to the dispute Crookes opened. The evaluator prices the defined-against relation on the standing pricing (exp-401/416/420).",
+       "source_title": "Michael Fowler, Rays and Particles (University of Virginia) ('Hertz, with his student Lenard, discovered in 1891 that the rays could penetrate a thin aluminum plate, and detected them in the air just outside the tube'; the sequence Geissler pump - Hittorf 1869 - Goldstein 1876 - Crookes 1879 - Hertz/Lenard foil - Thomson 1897; Hertz's earlier failure to deflect the rays electrostatically and his wave leanings)",
+       "source_url": "http://galileo.phys.virginia.edu/classes/252.old/rays_and_particles.html",
+       "link_existing_id": "crookes-s-radiant-matter-hypothesis-1879-1879"
+      },
+      "members": [
+       2
+      ],
+      "member_names": [
+       "Crookes's radiant-matter hypothesis (1879)"
+      ],
+      "matched_node_id": "crookes-s-radiant-matter-hypothesis-1879-1879",
       "pending_judge": false
      }
     ],
