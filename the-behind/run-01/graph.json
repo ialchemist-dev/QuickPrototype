@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T11:21:17+00:00",
-  "expansions_done": 548,
-  "raw_candidates_seen": 11976,
+  "updated_at": "2026-12-04T11:24:55+00:00",
+  "expansions_done": 549,
+  "raw_candidates_seen": 11977,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -64946,7 +64946,7 @@
    "prior_state": "Trial-level conditioning models; predictions as static associative strengths updated only at reinforcement.",
    "status": "provisional",
    "depth": 6,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.0,
    "sources": [
     {
@@ -70695,6 +70695,35 @@
    },
    "merged_into": null,
    "created_at": "2026-12-04T11:08:58+00:00"
+  },
+  "the-rescorla-wagner-model-1972-1972": {
+   "id": "the-rescorla-wagner-model-1972-1972",
+   "name": "The Rescorla-Wagner model (1972)",
+   "aliases": [],
+   "year": 1972,
+   "domain": "learning theory",
+   "type": "model",
+   "definition": "Rescorla & Wagner's model (1972): associative learning driven by prediction error - change proportional to the difference between the reinforcement received and the reinforcement predicted - the trial-level theory of classical conditioning.",
+   "bottleneck": "Before Rescorla & Wagner (1972), classical conditioning had no error-driven law, because contiguity accounts could not say why a fully predicted reinforcer teaches nothing (blocking) - learning was credited to pairing, not to surprise.",
+   "leap": "Rescorla & Wagner (1972) made learning error-driven: associative strength changes in proportion to (lambda - sum V), the discrepancy between the reinforcement and what all present stimuli already predict - the prediction-error rule, explaining blocking, overshadowing and conditioned inhibition in one term.",
+   "prior_state": "Before 1972, animals learned by pairing; after Rescorla-Wagner, elements learn by being wrong - and a rule about being wrong can be run in real time.",
+   "status": "verified",
+   "depth": 7,
+   "expanded": false,
+   "priority": 4.5,
+   "sources": [
+    {
+     "title": "The rule the paper generalises: Rescorla & Wagner's model (1972) - associative strength changing in proportion to the discrepancy between the reinforcement received and the reinforcement already predicted by all present stimuli (the prediction-error rule, delta-V = alpha-beta(lambda - sum-V)), the trial-level account of classical conditioning whose error term Sutton & Barto take into real time: their element's error (later prediction + reinforcement - current prediction) reduces to Rescorla-Wagner's at trial boundaries, and the 1981 paper presents the construction explicitly as the generalisation of the conditioning rule (with the Widrow-Hoff LMS rule as its engineering twin, the same error-correction form in adaptive filtering)",
+     "url": "https://www.blackwellpublishing.com/content/Rescorla1972.pdf"
+    }
+   ],
+   "verification": {
+    "outcome": "verified",
+    "notes": "Verified against the published record: Rescorla & Wagner's 1972 chapter (in Classical Conditioning II) states the prediction-error rule - associative strength changes in proportion to the discrepancy between the reinforcement obtained and that predicted by all present stimuli - the account of blocking, overshadowing and conditioned inhibition. Sutton & Barto (1981) present their adaptive element as the rule's real-time generalisation: their temporal-difference error (successor prediction + reinforcement - current prediction) reduces to the Rescorla-Wagner term (lambda - sum V) at trial boundaries, the special-case recovery recorded in the evaluation. The Widrow-Hoff LMS rule is the form's independent engineering twin, recorded in the scout census, not filed. Node stands verified as the conditioning line's entry into the adaptive-networks line.",
+    "at": "2026-12-04T11:24:55+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-04T11:24:25+00:00"
   }
  },
  "edges": [
@@ -153678,6 +153707,103 @@
     "counterfactual": "Descent by generalisation, on the exp-476 shape: Halmos & Savage's paper states the criterion as its theorem and proves it where it had never been proved - for abstract probability spaces - constructing the dominated-family framework precisely so that the factorisation statement survives transplantation (Radon-Nikodym derivatives standing in for densities). The child's content is the parent result at full generality plus the framework the generality requires; remove the criterion and the paper has no theorem left, only a technique in search of a statement. That is the necessity the gate's Q3 asks for, and it is met by the paper's own structure. Pass.",
     "mediator": null,
     "evidence": "The 1949 paper's theorem (the factorisation criterion for dominated families on abstract spaces) against the 1935 statement (the same criterion for densities)."
+   }
+  },
+  {
+   "predecessor_id": "the-rescorla-wagner-model-1972-1972",
+   "successor_id": "sutton-barto-toward-a-modern-theory-of-adaptive-networks-198-1981",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "Rescorla-Wagner made the lack visible in the node's own terms: the prior state is 'predictions as static associative strengths updated only at reinforcement' - the 1972 rule IS the update law whose trial-level confinement the parent removes; the bottleneck (no real-time prediction element) is the rule's time structure stated as a lack.",
+     "source": "Rescorla & Wagner (1972); Sutton & Barto, Psychological Review 88 (1981)",
+     "falsification": "Falsified if the 1981 paper's element were derivable without an error-driven update law - e.g. if its learning were Hebbian correlation - since then the RW rule would not be the lack's namer."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It directly unblocked the parent: the TD element is the RW rule run continuously - the generalisation is the unblocking, the successor-prediction term being the minimal change that frees the error from trial boundaries.",
+     "source": "Rescorla & Wagner (1972); Sutton & Barto, Psychological Review 88 (1981)",
+     "falsification": "Falsified if the temporal form required replacing the error term rather than extending it - the algebra shows extension (special-case recovery), not replacement."
+    },
+    "Q3": {
+     "verdict": "partial",
+     "evidence": "Necessary in substance though not in citation form: any real-time prediction element needs an error signal, and RW's is the one generalised - but the Widrow-Hoff twin shows the form had an independent engineering source, so strict necessity is shared.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "The RW rule cut conditioning theory's costs (one law for blocking/overshadowing/inhibition), transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "fail",
+     "evidence": "No shared institutional register does the work; the link is the rule's algebra.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "The form is shared exactly: prediction error as the difference between what arrives and what was predicted - generalised from reinforcements to successor predictions, the signature move of the parent paper.",
+     "source": "Rescorla & Wagner (1972); Sutton & Barto, Psychological Review 88 (1981)",
+     "falsification": "Falsified if the TD error lacked the (received - predicted) structure - it is built from it."
+    },
+    "Q7": {
+     "verdict": "fail",
+     "evidence": "No interface.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "Rescorla-Wagner's reach across learning theory was total, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "Its trial-level conventions (lambda, summed V) set the terms the generalisation relaxes.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced contiguity accounts of conditioning.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "It is the line's link at this parent: the ACE's critic (the child node) refines the 1981 element, whose error is RW's generalised - the conditioning line enters the control line here, through this rule.",
+     "source": "Rescorla & Wagner (1972); Sutton & Barto, Psychological Review 88 (1981)",
+     "falsification": "Falsified if the 1983 critic's error term were not the 1981 element's - the child node's own definition says the ACE refines the element into a critic."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "The RW rule remains psychology's canonical conditioning model and RL's acknowledged ancestor.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 4.5,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T11:24:25+00:00",
+   "leap": {
+    "prior_state": "Trial-level conditioning models; predictions as static associative strengths updated only at reinforcement.",
+    "jump": "Sutton & Barto (1981): 'Toward a modern theory of adaptive networks: Expectation and prediction' (Psychological Review 88:135-171) - an adaptive element that learns to predict reinforcement, its error formed from the difference between successive predictions plus received reinforcement (the temporal-difference form), generalizing Rescorla-Wagner to real time.",
+    "date": 1981
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Descent by generalisation (the exp-541/476 shape, with the special-case recovery that defines it): Sutton & Barto's element IS the Rescorla-Wagner rule with its time structure generalised - error at every moment from (successor prediction + reinforcement - current prediction), collapsing exactly to (lambda - sum V) when predictions are piecewise-constant within a trial and updated only at its end. The 1981 paper presents itself as this generalisation of the conditioning theory (and notes the engineering twin, Widrow-Hoff). Without the 1972 rule there is no error term to temporalise; the child consumes the parent's mechanism and extends its domain - pass, not the doctrine/occasion pricings, because the parent here is a mechanism (a computable rule), not a slogan or a framework, and the mechanism is retained whole in generalised form.",
+    "mediator": null,
+    "evidence": "The two error terms' algebraic relation (the TD error reduces to lambda - sum V at trial boundaries under trial-constant predictions) and the 1981 paper's self-presentation as the conditioning rule's real-time generalisation."
    }
   }
  ],
@@ -572561,6 +572687,55 @@
        "Bellman optimality equations (Bellman, 1957)"
       ],
       "matched_node_id": "bellman-optimality-equations-bellman-1957-1957",
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "sutton-barto-toward-a-modern-theory-of-adaptive-networks-198-1981": {
+   "raw_candidates": [
+    {
+     "name": "The Rescorla-Wagner model (1972)",
+     "year": 1972,
+     "domain": "learning theory",
+     "lens": "L4",
+     "type": "model",
+     "definition": "Rescorla & Wagner's model (1972): associative learning driven by prediction error - change proportional to the difference between the reinforcement received and the reinforcement predicted - the trial-level theory of classical conditioning.",
+     "causal_claim": "Descent by generalisation, claimed for the gate (the exp-541/476 shape): Sutton & Barto's element keeps Rescorla-Wagner's error term and generalises its time structure - from trial-level (error computed at reinforcement, against the summed prediction) to moment-by-moment (error from successive predictions plus reinforcement) - recovering the 1972 rule as the special case at trial boundaries; the paper frames itself as this generalisation, and the TD form's identity is the RW error made temporal. The gate decides. Graph grepped first: no Rescorla-Wagner node exists.",
+     "source_title": "The rule the paper generalises: Rescorla & Wagner's model (1972) - associative strength changing in proportion to the discrepancy between the reinforcement received and the reinforcement already predicted by all present stimuli (the prediction-error rule, delta-V = alpha-beta(lambda - sum-V)), the trial-level account of classical conditioning whose error term Sutton & Barto take into real time: their element's error (later prediction + reinforcement - current prediction) reduces to Rescorla-Wagner's at trial boundaries, and the 1981 paper presents the construction explicitly as the generalisation of the conditioning rule (with the Widrow-Hoff LMS rule as its engineering twin, the same error-correction form in adaptive filtering)",
+     "source_url": "https://www.blackwellpublishing.com/content/Rescorla1972.pdf"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "the-rescorla-wagner-model-1972-1972",
+      "candidate": {
+       "name": "The Rescorla-Wagner model (1972)",
+       "year": 1972,
+       "domain": "learning theory",
+       "lens": "L4",
+       "type": "model",
+       "definition": "Rescorla & Wagner's model (1972): associative learning driven by prediction error - change proportional to the difference between the reinforcement received and the reinforcement predicted - the trial-level theory of classical conditioning.",
+       "causal_claim": "Descent by generalisation, claimed for the gate (the exp-541/476 shape): Sutton & Barto's element keeps Rescorla-Wagner's error term and generalises its time structure - from trial-level (error computed at reinforcement, against the summed prediction) to moment-by-moment (error from successive predictions plus reinforcement) - recovering the 1972 rule as the special case at trial boundaries; the paper frames itself as this generalisation, and the TD form's identity is the RW error made temporal. The gate decides. Graph grepped first: no Rescorla-Wagner node exists.",
+       "source_title": "The rule the paper generalises: Rescorla & Wagner's model (1972) - associative strength changing in proportion to the discrepancy between the reinforcement received and the reinforcement already predicted by all present stimuli (the prediction-error rule, delta-V = alpha-beta(lambda - sum-V)), the trial-level account of classical conditioning whose error term Sutton & Barto take into real time: their element's error (later prediction + reinforcement - current prediction) reduces to Rescorla-Wagner's at trial boundaries, and the 1981 paper presents the construction explicitly as the generalisation of the conditioning rule (with the Widrow-Hoff LMS rule as its engineering twin, the same error-correction form in adaptive filtering)",
+       "source_url": "https://www.blackwellpublishing.com/content/Rescorla1972.pdf"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "The Rescorla-Wagner model (1972)"
+      ],
+      "matched_node_id": null,
       "pending_judge": false
      }
     ],
