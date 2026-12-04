@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T07:04:11+00:00",
-  "expansions_done": 417,
-  "raw_candidates_seen": 11766,
+  "updated_at": "2026-12-04T07:06:58+00:00",
+  "expansions_done": 418,
+  "raw_candidates_seen": 11770,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -50493,6 +50493,18 @@
     "name": "Arago and Dulong's steam-pressure researches (1830)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T07:03:51+00:00"
+   },
+   {
+    "parent_id": "crookes-s-radiant-matter-hypothesis-1879-1879",
+    "name": "Goldstein's cathode rays (1876)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T07:06:39+00:00"
+   },
+   {
+    "parent_id": "crookes-s-radiant-matter-hypothesis-1879-1879",
+    "name": "Sprengel's mercury-drop pump (1865)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T07:06:39+00:00"
    }
   ]
  },
@@ -67311,7 +67323,7 @@
    "prior_state": "Before 1879, the rays were a glow phenomenon described by propagation and phosphorescence, claimed by no definite material theory.",
    "status": "provisional",
    "depth": 20,
-   "expanded": false,
+   "expanded": true,
    "priority": 5.0,
    "sources": [
     {
@@ -68510,6 +68522,35 @@
    },
    "merged_into": null,
    "created_at": "2026-12-04T07:03:51+00:00"
+  },
+  "hittorf-s-cathode-ray-observations-1869-1869": {
+   "id": "hittorf-s-cathode-ray-observations-1869-1869",
+   "name": "Hittorf's cathode-ray observations (1869)",
+   "aliases": [],
+   "year": 1869,
+   "domain": "electricity",
+   "type": "discovery",
+   "definition": "Hittorf's cathode-ray observations (1869): in a very good vacuum (0.01 mm Hg) the dark space expands to fill the tube, and something emitted from the cathode travels in straight lines, casting shadows and making the glass glow where it strikes - the rays' rectilinear propagation established.",
+   "bottleneck": "Before Hittorf's observations, the discharge's glow had no established geometry, because at ordinary vacua the light writhes and fills the tube, so nothing about the cathode's emission could be stated as a path.",
+   "leap": "Hittorf (1869) found that in a very good vacuum the dark space expands to fill the tube and something from the cathode travels in straight lines, casting shadows and making the glass glow where it strikes - the rays' rectilinear propagation established.",
+   "prior_state": "Before 1869, the cathode's neighbourhood showed a dark space and a glow, and no traveller between them had been demonstrated.",
+   "status": "provisional",
+   "depth": 21,
+   "expanded": false,
+   "priority": 3.5,
+   "sources": [
+    {
+     "title": "Michael Fowler, Rays and Particles (University of Virginia) ('The big breakthrough came in the 1850s when Geissler invented a much better (mercury) pump. In 1869, Hittorf found that in a very good vacuum (0.01 mm Hg), the Faraday dark space expanded to fill the whole tube, and the cathode emitted rays that caused the glass to glow where they hit. In 1876, Goldstein called them \"cathode rays\". In 1879, an Englishman, William Crookes, declared that they must be particles of some sort, and demonstrated that they traveled in straight lines by inserting a Maltese cross in the tube, which cast a sharp shadow')",
+     "url": "http://galileo.phys.virginia.edu/classes/252.old/rays_and_particles.html"
+    }
+   ],
+   "verification": {
+    "outcome": "provisional",
+    "notes": "",
+    "at": "2026-12-04T07:06:58+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-04T07:06:39+00:00"
   }
  },
  "edges": [
@@ -144509,6 +144550,103 @@
     "counterfactual": "Remove Mariotte's law and this parent has no object: Regnault's programme is the law's audit to reference precision, and its headline product is the law's correction - the Catholic Encyclopedia's summary of the whole career runs 'He corrected Mariotte's law of gases concerning the variation of the density with the pressure'. A deviation table is a table OF a law; the densities and compressibilities Regnault published are meaningless except as departures from the inverse proportion Mariotte stated. An audit's target is its direct parent, on the same pricing as Gauss's law at exp-416.",
     "mediator": null,
     "evidence": "Catholic Encyclopedia (1913), Regnault (the correction of Mariotte's law as the programme's summary); the parent node's own definition (deviations from Mariotte's and Gay-Lussac's laws among its subjects)."
+   }
+  },
+  {
+   "predecessor_id": "hittorf-s-cathode-ray-observations-1869-1869",
+   "successor_id": "crookes-s-radiant-matter-hypothesis-1879-1879",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "It made the ray-as-traveller exist as a fact: before 1869 there is a glow with a dark space; after it, there is something that goes straight and is stopped by obstacles - the minimal object a material hypothesis can be about.",
+     "source": "Michael Fowler, Rays and Particles (University of Virginia)",
+     "falsification": "This pass dies if the straight-line and shadow facts are re-dated to Crookes himself."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked the cathode-ray research space: once the emission has a geometry, its deflection, heating and charge become askable questions - the programme Crookes's hypothesis and Perrin's test execute.",
+     "source": "Michael Fowler, Rays and Particles (University of Virginia)",
+     "falsification": "This pass dies if the post-1869 ray programme is shown to proceed from another phenomenology."
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary on this record: the hypothesis's demonstrations (cross, shadow, straight flight) are Hittorf's facts restaged; no rival ray phenomenology existed for Crookes to generalise.",
+     "source": "Michael Fowler, Rays and Particles (University of Virginia)",
+     "falsification": "This pass dies if Crookes's 1878-79 papers are shown to found the claim on different phenomena."
+    },
+    "Q4": {
+     "verdict": "fail",
+     "evidence": "No cost effect.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "fail",
+     "evidence": "No register.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "partial",
+     "evidence": "Rectilinear propagation is the model-seed: things that go straight and cast shadows are, in the period's mechanics, streams of matter - the inference Crookes draws.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q7": {
+     "verdict": "fail",
+     "evidence": "No interface.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "Its reach, through the hypothesis, is the whole electron line, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "A shadow is checkable by anyone with a tube - the loop the hypothesis exploits.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced the glow as the discharge's description at high vacuum.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The electron line runs Hittorf's rays through Crookes's matter to Perrin's charge and Thomson's corpuscle - this parent's child in the graph is Perrin - and the Hittorf edge is the line's first link.",
+     "source": "The graph's structure (Perrin 1895 as this parent's child); Michael Fowler, Rays and Particles (University of Virginia)",
+     "falsification": "This pass dies if the line is re-rooted at Crookes's own bench."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "Rectilinear rays never left physics.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 3.5,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T07:06:39+00:00",
+   "leap": {
+    "prior_state": "Before 1879, the rays were a glow phenomenon described by propagation and phosphorescence, claimed by no definite material theory.",
+    "jump": "Crookes (1879) proposed that cathode rays are radiant matter - negatively charged molecules projected from the cathode, flying free in a gas too thin for collisions - the charged-particle hypothesis whose unproven electrification Perrin's experiment was built to establish.",
+    "date": 1879
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove Hittorf's observations and Crookes's hypothesis loses its evidential form: the material reading is an inference FROM rectilinear propagation and shadow-casting - the two behaviours that distinguish a stream of projected matter from a glow - and Hittorf established both, a decade before the hypothesis, in the vacuum regime the hypothesis concerns (Fowler: Hittorf 'was first to recognise in 1869 that something must be travelling in straight lines from the cathode to cast the shadow'). Crookes's own Maltese cross re-performs Hittorf's shadow with a shaped obstacle; the 1879 claim generalises an 1869 phenomenology. A hypothesis's established evidence-base is its direct parent.",
+    "mediator": null,
+    "evidence": "Fowler, Rays and Particles (the 1869 observations and their content); Wikipedia, Crookes tube (Hittorf first recognising straight-line travel from the shadow)."
    }
   }
  ],
@@ -554120,6 +554258,151 @@
     "judge_queue": [],
     "auto_merges": [],
     "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "crookes-s-radiant-matter-hypothesis-1879-1879": {
+   "raw_candidates": [
+    {
+     "name": "The Crookes-Geissler cathode-ray discharge tube (1857-1879)",
+     "year": 1879,
+     "domain": "electricity",
+     "lens": "L1",
+     "type": "device",
+     "definition": "The Crookes-Geissler cathode-ray discharge tube (1857-1879): the evacuated discharge tube developed from Geissler's 1857 form and driven by Crookes to extreme vacua - the apparatus in which cathode rays were discovered and their properties (shadows, heating, phosphorescence, magnetic deflection) displayed.",
+     "causal_claim": "LINK candidate (live node). The hypothesis's apparatus and evidence-base: radiant matter is a claim about what THIS tube shows at the vacua Crookes's practice reached - the dark space filling the tube, the glass glowing where the rays strike, the Maltese cross's sharp shadow, the paddle wheel, the magnet's bend (the 1879 Sheffield lecture's demonstrations, per the primer). Remove the tube and the hypothesis has no phenomena to interpret.",
+     "source_title": "Crookes and 'radiant matter': a primer (the lecture 'On Radiant Matter', British Association, Sheffield, 22 August 1879: tubes pumped to about a millionth of an atmosphere; something invisible shot from the negative plate, travelled in straight lines, cast sharp shadows, heated and phosphoresced what it struck, pushed a paddle wheel, and was bent by a magnet; Crookes's explanation - the gas so thin its molecules almost never collide, behaving as individual flying bullets - a 'fourth state of matter')",
+     "source_url": "https://www.sipsjava.com/altsci/Willams-Crookes/primer.html",
+     "link_existing_id": "the-crookes-geissler-cathode-ray-discharge-tube-1857-1879-1879"
+    },
+    {
+     "name": "Hittorf's cathode-ray observations (1869)",
+     "year": 1869,
+     "domain": "electricity",
+     "lens": "L2",
+     "type": "discovery",
+     "definition": "Hittorf's cathode-ray observations (1869): in a very good vacuum (0.01 mm Hg) the dark space expands to fill the tube, and something emitted from the cathode travels in straight lines, casting shadows and making the glass glow where it strikes - the rays' rectilinear propagation established.",
+     "causal_claim": "The hypothesis's evidential foundation: Crookes's material reading is built on Hittorf's two facts - straight-line travel and shadow-casting - which are what a stream of projected matter does and a glow does not (Fowler: Hittorf 'was first to recognise in 1869 that something must be travelling in straight lines from the cathode to cast the shadow'). Remove Hittorf's observations and the 1879 claim has demonstrations of Crookes's own but no established ray phenomenology to generalise.",
+     "source_title": "Michael Fowler, Rays and Particles (University of Virginia) ('The big breakthrough came in the 1850s when Geissler invented a much better (mercury) pump. In 1869, Hittorf found that in a very good vacuum (0.01 mm Hg), the Faraday dark space expanded to fill the whole tube, and the cathode emitted rays that caused the glass to glow where they hit. In 1876, Goldstein called them \"cathode rays\". In 1879, an Englishman, William Crookes, declared that they must be particles of some sort, and demonstrated that they traveled in straight lines by inserting a Maltese cross in the tube, which cast a sharp shadow')",
+     "source_url": "http://galileo.phys.virginia.edu/classes/252.old/rays_and_particles.html"
+    },
+    {
+     "name": "Goldstein's cathode rays (1876)",
+     "year": 1876,
+     "domain": "electricity",
+     "lens": "L17",
+     "type": "discovery",
+     "definition": "Goldstein's cathode rays (1876): Eugen Goldstein proved the rays issue from the cathode (emitted perpendicular to its surface whatever the anode's position) and named them Kathodenstrahlen - cathode rays - while himself holding them to be a wave phenomenon in the ether.",
+     "causal_claim": "Filed as the phenomenon's christening, with its double edge stated: Goldstein fixed the rays' origin and name - the object Crookes's hypothesis is about - while holding the rival (etherial) reading Crookes's material claim opposes. The evaluator prices whether the man who proved the rays come from the cathode, and named them, is a direct enabler of the hypothesis about what they are, or its defined-against foil.",
+     "source_title": "Wikipedia, Crookes tube ('By the 1870s, William Crookes (among other researchers) was able to evacuate his tubes to a lower pressure, 10^-6 to 5 x 10^-8 atm, using an improved Sprengel mercury vacuum pump invented by his coworker Charles A. Gimingham... Johann Hittorf was first to recognise in 1869 that something must be travelling in straight lines from the cathode to cast the shadow. In 1876, Eugen Goldstein proved that they came from the cathode, and named them cathode rays')",
+     "source_url": "https://en.wikipedia.org/wiki/Crookes_tube"
+    },
+    {
+     "name": "Sprengel's mercury-drop pump (1865)",
+     "year": 1865,
+     "domain": "vacuum technology",
+     "lens": "L10",
+     "type": "device",
+     "definition": "Sprengel's mercury-drop pump (1865): the pump that evacuates by entraining gas in falling mercury drops - the instrument that first reached the high vacua (Crookes's tubes ran at 10^-6 atmosphere and below, on Gimingham's improved Sprengel pump) at which radiant-matter phenomena appear.",
+     "causal_claim": "LINK candidate (live node). Filed as the hypothesis's vacuum condition: radiant matter is what the discharge does only at Sprengel vacua - at lesser exhaustion there is glow, not rays flying free. The evaluator prices whether the pump that creates the phenomenon's regime is a direct enabler of the hypothesis framed in that regime, or a general condition whose gift arrives inside the tube's practice.",
+     "source_title": "Wikipedia, Crookes tube ('By the 1870s, William Crookes (among other researchers) was able to evacuate his tubes to a lower pressure, 10^-6 to 5 x 10^-8 atm, using an improved Sprengel mercury vacuum pump invented by his coworker Charles A. Gimingham... Johann Hittorf was first to recognise in 1869 that something must be travelling in straight lines from the cathode to cast the shadow. In 1876, Eugen Goldstein proved that they came from the cathode, and named them cathode rays')",
+     "source_url": "https://en.wikipedia.org/wiki/Crookes_tube",
+     "link_existing_id": "sprengel-s-mercury-drop-pump-1865-1865"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "hittorf-s-cathode-ray-observations-1869-1869",
+      "candidate": {
+       "name": "Hittorf's cathode-ray observations (1869)",
+       "year": 1869,
+       "domain": "electricity",
+       "lens": "L2",
+       "type": "discovery",
+       "definition": "Hittorf's cathode-ray observations (1869): in a very good vacuum (0.01 mm Hg) the dark space expands to fill the tube, and something emitted from the cathode travels in straight lines, casting shadows and making the glass glow where it strikes - the rays' rectilinear propagation established.",
+       "causal_claim": "The hypothesis's evidential foundation: Crookes's material reading is built on Hittorf's two facts - straight-line travel and shadow-casting - which are what a stream of projected matter does and a glow does not (Fowler: Hittorf 'was first to recognise in 1869 that something must be travelling in straight lines from the cathode to cast the shadow'). Remove Hittorf's observations and the 1879 claim has demonstrations of Crookes's own but no established ray phenomenology to generalise.",
+       "source_title": "Michael Fowler, Rays and Particles (University of Virginia) ('The big breakthrough came in the 1850s when Geissler invented a much better (mercury) pump. In 1869, Hittorf found that in a very good vacuum (0.01 mm Hg), the Faraday dark space expanded to fill the whole tube, and the cathode emitted rays that caused the glass to glow where they hit. In 1876, Goldstein called them \"cathode rays\". In 1879, an Englishman, William Crookes, declared that they must be particles of some sort, and demonstrated that they traveled in straight lines by inserting a Maltese cross in the tube, which cast a sharp shadow')",
+       "source_url": "http://galileo.phys.virginia.edu/classes/252.old/rays_and_particles.html"
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "Hittorf's cathode-ray observations (1869)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "goldstein-s-cathode-rays-1876-1876",
+      "candidate": {
+       "name": "Goldstein's cathode rays (1876)",
+       "year": 1876,
+       "domain": "electricity",
+       "lens": "L17",
+       "type": "discovery",
+       "definition": "Goldstein's cathode rays (1876): Eugen Goldstein proved the rays issue from the cathode (emitted perpendicular to its surface whatever the anode's position) and named them Kathodenstrahlen - cathode rays - while himself holding them to be a wave phenomenon in the ether.",
+       "causal_claim": "Filed as the phenomenon's christening, with its double edge stated: Goldstein fixed the rays' origin and name - the object Crookes's hypothesis is about - while holding the rival (etherial) reading Crookes's material claim opposes. The evaluator prices whether the man who proved the rays come from the cathode, and named them, is a direct enabler of the hypothesis about what they are, or its defined-against foil.",
+       "source_title": "Wikipedia, Crookes tube ('By the 1870s, William Crookes (among other researchers) was able to evacuate his tubes to a lower pressure, 10^-6 to 5 x 10^-8 atm, using an improved Sprengel mercury vacuum pump invented by his coworker Charles A. Gimingham... Johann Hittorf was first to recognise in 1869 that something must be travelling in straight lines from the cathode to cast the shadow. In 1876, Eugen Goldstein proved that they came from the cathode, and named them cathode rays')",
+       "source_url": "https://en.wikipedia.org/wiki/Crookes_tube"
+      },
+      "members": [
+       2
+      ],
+      "member_names": [
+       "Goldstein's cathode rays (1876)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "sprengel-s-mercury-drop-pump-1865-1865",
+      "candidate": {
+       "name": "Sprengel's mercury-drop pump (1865)",
+       "year": 1865,
+       "domain": "vacuum technology",
+       "lens": "L10",
+       "type": "device",
+       "definition": "Sprengel's mercury-drop pump (1865): the pump that evacuates by entraining gas in falling mercury drops - the instrument that first reached the high vacua (Crookes's tubes ran at 10^-6 atmosphere and below, on Gimingham's improved Sprengel pump) at which radiant-matter phenomena appear.",
+       "causal_claim": "LINK candidate (live node). Filed as the hypothesis's vacuum condition: radiant matter is what the discharge does only at Sprengel vacua - at lesser exhaustion there is glow, not rays flying free. The evaluator prices whether the pump that creates the phenomenon's regime is a direct enabler of the hypothesis framed in that regime, or a general condition whose gift arrives inside the tube's practice.",
+       "source_title": "Wikipedia, Crookes tube ('By the 1870s, William Crookes (among other researchers) was able to evacuate his tubes to a lower pressure, 10^-6 to 5 x 10^-8 atm, using an improved Sprengel mercury vacuum pump invented by his coworker Charles A. Gimingham... Johann Hittorf was first to recognise in 1869 that something must be travelling in straight lines from the cathode to cast the shadow. In 1876, Eugen Goldstein proved that they came from the cathode, and named them cathode rays')",
+       "source_url": "https://en.wikipedia.org/wiki/Crookes_tube",
+       "link_existing_id": "sprengel-s-mercury-drop-pump-1865-1865"
+      },
+      "members": [
+       3
+      ],
+      "member_names": [
+       "Sprengel's mercury-drop pump (1865)"
+      ],
+      "matched_node_id": "sprengel-s-mercury-drop-pump-1865-1865",
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [
+     {
+      "candidate": {
+       "name": "The Crookes-Geissler cathode-ray discharge tube (1857-1879)",
+       "year": 1879,
+       "domain": "electricity",
+       "lens": "L1",
+       "type": "device",
+       "definition": "The Crookes-Geissler cathode-ray discharge tube (1857-1879): the evacuated discharge tube developed from Geissler's 1857 form and driven by Crookes to extreme vacua - the apparatus in which cathode rays were discovered and their properties (shadows, heating, phosphorescence, magnetic deflection) displayed.",
+       "causal_claim": "LINK candidate (live node). The hypothesis's apparatus and evidence-base: radiant matter is a claim about what THIS tube shows at the vacua Crookes's practice reached - the dark space filling the tube, the glass glowing where the rays strike, the Maltese cross's sharp shadow, the paddle wheel, the magnet's bend (the 1879 Sheffield lecture's demonstrations, per the primer). Remove the tube and the hypothesis has no phenomena to interpret.",
+       "source_title": "Crookes and 'radiant matter': a primer (the lecture 'On Radiant Matter', British Association, Sheffield, 22 August 1879: tubes pumped to about a millionth of an atmosphere; something invisible shot from the negative plate, travelled in straight lines, cast sharp shadows, heated and phosphoresced what it struck, pushed a paddle wheel, and was bent by a magnet; Crookes's explanation - the gas so thin its molecules almost never collide, behaving as individual flying bullets - a 'fourth state of matter')",
+       "source_url": "https://www.sipsjava.com/altsci/Willams-Crookes/primer.html",
+       "link_existing_id": "the-crookes-geissler-cathode-ray-discharge-tube-1857-1879-1879"
+      },
+      "reason": "dated on/after parent year 1879"
+     }
+    ],
     "prefiltered": []
    },
    "judge_queue": [],
