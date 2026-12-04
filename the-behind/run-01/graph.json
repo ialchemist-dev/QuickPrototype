@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T08:46:21+00:00",
-  "expansions_done": 461,
-  "raw_candidates_seen": 11875,
+  "updated_at": "2026-12-04T08:50:02+00:00",
+  "expansions_done": 462,
+  "raw_candidates_seen": 11877,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -50854,6 +50854,18 @@
     "reason": "mediated_via: de-moivre-the-doctrine-of-chances-1738-1738",
     "at": "2026-12-04T08:46:21+00:00",
     "mediated_via": "de-moivre-the-doctrine-of-chances-1738-1738"
+   },
+   {
+    "parent_id": "chentsov-category-of-mathematical-statistics-1965-1965",
+    "name": "Fisher, On the mathematical foundations of theoretical statistics (1922)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T08:50:02+00:00"
+   },
+   {
+    "parent_id": "chentsov-category-of-mathematical-statistics-1965-1965",
+    "name": "Category theory (Eilenberg & Mac Lane, 1945)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T08:50:02+00:00"
    }
   ]
  },
@@ -62360,7 +62372,7 @@
    "prior_state": "Sufficiency and invariance as informal ideas inside estimation theory; no categorical frame for statistics.",
    "status": "provisional",
    "depth": 8,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.5,
    "sources": [
     {
@@ -563964,6 +563976,90 @@
        "Bernoulli, Ars Conjectandi (1713)"
       ],
       "matched_node_id": "bernoulli-ars-conjectandi-1713-1713",
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "chentsov-category-of-mathematical-statistics-1965-1965": {
+   "raw_candidates": [
+    {
+     "name": "Fisher, On the mathematical foundations of theoretical statistics (1922)",
+     "year": 1922,
+     "domain": "statistics",
+     "lens": "L1",
+     "type": "theory",
+     "definition": "Fisher's 1922 foundations paper: the modern statistical model (a family of distributions indexed by parameters), consistency, efficiency, and sufficiency - the sufficient statistic as a reduction of the data that loses no information about the parameter.",
+     "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. The statistical substance the category's arrows generalise: the information-geometry record states the line in terms - 'the notion of sufficient statistic expresses the criterion for passing from one model to another without loss of information', and Chentsov's Markov morphisms are that criterion categorified (the later literature 'decomposes Markov morphisms in terms of statistics' and recovers Chentsov's invariance theorem as invariance under sufficient statistics). Priced on its merits: sufficiency supplies the morphisms' meaning, but the 1965 note's act - erecting the category, making invariance a property of structures under a defined arrow class - is Chentsov's construction, and Fisher's paper contains no category and no geometry to be invariant.",
+     "source_title": "Ay, Jost & Le, 'Information Geometry and Sufficient Statistics' (arXiv:1207.6736): 'In statistics, the notion of sufficient statistic expresses the criterion for passing from one model to another without loss of information. This leads to the question how the geometric structures behave under such sufficient statistics... we decompose Markov morphisms between statistical models in terms of statistics'; 'A systematical study of geometric structures on families of probability distributions was initiated by Chentsov as first steps in his program of geometrization of mathematical statistics'; the Fisher metric and Amari-Chentsov tensor 'can be uniquely characterized by their invariance under sufficient statistics, thereby achieving a full generalization of the original result of Chentsov')",
+     "source_url": "http://export.arxiv.org/pdf/1207.6736",
+     "link_existing_id": "fisher-on-the-mathematical-foundations-of-theoretical-statis-1922"
+    },
+    {
+     "name": "Category theory (Eilenberg & Mac Lane, 1945)",
+     "year": 1945,
+     "domain": "mathematics",
+     "lens": "L4",
+     "type": "theory",
+     "definition": "Category theory (Eilenberg & Mac Lane, 'General theory of natural equivalences', 1945): objects, morphisms, composition and functors - the language for structures and the transformations between them, built to make 'natural' a precise word.",
+     "causal_claim": "The language the note is written in: 'category' in its title is Eilenberg & Mac Lane's word, and the note's content (a class of arrows under which structure must be invariant) is the categorical gesture itself. Priced on its merits, as languages are priced on this graph: the frame is borrowed whole and contributes no statistical content - the same gesture applied to any other arrows would not be this note. Equipment of the first rank, not a parent.",
+     "source_title": "Ay, Jost & Le, 'Information Geometry and Sufficient Statistics' (arXiv:1207.6736): 'In statistics, the notion of sufficient statistic expresses the criterion for passing from one model to another without loss of information. This leads to the question how the geometric structures behave under such sufficient statistics... we decompose Markov morphisms between statistical models in terms of statistics'; 'A systematical study of geometric structures on families of probability distributions was initiated by Chentsov as first steps in his program of geometrization of mathematical statistics'; the Fisher metric and Amari-Chentsov tensor 'can be uniquely characterized by their invariance under sufficient statistics, thereby achieving a full generalization of the original result of Chentsov')",
+     "source_url": "http://export.arxiv.org/pdf/1207.6736"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "fisher-on-the-mathematical-foundations-of-theoretical-statis-1922",
+      "candidate": {
+       "name": "Fisher, On the mathematical foundations of theoretical statistics (1922)",
+       "year": 1922,
+       "domain": "statistics",
+       "lens": "L1",
+       "type": "theory",
+       "definition": "Fisher's 1922 foundations paper: the modern statistical model (a family of distributions indexed by parameters), consistency, efficiency, and sufficiency - the sufficient statistic as a reduction of the data that loses no information about the parameter.",
+       "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. The statistical substance the category's arrows generalise: the information-geometry record states the line in terms - 'the notion of sufficient statistic expresses the criterion for passing from one model to another without loss of information', and Chentsov's Markov morphisms are that criterion categorified (the later literature 'decomposes Markov morphisms in terms of statistics' and recovers Chentsov's invariance theorem as invariance under sufficient statistics). Priced on its merits: sufficiency supplies the morphisms' meaning, but the 1965 note's act - erecting the category, making invariance a property of structures under a defined arrow class - is Chentsov's construction, and Fisher's paper contains no category and no geometry to be invariant.",
+       "source_title": "Ay, Jost & Le, 'Information Geometry and Sufficient Statistics' (arXiv:1207.6736): 'In statistics, the notion of sufficient statistic expresses the criterion for passing from one model to another without loss of information. This leads to the question how the geometric structures behave under such sufficient statistics... we decompose Markov morphisms between statistical models in terms of statistics'; 'A systematical study of geometric structures on families of probability distributions was initiated by Chentsov as first steps in his program of geometrization of mathematical statistics'; the Fisher metric and Amari-Chentsov tensor 'can be uniquely characterized by their invariance under sufficient statistics, thereby achieving a full generalization of the original result of Chentsov')",
+       "source_url": "http://export.arxiv.org/pdf/1207.6736",
+       "link_existing_id": "fisher-on-the-mathematical-foundations-of-theoretical-statis-1922"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Fisher, On the mathematical foundations of theoretical statistics (1922)"
+      ],
+      "matched_node_id": "fisher-on-the-mathematical-foundations-of-theoretical-statis-1922",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "category-theory-eilenberg-mac-lane-1945-1945",
+      "candidate": {
+       "name": "Category theory (Eilenberg & Mac Lane, 1945)",
+       "year": 1945,
+       "domain": "mathematics",
+       "lens": "L4",
+       "type": "theory",
+       "definition": "Category theory (Eilenberg & Mac Lane, 'General theory of natural equivalences', 1945): objects, morphisms, composition and functors - the language for structures and the transformations between them, built to make 'natural' a precise word.",
+       "causal_claim": "The language the note is written in: 'category' in its title is Eilenberg & Mac Lane's word, and the note's content (a class of arrows under which structure must be invariant) is the categorical gesture itself. Priced on its merits, as languages are priced on this graph: the frame is borrowed whole and contributes no statistical content - the same gesture applied to any other arrows would not be this note. Equipment of the first rank, not a parent.",
+       "source_title": "Ay, Jost & Le, 'Information Geometry and Sufficient Statistics' (arXiv:1207.6736): 'In statistics, the notion of sufficient statistic expresses the criterion for passing from one model to another without loss of information. This leads to the question how the geometric structures behave under such sufficient statistics... we decompose Markov morphisms between statistical models in terms of statistics'; 'A systematical study of geometric structures on families of probability distributions was initiated by Chentsov as first steps in his program of geometrization of mathematical statistics'; the Fisher metric and Amari-Chentsov tensor 'can be uniquely characterized by their invariance under sufficient statistics, thereby achieving a full generalization of the original result of Chentsov')",
+       "source_url": "http://export.arxiv.org/pdf/1207.6736"
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "Category theory (Eilenberg & Mac Lane, 1945)"
+      ],
+      "matched_node_id": null,
       "pending_judge": false
      }
     ],
