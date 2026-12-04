@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T07:59:25+00:00",
-  "expansions_done": 438,
-  "raw_candidates_seen": 11829,
+  "updated_at": "2026-12-04T08:01:19+00:00",
+  "expansions_done": 439,
+  "raw_candidates_seen": 11831,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -50676,6 +50676,13 @@
     "name": "Hellinger's integral and distance (1909)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T07:56:53+00:00"
+   },
+   {
+    "parent_id": "level-3-blas-and-the-gemm-standard-dongarra-et-al-1990-1990",
+    "name": "Level-1 BLAS (Lawson, Hanson, Kincaid & Krogh, 1979)",
+    "reason": "mediated_via: level-2-blas-dongarra-du-croz-hammarling-hanson-1988-1988",
+    "at": "2026-12-04T08:01:05+00:00",
+    "mediated_via": "level-2-blas-dongarra-du-croz-hammarling-hanson-1988-1988"
    }
   ]
  },
@@ -69121,7 +69128,7 @@
    "prior_state": "Before 1990, a fast matrix multiply was a place, not a program.",
    "status": "verified",
    "depth": 8,
-   "expanded": false,
+   "expanded": true,
    "priority": 5.0,
    "sources": [
     {
@@ -69136,6 +69143,35 @@
    },
    "merged_into": null,
    "created_at": "2026-12-04T07:59:13+00:00"
+  },
+  "level-2-blas-dongarra-du-croz-hammarling-hanson-1988-1988": {
+   "id": "level-2-blas-dongarra-du-croz-hammarling-hanson-1988-1988",
+   "name": "Level-2 BLAS (Dongarra, Du Croz, Hammarling & Hanson, 1988)",
+   "aliases": [],
+   "year": 1988,
+   "domain": "numerical computing",
+   "type": "method",
+   "definition": "The Level-2 BLAS (1988): 'An Extended Set of Fortran Basic Linear Algebra Subprograms' - matrix/vector operations (GEMV, rank-1 and rank-2 updates, triangular solves) standardised in the level-1 mould, designed for vector processors on which level-1 operations were suboptimal.",
+   "bottleneck": "Before the level-2 BLAS, programs needing matrix/vector operations hand-wrote them per machine, because the level-1 set stopped at vectors and the new vector processors starved on hand-rolled loops with no standard kernel to tune.",
+   "leap": "Dongarra, Du Croz, Hammarling & Hanson (1988) extended the BLAS to matrix/vector operations - GEMV, rank-1 and rank-2 updates, triangular solves - in the level-1 specification mould, aimed at vector processors; and in doing so exhibited the memory-bound ceiling (quadratic work on quadratic data) that only a third level could break.",
+   "prior_state": "Before 1988, the kernel idea had one storey and the machines had already outgrown it.",
+   "status": "verified",
+   "depth": 9,
+   "expanded": false,
+   "priority": 5.5,
+   "sources": [
+    {
+     "title": "Basic Linear Algebra Subprograms, Wikipedia ('A specification for these kernel operations using scalars and vectors, the level-1 BLAS, was published in 1979. BLAS was used to implement the linear algebra subroutine library LINPACK. The BLAS abstraction allows customization for high performance... BLAS was augmented from 1984 to 1986 with level-2 kernel operations... In 1987 and 1988, the level 3 BLAS were identified to do matrix-matrix operations. The level 3 BLAS encouraged block-partitioned algorithms. The LAPACK library uses level 3 BLAS'; the levels 'correspond to both the chronological order of definition and publication, as well as the degree of the polynomial in the complexities': level 1 linear, level 2 quadratic, level 3 cubic work)",
+     "url": "https://en.wikipedia.org/wiki/Basic_Linear_Algebra_Subprograms"
+    }
+   ],
+   "verification": {
+    "outcome": "verified",
+    "notes": "Filed from the Intel oneMKL bibliography and the BLAS history article.",
+    "at": "2026-12-04T08:01:19+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-04T08:01:05+00:00"
   }
  },
  "edges": [
@@ -147851,6 +147887,103 @@
     "counterfactual": "Remove backpropagation and bunch mode has no referent: the ICASSP paper's title and abstract define its subject as 'the bunch-mode back-propagation algorithm' - the same gradients, the same weight updates, reorganised across a bunch of examples - and its measured tradeoff (epochs-to-convergence growing with bunch size) is a theorem-shaped fact about backpropagation's stochastic dynamics under batching. A variant procedure descends directly from the procedure it varies.",
     "mediator": null,
     "evidence": "ICASSP 1997 abstract (the bunch-mode back-propagation algorithm, in terms); the parent node's definition (reference [11] in Schwenk 2004 for the batched equations)."
+   }
+  },
+  {
+   "predecessor_id": "level-2-blas-dongarra-du-croz-hammarling-hanson-1988-1988",
+   "successor_id": "level-3-blas-and-the-gemm-standard-dongarra-et-al-1990-1990",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "It made the multi-level kernel edifice exist - the form in which a 'level 3' is a meaningful proposal at all; before level 2, BLAS was a single 1979 list, not a programme with a next step.",
+     "source": "Basic Linear Algebra Subprograms, Wikipedia",
+     "falsification": "This pass dies if level 3 is shown to have been specified independently of the level programme."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked the performance diagnosis that created level 3: by standardising the memory-bound operations, it made their ceiling measurable and general - the argument the 1990 paper answers.",
+     "source": "Basic Linear Algebra Subprograms, Wikipedia",
+     "falsification": "This pass dies if the arithmetic-intensity argument is shown to originate elsewhere."
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary on this record: the 1990 specification adopts level 2's conventions wholesale (argument patterns, naming, precision prefixes) - a level-3 document is a level-2 document with matrix arguments.",
+     "source": "Intel oneMKL Bibliography (the BLAS canon); Basic Linear Algebra Subprograms, Wikipedia",
+     "falsification": "This pass dies if the level-3 paper is shown to break with the earlier conventions."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "Level 2 cut the cost of matrix/vector code across the vector-processor era.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "fail",
+     "evidence": "No register.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "Standardise the kernels, tune inside them: level 2 is the model-form renewed, and level 3 is its next instantiation - the succession is the papers' own framing.",
+     "source": "Basic Linear Algebra Subprograms, Wikipedia",
+     "falsification": "This pass dies if the series framing is shown to be a later editorial gloss."
+    },
+    "Q7": {
+     "verdict": "pass",
+     "evidence": "The BLAS calling conventions are the interface numerical software still consumes; level 3 extends level 2's interface discipline to matrix arguments.",
+     "source": "Intel oneMKL Bibliography (the BLAS canon)",
+     "falsification": "This pass dies if level 3's interface is shown to be independently designed."
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "Level 2's reach was all of numerical software, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "Published kernel sets made performance claims comparable across machines.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced hand-written matrix/vector loops in portable codes.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The kernel line runs level 1 through level 2 to level 3 and LAPACK (built on level 3) and the batched-training child of this parent; the level-2 edge is a load-bearing link.",
+     "source": "The graph's structure (bunch mode as this parent's child); Basic Linear Algebra Subprograms, Wikipedia (LAPACK on level 3)",
+     "falsification": "This pass dies if the line is re-rooted."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "The level-2 set never left numerical libraries.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 5.5,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T08:01:05+00:00",
+   "leap": {
+    "prior_state": "Before 1990, a fast matrix multiply was a place, not a program.",
+    "jump": "Dongarra, Croz, Duff & Hammarling (1990) standardised the level-3 BLAS: matrix/matrix subprograms, GEMM at their head, specified so vendors and generators could deliver near-peak implementations against one interface - the kernel contract of numerical computing.",
+    "date": 1990
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove level 2 and level 3 is unintelligible as an act: the 1990 paper is the third number of a series whose form (a TOMS specification set, the naming grammar, the level concept itself - levels as both chronology and complexity degree) level 2 had just renewed, and whose motivating diagnosis level 2 supplied by example - matrix/vector operations cannot reuse data, so performance waits on matrix/matrix operations with cubic work on quadratic data. A standard's next level descends directly from its previous level: same programme, same authors' circle, stated succession.",
+    "mediator": null,
+    "evidence": "Wikipedia, BLAS (the levels as chronological order and complexity degree; level 2 designed 1984-86, published 1988; level 3 identified 1987-88 in direct succession); Intel bibliography (the three TOMS papers as one canon)."
    }
   }
  ],
@@ -559901,6 +560034,88 @@
       ],
       "member_names": [
        "Level-3 BLAS and the GEMM standard (Dongarra et al., 1990)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "level-3-blas-and-the-gemm-standard-dongarra-et-al-1990-1990": {
+   "raw_candidates": [
+    {
+     "name": "Level-2 BLAS (Dongarra, Du Croz, Hammarling & Hanson, 1988)",
+     "year": 1988,
+     "domain": "numerical computing",
+     "lens": "L1",
+     "type": "method",
+     "definition": "The Level-2 BLAS (1988): 'An Extended Set of Fortran Basic Linear Algebra Subprograms' - matrix/vector operations (GEMV, rank-1 and rank-2 updates, triangular solves) standardised in the level-1 mould, designed for vector processors on which level-1 operations were suboptimal.",
+     "causal_claim": "The parent's immediate predecessor and template: level 3 is the same programme's next step - same authors' circle, same specification style, same naming grammar, explicitly the third level of an edifice whose second level had just shown both the power and the ceiling of the idea (matrix/vector operations are memory-bound: O(n^2) work on O(n^2) data). The level concept itself, and the diagnosis that only matrix/matrix operations have the arithmetic intensity to reach peak, are level 2's bequest. Remove level 2 and level 3 has neither its form nor its motivating diagnosis.",
+     "source_title": "Basic Linear Algebra Subprograms, Wikipedia ('A specification for these kernel operations using scalars and vectors, the level-1 BLAS, was published in 1979. BLAS was used to implement the linear algebra subroutine library LINPACK. The BLAS abstraction allows customization for high performance... BLAS was augmented from 1984 to 1986 with level-2 kernel operations... In 1987 and 1988, the level 3 BLAS were identified to do matrix-matrix operations. The level 3 BLAS encouraged block-partitioned algorithms. The LAPACK library uses level 3 BLAS'; the levels 'correspond to both the chronological order of definition and publication, as well as the degree of the polynomial in the complexities': level 1 linear, level 2 quadratic, level 3 cubic work)",
+     "source_url": "https://en.wikipedia.org/wiki/Basic_Linear_Algebra_Subprograms"
+    },
+    {
+     "name": "Level-1 BLAS (Lawson, Hanson, Kincaid & Krogh, 1979)",
+     "year": 1979,
+     "domain": "numerical computing",
+     "lens": "L2",
+     "type": "method",
+     "definition": "The Level-1 BLAS (1979): 'Basic Linear Algebra Subprograms for Fortran Usage' - 38 vector operations (dot products, norms, axpy) specified as a standard kernel set, so that higher-level libraries (LINPACK first among them) could be written once and tuned per machine inside the kernels.",
+     "causal_claim": "Filed as the series' founding act: the idea that linear algebra should be factored into named, standardised kernels - independently optimisable per architecture - is Lawson et al.'s, and levels 2 and 3 are its successive extensions. The evaluator prices whether the founding specification is a direct parent of the third level, or the ancestor consumed through the second level's immediate form (the mediation pattern of exp-433's Simula).",
+     "source_title": "Intel oneMKL Bibliography (the BLAS canon: Level 1 - Lawson, Hanson, Kincaid & Krogh, 'Basic Linear Algebra Subprograms for Fortran Usage', ACM TOMS 5(3), Sept 1979, 308-325; Level 2 - Dongarra, Du Croz, Hammarling & Hanson, 'An Extended Set of Fortran Basic Linear Algebra Subprograms', ACM TOMS 14(1), March 1988, 1-32; Level 3 - Dongarra, Du Croz, Duff & Hammarling, 'A Set of Level 3 Basic Linear Algebra Subprograms', ACM TOMS 16 (1990), 1-17)",
+     "source_url": "https://www.intel.com/content/www/us/en/docs/onemkl/developer-reference-c/2026-2/bibliography.html"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "level-2-blas-dongarra-du-croz-hammarling-hanson-1988-1988",
+      "candidate": {
+       "name": "Level-2 BLAS (Dongarra, Du Croz, Hammarling & Hanson, 1988)",
+       "year": 1988,
+       "domain": "numerical computing",
+       "lens": "L1",
+       "type": "method",
+       "definition": "The Level-2 BLAS (1988): 'An Extended Set of Fortran Basic Linear Algebra Subprograms' - matrix/vector operations (GEMV, rank-1 and rank-2 updates, triangular solves) standardised in the level-1 mould, designed for vector processors on which level-1 operations were suboptimal.",
+       "causal_claim": "The parent's immediate predecessor and template: level 3 is the same programme's next step - same authors' circle, same specification style, same naming grammar, explicitly the third level of an edifice whose second level had just shown both the power and the ceiling of the idea (matrix/vector operations are memory-bound: O(n^2) work on O(n^2) data). The level concept itself, and the diagnosis that only matrix/matrix operations have the arithmetic intensity to reach peak, are level 2's bequest. Remove level 2 and level 3 has neither its form nor its motivating diagnosis.",
+       "source_title": "Basic Linear Algebra Subprograms, Wikipedia ('A specification for these kernel operations using scalars and vectors, the level-1 BLAS, was published in 1979. BLAS was used to implement the linear algebra subroutine library LINPACK. The BLAS abstraction allows customization for high performance... BLAS was augmented from 1984 to 1986 with level-2 kernel operations... In 1987 and 1988, the level 3 BLAS were identified to do matrix-matrix operations. The level 3 BLAS encouraged block-partitioned algorithms. The LAPACK library uses level 3 BLAS'; the levels 'correspond to both the chronological order of definition and publication, as well as the degree of the polynomial in the complexities': level 1 linear, level 2 quadratic, level 3 cubic work)",
+       "source_url": "https://en.wikipedia.org/wiki/Basic_Linear_Algebra_Subprograms"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Level-2 BLAS (Dongarra, Du Croz, Hammarling & Hanson, 1988)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "level-1-blas-lawson-hanson-kincaid-krogh-1979-1979",
+      "candidate": {
+       "name": "Level-1 BLAS (Lawson, Hanson, Kincaid & Krogh, 1979)",
+       "year": 1979,
+       "domain": "numerical computing",
+       "lens": "L2",
+       "type": "method",
+       "definition": "The Level-1 BLAS (1979): 'Basic Linear Algebra Subprograms for Fortran Usage' - 38 vector operations (dot products, norms, axpy) specified as a standard kernel set, so that higher-level libraries (LINPACK first among them) could be written once and tuned per machine inside the kernels.",
+       "causal_claim": "Filed as the series' founding act: the idea that linear algebra should be factored into named, standardised kernels - independently optimisable per architecture - is Lawson et al.'s, and levels 2 and 3 are its successive extensions. The evaluator prices whether the founding specification is a direct parent of the third level, or the ancestor consumed through the second level's immediate form (the mediation pattern of exp-433's Simula).",
+       "source_title": "Intel oneMKL Bibliography (the BLAS canon: Level 1 - Lawson, Hanson, Kincaid & Krogh, 'Basic Linear Algebra Subprograms for Fortran Usage', ACM TOMS 5(3), Sept 1979, 308-325; Level 2 - Dongarra, Du Croz, Hammarling & Hanson, 'An Extended Set of Fortran Basic Linear Algebra Subprograms', ACM TOMS 14(1), March 1988, 1-32; Level 3 - Dongarra, Du Croz, Duff & Hammarling, 'A Set of Level 3 Basic Linear Algebra Subprograms', ACM TOMS 16 (1990), 1-17)",
+       "source_url": "https://www.intel.com/content/www/us/en/docs/onemkl/developer-reference-c/2026-2/bibliography.html"
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "Level-1 BLAS (Lawson, Hanson, Kincaid & Krogh, 1979)"
       ],
       "matched_node_id": null,
       "pending_judge": false
