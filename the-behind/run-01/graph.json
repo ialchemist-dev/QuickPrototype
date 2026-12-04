@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T11:12:29+00:00",
-  "expansions_done": 542,
-  "raw_candidates_seen": 11970,
+  "updated_at": "2026-12-04T11:13:56+00:00",
+  "expansions_done": 543,
+  "raw_candidates_seen": 11971,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -51246,6 +51246,12 @@
     "name": "Leibniz's petites perceptions (1704)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T11:12:29+00:00"
+   },
+   {
+    "parent_id": "ibm-professional-graphics-controller-1984-1984",
+    "name": "NEC μPD7220 graphics display controller (1981)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T11:13:56+00:00"
    }
   ]
  },
@@ -65084,7 +65090,7 @@
    "prior_state": "PC graphics as host-plotted dumb frame buffers (CGA/EGA class).",
    "status": "provisional",
    "depth": 6,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.0,
    "sources": [
     {
@@ -572227,6 +572233,55 @@
       ],
       "member_names": [
        "Leibniz's petites perceptions (1704)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "ibm-professional-graphics-controller-1984-1984": {
+   "raw_candidates": [
+    {
+     "name": "NEC μPD7220 graphics display controller (1981)",
+     "year": 1981,
+     "domain": "computer graphics hardware",
+     "lens": "L2",
+     "type": "device",
+     "definition": "NEC's μPD7220 (1981): the first single-chip graphics display controller executing a drawing command set (lines, arcs, fills, characters) into display memory - command-processor graphics for personal-computer-class machines.",
+     "causal_claim": "The concept's prior embodiment, priced on its merits: the PGC's architectural idea - delegate drawing to a local processor executing a command set over private display memory - is the 7220's idea, embodied in a chip three years earlier and widespread in the class of machines the PGC addresses; the dependence is at the concept level, the era's shared design conversation. Against a pass: no documentary channel from NEC's chip to Priem's IBM design is in the record the census could ground, and the implementations share nothing (a hardwired controller vs an 8088 running firmware) - the concept's prior embodiment, at the exp-483 founder remove. The embodiment: partial. Graph grepped first: no 7220 or graphics-controller node exists.",
+     "source_title": "The concept's first chip: NEC's μPD7220 graphics display controller (announced 1980, in systems from 1981-82) - a single chip that executes a drawing command set (lines, arcs, circles, character drawing, area fill) into display memory on the host's behalf, the device that put a graphics command processor into personal-computer-class machines (the NEC PC-9801 line and many boards) years before IBM's card; the PGC's firmware processor is the same architectural idea at card scale with an 8088 - an on-board processor executing drawing commands over its own display memory so the host does not plot pixels",
+     "source_url": "https://www.cpu-collection.de/?tn=0&l1=co&l2=NEC&l3=Graphics"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "nec-pd7220-graphics-display-controller-1981-1981",
+      "candidate": {
+       "name": "NEC μPD7220 graphics display controller (1981)",
+       "year": 1981,
+       "domain": "computer graphics hardware",
+       "lens": "L2",
+       "type": "device",
+       "definition": "NEC's μPD7220 (1981): the first single-chip graphics display controller executing a drawing command set (lines, arcs, fills, characters) into display memory - command-processor graphics for personal-computer-class machines.",
+       "causal_claim": "The concept's prior embodiment, priced on its merits: the PGC's architectural idea - delegate drawing to a local processor executing a command set over private display memory - is the 7220's idea, embodied in a chip three years earlier and widespread in the class of machines the PGC addresses; the dependence is at the concept level, the era's shared design conversation. Against a pass: no documentary channel from NEC's chip to Priem's IBM design is in the record the census could ground, and the implementations share nothing (a hardwired controller vs an 8088 running firmware) - the concept's prior embodiment, at the exp-483 founder remove. The embodiment: partial. Graph grepped first: no 7220 or graphics-controller node exists.",
+       "source_title": "The concept's first chip: NEC's μPD7220 graphics display controller (announced 1980, in systems from 1981-82) - a single chip that executes a drawing command set (lines, arcs, circles, character drawing, area fill) into display memory on the host's behalf, the device that put a graphics command processor into personal-computer-class machines (the NEC PC-9801 line and many boards) years before IBM's card; the PGC's firmware processor is the same architectural idea at card scale with an 8088 - an on-board processor executing drawing commands over its own display memory so the host does not plot pixels",
+       "source_url": "https://www.cpu-collection.de/?tn=0&l1=co&l2=NEC&l3=Graphics"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "NEC μPD7220 graphics display controller (1981)"
       ],
       "matched_node_id": null,
       "pending_judge": false
