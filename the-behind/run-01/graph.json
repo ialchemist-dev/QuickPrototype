@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T10:21:09+00:00",
-  "expansions_done": 512,
-  "raw_candidates_seen": 11940,
+  "updated_at": "2026-12-04T10:23:03+00:00",
+  "expansions_done": 513,
+  "raw_candidates_seen": 11941,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -51084,6 +51084,12 @@
     "name": "Google Brain",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T10:21:09+00:00"
+   },
+   {
+    "parent_id": "realtoxicityprompts-gehman-et-al-2020",
+    "name": "Jigsaw's Perspective API toxicity classifier (2017)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T10:23:03+00:00"
    }
   ]
  },
@@ -52549,7 +52555,7 @@
    "prior_state": "Ad-hoc prompt lists and classifier scores on synthetic examples; no common instrument.",
    "status": "provisional",
    "depth": 2,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.0,
    "sources": [
     {
@@ -570127,6 +570133,55 @@
        "Google Brain"
       ],
       "matched_node_id": "google-brain-2011",
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "realtoxicityprompts-gehman-et-al-2020": {
+   "raw_candidates": [
+    {
+     "name": "Jigsaw's Perspective API toxicity classifier (2017)",
+     "year": 2017,
+     "domain": "machine learning",
+     "lens": "L8",
+     "type": "instrument",
+     "definition": "Perspective API (Jigsaw, 2017): the production toxicity classifier whose scores operationalise 'toxic' for the web - the measuring instrument RealToxicityPrompts is built with and reports in.",
+     "causal_claim": "The defining instrument, priced on its merits: the testbed's prompts exist as a set BECAUSE the API scored the corpus - selection, stratification and the reported degeneration numbers are all Perspective statements, so the dependence is constitutive, stronger than a mere tool's. Against a pass, the instrument pricing (exp-483/504/505, fourth application): the testbed's contribution - naturalistic prompts at scale as a shared benchmark, and the degeneration finding - is the dataset paper's own; the classifier supplies the quantity measured, as the thermometer supplied Dalton's, and a quantity's supplier is priced below the finding made with it. The quantity's supplier: partial.",
+     "source_title": "The testbed's documented construction (Gehman et al., EMNLP Findings 2020): the 100K prompts were mined from the OpenWebText corpus by scoring sentences with Jigsaw's Perspective API - the prompts selected to span the API's toxicity range - so the instrument that defines the testbed's quantity (a prompt's toxicity, and the continuation's) is the Perspective classifier (Jigsaw, from 2017): the dataset is, by construction, a Perspective-indexed slice of web text; the paper's analyses (which models degenerate, how much) are statements in the API's scores",
+     "source_url": "https://arxiv.org/abs/2009.11462"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "jigsaw-s-perspective-api-toxicity-classifier-2017-2017",
+      "candidate": {
+       "name": "Jigsaw's Perspective API toxicity classifier (2017)",
+       "year": 2017,
+       "domain": "machine learning",
+       "lens": "L8",
+       "type": "instrument",
+       "definition": "Perspective API (Jigsaw, 2017): the production toxicity classifier whose scores operationalise 'toxic' for the web - the measuring instrument RealToxicityPrompts is built with and reports in.",
+       "causal_claim": "The defining instrument, priced on its merits: the testbed's prompts exist as a set BECAUSE the API scored the corpus - selection, stratification and the reported degeneration numbers are all Perspective statements, so the dependence is constitutive, stronger than a mere tool's. Against a pass, the instrument pricing (exp-483/504/505, fourth application): the testbed's contribution - naturalistic prompts at scale as a shared benchmark, and the degeneration finding - is the dataset paper's own; the classifier supplies the quantity measured, as the thermometer supplied Dalton's, and a quantity's supplier is priced below the finding made with it. The quantity's supplier: partial.",
+       "source_title": "The testbed's documented construction (Gehman et al., EMNLP Findings 2020): the 100K prompts were mined from the OpenWebText corpus by scoring sentences with Jigsaw's Perspective API - the prompts selected to span the API's toxicity range - so the instrument that defines the testbed's quantity (a prompt's toxicity, and the continuation's) is the Perspective classifier (Jigsaw, from 2017): the dataset is, by construction, a Perspective-indexed slice of web text; the paper's analyses (which models degenerate, how much) are statements in the API's scores",
+       "source_url": "https://arxiv.org/abs/2009.11462"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Jigsaw's Perspective API toxicity classifier (2017)"
+      ],
+      "matched_node_id": null,
       "pending_judge": false
      }
     ],
