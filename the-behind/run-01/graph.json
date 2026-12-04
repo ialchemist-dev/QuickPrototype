@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T07:54:55+00:00",
-  "expansions_done": 436,
-  "raw_candidates_seen": 11825,
+  "updated_at": "2026-12-04T07:57:05+00:00",
+  "expansions_done": 437,
+  "raw_candidates_seen": 11827,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -50670,6 +50670,12 @@
     "reason": "mediated_via: wald-statistical-decision-functions-which-minimize-the-maxim-1945",
     "at": "2026-12-04T07:54:43+00:00",
     "mediated_via": "wald-statistical-decision-functions-which-minimize-the-maxim-1945"
+   },
+   {
+    "parent_id": "bhattacharyya-on-a-measure-of-divergence-between-two-statist-1943",
+    "name": "Hellinger's integral and distance (1909)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T07:56:53+00:00"
    }
   ]
  },
@@ -58775,7 +58781,7 @@
    "prior_state": "Population comparison through moments and Mahalanobis's D^2 on summary statistics; distributions themselves carried no geometry.",
    "status": "provisional",
    "depth": 7,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.5,
    "sources": [
     {
@@ -69068,6 +69074,35 @@
    },
    "merged_into": null,
    "created_at": "2026-12-04T07:54:43+00:00"
+  },
+  "mahalanobis-s-generalised-distance-d-squared-1936-1936": {
+   "id": "mahalanobis-s-generalised-distance-d-squared-1936-1936",
+   "name": "Mahalanobis's generalised distance D-squared (1936)",
+   "aliases": [],
+   "year": 1936,
+   "domain": "statistics",
+   "type": "method",
+   "definition": "Mahalanobis's generalised distance (1936): D-squared, the distance between two populations measured through their means and common dispersion matrix - 'distance' between populations as a statistical quantity, defined on summary statistics (originally for anthropometric castes-and-tribes comparisons).",
+   "bottleneck": "Before Mahalanobis's D-squared, whether two populations differed, and by how much, had no quantitative answer, because comparison ran through tables of means trait by trait, and no single number priced the separation of two groups in many dimensions at once.",
+   "leap": "Mahalanobis (1936) defined the generalised distance D-squared between two populations from their mean vectors and common dispersion - population separation as one number, built for the anthropometric classification problems of the Indian Statistical Institute.",
+   "prior_state": "Before 1936, two populations were alike or unlike by inspection of their averages.",
+   "status": "verified",
+   "depth": 8,
+   "expanded": false,
+   "priority": 4.5,
+   "sources": [
+    {
+     "title": "Anil Kumar Bhattacharyya, Wikipedia biography ('In 1939, at Levi's suggestion, Bhattacharyya met P. C. Mahalanobis... and joined the Indian Statistical Institute as an honorary worker. In 1941, he was made a part-time lecturer in the newly formed Statistics Department of Calcutta University, headed by Mahalanobis. Here he had C. R. Rao... as his student'; known for the Bhattacharyya coefficient and distance, 'a measure of similarity between two multinomial distributions')",
+     "url": "https://en.wikipedia.org/wiki/Anil_Kumar_Bhattacharyya"
+    }
+   ],
+   "verification": {
+    "outcome": "verified",
+    "notes": "Filed from the Bhattacharyya biography (the documented ISI channel) and the parent node's own prior-state record.",
+    "at": "2026-12-04T07:57:05+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-04T07:56:53+00:00"
   }
  },
  "edges": [
@@ -147492,6 +147527,103 @@
     "counterfactual": "Remove Wald's decision functions and ABG's paper loses its language and both its criteria: the paper's first paragraph adopts Wald's formulation as its own ('The problem of statistical decisions has been formulated by Wald as follows: the statistician is required to choose some action a from a class A... He incurs a loss L(u, a), a known bounded function of his action a and an unknown state u of Nature'), its Bayes solutions are that frame under a prior, and its minimax solutions are Wald's maximum-risk criterion - the 1945 paper's criterion - made sequential. Frame, vocabulary and solution concepts all descend directly; the adoption is textual, not inferential.",
     "mediator": null,
     "evidence": "ABG Summary (the Wald formulation quoted as the paper's foundation); the 1945 paper's place in the graph's Wald cluster."
+   }
+  },
+  {
+   "predecessor_id": "mahalanobis-s-generalised-distance-d-squared-1936-1936",
+   "successor_id": "bhattacharyya-on-a-measure-of-divergence-between-two-statist-1943",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "It made population distance exist as a quantity - the quantity the 1943 paper redefines on distributions; before D-squared there is no 'measure of divergence' problem to solve.",
+     "source": "Anil Kumar Bhattacharyya, Wikipedia biography",
+     "falsification": "This pass dies if the divergence paper is shown to pose a problem independent of the population-distance programme."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked multivariate population comparison as a field - the ISI programme inside which the divergence, and then Rao's metric, were produced.",
+     "source": "Anil Kumar Bhattacharyya, Wikipedia biography",
+     "falsification": "This pass dies if the Calcutta geometry line is shown to begin elsewhere."
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary on this record: the paper is the programme's own generalisation, written by the programme's member at the programme's institute - the necessity is documented biographically, not presumed.",
+     "source": "Anil Kumar Bhattacharyya, Wikipedia biography",
+     "falsification": "This pass dies if Bhattacharyya's 1943 work is shown to originate outside the ISI/Mahalanobis orbit."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "D-squared cut the cost of population comparison from trait-by-trait inspection to one computation.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "fail",
+     "evidence": "No register.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "Distance-between-populations is the model-form entire: Bhattacharyya keeps Mahalanobis's question and changes only the objects - distributions for summaries - exactly as a generalisation does.",
+     "source": "Anil Kumar Bhattacharyya, Wikipedia biography; the parent node's leap record",
+     "falsification": "This pass dies if the 1943 measure is shown to answer a different question (e.g. pure classification error) with the population framing added later."
+    },
+    "Q7": {
+     "verdict": "fail",
+     "evidence": "No interface.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "D-squared's reach was anthropometry, agriculture and all multivariate statistics, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "A single distance made population claims comparable and checkable.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced trait-by-trait comparison in its domain.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The information-geometry line runs Mahalanobis through Bhattacharyya to Rao's Fisher-Rao metric (this parent's child in the graph - Rao, Bhattacharyya's own student, sets his metric beside the divergence in his sec. 7); this edge is its root link.",
+     "source": "The graph's structure (Rao 1945 as this parent's child); Anil Kumar Bhattacharyya, Wikipedia biography (Rao as Bhattacharyya's student)",
+     "falsification": "This pass dies if the line is re-rooted."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "D-squared never left multivariate statistics.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 4.5,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T07:56:53+00:00",
+   "leap": {
+    "prior_state": "Population comparison through moments and Mahalanobis's D^2 on summary statistics; distributions themselves carried no geometry.",
+    "jump": "Bhattacharyya defines a divergence directly between two probability distributions and represents a population as a point on a unit sphere via square-root densities - the first geometric picture of a space of distributions in the literature Rao cites, and the construction Rao's sec. 7 sets his metric beside.",
+    "date": 1943
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove D-squared and the 1943 paper loses both its question and its author: Bhattacharyya's divergence is Mahalanobis's question - the distance between two populations - re-asked at the level of the distributions themselves, freeing it from means, dispersions and normality; the parent node's own prior state states the before-picture in exactly these terms. And the channel is not inferential: Bhattacharyya joined Mahalanobis's Institute in 1939 at his invitation and taught in the department Mahalanobis headed - the divergence was written inside the D-squared research programme, by a member of it, as its generalisation. Question, programme and succession all descend directly.",
+    "mediator": null,
+    "evidence": "Bhattacharyya biography (the 1939 ISI joining at Mahalanobis's invitation; the department under Mahalanobis); the parent node's prior_state (the D-squared before-picture in terms)."
    }
   }
  ],
@@ -559378,6 +559510,88 @@
        "Zur Theorie der Gesellschaftsspiele (von Neumann, 1928)"
       ],
       "matched_node_id": "zur-theorie-der-gesellschaftsspiele-von-neumann-1928-1928",
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "bhattacharyya-on-a-measure-of-divergence-between-two-statist-1943": {
+   "raw_candidates": [
+    {
+     "name": "Mahalanobis's generalised distance D-squared (1936)",
+     "year": 1936,
+     "domain": "statistics",
+     "lens": "L1",
+     "type": "method",
+     "definition": "Mahalanobis's generalised distance (1936): D-squared, the distance between two populations measured through their means and common dispersion matrix - 'distance' between populations as a statistical quantity, defined on summary statistics (originally for anthropometric castes-and-tribes comparisons).",
+     "causal_claim": "The parent's problem and institution in one: Bhattacharyya's 1943 paper asks Mahalanobis's question - how far apart are two populations? - and answers it on the distributions themselves instead of their summaries; and the channel is biographical fact: Bhattacharyya joined the Indian Statistical Institute in 1939 at Mahalanobis's invitation and lectured in the Calcutta Statistics Department Mahalanobis headed. The parent node's own prior state names the descent ('Population comparison through moments and Mahalanobis's D^2 on summary statistics'). Remove D-squared and the divergence paper has neither its question nor its foil.",
+     "source_title": "Anil Kumar Bhattacharyya, Wikipedia biography ('In 1939, at Levi's suggestion, Bhattacharyya met P. C. Mahalanobis... and joined the Indian Statistical Institute as an honorary worker. In 1941, he was made a part-time lecturer in the newly formed Statistics Department of Calcutta University, headed by Mahalanobis. Here he had C. R. Rao... as his student'; known for the Bhattacharyya coefficient and distance, 'a measure of similarity between two multinomial distributions')",
+     "source_url": "https://en.wikipedia.org/wiki/Anil_Kumar_Bhattacharyya"
+    },
+    {
+     "name": "Hellinger's integral and distance (1909)",
+     "year": 1909,
+     "domain": "mathematics",
+     "lens": "L19",
+     "type": "theory",
+     "definition": "Hellinger's integral (1909): Ernst Hellinger's measure of the difference between two measures via the integral of the geometric mean of their densities - the ancestor of the Hellinger distance, whose affinity term (the integral of sqrt(p q)) is exactly Bhattacharyya's coefficient.",
+     "causal_claim": "Filed as the form's ancestor: Bhattacharyya's coefficient IS the Hellinger affinity, and his spherical picture is the geometry of the square-root embedding Hellinger's integral defines. But no document obtained shows the Calcutta paper working from Hellinger's 1909 Gottingen memoir - the affinity appears in Bhattacharyya's hands as a measure of 'affinity between two multinomial distributions' motivated by the population problem, and the kinship was named later. The evaluator prices whether exact formal identity without a documented channel is direct descent, or the form-ancestry partial (the Boltzmann pricing at exp-432).",
+     "source_title": "Brody & Hook, Information Geometry in Vapour-Liquid Equilibrium (arXiv:0809.1166) ('Using the square-root map, a probability density function p can be represented as a point of the unit sphere S in the Hilbert space of square-integrable functions... Figure 1: Bhattacharyya's spherical distance - two vectors corresponding to a pair of probability density functions lie on the surface of the positive orthant of the unit sphere; the spherical distance between them is the angle') and Nielsen's Compendium of Statistical Distances ('The Bhattacharyya distance is a Holder divergence in disguise for the square root embedding of densities: Bhat(p:q) = -log integral of sqrt(p(x) q(x))')",
+     "source_url": "https://arxiv.org/pdf/0809.1166"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "mahalanobis-s-generalised-distance-d-squared-1936-1936",
+      "candidate": {
+       "name": "Mahalanobis's generalised distance D-squared (1936)",
+       "year": 1936,
+       "domain": "statistics",
+       "lens": "L1",
+       "type": "method",
+       "definition": "Mahalanobis's generalised distance (1936): D-squared, the distance between two populations measured through their means and common dispersion matrix - 'distance' between populations as a statistical quantity, defined on summary statistics (originally for anthropometric castes-and-tribes comparisons).",
+       "causal_claim": "The parent's problem and institution in one: Bhattacharyya's 1943 paper asks Mahalanobis's question - how far apart are two populations? - and answers it on the distributions themselves instead of their summaries; and the channel is biographical fact: Bhattacharyya joined the Indian Statistical Institute in 1939 at Mahalanobis's invitation and lectured in the Calcutta Statistics Department Mahalanobis headed. The parent node's own prior state names the descent ('Population comparison through moments and Mahalanobis's D^2 on summary statistics'). Remove D-squared and the divergence paper has neither its question nor its foil.",
+       "source_title": "Anil Kumar Bhattacharyya, Wikipedia biography ('In 1939, at Levi's suggestion, Bhattacharyya met P. C. Mahalanobis... and joined the Indian Statistical Institute as an honorary worker. In 1941, he was made a part-time lecturer in the newly formed Statistics Department of Calcutta University, headed by Mahalanobis. Here he had C. R. Rao... as his student'; known for the Bhattacharyya coefficient and distance, 'a measure of similarity between two multinomial distributions')",
+       "source_url": "https://en.wikipedia.org/wiki/Anil_Kumar_Bhattacharyya"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Mahalanobis's generalised distance D-squared (1936)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "hellinger-s-integral-and-distance-1909-1909",
+      "candidate": {
+       "name": "Hellinger's integral and distance (1909)",
+       "year": 1909,
+       "domain": "mathematics",
+       "lens": "L19",
+       "type": "theory",
+       "definition": "Hellinger's integral (1909): Ernst Hellinger's measure of the difference between two measures via the integral of the geometric mean of their densities - the ancestor of the Hellinger distance, whose affinity term (the integral of sqrt(p q)) is exactly Bhattacharyya's coefficient.",
+       "causal_claim": "Filed as the form's ancestor: Bhattacharyya's coefficient IS the Hellinger affinity, and his spherical picture is the geometry of the square-root embedding Hellinger's integral defines. But no document obtained shows the Calcutta paper working from Hellinger's 1909 Gottingen memoir - the affinity appears in Bhattacharyya's hands as a measure of 'affinity between two multinomial distributions' motivated by the population problem, and the kinship was named later. The evaluator prices whether exact formal identity without a documented channel is direct descent, or the form-ancestry partial (the Boltzmann pricing at exp-432).",
+       "source_title": "Brody & Hook, Information Geometry in Vapour-Liquid Equilibrium (arXiv:0809.1166) ('Using the square-root map, a probability density function p can be represented as a point of the unit sphere S in the Hilbert space of square-integrable functions... Figure 1: Bhattacharyya's spherical distance - two vectors corresponding to a pair of probability density functions lie on the surface of the positive orthant of the unit sphere; the spherical distance between them is the angle') and Nielsen's Compendium of Statistical Distances ('The Bhattacharyya distance is a Holder divergence in disguise for the square root embedding of densities: Bhat(p:q) = -log integral of sqrt(p(x) q(x))')",
+       "source_url": "https://arxiv.org/pdf/0809.1166"
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "Hellinger's integral and distance (1909)"
+      ],
+      "matched_node_id": null,
       "pending_judge": false
      }
     ],
