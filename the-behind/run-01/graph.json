@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T08:20:39+00:00",
-  "expansions_done": 447,
-  "raw_candidates_seen": 11853,
+  "updated_at": "2026-12-04T08:22:31+00:00",
+  "expansions_done": 448,
+  "raw_candidates_seen": 11856,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -50762,6 +50762,18 @@
     "name": "Silicon-gate MOS technology (1968)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T08:20:26+00:00"
+   },
+   {
+    "parent_id": "intel-8008-1972-1972",
+    "name": "Intel 4004 (1971)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T08:22:21+00:00"
+   },
+   {
+    "parent_id": "intel-8008-1972-1972",
+    "name": "Silicon-gate MOS technology (1968)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T08:22:21+00:00"
    }
   ]
  },
@@ -69418,7 +69430,7 @@
    "prior_state": "Before 1972, 'microprocessor' meant 4 bits and a calculator.",
    "status": "verified",
    "depth": 9,
-   "expanded": false,
+   "expanded": true,
    "priority": 5.5,
    "sources": [
     {
@@ -69433,6 +69445,35 @@
    },
    "merged_into": null,
    "created_at": "2026-12-04T08:20:26+00:00"
+  },
+  "datapoint-2200-1970-1970": {
+   "id": "datapoint-2200-1970-1970",
+   "name": "Datapoint 2200 (1970)",
+   "aliases": [],
+   "year": 1970,
+   "domain": "computer architecture",
+   "type": "device",
+   "definition": "Datapoint 2200 (1970): Computer Terminal Corporation's programmable terminal - a bit-serial stored-program processor architecture (designed under Victor Poor and Harry Pyle) with its own instruction set, the A-through-L-style register organisation and little-endian order; Datapoint shipped it built from TTL, having declined Intel's chip implementation as too late and too slow.",
+   "bottleneck": "Before the Datapoint 2200, a computer terminal was a hardwired peripheral, because its logic was fixed at manufacture, and no terminal maker had yet specified a stored-program architecture small enough to be a product of its own.",
+   "leap": "The Datapoint 2200 (1970) specified that architecture: a bit-serial stored-program processor for a programmable terminal, with its own instruction set, register organisation and little-endian order - a complete small computer architecture, designed to be built, and built by its maker in TTL when the chip version came too late.",
+   "prior_state": "Before 1970, a terminal displayed; it did not compute.",
+   "status": "verified",
+   "depth": 10,
+   "expanded": false,
+   "priority": 5.0,
+   "sources": [
+    {
+     "title": "Stanley Mazor, 'Intel 8080 CPU Chip Development', IEEE Annals of the History of Computing ('The development of the first 8-bit CPU chip at Intel was for Datapoint Corp. Although it was a 'failed' custom project (ultimately, Datapoint never used it), the 8008 was announced as a standard Intel product in April 1972'; 'We realized that selling CPU chips promoted memory chip sales, since at least 8 RAM chips were needed for every 8-bit CPU chip'; the 8008's two-year development period, during which memory densities quadrupled)",
+     "url": "https://www.academia.edu/75757780/Intel_8080_CPU_Chip_Development"
+    }
+   ],
+   "verification": {
+    "outcome": "verified",
+    "notes": "Filed from Mazor's IEEE Annals account and the assembler record.",
+    "at": "2026-12-04T08:22:31+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-04T08:22:21+00:00"
   }
  },
  "edges": [
@@ -149021,6 +149062,103 @@
     "counterfactual": "Remove the 8008 and the 8080 has no brief and no body: Mazor's account is a designer's own - the 8080 was specified within a year of the 8008's April 1972 introduction as its 'faster and more capable' successor; Faggin's proposal was to double the 8008's performance in a newer process; management's authorisation was expressly a 'license to revisit the 8008 processor's instruction set and specification'; and the team worked from a first-hand catalogue of 'the 8008's limitations'. The product's public claim matches the private brief: Intel's manual presents the 8080 as the 8008's source-level successor, the register set carries over whole, and the headline changes (external stack, 40 pins, 16-bit addressing, NMOS) are a point-by-point answer to the predecessor's named flaws. A successor designed as a revision of a named predecessor, by that predecessor's own team, is a direct descent.",
     "mediator": null,
     "evidence": "Mazor's IEEE Annals account (the specification timing, Faggin's proposal, the license to revisit, the limitations catalogue); the assembler record (source-level succession in Intel's 1975 manual; the register model)."
+   }
+  },
+  {
+   "predecessor_id": "datapoint-2200-1970-1970",
+   "successor_id": "intel-8008-1972-1972",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "It made the small stored-program architecture exist as a buildable specification - the design Intel implemented; before the 2200 the 8-bit architecture had no author.",
+     "source": "Assembler (8080/8085), CodeArchaeology",
+     "falsification": "This pass dies if the 2200's architecture is shown to derive from an earlier specified design that Intel worked from instead."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked the 8-bit microprocessor itself: the commission is the 8008's cause, and the 8008 is the category's first member.",
+     "source": "Mazor, 'Intel 8080 CPU Chip Development', IEEE Annals of the History of Computing",
+     "falsification": "This pass dies if Intel's 8-bit project is shown to have had an independent origin (an internal proposal with its own architecture)."
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary by contract: the chip's design brief was this architecture - not a similar one, this one, instruction set and register set included.",
+     "source": "Mazor, 'Intel 8080 CPU Chip Development', IEEE Annals of the History of Computing; Assembler (8080/8085), CodeArchaeology",
+     "falsification": "This pass dies if the implementation is shown to depart from the 2200's specification in its architecture (rather than in speed and packaging)."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "A programmable terminal architecture cut terminal-logic costs across Datapoint's product line.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "partial",
+     "evidence": "The 2200's mnemonics and register names are the register the whole Intel line's assembly languages descend from.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "The form correspondence is total at the architectural level: instruction set, register organisation, endianness - the record's word is 'used', not 'resembled'. The bit-serial implementation differs (the chip is parallel), which is an implementer's choice under the specification, not a different architecture.",
+     "source": "Assembler (8080/8085), CodeArchaeology",
+     "falsification": "This pass dies if the correspondence is shown to be a retrospective simplification (e.g. the 8008's set designed independently and merely similar)."
+    },
+    "Q7": {
+     "verdict": "partial",
+     "evidence": "The 8008 had to present the 2200's architecture to the 2200's intended system role - a terminal processor's interface expectations.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "The 2200's reach, through the Intel line, became all of personal computing, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "fail",
+     "evidence": "No loop effect.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced hardwired terminal logic as a design pattern.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The processor line in this graph now roots here: Datapoint 2200 -> 8008 -> 8080 -> 8086 -> 8087, each edge documented, this one by the commission itself. This is the edge exp-447 recorded as owed and mediated; it is now priced at first hand, as promised there.",
+     "source": "The graph's structure (expansions 446-447).",
+     "falsification": "This pass dies if the line is re-rooted."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "The 2200's little-endian order and register choices never left the line they founded.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 5.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T08:22:21+00:00",
+   "leap": {
+    "prior_state": "Before 1972, 'microprocessor' meant 4 bits and a calculator.",
+    "jump": "The Intel 8008 (1972) put an 8-bit stored-program architecture on one chip: the Datapoint 2200's instruction set in PMOS silicon, the A-through-L register set, program counter and on-chip stack - the first 8-bit microprocessor, with all the limitations (18 pins, multiplexed bus, internal stack, PMOS speed) its successors would be briefed against.",
+    "date": 1972
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove the 2200 and the 8008 has no specification, no instruction set and no reason to be built: the chip was a commissioned implementation of this architecture - Mazor: 'The development of the first 8-bit CPU chip at Intel was for Datapoint Corp' - and the implementation relation is stated in terms by the assembler record: the 8008 'used the instruction set of the Datapoint 2200 terminal' and took its register set and little-endian order 'from the Datapoint 2200 terminal it was designed for'. The one apparent break - Datapoint's refusal of the delivered chip - cuts the other way on inspection: the customer rejected the implementation's timing and speed, not the architecture, which it shipped in TTL itself; Intel then sold the implementation as a standard product with the architecture intact. A specification that a chip exists to implement is that chip's direct parent, whoever ends up buying the chip.",
+    "mediator": null,
+    "evidence": "Mazor's account (the Datapoint commission; the 'failed' project's exact sense); the assembler record (the instruction-set and inheritance statements)."
    }
   }
  ],
@@ -562068,6 +562206,123 @@
        "definition": "Silicon-gate MOS technology (1968): the self-aligned polysilicon gate process (Faggin at Fairchild, carried to Intel) whose NMOS development is the process the 8080 was designed into - Faggin's proposal for the chip was expressly to double the 8008's performance 'by using a newer, n-type metal-oxide semiconductor (NMOS) process'.",
        "causal_claim": "LINK candidate (live node, admitted at exp-444), named exactly as the live node for the matcher. The process development the design brief names: unlike the 8086 (exp-446, priced partial as a class substrate), the 8080's own record ties the process to the product - the newer NMOS process is half of Faggin's stated proposal, the other half being the revisited instruction set. Priced on its merits: the process here is one of the brief's two named ingredients, though the architecture's identity (registers, stack, I/O space) is not a process property.",
        "source_title": "Stanley Mazor, 'Intel 8080 CPU Chip Development', IEEE Annals of the History of Computing ('Within a year of the introduction of Intel's first 8-bit CPU chip, the 8008, in April 1972 I was working on the design specification for a faster and more capable CPU chip, the 8080'; 'The development of the first 8-bit CPU chip at Intel was for Datapoint Corp. Although it was a 'failed' custom project (ultimately, Datapoint never used it), the 8008 was announced as a standard Intel product in April 1972'; Faggin 'hoped to double the performance of the 8008 by using a newer, n-type metal-oxide semiconductor (NMOS) process... We were thereby given license to revisit the 8008 processor's instruction set and specification'; 'I understood the 8008's limitations')",
+       "source_url": "https://www.academia.edu/75757780/Intel_8080_CPU_Chip_Development",
+       "link_existing_id": "silicon-gate-mos-technology-1968-1968"
+      },
+      "members": [
+       2
+      ],
+      "member_names": [
+       "Silicon-gate MOS technology (1968)"
+      ],
+      "matched_node_id": "silicon-gate-mos-technology-1968-1968",
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "intel-8008-1972-1972": {
+   "raw_candidates": [
+    {
+     "name": "Datapoint 2200 (1970)",
+     "year": 1970,
+     "domain": "computer architecture",
+     "lens": "L1",
+     "type": "device",
+     "definition": "Datapoint 2200 (1970): Computer Terminal Corporation's programmable terminal - a bit-serial stored-program processor architecture (designed under Victor Poor and Harry Pyle) with its own instruction set, the A-through-L-style register organisation and little-endian order; Datapoint shipped it built from TTL, having declined Intel's chip implementation as too late and too slow.",
+     "causal_claim": "The parent's specification, at first hand (the edge expressly owed here by exp-447): the 8008 exists because Datapoint commissioned a chip implementation of the 2200's architecture; the record states the implementation relation in terms - the 8008 'used the instruction set of the Datapoint 2200 terminal', and inherited its register set and little-endian order 'from the Datapoint 2200 terminal it was designed for'. Mazor calls the 8008 'the first 8-bit CPU chip at Intel... for Datapoint Corp'. That Datapoint refused the delivered chip (building the 2200 from TTL instead) does not break the descent: the architecture the chip embodies is Datapoint's design, and Intel then sold the implementation as its own standard product. Remove the 2200 and there is no instruction set, no register set, and no commission - no 8008.",
+     "source_title": "Stanley Mazor, 'Intel 8080 CPU Chip Development', IEEE Annals of the History of Computing ('The development of the first 8-bit CPU chip at Intel was for Datapoint Corp. Although it was a 'failed' custom project (ultimately, Datapoint never used it), the 8008 was announced as a standard Intel product in April 1972'; 'We realized that selling CPU chips promoted memory chip sales, since at least 8 RAM chips were needed for every 8-bit CPU chip'; the 8008's two-year development period, during which memory densities quadrupled)",
+     "source_url": "https://www.academia.edu/75757780/Intel_8080_CPU_Chip_Development"
+    },
+    {
+     "name": "Intel 4004 (1971)",
+     "year": 1971,
+     "domain": "microprocessor",
+     "lens": "L3",
+     "type": "device",
+     "definition": "Intel 4004 (1971): Intel's first microprocessor - the 4-bit Busicom calculator chip set (Faggin, Hoff, Mazor, Shima) that proved a stored-program processor could be a merchant semiconductor product, and created the team, the product category and the management confidence from which Intel's CPU line, the 8008 included, proceeded.",
+     "causal_claim": "The institutional and personnel precondition: the 8008 was developed in the 4004's immediate wake (Mazor places its two-year development across the 4004's completion), by the company the 4004 had just taught that CPU chips sell memory ('at least 8 RAM chips were needed for every 8-bit CPU chip'). Priced on its merits: the 8008's architecture owes the 4004 nothing - it is Datapoint's design, priced direct beside it - and the 8008's design team was not the 4004's; what the 4004 supplies is the category's proof and the firm's motive. A precondition of the firm's CPU business, not a parent of this chip's design.",
+     "source_title": "Stanley Mazor, 'Intel 8080 CPU Chip Development', IEEE Annals of the History of Computing ('The development of the first 8-bit CPU chip at Intel was for Datapoint Corp. Although it was a 'failed' custom project (ultimately, Datapoint never used it), the 8008 was announced as a standard Intel product in April 1972'; 'We realized that selling CPU chips promoted memory chip sales, since at least 8 RAM chips were needed for every 8-bit CPU chip'; the 8008's two-year development period, during which memory densities quadrupled)",
+     "source_url": "https://www.academia.edu/75757780/Intel_8080_CPU_Chip_Development"
+    },
+    {
+     "name": "Silicon-gate MOS technology (1968)",
+     "year": 1968,
+     "domain": "semiconductor process",
+     "lens": "L10",
+     "type": "process",
+     "definition": "Silicon-gate MOS technology (1968): the self-aligned polysilicon gate process (Faggin at Fairchild, carried to Intel) in whose PMOS form the 8008 was implemented - the process that made a 3,500-transistor CPU die manufacturable at Intel in 1971-72.",
+     "causal_claim": "LINK candidate (live node, admitted at exp-444), named exactly as the live node for the matcher. The implementation medium: the 8008 is a silicon-gate PMOS part, and Faggin - the process's author - ran Intel's non-memory chip design group in these years. Priced on its merits, consistently with the line's other architecture parents (exp-446/447 partials): the process carries the whole product class, and this node's identity is the architecture it implements, which is Datapoint's.",
+     "source_title": "Stanley Mazor, 'Intel 8080 CPU Chip Development', IEEE Annals of the History of Computing ('The development of the first 8-bit CPU chip at Intel was for Datapoint Corp. Although it was a 'failed' custom project (ultimately, Datapoint never used it), the 8008 was announced as a standard Intel product in April 1972'; 'We realized that selling CPU chips promoted memory chip sales, since at least 8 RAM chips were needed for every 8-bit CPU chip'; the 8008's two-year development period, during which memory densities quadrupled)",
+     "source_url": "https://www.academia.edu/75757780/Intel_8080_CPU_Chip_Development",
+     "link_existing_id": "silicon-gate-mos-technology-1968-1968"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "datapoint-2200-1970-1970",
+      "candidate": {
+       "name": "Datapoint 2200 (1970)",
+       "year": 1970,
+       "domain": "computer architecture",
+       "lens": "L1",
+       "type": "device",
+       "definition": "Datapoint 2200 (1970): Computer Terminal Corporation's programmable terminal - a bit-serial stored-program processor architecture (designed under Victor Poor and Harry Pyle) with its own instruction set, the A-through-L-style register organisation and little-endian order; Datapoint shipped it built from TTL, having declined Intel's chip implementation as too late and too slow.",
+       "causal_claim": "The parent's specification, at first hand (the edge expressly owed here by exp-447): the 8008 exists because Datapoint commissioned a chip implementation of the 2200's architecture; the record states the implementation relation in terms - the 8008 'used the instruction set of the Datapoint 2200 terminal', and inherited its register set and little-endian order 'from the Datapoint 2200 terminal it was designed for'. Mazor calls the 8008 'the first 8-bit CPU chip at Intel... for Datapoint Corp'. That Datapoint refused the delivered chip (building the 2200 from TTL instead) does not break the descent: the architecture the chip embodies is Datapoint's design, and Intel then sold the implementation as its own standard product. Remove the 2200 and there is no instruction set, no register set, and no commission - no 8008.",
+       "source_title": "Stanley Mazor, 'Intel 8080 CPU Chip Development', IEEE Annals of the History of Computing ('The development of the first 8-bit CPU chip at Intel was for Datapoint Corp. Although it was a 'failed' custom project (ultimately, Datapoint never used it), the 8008 was announced as a standard Intel product in April 1972'; 'We realized that selling CPU chips promoted memory chip sales, since at least 8 RAM chips were needed for every 8-bit CPU chip'; the 8008's two-year development period, during which memory densities quadrupled)",
+       "source_url": "https://www.academia.edu/75757780/Intel_8080_CPU_Chip_Development"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Datapoint 2200 (1970)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "intel-4004-1971-1971",
+      "candidate": {
+       "name": "Intel 4004 (1971)",
+       "year": 1971,
+       "domain": "microprocessor",
+       "lens": "L3",
+       "type": "device",
+       "definition": "Intel 4004 (1971): Intel's first microprocessor - the 4-bit Busicom calculator chip set (Faggin, Hoff, Mazor, Shima) that proved a stored-program processor could be a merchant semiconductor product, and created the team, the product category and the management confidence from which Intel's CPU line, the 8008 included, proceeded.",
+       "causal_claim": "The institutional and personnel precondition: the 8008 was developed in the 4004's immediate wake (Mazor places its two-year development across the 4004's completion), by the company the 4004 had just taught that CPU chips sell memory ('at least 8 RAM chips were needed for every 8-bit CPU chip'). Priced on its merits: the 8008's architecture owes the 4004 nothing - it is Datapoint's design, priced direct beside it - and the 8008's design team was not the 4004's; what the 4004 supplies is the category's proof and the firm's motive. A precondition of the firm's CPU business, not a parent of this chip's design.",
+       "source_title": "Stanley Mazor, 'Intel 8080 CPU Chip Development', IEEE Annals of the History of Computing ('The development of the first 8-bit CPU chip at Intel was for Datapoint Corp. Although it was a 'failed' custom project (ultimately, Datapoint never used it), the 8008 was announced as a standard Intel product in April 1972'; 'We realized that selling CPU chips promoted memory chip sales, since at least 8 RAM chips were needed for every 8-bit CPU chip'; the 8008's two-year development period, during which memory densities quadrupled)",
+       "source_url": "https://www.academia.edu/75757780/Intel_8080_CPU_Chip_Development"
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "Intel 4004 (1971)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "silicon-gate-mos-technology-1968-1968",
+      "candidate": {
+       "name": "Silicon-gate MOS technology (1968)",
+       "year": 1968,
+       "domain": "semiconductor process",
+       "lens": "L10",
+       "type": "process",
+       "definition": "Silicon-gate MOS technology (1968): the self-aligned polysilicon gate process (Faggin at Fairchild, carried to Intel) in whose PMOS form the 8008 was implemented - the process that made a 3,500-transistor CPU die manufacturable at Intel in 1971-72.",
+       "causal_claim": "LINK candidate (live node, admitted at exp-444), named exactly as the live node for the matcher. The implementation medium: the 8008 is a silicon-gate PMOS part, and Faggin - the process's author - ran Intel's non-memory chip design group in these years. Priced on its merits, consistently with the line's other architecture parents (exp-446/447 partials): the process carries the whole product class, and this node's identity is the architecture it implements, which is Datapoint's.",
+       "source_title": "Stanley Mazor, 'Intel 8080 CPU Chip Development', IEEE Annals of the History of Computing ('The development of the first 8-bit CPU chip at Intel was for Datapoint Corp. Although it was a 'failed' custom project (ultimately, Datapoint never used it), the 8008 was announced as a standard Intel product in April 1972'; 'We realized that selling CPU chips promoted memory chip sales, since at least 8 RAM chips were needed for every 8-bit CPU chip'; the 8008's two-year development period, during which memory densities quadrupled)",
        "source_url": "https://www.academia.edu/75757780/Intel_8080_CPU_Chip_Development",
        "link_existing_id": "silicon-gate-mos-technology-1968-1968"
       },
