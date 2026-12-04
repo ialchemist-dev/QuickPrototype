@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T09:13:26+00:00",
-  "expansions_done": 476,
-  "raw_candidates_seen": 11893,
+  "updated_at": "2026-12-04T09:15:20+00:00",
+  "expansions_done": 477,
+  "raw_candidates_seen": 11895,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -50896,6 +50896,13 @@
     "name": "Baum and Petrie's statistical inference for probabilistic functions of Markov chains (1966)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T09:10:33+00:00"
+   },
+   {
+    "parent_id": "4-2bsd-unix-csrg-1983-1983",
+    "name": "Unix (Thompson & Ritchie, 1969)",
+    "reason": "mediated_via: 4-1bsd-csrg-1981-1981",
+    "at": "2026-12-04T09:15:19+00:00",
+    "mediated_via": "4-1bsd-csrg-1981-1981"
    }
   ]
  },
@@ -62946,7 +62953,7 @@
    "prior_state": "4.1BSD and Research UNIX V7/System III: no integrated networking, slower file system; CMU's locally maintained 4.1 UNIX.",
    "status": "provisional",
    "depth": 9,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.5,
    "sources": [
     {
@@ -69916,6 +69923,35 @@
    },
    "merged_into": null,
    "created_at": "2026-12-04T09:08:59+00:00"
+  },
+  "4-1bsd-csrg-1981-1981": {
+   "id": "4-1bsd-csrg-1981-1981",
+   "name": "4.1BSD (CSRG, 1981)",
+   "aliases": [],
+   "year": 1981,
+   "domain": "operating systems",
+   "type": "system",
+   "definition": "4.1BSD (Berkeley CSRG, June 1981): the VAX UNIX release that consolidated the Berkeley line - the 32V/V7 base with Berkeley's additions, the first demand-paging work, and the distribution CMU and the research world actually ran before 4.2 - the immediate predecessor release of the same group.",
+   "bottleneck": "Before 4.1BSD, Berkeley's UNIX work was a series of tapes for the PDP-11, because the VAX had arrived with Bell's 32V port and no Berkeley release yet united the port, the university's own additions and a distribution the research world could standardise on.",
+   "leap": "4.1BSD (June 1981) united them: the VAX Berkeley release - the 32V base with Berkeley's utilities and kernel work, the first demand-paging steps - the tape the research world ran, and the base on which the DARPA networking contract was executed.",
+   "prior_state": "Before 1981, Berkeley UNIX was an assortment; after it, a release line with a current tape.",
+   "status": "verified",
+   "depth": 10,
+   "expanded": false,
+   "priority": 5.5,
+   "sources": [
+    {
+     "title": "The CSRG release line's own record (the Berkeley distribution history): 4.1BSD (June 1981) was CSRG's VAX release - the first Berkeley tape with demand-paged virtual memory work begun, job control and the C shell's descendants in circulation - and 4.2BSD (September 1983) is its direct successor from the same group: the same kernel line, completed VM, plus the two DARPA-contract additions, the TCP/IP implementation with the new socket interface and Kirk McKusick's Fast File System; the parent node's own record names 4.1BSD in its prior state ('4.1BSD and Research UNIX V7/System III: no integrated networking, slower file system')",
+     "url": "https://www.freebsd.org/releases/4.4BSD/announce/"
+    }
+   ],
+   "verification": {
+    "outcome": "verified",
+    "notes": "4.1BSD, Computer Systems Research Group, University of California, Berkeley, June 1981: the Berkeley VAX UNIX release succeeding 4BSD (1980) and the 3BSD line, built on Bell Labs' 32V port of Research UNIX V7, with Berkeley's kernel and utility additions and the first demand-paged virtual memory work (the VM completed across 4.1/4.2). The child's identity as its successor tape (September 1983, same group, same line, the DARPA TCP/IP and Fast File System additions) is the CSRG distribution record itself. VERIFIED AS the predecessor release; the deeper line (32V, V7, the 1969 original) is priced mediated in this expansion, its direct edges owed to the earlier tapes' own expansions.",
+    "at": "2026-12-04T09:15:20+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-04T09:15:19+00:00"
   }
  },
  "edges": [
@@ -151250,6 +151286,103 @@
     "counterfactual": "Remove the minimax theorem and the 1945 paper's recognition is empty: reading the decision problem as a zero-sum game against Nature buys exactly what von Neumann proved - that a minimax solution EXISTS, that it coincides with a Bayes solution against a least-favourable prior, that the statistician's problem has a value. The parent node's own bottleneck states the debt in terms ('minimax solutions had no existence theory' before the recognition), and Wald's companion paper of the same year generalises von Neumann's theorem itself - the behaviour of a man working ON a theorem, not merely near it. This edge also discharges the graph's own bookkeeping: at exp-436 the minimax theorem was recorded as reaching the 1949 sequential-decision work MEDIATED via this node; the mediation is now priced direct at its proper parent, and both records cohere.",
     "mediator": null,
     "evidence": "The parent node's bottleneck and the 1945 record (the recognised relationship; the companion generalisation of von Neumann's theorem, a live sibling node)."
+   }
+  },
+  {
+   "predecessor_id": "4-1bsd-csrg-1981-1981",
+   "successor_id": "4-2bsd-unix-csrg-1983-1983",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "It made the Berkeley VAX release line exist - the system whose next tape 4.2 is.",
+     "source": "The CSRG release line's record (4.1BSD June 1981; 4.2BSD September 1983)",
+     "falsification": "This pass dies if 4.2 is shown to be a fresh port rather than the line's successor release."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked the DARPA work: the networking contract was executed ON the Berkeley line 4.1 established - the integration had a base system to integrate into.",
+     "source": "The CSRG release line's record (4.1BSD June 1981; 4.2BSD September 1983)",
+     "falsification": "This pass dies if the TCP/IP integration is shown to have been based on a different system (e.g. a fresh BBN system adopted whole)."
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary as the base: the delta's every term (integrated networking, faster file system, finished VM) is defined against 4.1's state, per the parent's own record.",
+     "source": "The CSRG release line's record (4.1BSD June 1981; 4.2BSD September 1983)",
+     "falsification": "This pass dies if 4.2's components are shown to replace, rather than extend, the 4.1 system wholesale."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "4.1 cut distribution costs for every VAX site that took the tape.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "partial",
+     "evidence": "The CSRG tape-and-manual register is the shared one.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "The form correspondence is release identity: same kernel lineage, same utilities, same group - 4.2 is 4.1 with its named gaps closed.",
+     "source": "The CSRG release line's record (4.1BSD June 1981; 4.2BSD September 1983)",
+     "falsification": "This pass dies if the two systems are shown to share only the UNIX name."
+    },
+    "Q7": {
+     "verdict": "partial",
+     "evidence": "The system-call interface is inherited and extended (sockets added) - an interface continuity, noted.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "4.1's reach was the VAX research world, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "Two years of sites running 4.1 were the feedback the delta answers.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced the PDP-11 tapes and raw 32V as Berkeley's current system.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The BSD line in this graph runs 4.1 -> 4.2 -> {4.3BSD; Mach as the re-implementation base, per the parent's child record}; this edge is the line's documented hinge.",
+     "source": "The graph's structure (4.2 as parent of Mach and sibling-line to 4.3BSD).",
+     "falsification": "This pass dies if the line is re-rooted."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "The BSD release line ran for another decade from this base.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 5.5,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T09:15:19+00:00",
+   "leap": {
+    "prior_state": "4.1BSD and Research UNIX V7/System III: no integrated networking, slower file system; CMU's locally maintained 4.1 UNIX.",
+    "jump": "4.2BSD (CSRG, Berkeley, 1983) consolidated TCP/IP networking with the socket interface, the Fast File System and demand-paged virtual memory into the standard research UNIX - the complete, source-available system other groups (CMU among them) took as the base to re-implement rather than replace.",
+    "date": 1983
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove 4.1BSD and 4.2BSD has nothing to consolidate: the 1983 tape is the same group's successor release - the kernel line, the utilities, the VM work in progress carried forward, with the delta (sockets and TCP/IP, the Fast File System, the finished VM) stated against this release, which the parent node's own prior state names first. A system's leap stated as a delta on its predecessor tape descends from that tape the way a paper's second instalment descends from its first (exp-452) - the identity of the system across the releases is the descent.",
+    "mediator": null,
+    "evidence": "The CSRG release history and the parent node's prior state (4.1BSD named)."
    }
   }
  ],
@@ -566123,6 +566256,90 @@
        "Zur Theorie der Gesellschaftsspiele (von Neumann, 1928)"
       ],
       "matched_node_id": "zur-theorie-der-gesellschaftsspiele-von-neumann-1928-1928",
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "4-2bsd-unix-csrg-1983-1983": {
+   "raw_candidates": [
+    {
+     "name": "4.1BSD (CSRG, 1981)",
+     "year": 1981,
+     "domain": "operating systems",
+     "lens": "L2",
+     "type": "system",
+     "definition": "4.1BSD (Berkeley CSRG, June 1981): the VAX UNIX release that consolidated the Berkeley line - the 32V/V7 base with Berkeley's additions, the first demand-paging work, and the distribution CMU and the research world actually ran before 4.2 - the immediate predecessor release of the same group.",
+     "causal_claim": "The immediate predecessor in the same line: 4.2BSD is 4.1BSD's successor tape from the same laboratory - the kernel, the utilities and the VM work carried forward, the networking and file system completed under the DARPA contract. Remove 4.1BSD and 4.2 has no base system to consolidate: its leap is stated as a delta (integrated networking, fast file system, finished VM) against exactly this release, which the parent node's own prior state names. A release line's consecutive tape is the system's parent the way an instalment is a paper's (the exp-439/440 BLAS ladder, at system scale).",
+     "source_title": "The CSRG release line's own record (the Berkeley distribution history): 4.1BSD (June 1981) was CSRG's VAX release - the first Berkeley tape with demand-paged virtual memory work begun, job control and the C shell's descendants in circulation - and 4.2BSD (September 1983) is its direct successor from the same group: the same kernel line, completed VM, plus the two DARPA-contract additions, the TCP/IP implementation with the new socket interface and Kirk McKusick's Fast File System; the parent node's own record names 4.1BSD in its prior state ('4.1BSD and Research UNIX V7/System III: no integrated networking, slower file system')",
+     "source_url": "https://www.freebsd.org/releases/4.4BSD/announce/"
+    },
+    {
+     "name": "Unix (Thompson & Ritchie, 1969)",
+     "year": 1969,
+     "domain": "operating systems",
+     "lens": "L2",
+     "type": "system",
+     "definition": "Unix (Thompson & Ritchie, Bell Labs, 1969): the original system - the hierarchical file system, the shell, pipes' ancestor design, the portable-C operating system whose source Berkeley licensed, ported to the VAX as 32V, and built the BSD line upon.",
+     "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. The line's root, at the release-line's remove: everything Berkeley shipped is a descendant of this system (via Research V6/V7 and the 32V VAX port), but facing 4.2BSD the descent is carried by the intervening tapes - 4.1BSD immediately, the earlier Berkeley and Research releases behind it. Priced mediated via 4.1BSD: the founder at two removes, its direct edges owed to the line's earlier tapes' expansions.",
+     "source_title": "The CSRG release line's own record (the Berkeley distribution history): 4.1BSD (June 1981) was CSRG's VAX release - the first Berkeley tape with demand-paged virtual memory work begun, job control and the C shell's descendants in circulation - and 4.2BSD (September 1983) is its direct successor from the same group: the same kernel line, completed VM, plus the two DARPA-contract additions, the TCP/IP implementation with the new socket interface and Kirk McKusick's Fast File System; the parent node's own record names 4.1BSD in its prior state ('4.1BSD and Research UNIX V7/System III: no integrated networking, slower file system')",
+     "source_url": "https://www.freebsd.org/releases/4.4BSD/announce/",
+     "link_existing_id": "unix-thompson-ritchie-1969-1969"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "4-1bsd-csrg-1981-1981",
+      "candidate": {
+       "name": "4.1BSD (CSRG, 1981)",
+       "year": 1981,
+       "domain": "operating systems",
+       "lens": "L2",
+       "type": "system",
+       "definition": "4.1BSD (Berkeley CSRG, June 1981): the VAX UNIX release that consolidated the Berkeley line - the 32V/V7 base with Berkeley's additions, the first demand-paging work, and the distribution CMU and the research world actually ran before 4.2 - the immediate predecessor release of the same group.",
+       "causal_claim": "The immediate predecessor in the same line: 4.2BSD is 4.1BSD's successor tape from the same laboratory - the kernel, the utilities and the VM work carried forward, the networking and file system completed under the DARPA contract. Remove 4.1BSD and 4.2 has no base system to consolidate: its leap is stated as a delta (integrated networking, fast file system, finished VM) against exactly this release, which the parent node's own prior state names. A release line's consecutive tape is the system's parent the way an instalment is a paper's (the exp-439/440 BLAS ladder, at system scale).",
+       "source_title": "The CSRG release line's own record (the Berkeley distribution history): 4.1BSD (June 1981) was CSRG's VAX release - the first Berkeley tape with demand-paged virtual memory work begun, job control and the C shell's descendants in circulation - and 4.2BSD (September 1983) is its direct successor from the same group: the same kernel line, completed VM, plus the two DARPA-contract additions, the TCP/IP implementation with the new socket interface and Kirk McKusick's Fast File System; the parent node's own record names 4.1BSD in its prior state ('4.1BSD and Research UNIX V7/System III: no integrated networking, slower file system')",
+       "source_url": "https://www.freebsd.org/releases/4.4BSD/announce/"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "4.1BSD (CSRG, 1981)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "unix-thompson-ritchie-1969-1969",
+      "candidate": {
+       "name": "Unix (Thompson & Ritchie, 1969)",
+       "year": 1969,
+       "domain": "operating systems",
+       "lens": "L2",
+       "type": "system",
+       "definition": "Unix (Thompson & Ritchie, Bell Labs, 1969): the original system - the hierarchical file system, the shell, pipes' ancestor design, the portable-C operating system whose source Berkeley licensed, ported to the VAX as 32V, and built the BSD line upon.",
+       "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. The line's root, at the release-line's remove: everything Berkeley shipped is a descendant of this system (via Research V6/V7 and the 32V VAX port), but facing 4.2BSD the descent is carried by the intervening tapes - 4.1BSD immediately, the earlier Berkeley and Research releases behind it. Priced mediated via 4.1BSD: the founder at two removes, its direct edges owed to the line's earlier tapes' expansions.",
+       "source_title": "The CSRG release line's own record (the Berkeley distribution history): 4.1BSD (June 1981) was CSRG's VAX release - the first Berkeley tape with demand-paged virtual memory work begun, job control and the C shell's descendants in circulation - and 4.2BSD (September 1983) is its direct successor from the same group: the same kernel line, completed VM, plus the two DARPA-contract additions, the TCP/IP implementation with the new socket interface and Kirk McKusick's Fast File System; the parent node's own record names 4.1BSD in its prior state ('4.1BSD and Research UNIX V7/System III: no integrated networking, slower file system')",
+       "source_url": "https://www.freebsd.org/releases/4.4BSD/announce/",
+       "link_existing_id": "unix-thompson-ritchie-1969-1969"
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "Unix (Thompson & Ritchie, 1969)"
+      ],
+      "matched_node_id": "unix-thompson-ritchie-1969-1969",
       "pending_judge": false
      }
     ],
