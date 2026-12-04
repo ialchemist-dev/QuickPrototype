@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T08:16:06+00:00",
-  "expansions_done": 445,
-  "raw_candidates_seen": 11847,
+  "updated_at": "2026-12-04T08:18:24+00:00",
+  "expansions_done": 446,
+  "raw_candidates_seen": 11850,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -50737,6 +50737,18 @@
     "name": "Magnetic-core memory (Forrester, 1951)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T08:16:06+00:00"
+   },
+   {
+    "parent_id": "intel-8086-microprocessor-1978-1978",
+    "name": "Zilog Z80 (1976)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T08:18:13+00:00"
+   },
+   {
+    "parent_id": "intel-8086-microprocessor-1978-1978",
+    "name": "Silicon-gate MOS technology (1968)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T08:18:13+00:00"
    }
   ]
  },
@@ -61296,7 +61308,7 @@
    "prior_state": "Arithmetic units interfaced as programmed-I/O peripherals (AMD Am9511; Intel's licensed 8231/8232); a CPU's instruction stream was closed to companion silicon, and floating point was a peripheral function, not an extension of the processor.",
    "status": "provisional",
    "depth": 7,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.5,
    "sources": [],
    "verification": {
@@ -69350,6 +69362,35 @@
    },
    "merged_into": null,
    "created_at": "2026-12-04T08:14:02+00:00"
+  },
+  "intel-8080-1974-1974": {
+   "id": "intel-8080-1974-1974",
+   "name": "Intel 8080 (1974)",
+   "aliases": [],
+   "year": 1974,
+   "domain": "microprocessor",
+   "type": "device",
+   "definition": "Intel 8080 (1974): Intel's 8-bit microprocessor (Faggin/Shima) - the register set (A, B, C, D, E, H, L in pairs BC, DE, HL), stack and I/O-space architecture that became the small-computer standard of the 1970s (Altair 8800, CP/M), and the machine whose 64 KB ceiling and installed base the 8086 was commissioned to relieve and retain.",
+   "bottleneck": "Before the 8080, a microprocessor was a calculator chip with pretensions, because the 8008's register set and awkward stack made general-purpose computing on one chip a stunt, and no single-chip CPU had yet become a standard other people's software was written for.",
+   "leap": "The Intel 8080 (1974) made the microprocessor a standard: a usable register file (A with the B-C, D-E, H-L pairs), a real stack pointer, a separate I/O space - the architecture the Altair and CP/M standardised on, and the installed base whose programs and 64 KB ceiling defined the next decade's design briefs.",
+   "prior_state": "Before 1974, microprocessors had users; after it, they had an installed base.",
+   "status": "verified",
+   "depth": 8,
+   "expanded": false,
+   "priority": 5.5,
+   "sources": [
+    {
+     "title": "Stephen Morse: Father of the 8086 Processor, PC World interview by Benj Edwards, 2008 (Morse: 'The only requirements that management gave me were to make it somehow 8080-compatible (so Intel could tell customers that they could run their existing assembly-language programs) and that it address at least 128KB of memory (one of Intel's customers had an application that was exceeding the 64KB limit of the 8080)'; 'The state-of-the-art product at the time was the Intel 8080. But Zilog was eating Intel's lunch with a processor it had, called the Z80. The Z80 was an 8080 in every sense of the word, but it also filled in the 12 unused opcodes with some useful string-processing instructions'; Morse's critical evaluation of the rival design won him the architect's job; Rev. 0 of the instruction set published August 13, 1976, three months after starting)",
+     "url": "https://stevemorse.org/pcw1b.html"
+    }
+   ],
+   "verification": {
+    "outcome": "verified",
+    "notes": "Filed from Morse's PC World interview and the standard 8080 record.",
+    "at": "2026-12-04T08:18:24+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-04T08:18:13+00:00"
   }
  },
  "edges": [
@@ -148744,6 +148785,103 @@
     "counterfactual": "Remove the silicon-gate process and Karp's cell stays a schematic: the museum record names the medium as part of the invention's statement - the cell 'implemented by Karp in Intel's p-channel silicon gate process (1968 Milestone)'. The 1103's selling property is a price, and the price is a die size and a yield, which are process quantities: in metal-gate PMOS the same three transistors occupy more silicon, switch slower against their own overlap capacitance, and do not reach 1 cent/bit in 1970. A process that the record names inside the product's definition, and without which the product's defining property fails, is a direct parent, not a background condition.",
     "mediator": null,
     "evidence": "CHM Silicon Engine (the implementation 'in Intel's p-channel silicon gate process (1968 Milestone)'); CHM Storage Engine ('Joel Karp used an MOS silicon-gate, 3-transistor cell... to design the Intel 1103')."
+   }
+  },
+  {
+   "predecessor_id": "intel-8080-1974-1974",
+   "successor_id": "intel-8086-microprocessor-1978-1978",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "It made the microprocessor an installed base - a body of existing programs whose preservation could bind a successor's design; before the 8080 no chip's software was worth a compatibility requirement.",
+     "source": "Stephen Morse, PC World interview (2008)",
+     "falsification": "This pass dies if the compatibility requirement is shown to have been marketing language with no design effect (the register mapping and CONV86 say otherwise)."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked the successor's existence: the 8086 was commissioned as the 8080's relief - more address space for the customer already at its ceiling, continuity for its base.",
+     "source": "Stephen Morse, PC World interview (2008)",
+     "falsification": "This pass dies if the 8086's commissioning documents show an unrelated brief."
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary as a constraint: a design whose one binding requirement names a predecessor is that predecessor's child by construction - Morse had freedom in everything except this.",
+     "source": "Stephen Morse, PC World interview (2008)",
+     "falsification": "This pass dies if Morse's account is contradicted by Intel's project record."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "The 8080's standardisation cut software costs across the small-computer industry.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "partial",
+     "evidence": "The 8080's assembly language was the era's programming register - the thing CONV86 translates FROM.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "The form correspondence is mechanical and shipped: register-for-register mapping, pair structure preserved inside 16-bit registers, I/O space and interrupt model carried forward - the converter is the form proof.",
+     "source": "The CONV86 mapping as documented (codearchaeology's assembler record); Intel 8086: How a Stopgap CPU Became the Foundation of Modern Computing (All About Circuits)",
+     "falsification": "This pass dies if the mapping is shown to be a post-hoc rationalisation rather than the design's structure."
+    },
+    "Q7": {
+     "verdict": "partial",
+     "evidence": "The parent's coprocessor interface is its own leap; the 8080 supplies the stream it opens.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "The 8080's reach was the whole small-computer industry, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "A shipped translator made the compatibility claim checkable by customers - and falsifiable, which is why it is evidence.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "The 8080 displaced the 8008-class designs as the standard.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The processor line runs Datapoint/8008 -> 8080 -> 8086 -> the x86 line this graph carries forward through the 8087; this edge is the line's documented hinge, with the deeper root (8008) mediated through this node and owed to its own expansion.",
+     "source": "The graph's structure (8086 as parent of the 8087, 1980).",
+     "falsification": "This pass dies if the line is re-rooted."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "The 8080's architecture never left: its registers are still visible, as halves and mappings, in every x86 chip.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 5.5,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T08:18:13+00:00",
+   "leap": {
+    "prior_state": "Arithmetic units interfaced as programmed-I/O peripherals (AMD Am9511; Intel's licensed 8231/8232); a CPU's instruction stream was closed to companion silicon, and floating point was a peripheral function, not an extension of the processor.",
+    "jump": "The 8086 (1978) reserved the ESC opcode family and the WAIT instruction for coprocessor use before any coprocessor existed - a host architecture designed to be extended by silicon decoding its instructions in parallel - and the opcode-space constraint of that interface (an ESC instruction cannot address two registers) forced the stack-based execution model that became the 8087's signature register architecture.",
+    "date": 1978
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove the 8080 and the 8086 loses both its shape and its commission, on the architect's own testimony: Morse states management's only requirements were 'to make it somehow 8080-compatible (so Intel could tell customers that they could run their existing assembly-language programs)' and to address at least 128 KB because a customer 'was exceeding the 64KB limit of the 8080'. The design obeys the brief in its body - the 8080's byte registers survive as the addressable halves of AX-DX, the HL pair lands in BX (which is why BX is the pointer register), and Intel shipped CONV86 to mechanically translate 8080/8085 source into 8086 source. Even this node's own framing presupposes the descent: the ESC space the 8087 consumes is reserved room inside an instruction set whose architecture the 8080 fixed. A predecessor that supplies the successor's binding constraint, its register file and its market is a direct parent.",
+    "mediator": null,
+    "evidence": "Morse's PC World interview (the two requirements in terms; the 64 KB customer); the CONV86 register mapping (8080 A->AL, BC->CH/CL, DE->DH/DL, HL->BH/BL) as documented in the assembler record."
    }
   }
  ],
@@ -561577,6 +561715,123 @@
     }
    ],
    "judgments_applied": false,
+   "stage": "evaluated"
+  },
+  "intel-8086-microprocessor-1978-1978": {
+   "raw_candidates": [
+    {
+     "name": "Intel 8080 (1974)",
+     "year": 1974,
+     "domain": "microprocessor",
+     "lens": "L1",
+     "type": "device",
+     "definition": "Intel 8080 (1974): Intel's 8-bit microprocessor (Faggin/Shima) - the register set (A, B, C, D, E, H, L in pairs BC, DE, HL), stack and I/O-space architecture that became the small-computer standard of the 1970s (Altair 8800, CP/M), and the machine whose 64 KB ceiling and installed base the 8086 was commissioned to relieve and retain.",
+     "causal_claim": "The parent's binding design constraint, in the architect's own words: management's only requirements were 8080 compatibility ('so Intel could tell customers that they could run their existing assembly-language programs') and at least 128 KB of addressing, because a customer was already exceeding the 8080's 64 KB limit. The 8086's register file is the 8080's widened (its byte registers survive as the halves of AX-DX, HL lands in BX - the mapping Intel's CONV86 translator shipped to prove the source compatibility). Even this node's own coprocessor framing sits inside the inherited architecture: the ESC space is reserved space in an instruction set whose shape the 8080 fixed. Remove the 8080 and the 8086 has neither its register structure nor its reason to exist.",
+     "source_title": "Stephen Morse: Father of the 8086 Processor, PC World interview by Benj Edwards, 2008 (Morse: 'The only requirements that management gave me were to make it somehow 8080-compatible (so Intel could tell customers that they could run their existing assembly-language programs) and that it address at least 128KB of memory (one of Intel's customers had an application that was exceeding the 64KB limit of the 8080)'; 'The state-of-the-art product at the time was the Intel 8080. But Zilog was eating Intel's lunch with a processor it had, called the Z80. The Z80 was an 8080 in every sense of the word, but it also filled in the 12 unused opcodes with some useful string-processing instructions'; Morse's critical evaluation of the rival design won him the architect's job; Rev. 0 of the instruction set published August 13, 1976, three months after starting)",
+     "source_url": "https://stevemorse.org/pcw1b.html"
+    },
+    {
+     "name": "Zilog Z80 (1976)",
+     "year": 1976,
+     "domain": "microprocessor",
+     "lens": "L7",
+     "type": "device",
+     "definition": "Zilog Z80 (1976): Faggin's 8080-compatible 8-bit processor at Zilog, which kept the 8080's architecture and filled its 12 unused opcodes with useful instructions (including string/block operations) - the rival that was, in Morse's words, 'eating Intel's lunch' and whose critique made Morse the 8086's architect.",
+     "causal_claim": "The competitive spur and the feature lesson: Morse got the architect's job through his critical evaluation of the Z80-class design, and the 8086's own string-processing instructions answer the Z80's opcode-filling lesson directly. Priced on its merits: a rival's pressure explains the project's timing and some features, but the design's substance descends from the 8080 priced direct beside it - a spur is not a parent, however well documented.",
+     "source_title": "Stephen Morse: Father of the 8086 Processor, PC World interview by Benj Edwards, 2008 (Morse: 'The only requirements that management gave me were to make it somehow 8080-compatible (so Intel could tell customers that they could run their existing assembly-language programs) and that it address at least 128KB of memory (one of Intel's customers had an application that was exceeding the 64KB limit of the 8080)'; 'The state-of-the-art product at the time was the Intel 8080. But Zilog was eating Intel's lunch with a processor it had, called the Z80. The Z80 was an 8080 in every sense of the word, but it also filled in the 12 unused opcodes with some useful string-processing instructions'; Morse's critical evaluation of the rival design won him the architect's job; Rev. 0 of the instruction set published August 13, 1976, three months after starting)",
+     "source_url": "https://stevemorse.org/pcw1b.html"
+    },
+    {
+     "name": "Silicon-gate MOS technology (1968)",
+     "year": 1968,
+     "domain": "semiconductor process",
+     "lens": "L10",
+     "type": "process",
+     "definition": "Silicon-gate MOS technology (1968): the self-aligned polysilicon gate process (Faggin at Fairchild, carried to Intel) - the process family (in its HMOS development) in which the 8086's 29,000 transistors were manufactured.",
+     "causal_claim": "LINK candidate (live node, admitted at exp-444), named exactly as the live node for the matcher. The manufacturing substrate: a 29,000-transistor 16-bit processor is an MOS LSI part and could not have been built in the metal-gate era. Priced on its merits facing an architecture node: the process enables the whole product class rather than this design, whose identity is architectural (contrast exp-444, where the same process passed facing the 1103 because the museum record names it inside that product's own statement).",
+     "source_title": "Intel 8086: How a Stopgap CPU Became the Foundation of Modern Computing, All About Circuits ('Released in June 1978 after a three-month architecture sprint, the 8086 was meant to buy Intel time while it finished its real next-gen processor'; 'one binding constraint: that it be compatible with assembly-language source code written for the older 8080'; the work included 'the four 16-bit general registers (AX, BX, CX, DX), the segmented memory model that stretched 16-bit pointers across a 1 MB address space, the string-processing instructions')",
+     "source_url": "https://www.allaboutcircuits.com/news/intel-8086-how-a-stopgap-cpu-became-the-foundation-of-modern-computing/",
+     "link_existing_id": "silicon-gate-mos-technology-1968-1968"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "intel-8080-1974-1974",
+      "candidate": {
+       "name": "Intel 8080 (1974)",
+       "year": 1974,
+       "domain": "microprocessor",
+       "lens": "L1",
+       "type": "device",
+       "definition": "Intel 8080 (1974): Intel's 8-bit microprocessor (Faggin/Shima) - the register set (A, B, C, D, E, H, L in pairs BC, DE, HL), stack and I/O-space architecture that became the small-computer standard of the 1970s (Altair 8800, CP/M), and the machine whose 64 KB ceiling and installed base the 8086 was commissioned to relieve and retain.",
+       "causal_claim": "The parent's binding design constraint, in the architect's own words: management's only requirements were 8080 compatibility ('so Intel could tell customers that they could run their existing assembly-language programs') and at least 128 KB of addressing, because a customer was already exceeding the 8080's 64 KB limit. The 8086's register file is the 8080's widened (its byte registers survive as the halves of AX-DX, HL lands in BX - the mapping Intel's CONV86 translator shipped to prove the source compatibility). Even this node's own coprocessor framing sits inside the inherited architecture: the ESC space is reserved space in an instruction set whose shape the 8080 fixed. Remove the 8080 and the 8086 has neither its register structure nor its reason to exist.",
+       "source_title": "Stephen Morse: Father of the 8086 Processor, PC World interview by Benj Edwards, 2008 (Morse: 'The only requirements that management gave me were to make it somehow 8080-compatible (so Intel could tell customers that they could run their existing assembly-language programs) and that it address at least 128KB of memory (one of Intel's customers had an application that was exceeding the 64KB limit of the 8080)'; 'The state-of-the-art product at the time was the Intel 8080. But Zilog was eating Intel's lunch with a processor it had, called the Z80. The Z80 was an 8080 in every sense of the word, but it also filled in the 12 unused opcodes with some useful string-processing instructions'; Morse's critical evaluation of the rival design won him the architect's job; Rev. 0 of the instruction set published August 13, 1976, three months after starting)",
+       "source_url": "https://stevemorse.org/pcw1b.html"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Intel 8080 (1974)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "zilog-z80-1976-1976",
+      "candidate": {
+       "name": "Zilog Z80 (1976)",
+       "year": 1976,
+       "domain": "microprocessor",
+       "lens": "L7",
+       "type": "device",
+       "definition": "Zilog Z80 (1976): Faggin's 8080-compatible 8-bit processor at Zilog, which kept the 8080's architecture and filled its 12 unused opcodes with useful instructions (including string/block operations) - the rival that was, in Morse's words, 'eating Intel's lunch' and whose critique made Morse the 8086's architect.",
+       "causal_claim": "The competitive spur and the feature lesson: Morse got the architect's job through his critical evaluation of the Z80-class design, and the 8086's own string-processing instructions answer the Z80's opcode-filling lesson directly. Priced on its merits: a rival's pressure explains the project's timing and some features, but the design's substance descends from the 8080 priced direct beside it - a spur is not a parent, however well documented.",
+       "source_title": "Stephen Morse: Father of the 8086 Processor, PC World interview by Benj Edwards, 2008 (Morse: 'The only requirements that management gave me were to make it somehow 8080-compatible (so Intel could tell customers that they could run their existing assembly-language programs) and that it address at least 128KB of memory (one of Intel's customers had an application that was exceeding the 64KB limit of the 8080)'; 'The state-of-the-art product at the time was the Intel 8080. But Zilog was eating Intel's lunch with a processor it had, called the Z80. The Z80 was an 8080 in every sense of the word, but it also filled in the 12 unused opcodes with some useful string-processing instructions'; Morse's critical evaluation of the rival design won him the architect's job; Rev. 0 of the instruction set published August 13, 1976, three months after starting)",
+       "source_url": "https://stevemorse.org/pcw1b.html"
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "Zilog Z80 (1976)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "silicon-gate-mos-technology-1968-1968",
+      "candidate": {
+       "name": "Silicon-gate MOS technology (1968)",
+       "year": 1968,
+       "domain": "semiconductor process",
+       "lens": "L10",
+       "type": "process",
+       "definition": "Silicon-gate MOS technology (1968): the self-aligned polysilicon gate process (Faggin at Fairchild, carried to Intel) - the process family (in its HMOS development) in which the 8086's 29,000 transistors were manufactured.",
+       "causal_claim": "LINK candidate (live node, admitted at exp-444), named exactly as the live node for the matcher. The manufacturing substrate: a 29,000-transistor 16-bit processor is an MOS LSI part and could not have been built in the metal-gate era. Priced on its merits facing an architecture node: the process enables the whole product class rather than this design, whose identity is architectural (contrast exp-444, where the same process passed facing the 1103 because the museum record names it inside that product's own statement).",
+       "source_title": "Intel 8086: How a Stopgap CPU Became the Foundation of Modern Computing, All About Circuits ('Released in June 1978 after a three-month architecture sprint, the 8086 was meant to buy Intel time while it finished its real next-gen processor'; 'one binding constraint: that it be compatible with assembly-language source code written for the older 8080'; the work included 'the four 16-bit general registers (AX, BX, CX, DX), the segmented memory model that stretched 16-bit pointers across a 1 MB address space, the string-processing instructions')",
+       "source_url": "https://www.allaboutcircuits.com/news/intel-8086-how-a-stopgap-cpu-became-the-foundation-of-modern-computing/",
+       "link_existing_id": "silicon-gate-mos-technology-1968-1968"
+      },
+      "members": [
+       2
+      ],
+      "member_names": [
+       "Silicon-gate MOS technology (1968)"
+      ],
+      "matched_node_id": "silicon-gate-mos-technology-1968-1968",
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
    "stage": "evaluated"
   }
  }
