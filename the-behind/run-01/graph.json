@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T11:32:56+00:00",
-  "expansions_done": 554,
-  "raw_candidates_seen": 11982,
+  "updated_at": "2026-12-04T11:34:43+00:00",
+  "expansions_done": 555,
+  "raw_candidates_seen": 11983,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -69666,7 +69666,7 @@
    "prior_state": "Before 1928, a message's content was its sense; its amount was not a number.",
    "status": "verified",
    "depth": 7,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.0,
    "sources": [
     {
@@ -70107,6 +70107,10 @@
     {
      "title": "Freeman's auction catalogue, Communications Theory archive (Nyquist, 'Certain Factors Affecting Telegraph Speed', Trans. AIEE Vol. 43, 1924: 'Nyquist proposes that the number of independent pulses that can be transmitted through a telegraph channel per unit time is limited to twice the channel's bandwidth. This expanded version was cited by Shannon'; Nyquist, 'Certain Topics in Telegraph Transmission Theory', Trans. AIEE Vol. 47 No. 2, April 1928: 'Nyquist uses Fourier analysis to demonstrate that the maximum signaling rate of a channel with bandwidth W is 2W and proposes three criteria for distortionless signal transmission. Cited by Shannon in Communication in the Presence of Noise')",
      "url": "https://freemansauction.com/auction/6493-books-and-manuscripts-including-americana/lot/25"
+    },
+    {
+     "title": "The analysis generalised: Nyquist's 'Certain Factors Affecting Telegraph Speed' (1924) - telegraph speed analysed through the number of distinguishable signal values and the rate at which selections among them can be sent, the counting of alternatives as the channel's real currency; Hartley's 1928 paper (same journal, same laboratory) takes that counting out of the speed question and makes it the definition: the amount of information in a message is the logarithm of the number of sequences the receiver must distinguish it from, H = n log s - Nyquist's per-second state-counting generalised to the message as such, with Nyquist's maximum-rate result recovered as the per-unit-time special case",
+     "url": "https://www.cs.columbia.edu/~vh/courses/LexicalSemantics/Hartley/Hartley.pdf"
     }
    ],
    "verification": {
@@ -153834,6 +153838,103 @@
     "counterfactual": "Descent by generalisation (the exp-541/476 shape, with the special-case recovery that defines it): Sutton & Barto's element IS the Rescorla-Wagner rule with its time structure generalised - error at every moment from (successor prediction + reinforcement - current prediction), collapsing exactly to (lambda - sum V) when predictions are piecewise-constant within a trial and updated only at its end. The 1981 paper presents itself as this generalisation of the conditioning theory (and notes the engineering twin, Widrow-Hoff). Without the 1972 rule there is no error term to temporalise; the child consumes the parent's mechanism and extends its domain - pass, not the doctrine/occasion pricings, because the parent here is a mechanism (a computable rule), not a slogan or a framework, and the mechanism is retained whole in generalised form.",
     "mediator": null,
     "evidence": "The two error terms' algebraic relation (the TD error reduces to lambda - sum V at trial boundaries under trial-constant predictions) and the 1981 paper's self-presentation as the conditioning rule's real-time generalisation."
+   }
+  },
+  {
+   "predecessor_id": "nyquist-s-certain-factors-affecting-telegraph-speed-1924-1924",
+   "successor_id": "hartley-s-transmission-of-information-1928-1928",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "Nyquist made the lack visible in the parent's own terms: the bottleneck is that information 'named a meaning, not a quantity' while telegraphy 'counted symbols and wires' - the 1924 paper is precisely the counting, awaiting the definition Hartley gives it.",
+     "source": "Nyquist, BSTJ (1924); Hartley, BSTJ (1928)",
+     "falsification": "Falsified if Hartley's measure were built on a different primitive than counting distinguishable alternatives - it is built on exactly that."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It directly unblocked the parent: the definition of information as log-count of sequences is the 1924 counting generalised - remove the counting and H has no terms.",
+     "source": "Nyquist, BSTJ (1924); Hartley, BSTJ (1928)",
+     "falsification": "Falsified if Hartley's paper derived H from an independent source (e.g. thermodynamics) without the telegraph counting - its argument runs through selections and signal values throughout."
+    },
+    "Q3": {
+     "verdict": "partial",
+     "evidence": "Necessary in substance: the measure needs a counted-alternatives primitive and Nyquist's is the one in hand at Bell Labs - though the bare idea of counting sequences is older (combinatorics), so strict uniqueness is not claimed.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "Nyquist's analysis cut telegraph engineering's costs by giving design its arithmetic, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "partial",
+     "evidence": "The Bell Labs/BSTJ register is literally the shared one - same institution, same journal, priced here.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "The form is shared exactly: selections among distinguishable values, counted - Hartley's n selections from s symbols is Nyquist's element structure read as a message.",
+     "source": "Nyquist, BSTJ (1924); Hartley, BSTJ (1928)",
+     "falsification": "Falsified if Hartley's s and n did not correspond to signal values and selections - they are defined as such."
+    },
+    "Q7": {
+     "verdict": "fail",
+     "evidence": "No interface.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "Nyquist's reach was all of communication engineering, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "The 1924 conventions (signal values, code elements) set the vocabulary of the 1928 definition.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "The analysis displaced purely empirical speed rating.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "It is the line's link at this parent: Shannon (the child) takes Hartley's measure as his starting point, and Hartley's measure is Nyquist's counting defined - the information line runs through this edge.",
+     "source": "Nyquist, BSTJ (1924); Hartley, BSTJ (1928)",
+     "falsification": "Falsified if Shannon's theory bypassed Hartley - the child's own ancestry (exp-432) already runs through Hartley's node."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "The 1924 paper remains a founding document of transmission theory.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 5.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T11:34:43+00:00",
+   "leap": {
+    "prior_state": "Before 1928, a message's content was its sense; its amount was not a number.",
+    "jump": "Hartley (1928) defined information as a measurable quantity, H = n log s for n selections from s symbols, explicitly as the receiver's ability to distinguish the intended sequence from the alternatives, with meaning set aside.",
+    "date": 1928
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Descent by generalisation (LINK evaluation, matched cleanly; the exp-541/550 shape with special-case recovery): Hartley's H = n log s IS Nyquist's counting with the question changed - Nyquist counts distinguishable signal values to bound a rate; Hartley counts distinguishable sequences to define a quantity, the logarithm turning Nyquist's multiplicative counts into an additive measure, and Nyquist's maximum rate recovered as Hartley's measure per unit time. Same laboratory, same journal, the 1928 paper working in the 1924 analysis's terms (selections among alternatives) - the mechanism (counting alternatives as the currency) is retained whole and generalised from speed to amount. Distinguished from the currency pricing (exp-490): there the framework was spent unchanged on a new problem; here the counting itself is transformed (logged, universalised, made the definition) - transformation of the consumed object is the generalisation signature, as at exp-550. Pass.",
+    "mediator": null,
+    "evidence": "The two papers' shared machinery (selections among distinguishable signal values as the operative count) and the algebraic relation (Hartley's per-unit-time measure = Nyquist's rate bound in logarithmic form)."
    }
   }
  ],
@@ -573011,6 +573112,57 @@
        "McCulloch & Pitts's logical calculus (1943)"
       ],
       "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "hartley-s-transmission-of-information-1928-1928": {
+   "raw_candidates": [
+    {
+     "name": "Nyquist's Certain Factors Affecting Telegraph Speed (1924)",
+     "year": 1924,
+     "domain": "communication theory",
+     "lens": "L1",
+     "type": "theory",
+     "definition": "Nyquist's Certain Factors Affecting Telegraph Speed (1924): telegraph speed analysed via distinguishable signal values and selection rates - the counting of alternatives as a channel's currency.",
+     "causal_claim": "Descent by generalisation, claimed for the gate (the exp-541/550 shape): Hartley's measure is Nyquist's counting generalised - from how fast selections can be sent to how much a message contains - the logarithm of the number of distinguishable sequences, with Nyquist's rate result as the per-unit-time case; same laboratory, same journal, four years, and the 1928 paper works the 1924 analysis's own terms (selections among signal values) into the definition of information. The gate decides. Filed with the live node's exact name + link_existing_id (exp-431 lesson); graph grepped first - the 1924 node is live (created at exp-452), as is Nyquist's 1928 theory (the sibling instalment, recorded in the census).",
+     "source_title": "The analysis generalised: Nyquist's 'Certain Factors Affecting Telegraph Speed' (1924) - telegraph speed analysed through the number of distinguishable signal values and the rate at which selections among them can be sent, the counting of alternatives as the channel's real currency; Hartley's 1928 paper (same journal, same laboratory) takes that counting out of the speed question and makes it the definition: the amount of information in a message is the logarithm of the number of sequences the receiver must distinguish it from, H = n log s - Nyquist's per-second state-counting generalised to the message as such, with Nyquist's maximum-rate result recovered as the per-unit-time special case",
+     "source_url": "https://www.cs.columbia.edu/~vh/courses/LexicalSemantics/Hartley/Hartley.pdf",
+     "link_existing_id": "nyquist-s-certain-factors-affecting-telegraph-speed-1924-1924"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "nyquist-s-certain-factors-affecting-telegraph-speed-1924-1924",
+      "candidate": {
+       "name": "Nyquist's Certain Factors Affecting Telegraph Speed (1924)",
+       "year": 1924,
+       "domain": "communication theory",
+       "lens": "L1",
+       "type": "theory",
+       "definition": "Nyquist's Certain Factors Affecting Telegraph Speed (1924): telegraph speed analysed via distinguishable signal values and selection rates - the counting of alternatives as a channel's currency.",
+       "causal_claim": "Descent by generalisation, claimed for the gate (the exp-541/550 shape): Hartley's measure is Nyquist's counting generalised - from how fast selections can be sent to how much a message contains - the logarithm of the number of distinguishable sequences, with Nyquist's rate result as the per-unit-time case; same laboratory, same journal, four years, and the 1928 paper works the 1924 analysis's own terms (selections among signal values) into the definition of information. The gate decides. Filed with the live node's exact name + link_existing_id (exp-431 lesson); graph grepped first - the 1924 node is live (created at exp-452), as is Nyquist's 1928 theory (the sibling instalment, recorded in the census).",
+       "source_title": "The analysis generalised: Nyquist's 'Certain Factors Affecting Telegraph Speed' (1924) - telegraph speed analysed through the number of distinguishable signal values and the rate at which selections among them can be sent, the counting of alternatives as the channel's real currency; Hartley's 1928 paper (same journal, same laboratory) takes that counting out of the speed question and makes it the definition: the amount of information in a message is the logarithm of the number of sequences the receiver must distinguish it from, H = n log s - Nyquist's per-second state-counting generalised to the message as such, with Nyquist's maximum-rate result recovered as the per-unit-time special case",
+       "source_url": "https://www.cs.columbia.edu/~vh/courses/LexicalSemantics/Hartley/Hartley.pdf",
+       "link_existing_id": "nyquist-s-certain-factors-affecting-telegraph-speed-1924-1924"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Nyquist's Certain Factors Affecting Telegraph Speed (1924)"
+      ],
+      "matched_node_id": "nyquist-s-certain-factors-affecting-telegraph-speed-1924-1924",
       "pending_judge": false
      }
     ],
