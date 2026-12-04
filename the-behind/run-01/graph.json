@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T09:21:52+00:00",
-  "expansions_done": 480,
-  "raw_candidates_seen": 11899,
+  "updated_at": "2026-12-04T09:23:33+00:00",
+  "expansions_done": 481,
+  "raw_candidates_seen": 11900,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -70024,7 +70024,7 @@
    "prior_state": "Before 1911, the atom was a jelly; after it, a nucleus - and every collision calculation had a target.",
    "status": "verified",
    "depth": 11,
-   "expanded": false,
+   "expanded": true,
    "priority": 5.0,
    "sources": [
     {
@@ -70039,6 +70039,35 @@
    },
    "merged_into": null,
    "created_at": "2026-12-04T09:21:50+00:00"
+  },
+  "the-geiger-marsden-large-angle-scattering-experiments-1909-1909": {
+   "id": "the-geiger-marsden-large-angle-scattering-experiments-1909-1909",
+   "name": "The Geiger-Marsden large-angle scattering experiments (1909)",
+   "aliases": [],
+   "year": 1909,
+   "domain": "atomic physics",
+   "type": "experiment",
+   "definition": "Geiger & Marsden's experiments (1909): alpha particles fired at metal foils, with about one in eight thousand deflected through more than ninety degrees - the observation no distributed-charge atom could produce, made in Rutherford's laboratory at his direction.",
+   "bottleneck": "Before Geiger & Marsden (1909), alpha scattering was a small-angle phenomenon by assumption, because Thomson's multiple-scattering picture predicted only slight deflections and no one had counted the wide-angle tail - the atom's interior had never actually been asked the question.",
+   "leap": "The Geiger-Marsden experiments (1909) asked it: alphas on gold foil, counted by scintillation at all angles - and about one in eight thousand came back at more than ninety degrees, an observation ('a shell fired at tissue paper rebounding') that no diffuse atom could yield.",
+   "prior_state": "Before 1909, the atom's charge distribution was a modelling choice; after it, an experimental fact waiting for its theory.",
+   "status": "verified",
+   "depth": 12,
+   "expanded": false,
+   "priority": 5.5,
+   "sources": [
+    {
+     "title": "The 1911 paper's own evidential basis (Phil. Mag. 21, 669-688, and the Manchester record): the paper exists to interpret one dataset - Geiger and Marsden's 1909 observation (Proc. Roy. Soc. A 82, 495-500) that a small fraction (about 1 in 8000) of alpha particles fired at a gold foil are deflected through large angles, some nearly straight back; the experiment was done in Rutherford's laboratory at his suggestion (the famous instruction to Geiger to look for large-angle scattering), and Rutherford's two years of reflection on the result - his own later account dates the nuclear idea to that puzzle - produced the single-scattering formula whose fit to the angular distribution is the 1911 paper's argument",
+     "url": "https://royalsocietypublishing.org/doi/10.1098/rspa.1909.0054"
+    }
+   ],
+   "verification": {
+    "outcome": "verified",
+    "notes": "Hans Geiger & Ernest Marsden, 'On a diffuse reflection of the alpha-particles', Proceedings of the Royal Society A 82 (1909), 495-500: alpha particles on metal foils and reflectors, ~1 in 8000 deflected through >90 degrees. The experiment was performed in Rutherford's Manchester laboratory; the tradition that Rutherford suggested looking for large-angle scattering is his own circle's account. The 1911 paper (Phil. Mag. 21, 669-688) is its interpretation, the scattering formula fitted to the distribution Geiger's follow-up work (1910, with the angular counts) supplied. VERIFIED AS the interpreted experiment; the 1-in-8000 figure is the 1909 paper's own for platinum reflection geometry, and retellings that move it wholesale to transmission through gold foil are the legend's compression, noted here so the graph's record stays with the paper.",
+    "at": "2026-12-04T09:23:33+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-04T09:23:31+00:00"
   }
  },
  "edges": [
@@ -151761,6 +151790,103 @@
     "counterfactual": "Remove the nuclear atom and Bohr's stopping calculation has no target: the formula sums energy transfers to electrons whose number, distribution and binding are the Rutherford atom's contents, in the laboratory and the months where that atom was the programme's working ontology - the paper is a Manchester calculation, and Manchester in 1912 means calculating inside Rutherford's picture. The descent is of the premise kind at its strongest: not a result the child cites but the world the child's sums run over - strike the world and the sums are over nothing. The graph prices premise-frameworks as parents when the child's construction enumerates the framework's contents (the exp-460 pricing's inverse: there the substrate failed because the child built its own furniture; here the child takes the furniture - the atom - as given, and builds only the collision bookkeeping).",
     "mediator": null,
     "evidence": "The paper's setting and construction (the nuclear atom as the collision target; the Manchester programme as its bench), per the record obtained."
+   }
+  },
+  {
+   "predecessor_id": "the-geiger-marsden-large-angle-scattering-experiments-1909-1909",
+   "successor_id": "rutherford-s-nuclear-atom-and-scattering-theory-1911-1911",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "It made the atom's interior an experimental question with a shocking answer - the fact the theory is built to carry.",
+     "source": "The 1911 paper's evidential basis (Geiger & Marsden, Proc. Roy. Soc. A 82 (1909), 495-500)",
+     "falsification": "This pass dies if the 1911 argument is shown to rest on other data than the 1909 large-angle counts."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked structural atomic theory: before the dataset, model-building about charge distribution was unconstrained speculation; after it, one model family survived.",
+     "source": "The 1911 paper's evidential basis (Geiger & Marsden, Proc. Roy. Soc. A 82 (1909), 495-500)",
+     "falsification": "This pass dies if a nuclear model is shown to have been argued from scattering data before 1909."
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary: the formula's parameters (the central charge, its minuteness) are fixed BY the fit; no dataset, no determination - the theory's content is the data, read.",
+     "source": "The 1911 paper's evidential basis (Geiger & Marsden, Proc. Roy. Soc. A 82 (1909), 495-500)",
+     "falsification": "This pass dies if Rutherford's nucleus is shown to be derivable a priori in his paper rather than fitted."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "Scintillation counting cut detection costs for the radioactivity era.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "partial",
+     "evidence": "The Proceedings/Phil. Mag. register is the shared Manchester one.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "The form correspondence is the angular distribution itself: the data's shape (the cosecant-fourth tail) IS the formula's shape, which is the paper's whole demonstration.",
+     "source": "The 1911 paper's evidential basis (Geiger & Marsden, Proc. Roy. Soc. A 82 (1909), 495-500)",
+     "falsification": "This pass dies if the fit is shown to be loose or post hoc in the paper's own presentation."
+    },
+    "Q7": {
+     "verdict": "fail",
+     "evidence": "No interface kind.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "The experiment's reach was all of atomic and nuclear physics, through this child.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "pass",
+     "evidence": "The feedback loop is the paper itself: prediction (formula) against the counted distribution, angle by angle - the founding instance of scattering as structure's instrument, which the child's leap names.",
+     "source": "The 1911 paper's evidential basis (Geiger & Marsden, Proc. Roy. Soc. A 82 (1909), 495-500)",
+     "falsification": "This pass dies if the paper's fit is shown to be qualitative rather than distribution-level."
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced the assumption that scattering is small-angle.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The atomic line in this graph runs Geiger-Marsden (1909) -> Rutherford (1911) -> Bohr's stopping (1913) -> the penetration line; this edge is the line's root hinge.",
+     "source": "The graph's structure and the papers' record.",
+     "falsification": "This pass dies if the line is re-rooted."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "The gold-foil experiment is still physics' most retold measurement.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 5.5,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T09:23:31+00:00",
+   "leap": {
+    "prior_state": "Before 1911, the atom was a jelly; after it, a nucleus - and every collision calculation had a target.",
+    "jump": "Rutherford's nuclear atom (1911): the scattering formula for a minute central charge, fitted to the large-angle data - the atom re-founded as a nucleus with electrons around it, and scattering itself made the instrument that reads atomic structure.",
+    "date": 1911
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove the 1909 dataset and the 1911 paper does not exist: its problem (the parent node's own bottleneck names the deflections sitting unexplained), its method (a formula whose entire argument is its fit to the angular distribution) and its conclusion (the charge concentrated, BECAUSE only a point charge throws alphas backwards at that rate) are the dataset's three shadows. The experiment was moreover the theorist's own commission - Rutherford set Geiger and Marsden to look for the wide angles - so the descent is not a theorist happening on foreign data but a programme's measurement returning to its director for interpretation. A theory that is one experiment's fit, commissioned by the theorist, descends from that experiment directly.",
+    "mediator": null,
+    "evidence": "The 1911 paper's structure (the fit to the Geiger-Marsden distribution as its argument) and the Manchester record (the experiment's commissioning and the two-year reflection)."
    }
   }
  ],
@@ -566904,6 +567030,55 @@
       ],
       "member_names": [
        "Rutherford's nuclear atom and scattering theory (1911)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "rutherford-s-nuclear-atom-and-scattering-theory-1911-1911": {
+   "raw_candidates": [
+    {
+     "name": "The Geiger-Marsden large-angle scattering experiments (1909)",
+     "year": 1909,
+     "domain": "atomic physics",
+     "lens": "L9",
+     "type": "experiment",
+     "definition": "Geiger & Marsden's experiments (1909): alpha particles fired at metal foils, with about one in eight thousand deflected through more than ninety degrees - the observation no distributed-charge atom could produce, made in Rutherford's laboratory at his direction.",
+     "causal_claim": "The experiment the theory interprets: the 1911 paper's every term answers this dataset - the large-angle tail is what the central-charge formula must fit and does, and the paper's bottleneck (per its own record) is that the deflections 'sat unexplained' before it. Remove the 1909 result and there is no puzzle, no fit and no nucleus: a theory whose argument is a fit to one experiment descends from that experiment the way a correction descends from the corrected measure (exp-463) - the data are the parent's occasion, content and check in one.",
+     "source_title": "The 1911 paper's own evidential basis (Phil. Mag. 21, 669-688, and the Manchester record): the paper exists to interpret one dataset - Geiger and Marsden's 1909 observation (Proc. Roy. Soc. A 82, 495-500) that a small fraction (about 1 in 8000) of alpha particles fired at a gold foil are deflected through large angles, some nearly straight back; the experiment was done in Rutherford's laboratory at his suggestion (the famous instruction to Geiger to look for large-angle scattering), and Rutherford's two years of reflection on the result - his own later account dates the nuclear idea to that puzzle - produced the single-scattering formula whose fit to the angular distribution is the 1911 paper's argument",
+     "source_url": "https://royalsocietypublishing.org/doi/10.1098/rspa.1909.0054"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "the-geiger-marsden-large-angle-scattering-experiments-1909-1909",
+      "candidate": {
+       "name": "The Geiger-Marsden large-angle scattering experiments (1909)",
+       "year": 1909,
+       "domain": "atomic physics",
+       "lens": "L9",
+       "type": "experiment",
+       "definition": "Geiger & Marsden's experiments (1909): alpha particles fired at metal foils, with about one in eight thousand deflected through more than ninety degrees - the observation no distributed-charge atom could produce, made in Rutherford's laboratory at his direction.",
+       "causal_claim": "The experiment the theory interprets: the 1911 paper's every term answers this dataset - the large-angle tail is what the central-charge formula must fit and does, and the paper's bottleneck (per its own record) is that the deflections 'sat unexplained' before it. Remove the 1909 result and there is no puzzle, no fit and no nucleus: a theory whose argument is a fit to one experiment descends from that experiment the way a correction descends from the corrected measure (exp-463) - the data are the parent's occasion, content and check in one.",
+       "source_title": "The 1911 paper's own evidential basis (Phil. Mag. 21, 669-688, and the Manchester record): the paper exists to interpret one dataset - Geiger and Marsden's 1909 observation (Proc. Roy. Soc. A 82, 495-500) that a small fraction (about 1 in 8000) of alpha particles fired at a gold foil are deflected through large angles, some nearly straight back; the experiment was done in Rutherford's laboratory at his suggestion (the famous instruction to Geiger to look for large-angle scattering), and Rutherford's two years of reflection on the result - his own later account dates the nuclear idea to that puzzle - produced the single-scattering formula whose fit to the angular distribution is the 1911 paper's argument",
+       "source_url": "https://royalsocietypublishing.org/doi/10.1098/rspa.1909.0054"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "The Geiger-Marsden large-angle scattering experiments (1909)"
       ],
       "matched_node_id": null,
       "pending_judge": false
