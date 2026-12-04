@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T08:24:08+00:00",
-  "expansions_done": 449,
-  "raw_candidates_seen": 11857,
+  "updated_at": "2026-12-04T08:26:20+00:00",
+  "expansions_done": 450,
+  "raw_candidates_seen": 11859,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -50780,6 +50780,12 @@
     "name": "Datapoint 3300 (1969)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T08:24:08+00:00"
+   },
+   {
+    "parent_id": "moore-andersen-some-principles-for-the-design-of-clarifying-1969",
+    "name": "Skinner's teaching machine and programmed learning (1954)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T08:26:06+00:00"
    }
   ]
  },
@@ -58764,7 +58770,7 @@
    "prior_state": "Programmed learning and the teaching machine: the child as patient recipient of instruction.",
    "status": "verified",
    "depth": 7,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.5,
    "sources": [],
    "verification": {
@@ -69480,6 +69486,35 @@
    },
    "merged_into": null,
    "created_at": "2026-12-04T08:22:21+00:00"
+  },
+  "moore-s-talking-typewriter-edison-responsive-environment-196-1960": {
+   "id": "moore-s-talking-typewriter-edison-responsive-environment-196-1960",
+   "name": "Moore's talking typewriter / Edison Responsive Environment (1960)",
+   "aliases": [],
+   "year": 1960,
+   "domain": "educational technology",
+   "type": "device",
+   "definition": "Moore's talking typewriter (first developed 1960; the Edison Responsive Environment): a computerized electric typewriter in a booth that speaks the name and sound of each key a child presses, lights the correct key when it later asks the child to find a letter, ignores wrong keys without penalty, and leaves the child in control of pace and level - young children, including disadvantaged preschoolers, taught themselves to read and type in it, their errors read by Moore as search strategies, not failures.",
+   "bottleneck": "Before the talking typewriter, a machine that taught reading demanded correct answers, because educational machines were programmed-instruction devices - they presented, tested and confirmed - and no machine yet simply answered a child's own exploration, immediately and without judgement.",
+   "leap": "Moore's talking typewriter (1960) inverted the relation: a machine that responds - speaking each pressed key's name and sound, lighting the sought key when it asks, ignoring all others without penalty, leaving pace and level to the child - inside which preschool children taught themselves complex symbolic skills, their wrong keys read as search strategies. The first responsive learning environment, a decade before the principles it would supply.",
+   "prior_state": "Before 1960, a teaching machine examined; it did not converse.",
+   "status": "verified",
+   "depth": 8,
+   "expanded": false,
+   "priority": 5.5,
+   "sources": [
+    {
+     "title": "The Edison Responsive Environment Learning System, or the Talking Typewriter, American Institutes for Research product development report (1972), and the Reading Readiness record ('Talking typewriter... is the Edison Responsive Environment Project, better known as the talking typewriter. This innovative machine was first developed in 1960 by O. K. Moore'; the child free to explore the keys without adult intervention, the machine speaking each letter's name and sound, incorrect responses interpreted 'not as errors, but as indications of a child's search strategies'; Moore: 'The talking typewriter is a responsive device... we were trying to show their potential for enhancing human growth, especially the kind of growth that arises out of playfulness')",
+     "url": "https://files.eric.ed.gov/fulltext/ED059606.pdf"
+    }
+   ],
+   "verification": {
+    "outcome": "verified",
+    "notes": "Filed from the chapter's ERIC record and the Edison Responsive Environment product report.",
+    "at": "2026-12-04T08:26:20+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-04T08:26:06+00:00"
   }
  },
  "edges": [
@@ -149165,6 +149200,103 @@
     "counterfactual": "Remove the 2200 and the 8008 has no specification, no instruction set and no reason to be built: the chip was a commissioned implementation of this architecture - Mazor: 'The development of the first 8-bit CPU chip at Intel was for Datapoint Corp' - and the implementation relation is stated in terms by the assembler record: the 8008 'used the instruction set of the Datapoint 2200 terminal' and took its register set and little-endian order 'from the Datapoint 2200 terminal it was designed for'. The one apparent break - Datapoint's refusal of the delivered chip - cuts the other way on inspection: the customer rejected the implementation's timing and speed, not the architecture, which it shipped in TTL itself; Intel then sold the implementation as a standard product with the architecture intact. A specification that a chip exists to implement is that chip's direct parent, whoever ends up buying the chip.",
     "mediator": null,
     "evidence": "Mazor's account (the Datapoint commission; the 'failed' project's exact sense); the assembler record (the instruction-set and inheritance statements)."
+   }
+  },
+  {
+   "predecessor_id": "moore-s-talking-typewriter-edison-responsive-environment-196-1960",
+   "successor_id": "moore-andersen-some-principles-for-the-design-of-clarifying-1969",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "It made the responsive learning environment exist - a machine whose pedagogy is its responsiveness; before 1960 the category has no member.",
+     "source": "The Edison Responsive Environment Learning System (AIR product development report, 1972) and the Reading Readiness record",
+     "falsification": "This pass dies if an earlier responsive (non-examining) teaching machine with the same discipline is produced."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked the theory: the principles are unstateable as design criteria without the working instance whose results (young children acquiring reading autonomously) showed what the criteria were criteria OF.",
+     "source": "Moore & Anderson, 'Some Principles for the Design of Clarifying Educational Environments' (ERIC ED 030 174)",
+     "falsification": "This pass dies if the chapter is shown to derive its principles from the theoretical literature alone, the typewriter added as decoration."
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary for this chapter in the strictest way a practice is necessary to its theory: same author, same programme, the chapter emerging from the work the machine embodies - the abstract's own 'out of which they emerged'.",
+     "source": "Moore & Anderson, 'Some Principles for the Design of Clarifying Educational Environments' (ERIC ED 030 174)",
+     "falsification": "This pass dies if Moore's pre-1969 writings state the four principles without reference to the responsive-environment work."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "The environment cut the cost of early reading instruction where it was deployed (the Chester programme and its kin).",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "partial",
+     "evidence": "The chapter itself is the register - the principles entered the literature through the Handbook, with the machine as their citation.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "The form correspondence is principle-for-behaviour: each of the four principles names a documented behaviour of the machine (free exploration; production; responsiveness and reflexivity; role-taking), as the evaluation's counterfactual sets out.",
+     "source": "The Edison Responsive Environment Learning System (AIR product development report, 1972) and the Reading Readiness record; Moore & Anderson, 'Some Principles for the Design of Clarifying Educational Environments' (ERIC ED 030 174)",
+     "falsification": "This pass dies if a principle is shown to have no counterpart in the machine's documented operation."
+    },
+    "Q7": {
+     "verdict": "partial",
+     "evidence": "The child-machine interface - key press answered by voice and light - is the environment's interface discipline, generalized by the personalization principle.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "The machine's reach ran through the Dynabook's citation of the chapter into personal computing, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "The machine's results were evaluated in field programmes (Chester's Impetus III among them) - a checkable record behind the theory.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced, within its deployments, drill-based reading instruction.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The learning-environment line runs talking typewriter -> clarifying principles -> Dynabook in this graph (the parent's own child); this edge is the line's root link, documented by the chapter itself.",
+     "source": "The graph's structure (Moore & Andersen as parent of the Dynabook, 1972).",
+     "falsification": "This pass dies if the line is re-rooted."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "Responsive-environment thinking never left educational computing after Kay carried it into the Dynabook's criteria.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 5.5,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T08:26:06+00:00",
+   "leap": {
+    "prior_state": "Programmed learning and the teaching machine: the child as patient recipient of instruction.",
+    "jump": "The clarifying-environment principles: an environment where the child can assume many roles, safely and covertly; a productive environment whose learned contents feed further learning; an environment immediately responsive to the child's activities, letting him gain a model of himself - crystallized in Moore's 'talking typewriter'.",
+    "date": 1969
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove the responsive-environment work and the 1969 chapter loses its referent and its evidence: the chapter's own abstract states the sequence - principles set out after 'discussing theoretical systems out of which they emerged', then applied, with 'the talking typewriter' as the clarifying environment's illustrative example - and the parent node's record, from the Dynabook side, calls the typewriter the principles' 'crystallization into a device'. Each principle is the machine's behaviour stated generally: autotelic (the child explores freely, unprompted - Moore cautioned assistants against even hinting), productive (typing becomes reading becomes the children's own newspaper), personalization (the machine responsive to the learner, who gains 'a reflexive view of himself as a learner'), perspectives (the roles the booth's activities afford). The theory is the practice, abstracted by the practitioner. No mediator stands between the machine and its principles.",
+    "mediator": null,
+    "evidence": "The chapter's ERIC abstract (the four principles; the emergence-and-application sequence; the typewriter as illustrative example); the ERE product record (the machine's 1960 origin and operating discipline; Moore's 'responsive device' statement)."
    }
   }
  ],
@@ -562386,6 +562518,88 @@
       ],
       "member_names": [
        "Datapoint 3300 (1969)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "moore-andersen-some-principles-for-the-design-of-clarifying-1969": {
+   "raw_candidates": [
+    {
+     "name": "Moore's talking typewriter / Edison Responsive Environment (1960)",
+     "year": 1960,
+     "domain": "educational technology",
+     "lens": "L1",
+     "type": "device",
+     "definition": "Moore's talking typewriter (first developed 1960; the Edison Responsive Environment): a computerized electric typewriter in a booth that speaks the name and sound of each key a child presses, lights the correct key when it later asks the child to find a letter, ignores wrong keys without penalty, and leaves the child in control of pace and level - young children, including disadvantaged preschoolers, taught themselves to read and type in it, their errors read by Moore as search strategies, not failures.",
+     "causal_claim": "The practice the parent theory generalizes: the chapter's own abstract has the principles stated after 'discussing theoretical systems out of which they emerged' and then applied, with the talking typewriter as 'an illustrative example of a clarifying environment' - and the parent node's own record says the same from the child's side ('his talking typewriter discussed as their crystallization into a device'). The four principles are the device's design rationale abstracted: autotelic (the child's free exploration), productive (typing becomes reading becomes a newspaper), personalization (the machine responsive to the learner, the learner reflexive), perspectives (roles the booth lets the child assume). Remove the decade of responsive-environment work and the 1969 chapter has principles without a referent - a vocabulary in search of the machine that gave it meaning.",
+     "source_title": "The Edison Responsive Environment Learning System, or the Talking Typewriter, American Institutes for Research product development report (1972), and the Reading Readiness record ('Talking typewriter... is the Edison Responsive Environment Project, better known as the talking typewriter. This innovative machine was first developed in 1960 by O. K. Moore'; the child free to explore the keys without adult intervention, the machine speaking each letter's name and sound, incorrect responses interpreted 'not as errors, but as indications of a child's search strategies'; Moore: 'The talking typewriter is a responsive device... we were trying to show their potential for enhancing human growth, especially the kind of growth that arises out of playfulness')",
+     "source_url": "https://files.eric.ed.gov/fulltext/ED059606.pdf"
+    },
+    {
+     "name": "Skinner's teaching machine and programmed learning (1954)",
+     "year": 1954,
+     "domain": "educational technology",
+     "lens": "L7",
+     "type": "device",
+     "definition": "Skinner's teaching machine (1954-58): the programmed-learning apparatus - material broken into small frames, the learner responding to each, immediate confirmation of right answers, self-pacing through a fixed sequence - the dominant educational technology of the era, with the learner as recipient of a designed instruction stream.",
+     "causal_claim": "The defined-against incumbent the parent node's prior state names ('Programmed learning and the teaching machine: the child as patient recipient of instruction'): Moore's responsive environment was built and argued in the teaching machine's decade, as its antithesis - where Skinner's machine confirms correct responses and punishes none but advances only on correctness, Moore's ignores wrong keys entirely and treats them as strategy. Priced on its merits: the antithesis owes the thesis its occasion and its vocabulary of contrast, but none of its principles - each of the four is a refusal of a programmed-learning premise. Occasion, not descent.",
+     "source_title": "The Edison Responsive Environment Learning System, or the Talking Typewriter, American Institutes for Research product development report (1972), and the Reading Readiness record ('Talking typewriter... is the Edison Responsive Environment Project, better known as the talking typewriter. This innovative machine was first developed in 1960 by O. K. Moore'; the child free to explore the keys without adult intervention, the machine speaking each letter's name and sound, incorrect responses interpreted 'not as errors, but as indications of a child's search strategies'; Moore: 'The talking typewriter is a responsive device... we were trying to show their potential for enhancing human growth, especially the kind of growth that arises out of playfulness')",
+     "source_url": "https://files.eric.ed.gov/fulltext/ED059606.pdf"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "moore-s-talking-typewriter-edison-responsive-environment-196-1960",
+      "candidate": {
+       "name": "Moore's talking typewriter / Edison Responsive Environment (1960)",
+       "year": 1960,
+       "domain": "educational technology",
+       "lens": "L1",
+       "type": "device",
+       "definition": "Moore's talking typewriter (first developed 1960; the Edison Responsive Environment): a computerized electric typewriter in a booth that speaks the name and sound of each key a child presses, lights the correct key when it later asks the child to find a letter, ignores wrong keys without penalty, and leaves the child in control of pace and level - young children, including disadvantaged preschoolers, taught themselves to read and type in it, their errors read by Moore as search strategies, not failures.",
+       "causal_claim": "The practice the parent theory generalizes: the chapter's own abstract has the principles stated after 'discussing theoretical systems out of which they emerged' and then applied, with the talking typewriter as 'an illustrative example of a clarifying environment' - and the parent node's own record says the same from the child's side ('his talking typewriter discussed as their crystallization into a device'). The four principles are the device's design rationale abstracted: autotelic (the child's free exploration), productive (typing becomes reading becomes a newspaper), personalization (the machine responsive to the learner, the learner reflexive), perspectives (roles the booth lets the child assume). Remove the decade of responsive-environment work and the 1969 chapter has principles without a referent - a vocabulary in search of the machine that gave it meaning.",
+       "source_title": "The Edison Responsive Environment Learning System, or the Talking Typewriter, American Institutes for Research product development report (1972), and the Reading Readiness record ('Talking typewriter... is the Edison Responsive Environment Project, better known as the talking typewriter. This innovative machine was first developed in 1960 by O. K. Moore'; the child free to explore the keys without adult intervention, the machine speaking each letter's name and sound, incorrect responses interpreted 'not as errors, but as indications of a child's search strategies'; Moore: 'The talking typewriter is a responsive device... we were trying to show their potential for enhancing human growth, especially the kind of growth that arises out of playfulness')",
+       "source_url": "https://files.eric.ed.gov/fulltext/ED059606.pdf"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Moore's talking typewriter / Edison Responsive Environment (1960)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "skinner-s-teaching-machine-and-programmed-learning-1954-1954",
+      "candidate": {
+       "name": "Skinner's teaching machine and programmed learning (1954)",
+       "year": 1954,
+       "domain": "educational technology",
+       "lens": "L7",
+       "type": "device",
+       "definition": "Skinner's teaching machine (1954-58): the programmed-learning apparatus - material broken into small frames, the learner responding to each, immediate confirmation of right answers, self-pacing through a fixed sequence - the dominant educational technology of the era, with the learner as recipient of a designed instruction stream.",
+       "causal_claim": "The defined-against incumbent the parent node's prior state names ('Programmed learning and the teaching machine: the child as patient recipient of instruction'): Moore's responsive environment was built and argued in the teaching machine's decade, as its antithesis - where Skinner's machine confirms correct responses and punishes none but advances only on correctness, Moore's ignores wrong keys entirely and treats them as strategy. Priced on its merits: the antithesis owes the thesis its occasion and its vocabulary of contrast, but none of its principles - each of the four is a refusal of a programmed-learning premise. Occasion, not descent.",
+       "source_title": "The Edison Responsive Environment Learning System, or the Talking Typewriter, American Institutes for Research product development report (1972), and the Reading Readiness record ('Talking typewriter... is the Edison Responsive Environment Project, better known as the talking typewriter. This innovative machine was first developed in 1960 by O. K. Moore'; the child free to explore the keys without adult intervention, the machine speaking each letter's name and sound, incorrect responses interpreted 'not as errors, but as indications of a child's search strategies'; Moore: 'The talking typewriter is a responsive device... we were trying to show their potential for enhancing human growth, especially the kind of growth that arises out of playfulness')",
+       "source_url": "https://files.eric.ed.gov/fulltext/ED059606.pdf"
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "Skinner's teaching machine and programmed learning (1954)"
       ],
       "matched_node_id": null,
       "pending_judge": false
