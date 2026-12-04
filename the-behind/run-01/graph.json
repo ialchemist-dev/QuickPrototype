@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T08:54:41+00:00",
-  "expansions_done": 464,
-  "raw_candidates_seen": 11879,
+  "updated_at": "2026-12-04T08:56:34+00:00",
+  "expansions_done": 465,
+  "raw_candidates_seen": 11881,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -50872,6 +50872,12 @@
     "name": "Pearson's mixture decomposition (1894)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T08:54:41+00:00"
+   },
+   {
+    "parent_id": "russell-on-denoting-1905-1905",
+    "name": "Frege, Begriffsschrift (1879)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T08:56:33+00:00"
    }
   ]
  },
@@ -61989,7 +61995,7 @@
    "prior_state": "Denoting handled by Meinongian subsistence for non-existent objects, or by Fregean sense with an artificial denotation assigned to empty terms; 'the' treated as a naming device whose failure of reference was a scandal.",
    "status": "provisional",
    "depth": 8,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.5,
    "sources": [
     {
@@ -69725,6 +69731,35 @@
    },
    "merged_into": null,
    "created_at": "2026-12-04T08:51:38+00:00"
+  },
+  "frege-s-theory-of-sense-and-reference-1892-1892": {
+   "id": "frege-s-theory-of-sense-and-reference-1892-1892",
+   "name": "Frege's theory of sense and reference (1892)",
+   "aliases": [],
+   "year": 1892,
+   "domain": "philosophy of language",
+   "type": "theory",
+   "definition": "Frege's 'On Sense and Reference' (1892): every expression has both a sense (mode of presentation) and a reference (the object meant) - the apparatus that lets identity statements be informative and empty names be meaningful, at the price of assigning empty descriptions an artificial reference or none.",
+   "bottleneck": "Before Frege's 1892 paper, an informative identity ('the morning star is the evening star') was a paradox, because a name was taken to contribute only its bearer to a proposition, so a true identity said nothing and a false one said the same thing twice.",
+   "leap": "Frege's sense/reference distinction (1892) resolved it: an expression contributes a sense - a mode of presentation - as well as a reference, so identities can inform, empty names can mean, and indirect contexts fall into order - at the price of a meaning-constituent for every denoting phrase, empty ones included.",
+   "prior_state": "Before 1892, a name was its bearer; after it, a name was a sense presenting a bearer - and the empty name became the apparatus's open wound.",
+   "status": "verified",
+   "depth": 9,
+   "expanded": false,
+   "priority": 5.0,
+   "sources": [
+    {
+     "title": "Russell, 'On Denoting', Mind 14 (1905), 479-93, in the paper's own text: the theory of descriptions is developed against the two standing treatments the paper names - Meinong's subsisting objects and Frege's sense and denotation; the paper's closing discussion takes up Frege expressly (the sense/denotation distinction and the identity puzzle: 'George IV wished to know whether Scott was the author of Waverley' - where Frege's apparatus must assign the description a sense distinct from its denotation, Russell's analysis dissolves the puzzle by denying the description any constituent at all); and the analysis is written throughout in the quantifier logic Frege's Begriffsschrift (1879) founded - a description 'contributes no constituent'; the proposition is instead a quantified structure of existence, uniqueness and predication",
+     "url": "https://www.jstor.org/stable/2248381"
+    }
+   ],
+   "verification": {
+    "outcome": "verified",
+    "notes": "Gottlob Frege, 'Ueber Sinn und Bedeutung', Zeitschrift fuer Philosophie und philosophische Kritik 100 (1892), 25-50: the sense/reference distinction stated for names, sentences (sense = thought, reference = truth-value) and, in the treatment Russell engages, denoting expressions generally. The child's engagement is in the child's own text: 'On Denoting' (Mind 14 (1905), 479-93) names the Fregean treatment among the standing accounts and closes with an express discussion of Frege, pressing the identity case (George IV, Scott, and the author of Waverley) against the apparatus. VERIFIED AS the revised parent, not as an endorsed one: Russell's theory denies what Frege's posits (a sense-constituent for descriptions), and the edge records descent-by-revision, the shape verified at exp-463. Meinong's theory of objects (1904), the paper's other named foil, was deliberately not filed (see the scout census); it is the first re-hearing owed if both foils are to be filed.",
+    "at": "2026-12-04T08:56:34+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-04T08:56:33+00:00"
   }
  },
  "edges": [
@@ -150089,6 +150124,103 @@
     "counterfactual": "Remove the CRL and the 1936 paper loses both its problem and its point: the problem - one number for the separation of two populations - is the CRL's invention, and the point - price the characters jointly, through the common dispersion matrix, instead of independently - is the correction of the CRL's named defect, the defect Mahalanobis spent the intervening decade exhibiting on his anthropometric material. D-squared is not a distance that happens to resemble the CRL; it is the CRL with its independence assumption struck out and the full covariance put in its place - the same formula's shape (a quadratic form in the mean differences), with the diagonal metric replaced by the true one. A correction whose every term answers the predecessor's flaw descends from that predecessor as directly as descent gets.",
     "mediator": null,
     "evidence": "The documented history (the CRL's construction and defect; Mahalanobis's 1920s-30s CRL studies; the 1936 paper, 'On the generalised distance in statistics', as the correction issued as a definition)."
+   }
+  },
+  {
+   "predecessor_id": "frege-s-theory-of-sense-and-reference-1892-1892",
+   "successor_id": "russell-on-denoting-1905-1905",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "It made the proposition's constituents the unit of analysis - the framework inside which Russell's 'no constituent' is a claim at all.",
+     "source": "Russell, 'On Denoting', Mind 14 (1905) - the paper's own text",
+     "falsification": "This pass dies if the paper's framework is shown to derive from a non-Fregean source (Meinong's is the alternative, and the paper treats it as the cruder foil)."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked the paper by posing its problem in soluble form: once meaning is sense-plus-reference, the empty description's scandal is precise, and a dissolution can target it exactly.",
+     "source": "Russell, 'On Denoting', Mind 14 (1905) - the paper's own text",
+     "falsification": "This pass dies if the denoting puzzles are shown to have been posed, in this form, before 1892."
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary as the revised object: strike the sense/reference apparatus and the theory of descriptions has nothing to be the theory AGAINST - its central claim (descriptions are not sense-bearing constituents) is a negation of Frege's posit.",
+     "source": "Russell, 'On Denoting', Mind 14 (1905) - the paper's own text",
+     "falsification": "This pass dies if Russell's analysis is shown to be constructible, and historically constructed, without the Fregean framework."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "Sense/reference cut the cost of analysing indirect discourse across logic.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "partial",
+     "evidence": "The post-Fregean logical register is the paper's medium.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "The form correspondence is term-by-term engagement: denoting phrase, sense, denotation, constituent - the paper's vocabulary is the candidate's, with one term (the description's constituent) denied.",
+     "source": "Russell, 'On Denoting', Mind 14 (1905) - the paper's own text",
+     "falsification": "This pass dies if the shared vocabulary is shown to be generic logical parlance rather than Frege's apparatus."
+    },
+    "Q7": {
+     "verdict": "fail",
+     "evidence": "No interface kind.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "Frege's apparatus reached all of analytic philosophy, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "The identity puzzles were the apparatus's own test cases - the paper's included.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced the Millian name-as-bearer account.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The analytic line runs Frege -> Russell -> Principia in this graph (On Denoting is the Principia's parent per its own record), and this edge is the line's documented hinge: the Principia's treatment of descriptions is the 1905 theory, which is the 1892 theory revised.",
+     "source": "The graph's structure (On Denoting as parent of Principia Mathematica).",
+     "falsification": "This pass dies if the line is re-rooted."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "Sense and reference are still the first distinction of philosophy of language courses.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 5.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T08:56:33+00:00",
+   "leap": {
+    "prior_state": "Denoting handled by Meinongian subsistence for non-existent objects, or by Fregean sense with an artificial denotation assigned to empty terms; 'the' treated as a naming device whose failure of reference was a scandal.",
+    "jump": "Russell's 'On Denoting' (1905) analyzed definite descriptions as incomplete symbols: a description contributes no constituent to the proposition expressed, which is instead a quantified structure - dissolving the paradoxes of denoting and giving formal logic its permanent treatment of 'the'.",
+    "date": 1905
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove Frege's theory and 'On Denoting' loses its interlocutor, its foil and half its argument: the paper names the sense/denotation treatment as one of the two standing accounts it replaces, and its closing pages engage Frege expressly - the George IV/Scott identity case is pressed against the apparatus in the apparatus's own terms, and Russell's dissolution (no constituent, hence no sense to distinguish and no denotation to lack) is intelligible only as the refusal of Frege's posit. The theory of descriptions is not a free-standing invention that happens to postdate Frege; it is a revision whose every load-bearing term (denoting, constituent, proposition) is inherited from the theory it revises, and whose novelty is the revision. A child defined by its correction of a parent descends from that parent - the CRL shape (exp-463), here with the engagement in the child's own text.",
+    "mediator": null,
+    "evidence": "The paper itself (the named standing treatments; the express Frege discussion and the George IV/Scott case in its closing section)."
    }
   }
  ],
@@ -564292,6 +564424,90 @@
        "Pearson's mixture decomposition (1894)"
       ],
       "matched_node_id": "pearson-s-mixture-decomposition-1894-1894",
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "russell-on-denoting-1905-1905": {
+   "raw_candidates": [
+    {
+     "name": "Frege's theory of sense and reference (1892)",
+     "year": 1892,
+     "domain": "philosophy of language",
+     "lens": "L1",
+     "type": "theory",
+     "definition": "Frege's 'On Sense and Reference' (1892): every expression has both a sense (mode of presentation) and a reference (the object meant) - the apparatus that lets identity statements be informative and empty names be meaningful, at the price of assigning empty descriptions an artificial reference or none.",
+     "causal_claim": "The standing theory the paper revises from inside: 'On Denoting' names Frege's sense/denotation apparatus as one of the two treatments it replaces, and its closing argument is an express engagement - the George IV/Scott puzzle is Frege's own kind of case, and Russell's dissolution (the description contributes no constituent; there is no denotation to puzzle over) is stated against the sense/reference machinery term by term. Remove Frege's theory and the paper loses its interlocutor and its foil: the theory of descriptions is defined by what it refuses in Frege (a meaning-constituent for every denoting phrase) as much as by what it builds. The defined-against parent, documented in the child's own text.",
+     "source_title": "Russell, 'On Denoting', Mind 14 (1905), 479-93, in the paper's own text: the theory of descriptions is developed against the two standing treatments the paper names - Meinong's subsisting objects and Frege's sense and denotation; the paper's closing discussion takes up Frege expressly (the sense/denotation distinction and the identity puzzle: 'George IV wished to know whether Scott was the author of Waverley' - where Frege's apparatus must assign the description a sense distinct from its denotation, Russell's analysis dissolves the puzzle by denying the description any constituent at all); and the analysis is written throughout in the quantifier logic Frege's Begriffsschrift (1879) founded - a description 'contributes no constituent'; the proposition is instead a quantified structure of existence, uniqueness and predication",
+     "source_url": "https://www.jstor.org/stable/2248381"
+    },
+    {
+     "name": "Frege, Begriffsschrift (1879)",
+     "year": 1879,
+     "domain": "logic",
+     "lens": "L4",
+     "type": "formalism",
+     "definition": "Frege's Begriffsschrift (1879): the first complete formal logic - quantifiers, variables and the function-argument analysis of propositions, the notation and machinery in which every later logical analysis, Russell's included, is written.",
+     "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. The instrument: Russell's dissolution works by rewriting the sentence as a quantified structure (existence, uniqueness, predication) - a rewriting only the Begriffsschrift's logic makes writable, and Russell's whole logical programme runs in it. Priced on its merits, as instruments are priced: the machinery supplies the medium, not the analysis - the Begriffsschrift contains no theory of descriptions, and Frege's own treatment of descriptions ran the other way (the 1892 filing beside it). Equipment of the first rank, not the parent.",
+     "source_title": "Russell, 'On Denoting', Mind 14 (1905), 479-93, in the paper's own text: the theory of descriptions is developed against the two standing treatments the paper names - Meinong's subsisting objects and Frege's sense and denotation; the paper's closing discussion takes up Frege expressly (the sense/denotation distinction and the identity puzzle: 'George IV wished to know whether Scott was the author of Waverley' - where Frege's apparatus must assign the description a sense distinct from its denotation, Russell's analysis dissolves the puzzle by denying the description any constituent at all); and the analysis is written throughout in the quantifier logic Frege's Begriffsschrift (1879) founded - a description 'contributes no constituent'; the proposition is instead a quantified structure of existence, uniqueness and predication",
+     "source_url": "https://www.jstor.org/stable/2248381",
+     "link_existing_id": "frege-begriffsschrift-1879-1879"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "frege-s-theory-of-sense-and-reference-1892-1892",
+      "candidate": {
+       "name": "Frege's theory of sense and reference (1892)",
+       "year": 1892,
+       "domain": "philosophy of language",
+       "lens": "L1",
+       "type": "theory",
+       "definition": "Frege's 'On Sense and Reference' (1892): every expression has both a sense (mode of presentation) and a reference (the object meant) - the apparatus that lets identity statements be informative and empty names be meaningful, at the price of assigning empty descriptions an artificial reference or none.",
+       "causal_claim": "The standing theory the paper revises from inside: 'On Denoting' names Frege's sense/denotation apparatus as one of the two treatments it replaces, and its closing argument is an express engagement - the George IV/Scott puzzle is Frege's own kind of case, and Russell's dissolution (the description contributes no constituent; there is no denotation to puzzle over) is stated against the sense/reference machinery term by term. Remove Frege's theory and the paper loses its interlocutor and its foil: the theory of descriptions is defined by what it refuses in Frege (a meaning-constituent for every denoting phrase) as much as by what it builds. The defined-against parent, documented in the child's own text.",
+       "source_title": "Russell, 'On Denoting', Mind 14 (1905), 479-93, in the paper's own text: the theory of descriptions is developed against the two standing treatments the paper names - Meinong's subsisting objects and Frege's sense and denotation; the paper's closing discussion takes up Frege expressly (the sense/denotation distinction and the identity puzzle: 'George IV wished to know whether Scott was the author of Waverley' - where Frege's apparatus must assign the description a sense distinct from its denotation, Russell's analysis dissolves the puzzle by denying the description any constituent at all); and the analysis is written throughout in the quantifier logic Frege's Begriffsschrift (1879) founded - a description 'contributes no constituent'; the proposition is instead a quantified structure of existence, uniqueness and predication",
+       "source_url": "https://www.jstor.org/stable/2248381"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Frege's theory of sense and reference (1892)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "frege-begriffsschrift-1879-1879",
+      "candidate": {
+       "name": "Frege, Begriffsschrift (1879)",
+       "year": 1879,
+       "domain": "logic",
+       "lens": "L4",
+       "type": "formalism",
+       "definition": "Frege's Begriffsschrift (1879): the first complete formal logic - quantifiers, variables and the function-argument analysis of propositions, the notation and machinery in which every later logical analysis, Russell's included, is written.",
+       "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. The instrument: Russell's dissolution works by rewriting the sentence as a quantified structure (existence, uniqueness, predication) - a rewriting only the Begriffsschrift's logic makes writable, and Russell's whole logical programme runs in it. Priced on its merits, as instruments are priced: the machinery supplies the medium, not the analysis - the Begriffsschrift contains no theory of descriptions, and Frege's own treatment of descriptions ran the other way (the 1892 filing beside it). Equipment of the first rank, not the parent.",
+       "source_title": "Russell, 'On Denoting', Mind 14 (1905), 479-93, in the paper's own text: the theory of descriptions is developed against the two standing treatments the paper names - Meinong's subsisting objects and Frege's sense and denotation; the paper's closing discussion takes up Frege expressly (the sense/denotation distinction and the identity puzzle: 'George IV wished to know whether Scott was the author of Waverley' - where Frege's apparatus must assign the description a sense distinct from its denotation, Russell's analysis dissolves the puzzle by denying the description any constituent at all); and the analysis is written throughout in the quantifier logic Frege's Begriffsschrift (1879) founded - a description 'contributes no constituent'; the proposition is instead a quantified structure of existence, uniqueness and predication",
+       "source_url": "https://www.jstor.org/stable/2248381",
+       "link_existing_id": "frege-begriffsschrift-1879-1879"
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "Frege, Begriffsschrift (1879)"
+      ],
+      "matched_node_id": "frege-begriffsschrift-1879-1879",
       "pending_judge": false
      }
     ],
