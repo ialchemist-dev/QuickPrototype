@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T14:02:08+00:00",
-  "expansions_done": 624,
-  "raw_candidates_seen": 12053,
+  "updated_at": "2026-12-04T14:03:55+00:00",
+  "expansions_done": 625,
+  "raw_candidates_seen": 12054,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -51702,6 +51702,12 @@
     "name": "ALGOL 60",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T14:02:08+00:00"
+   },
+   {
+    "parent_id": "fortran-monitor-system-fms-ibm-1960-1960",
+    "name": "The GM-NAA I/O System (1956)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T14:03:55+00:00"
    }
   ]
  },
@@ -66562,7 +66568,7 @@
    "prior_state": "Unmonitored batch operation: operators loading jobs by hand, no standard job stream.",
    "status": "provisional",
    "depth": 10,
-   "expanded": false,
+   "expanded": true,
    "priority": 3.5,
    "sources": [
     {
@@ -577516,6 +577522,55 @@
        "ALGOL 60"
       ],
       "matched_node_id": "algol-60-1960",
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "fortran-monitor-system-fms-ibm-1960-1960": {
+   "raw_candidates": [
+    {
+     "name": "The GM-NAA I/O System (1956)",
+     "year": 1956,
+     "domain": "operating systems",
+     "lens": "L5",
+     "type": "system",
+     "definition": "GM-NAA I/O (1956): the first operating system - a resident monitor automatically sequencing jobs on the IBM 704, the batch-supervision concept FMS standardises for the 709 line.",
+     "causal_claim": "The concept's prior embodiment, priced on its merits: the resident-monitor idea (jobs sequenced by a supervisor programme, not by operators) is GM-NAA's 1956 invention, and FMS works squarely in its tradition on the successor machines. Against a pass, the concept-priority pricing (exp-544/576): FMS's identity is the standardisation - the tape-based FORTRAN job stream as an installation's normal operating state, later incorporated whole into CTSS - which is the embodiment's maturation at vendor scale, not the first embodiment itself. The first embodiment: partial. Graph read directly this expansion: no GM-NAA node exists.",
+     "source_title": "The concept's prior embodiment: the GM-NAA I/O System (General Motors / North American Aviation, 1956) for the IBM 704 - the first operating system: a resident monitor that sequenced jobs automatically (input, execution, output routines under one supervisor) instead of operators hand-loading each run - the batch-monitor idea FMS standardises for the 709 line four years later, in the same IBM-customer tradition, FMS's substance being the standardisation (tape-based job stream, FORTRAN compilation in-stream, the monitor as the installation's normal state) rather than the first embodiment of supervision itself",
+     "source_url": "https://dl.acm.org/doi/10.1145/1455278.1455302"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "the-gm-naa-i-o-system-1956-1956",
+      "candidate": {
+       "name": "The GM-NAA I/O System (1956)",
+       "year": 1956,
+       "domain": "operating systems",
+       "lens": "L5",
+       "type": "system",
+       "definition": "GM-NAA I/O (1956): the first operating system - a resident monitor automatically sequencing jobs on the IBM 704, the batch-supervision concept FMS standardises for the 709 line.",
+       "causal_claim": "The concept's prior embodiment, priced on its merits: the resident-monitor idea (jobs sequenced by a supervisor programme, not by operators) is GM-NAA's 1956 invention, and FMS works squarely in its tradition on the successor machines. Against a pass, the concept-priority pricing (exp-544/576): FMS's identity is the standardisation - the tape-based FORTRAN job stream as an installation's normal operating state, later incorporated whole into CTSS - which is the embodiment's maturation at vendor scale, not the first embodiment itself. The first embodiment: partial. Graph read directly this expansion: no GM-NAA node exists.",
+       "source_title": "The concept's prior embodiment: the GM-NAA I/O System (General Motors / North American Aviation, 1956) for the IBM 704 - the first operating system: a resident monitor that sequenced jobs automatically (input, execution, output routines under one supervisor) instead of operators hand-loading each run - the batch-monitor idea FMS standardises for the 709 line four years later, in the same IBM-customer tradition, FMS's substance being the standardisation (tape-based job stream, FORTRAN compilation in-stream, the monitor as the installation's normal state) rather than the first embodiment of supervision itself",
+       "source_url": "https://dl.acm.org/doi/10.1145/1455278.1455302"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "The GM-NAA I/O System (1956)"
+      ],
+      "matched_node_id": null,
       "pending_judge": false
      }
     ],
