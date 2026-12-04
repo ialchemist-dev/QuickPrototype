@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T08:44:26+00:00",
-  "expansions_done": 460,
-  "raw_candidates_seen": 11873,
+  "updated_at": "2026-12-04T08:46:21+00:00",
+  "expansions_done": 461,
+  "raw_candidates_seen": 11875,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -50847,6 +50847,13 @@
     "name": "Markov chains (Markov, 1906)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T08:44:26+00:00"
+   },
+   {
+    "parent_id": "bayes-an-essay-towards-solving-a-problem-in-the-doctrine-of-1763",
+    "name": "Bernoulli, Ars Conjectandi (1713)",
+    "reason": "mediated_via: de-moivre-the-doctrine-of-chances-1738-1738",
+    "at": "2026-12-04T08:46:21+00:00",
+    "mediated_via": "de-moivre-the-doctrine-of-chances-1738-1738"
    }
   ]
  },
@@ -56662,6 +56669,10 @@
     {
      "title": "Tijms, Understanding Probability — history of the de Moivre-Laplace theorem",
      "url": "https://en.wikipedia.org/wiki/De_Moivre%E2%80%93Laplace_theorem"
+    },
+    {
+     "title": "Richard Price's introduction and Bayes's essay itself, Phil. Trans. 53 (1763): the essay's title announces its field - 'An Essay towards solving a Problem in the Doctrine of Chances' - and its problem in Bayes's statement: 'Given the number of times in which an unknown event has happened and failed: Required the chance that the probability of its happening in a single trial lies somewhere between any two degrees of probability that can be named'; the machinery is the binomial probability of the observed counts as a function of the unknown chance, integrated between the named degrees - the direct theory of Bernoulli and De Moivre read in the inverse direction",
+     "url": "https://royalsocietypublishing.org/doi/10.1098/rstl.1763.0053"
     }
    ],
    "verification": {
@@ -59014,7 +59025,7 @@
    "prior_state": "Direct probability only: chances of events under known causes, computed for games of chance, with no sanctioned route from observed events back to unknown causes.",
    "status": "provisional",
    "depth": 8,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.5,
    "sources": [
     {
@@ -149837,6 +149848,103 @@
     "counterfactual": "Remove the TX-2 and the LINC loses its doctrine, its evidence and its workbench: the Academy's tribute narrates one arc - the conviction that computers serve the user's productivity and that 'complete individual ownership was vital' was formed on the TX-0/TX-2 work and fought for on the TX-2 specifically (the most powerful computer in the world, kept from time-sharing so one person could own it whole); Clark's 1961 statement of the laboratory vision follows from that fight; 'By 1962 this vision had become the LINC'. And the descent has a mechanical strand beside the doctrinal one: Wilkes simulated the LINC on the TX-2 before the small machine's hardware existed. The LINC is the TX-2's answer re-issued at a price and size a laboratory could own - same designer, same doctrine, the large machine as the small one's prototype host. That is direct descent of a design philosophy with a documented working channel.",
     "mediator": null,
     "evidence": "The NAE tribute (the conviction; the TX-2 dedication fight; the 1961 statement; 'By 1962 this vision had become the LINC'); the LINC record (Wilkes's simulation of the LINC on the TX-2)."
+   }
+  },
+  {
+   "predecessor_id": "de-moivre-the-doctrine-of-chances-1738-1738",
+   "successor_id": "bayes-an-essay-towards-solving-a-problem-in-the-doctrine-of-1763",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "It made direct probability a complete doctrine - the finished theory whose inversion is the essay; before the Doctrine the inversion has no definite object.",
+     "source": "Bayes's Essay with Price's introduction (Phil. Trans. 53, 1763)",
+     "falsification": "This pass dies if Bayes's problem is shown to be posed against a different text or tradition (the title and the record say this one)."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked the essay's statement: only when the direct binomial theory is textbook material can 'required the chance that the probability lies between two degrees' be a well-posed demand.",
+     "source": "Bayes's Essay with Price's introduction (Phil. Trans. 53, 1763)",
+     "falsification": "This pass dies if the problem is shown to have been posed, in this form, before the Doctrine's maturity."
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary as the integrand: the essay's computation integrates the Doctrine's binomial probability over p; strike the direct theory and there is nothing to integrate.",
+     "source": "Bayes's Essay with Price's introduction (Phil. Trans. 53, 1763)",
+     "falsification": "This pass dies if the essay's mathematics is shown to rest on a different probability model than the Bernoulli-De Moivre binomial."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "The Doctrine cut the cost of every games-and-annuities computation of the century.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "partial",
+     "evidence": "The Philosophical Transactions are the shared register - De Moivre's papers and Bayes's essay in the same journal.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "The form correspondence is the function itself: p^x(1-p)^y is the Doctrine's binomial term, and the essay's leap (per its own record) is to manipulate it as a function of p - the same object, a new argument's role.",
+     "source": "Bayes's Essay with Price's introduction (Phil. Trans. 53, 1763)",
+     "falsification": "This pass dies if the correspondence is shown to be verbal rather than mathematical."
+    },
+    "Q7": {
+     "verdict": "fail",
+     "evidence": "No interface kind.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "The Doctrine's reach was all of eighteenth-century probability, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "The Doctrine's approximations made its claims checkable against tables and games - the standard the essay inherits.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced the problem-by-problem treatment of chance.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The probability line runs Bernoulli -> De Moivre -> Bayes -> Fisher in this graph (the essay is Fisher 1922's named ancestor per its own record); this edge is the line's middle hinge, documented by the essay's own title.",
+     "source": "The graph's structure (Bayes as parent of Fisher, 1922).",
+     "falsification": "This pass dies if the line is re-rooted."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "The Doctrine's binomial is still the first model of every probability course.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 5.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T08:46:21+00:00",
+   "leap": {
+    "prior_state": "Direct probability only: chances of events under known causes, computed for games of chance, with no sanctioned route from observed events back to unknown causes.",
+    "jump": "Bayes's essay founds inverse probability: from the observed numbers of successes and failures it assigns the unknown chance p a probability profile - and in doing so manipulates p^x(1-p)^y as a function of p, the very quantity Fisher's 1922 paper extracts from the tradition and renames likelihood.",
+    "date": 1763
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove the Doctrine and the essay loses its problem, its vocabulary and its integrand: Bayes announces his problem as one 'in the Doctrine of Chances' - the field this book constitutes and names - and the solution's whole machinery is the Doctrine's central quantity, the binomial probability of the observed successes and failures given the chance p, now integrated over p between named degrees. The historical record places the author inside the book's tradition (the same Royal Society world; the Doctrine as the era's textbook, in its third edition seven years before the essay appeared). Inverse probability is not merely influenced by the direct theory; it is the direct theory's own function read in the direction the Doctrine had not taken. A work whose problem is posed in a predecessor's terms, whose quantity is the predecessor's quantity, and whose novelty is the reversal of the predecessor's direction, descends from that predecessor directly.",
+    "mediator": null,
+    "evidence": "The essay itself (the title's field; the problem's statement in the Doctrine's terms; the binomial integrand); the historical record (Stigler; Bellhouse) on Bayes's place in the De Moivre tradition."
    }
   }
  ],
@@ -563770,6 +563878,92 @@
        "Markov chains (Markov, 1906)"
       ],
       "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "bayes-an-essay-towards-solving-a-problem-in-the-doctrine-of-1763": {
+   "raw_candidates": [
+    {
+     "name": "De Moivre, The Doctrine of Chances (1738)",
+     "year": 1738,
+     "domain": "probability theory",
+     "lens": "L1",
+     "type": "theory",
+     "definition": "De Moivre's Doctrine of Chances (1718; 2nd ed. 1738): the direct theory of chance brought to maturity - the probability of x successes in n trials at chance p, the multiplication and addition rules systematised, and (1738) the normal approximation to the binomial - the textbook of the doctrine Bayes's essay names in its title.",
+     "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. The direct theory the essay inverts: Bayes's problem is announced as a problem IN the Doctrine of Chances, and its solution is the doctrine's central quantity - the binomial probability of the counts given p - turned around and integrated over p. The essay's every term (chance, trial, the probability of an event happening and failing a given number of times) is the Doctrine's vocabulary, and the historical record places Bayes inside De Moivre's Royal Society tradition, working the same problems. Remove the Doctrine and the essay has neither its problem's statement nor the function it integrates: inverse probability is the direct theory read backwards, and the direct theory in its mature form is this book.",
+     "source_title": "Richard Price's introduction and Bayes's essay itself, Phil. Trans. 53 (1763): the essay's title announces its field - 'An Essay towards solving a Problem in the Doctrine of Chances' - and its problem in Bayes's statement: 'Given the number of times in which an unknown event has happened and failed: Required the chance that the probability of its happening in a single trial lies somewhere between any two degrees of probability that can be named'; the machinery is the binomial probability of the observed counts as a function of the unknown chance, integrated between the named degrees - the direct theory of Bernoulli and De Moivre read in the inverse direction",
+     "source_url": "https://royalsocietypublishing.org/doi/10.1098/rstl.1763.0053",
+     "link_existing_id": "de-moivre-the-doctrine-of-chances-1738-1738"
+    },
+    {
+     "name": "Bernoulli, Ars Conjectandi (1713)",
+     "year": 1713,
+     "domain": "probability theory",
+     "lens": "L3",
+     "type": "theory",
+     "definition": "Bernoulli's Ars Conjectandi (1713): the founding treatise of probability - the combinatorial calculus of chances and the law of large numbers, the theorem that observed frequencies converge to the underlying chance, which first made the frequency-to-chance relation a mathematical question.",
+     "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. The tradition's founder, at one remove: Bernoulli's theorem states the forward relation (frequencies approach the chance) whose inversion is Bayes's problem, and the binomial machinery is Bernoulli's invention - but the essay's working text is the Doctrine tradition in its De Moivre form, through which Bernoulli reaches 1763. Priced on its merits facing the essay: the founder's relation is the problem's deep frame, mediated by the book priced direct beside it.",
+     "source_title": "The historical record (Stigler's History of Statistics; Bellhouse's work on Bayes and De Moivre): Bayes worked inside the Bernoulli-De Moivre doctrine-of-chances tradition - De Moivre's Doctrine of Chances (1718; 2nd ed. 1738; 3rd ed. 1756) was the tradition's textbook, containing the direct binomial theory and the normal approximation to it; Bayes and De Moivre moved in the same Royal Society world, and the essay's posthumous publication (communicated by Price, 1763) presents the solution as the doctrine's own problem inverted",
+     "source_url": "https://press.princeton.edu/books/paperback/9780691098434/the-history-of-statistics",
+     "link_existing_id": "bernoulli-ars-conjectandi-1713-1713"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "de-moivre-the-doctrine-of-chances-1738-1738",
+      "candidate": {
+       "name": "De Moivre, The Doctrine of Chances (1738)",
+       "year": 1738,
+       "domain": "probability theory",
+       "lens": "L1",
+       "type": "theory",
+       "definition": "De Moivre's Doctrine of Chances (1718; 2nd ed. 1738): the direct theory of chance brought to maturity - the probability of x successes in n trials at chance p, the multiplication and addition rules systematised, and (1738) the normal approximation to the binomial - the textbook of the doctrine Bayes's essay names in its title.",
+       "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. The direct theory the essay inverts: Bayes's problem is announced as a problem IN the Doctrine of Chances, and its solution is the doctrine's central quantity - the binomial probability of the counts given p - turned around and integrated over p. The essay's every term (chance, trial, the probability of an event happening and failing a given number of times) is the Doctrine's vocabulary, and the historical record places Bayes inside De Moivre's Royal Society tradition, working the same problems. Remove the Doctrine and the essay has neither its problem's statement nor the function it integrates: inverse probability is the direct theory read backwards, and the direct theory in its mature form is this book.",
+       "source_title": "Richard Price's introduction and Bayes's essay itself, Phil. Trans. 53 (1763): the essay's title announces its field - 'An Essay towards solving a Problem in the Doctrine of Chances' - and its problem in Bayes's statement: 'Given the number of times in which an unknown event has happened and failed: Required the chance that the probability of its happening in a single trial lies somewhere between any two degrees of probability that can be named'; the machinery is the binomial probability of the observed counts as a function of the unknown chance, integrated between the named degrees - the direct theory of Bernoulli and De Moivre read in the inverse direction",
+       "source_url": "https://royalsocietypublishing.org/doi/10.1098/rstl.1763.0053",
+       "link_existing_id": "de-moivre-the-doctrine-of-chances-1738-1738"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "De Moivre, The Doctrine of Chances (1738)"
+      ],
+      "matched_node_id": "de-moivre-the-doctrine-of-chances-1738-1738",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "bernoulli-ars-conjectandi-1713-1713",
+      "candidate": {
+       "name": "Bernoulli, Ars Conjectandi (1713)",
+       "year": 1713,
+       "domain": "probability theory",
+       "lens": "L3",
+       "type": "theory",
+       "definition": "Bernoulli's Ars Conjectandi (1713): the founding treatise of probability - the combinatorial calculus of chances and the law of large numbers, the theorem that observed frequencies converge to the underlying chance, which first made the frequency-to-chance relation a mathematical question.",
+       "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. The tradition's founder, at one remove: Bernoulli's theorem states the forward relation (frequencies approach the chance) whose inversion is Bayes's problem, and the binomial machinery is Bernoulli's invention - but the essay's working text is the Doctrine tradition in its De Moivre form, through which Bernoulli reaches 1763. Priced on its merits facing the essay: the founder's relation is the problem's deep frame, mediated by the book priced direct beside it.",
+       "source_title": "The historical record (Stigler's History of Statistics; Bellhouse's work on Bayes and De Moivre): Bayes worked inside the Bernoulli-De Moivre doctrine-of-chances tradition - De Moivre's Doctrine of Chances (1718; 2nd ed. 1738; 3rd ed. 1756) was the tradition's textbook, containing the direct binomial theory and the normal approximation to it; Bayes and De Moivre moved in the same Royal Society world, and the essay's posthumous publication (communicated by Price, 1763) presents the solution as the doctrine's own problem inverted",
+       "source_url": "https://press.princeton.edu/books/paperback/9780691098434/the-history-of-statistics",
+       "link_existing_id": "bernoulli-ars-conjectandi-1713-1713"
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "Bernoulli, Ars Conjectandi (1713)"
+      ],
+      "matched_node_id": "bernoulli-ars-conjectandi-1713-1713",
       "pending_judge": false
      }
     ],
