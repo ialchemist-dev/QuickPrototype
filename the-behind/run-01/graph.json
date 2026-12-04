@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T08:07:31+00:00",
-  "expansions_done": 442,
-  "raw_candidates_seen": 11838,
+  "updated_at": "2026-12-04T08:09:31+00:00",
+  "expansions_done": 443,
+  "raw_candidates_seen": 11840,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -50701,6 +50701,12 @@
     "name": "EACC, the East Asian Character Code (ANSI Z39.64, 1989)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T08:07:18+00:00"
+   },
+   {
+    "parent_id": "gb-2312-80-1980-1980",
+    "name": "ISO 2022 (1973)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T08:09:31+00:00"
    }
   ]
  },
@@ -64933,6 +64939,10 @@
     {
      "title": "ISO/IEC JTC1/SC2/WG2/IRG N377R, Annex S: Procedure for the unification and arrangement of CJK Ideographs ('The graphic character collection CJK UNIFIED IDEOGRAPHS in this Edition of ISO/IEC 10646-1 contains 20,902 ideographs... The source code standards are shown in five groups: G-source (GB2312-80, GB12345-90, GB7589-87, GB7590-87, GB8565-88, GB16500-95), T-source (CNS 11643), J-source (JIS X 0208-1990, JIS X 0212-1990), K-source (KS C 5601-1989, KS C 5657-1991), V-source'; the arrangement by Kangxi Dictionary order of priority)",
      "url": "https://appsrv.cse.cuhk.edu.hk/~irg/irg/N377R"
+    },
+    {
+     "title": "Legacy Character Models and an Introduction to Unicode, LMU lecture notes ('JIS X 0208, first multi-byte character set for Japanese... Organized as 94 rows with 94 cells each, total of 8,836 code points, compatibility with ASCII. Korean and Chinese design own JIS X 0208-like character sets - China: GB 2312 (mainland), CNS 11643 & Big5 (Taiwan); Korea: KS C 5601 (official)')",
+     "url": "http://cip.ifi.lmu.de/~bolzer/unicode_intro/slides/all.htm"
     }
    ],
    "verification": {
@@ -69237,7 +69247,7 @@
    "prior_state": "Before 1980, digital Chinese began from scratch at every vendor.",
    "status": "verified",
    "depth": 8,
-   "expanded": false,
+   "expanded": true,
    "priority": 5.0,
    "sources": [
     {
@@ -148355,6 +148365,103 @@
     "counterfactual": "Remove the JIS line and the URO loses its Japanese substance and its hardest problem: Annex S lists JIS X 0208-1990 - this standard's direct continuation, same set grown by revision - as the J-source, the merger record includes 'all hanzi/kanji/hanja from... JIS X0208-1990 and JIS X0212-1990', and the source-separation rule's conservative character (refusing to unify what any source distinguishes) is driven substantially by Japanese distinctions that had to survive round-tripping. A source standard whose distinctions the merge is rule-bound to preserve is a direct parent of the merge; the 1978 node is that standard's graph identity, its 1990 edition being a revision of it, not a new work.",
     "mediator": null,
     "evidence": "Annex S (J-source: JIS X 0208-1990); the merger record (the source list and the separation rule)."
+   }
+  },
+  {
+   "predecessor_id": "jis-c-6226-1978-1978",
+   "successor_id": "gb-2312-80-1980-1980",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "It made the two-byte national ideograph set exist as a design - the design GB 2312 instantiates for Chinese; before 1978 the form itself was unproven as a standard.",
+     "source": "Legacy Character Models and an Introduction to Unicode (LMU lecture notes)",
+     "falsification": "This pass dies if GB 2312's grid is shown to derive from an independent Chinese design (e.g. a domestic 1970s project with a different geometry)."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked national character standardisation across East Asia - GB, CNS and KS all follow within five years, in its shape.",
+     "source": "Legacy Character Models and an Introduction to Unicode (LMU lecture notes)",
+     "falsification": "This pass dies if the follower sets are shown to share the shape by coincidence or by ISO imposition rather than by the JIS precedent."
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary on this record: GB's interoperability with the region's practice - a stated design goal of the era's sets - required the common geometry, and the record names the model.",
+     "source": "Legacy Character Models and an Introduction to Unicode (LMU lecture notes); GB 2312, Wikipedia",
+     "falsification": "This pass dies if GB's designers are shown to have worked from the ISO framework alone, without the JIS example."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "The shared geometry cut the cost of multi-country equipment and fonts across the region.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "partial",
+     "evidence": "The kuten/quwei row-cell notation is the era's CJK register.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "94x94 grid, two-byte points, repertoire in levels: the model-form is JIS's, item for item, with the repertoire swapped - the definition of a design transplant.",
+     "source": "GB 2312, Wikipedia",
+     "falsification": "This pass dies if the structural correspondence is shown to be superficial (different grid logic under similar numbers)."
+    },
+    "Q7": {
+     "verdict": "fail",
+     "evidence": "No interface.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "The JIS set's reach was all of East Asian computing, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "A published grid made repertoire coverage checkable - the property the later unification audits.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced vendor ideograph tables as the region's default.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The encoding line runs JIS C 6226 through GB 2312 (and in parallel through its own revisions) to the URO and 10646 - this parent is the line's Chinese branch, and this edge is its root link. The same JIS node was priced a direct survivor into the URO at exp-442; the two edges are consistent, one into each of its children.",
+     "source": "The graph's structure (URO 1992 as a joint child of both).",
+     "falsification": "This pass dies if the line is re-rooted."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "The 94x94 design never left CJK computing (it persists inside EUC and the unification sources).",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 5.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T08:09:31+00:00",
+   "leap": {
+    "prior_state": "Before 1980, digital Chinese began from scratch at every vendor.",
+    "jump": "GB 2312-80 (1980) standardised 6,763 hanzi (with symbols and kana/Greek/Cyrillic auxiliaries) on the 94x94 grid - the foundational Chinese character code, and the head of the G-source group in every later unification list.",
+    "date": 1980
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove JIS C 6226 and GB 2312's design loses its documented model: the teaching record states the descent in terms - JIS's set was the first multi-byte standard, organised as 94 rows by 94 cells, and 'Korean and Chinese design own JIS X 0208-like character sets: China: GB 2312' - and GB's own record confirms the shared structure ('arranged in a 94x94 grid... this structure is the same as used by other East Asian sets', quwei answering to kuten). What GB contributes is the repertoire (the simplified hanzi selection and its two levels); the coded form it arrives in is JIS's invention, adopted deliberately for regional interoperability. A transplanted design descends directly from its model.",
+    "mediator": null,
+    "evidence": "LMU lecture notes (the JIS-first, GB-as-JIS-like statement in terms); GB 2312 record (the shared 94x94 quwei structure)."
    }
   }
  ],
@@ -560763,6 +560870,92 @@
        "EACC, the East Asian Character Code (ANSI Z39.64, 1989)"
       ],
       "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "gb-2312-80-1980-1980": {
+   "raw_candidates": [
+    {
+     "name": "JIS C 6226 (1978)",
+     "year": 1978,
+     "domain": "character encoding",
+     "lens": "L1",
+     "type": "artifact",
+     "definition": "JIS C 6226 (1978): Japan's kanji coded character set - the first multi-byte national character set, organising 6,355 kanji on the 94-row by 94-cell grid with two-byte code points, ASCII-compatible in its structure.",
+     "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. The parent's structural model: the lecture record states the filiation in terms - JIS X 0208 (this standard's continuation) was 'first', and 'Korean and Chinese design own JIS X 0208-like character sets: China: GB 2312'. GB 2312's 94x94 quwei grid, two-byte points, and level organisation are the JIS design transplanted to the simplified-Chinese repertoire two years later. Remove the JIS set and GB 2312's form - the thing that made it interoperable with the region's practice - has no source.",
+     "source_title": "Legacy Character Models and an Introduction to Unicode, LMU lecture notes ('JIS X 0208, first multi-byte character set for Japanese... Organized as 94 rows with 94 cells each, total of 8,836 code points, compatibility with ASCII. Korean and Chinese design own JIS X 0208-like character sets - China: GB 2312 (mainland), CNS 11643 & Big5 (Taiwan); Korea: KS C 5601 (official)')",
+     "source_url": "http://cip.ifi.lmu.de/~bolzer/unicode_intro/slides/all.htm",
+     "link_existing_id": "jis-c-6226-1978-1978"
+    },
+    {
+     "name": "ISO 2022 (1973)",
+     "year": 1973,
+     "domain": "character encoding",
+     "lens": "L2",
+     "type": "method",
+     "definition": "ISO 2022 (1973): the code extension framework - escape sequences and graphic character set designation (G0-G3, locking and single shifts) by which 7-bit and 8-bit codes invoke registered sets, with the 94x94 two-byte grid as its multibyte geometry; GB 2312 is registered under it as ISO-IR-58.",
+     "causal_claim": "LINK candidate (live node). Filed as the framework the parent registers into: GB 2312 is classified 'ISO-2022-compatible', its grid is ISO 2022's grid, and its ISO-2022-CN form invokes the set by the framework's escapes. The evaluator prices whether the registration framework is a direct parent of a set that also lives independently (its EUC-CN form owes 2022 nothing operationally), or the set's diplomatic context.",
+     "source_title": "GB 2312, Wikipedia ('Characters in GB/T 2312 are arranged in a 94x94 grid (as in ISO 2022), and the two-byte code point of each character is expressed in the quwei form, which specifies a row and the position of the character within the row (This structure is the same as used by other East Asian sets)'; classification: ISO-2022-compatible DBCS; registry alias iso-ir-58; 'Preceded by: Chinese telegraph code'; 6,763 Chinese characters on two levels, the first arranged by reading, the second by radical then strokes)",
+     "source_url": "https://en.wikipedia.org/wiki/GB_2312",
+     "link_existing_id": "iso-2022-1973-1973"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "jis-c-6226-1978-1978",
+      "candidate": {
+       "name": "JIS C 6226 (1978)",
+       "year": 1978,
+       "domain": "character encoding",
+       "lens": "L1",
+       "type": "artifact",
+       "definition": "JIS C 6226 (1978): Japan's kanji coded character set - the first multi-byte national character set, organising 6,355 kanji on the 94-row by 94-cell grid with two-byte code points, ASCII-compatible in its structure.",
+       "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. The parent's structural model: the lecture record states the filiation in terms - JIS X 0208 (this standard's continuation) was 'first', and 'Korean and Chinese design own JIS X 0208-like character sets: China: GB 2312'. GB 2312's 94x94 quwei grid, two-byte points, and level organisation are the JIS design transplanted to the simplified-Chinese repertoire two years later. Remove the JIS set and GB 2312's form - the thing that made it interoperable with the region's practice - has no source.",
+       "source_title": "Legacy Character Models and an Introduction to Unicode, LMU lecture notes ('JIS X 0208, first multi-byte character set for Japanese... Organized as 94 rows with 94 cells each, total of 8,836 code points, compatibility with ASCII. Korean and Chinese design own JIS X 0208-like character sets - China: GB 2312 (mainland), CNS 11643 & Big5 (Taiwan); Korea: KS C 5601 (official)')",
+       "source_url": "http://cip.ifi.lmu.de/~bolzer/unicode_intro/slides/all.htm",
+       "link_existing_id": "jis-c-6226-1978-1978"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "JIS C 6226 (1978)"
+      ],
+      "matched_node_id": "jis-c-6226-1978-1978",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "iso-2022-1973-1973",
+      "candidate": {
+       "name": "ISO 2022 (1973)",
+       "year": 1973,
+       "domain": "character encoding",
+       "lens": "L2",
+       "type": "method",
+       "definition": "ISO 2022 (1973): the code extension framework - escape sequences and graphic character set designation (G0-G3, locking and single shifts) by which 7-bit and 8-bit codes invoke registered sets, with the 94x94 two-byte grid as its multibyte geometry; GB 2312 is registered under it as ISO-IR-58.",
+       "causal_claim": "LINK candidate (live node). Filed as the framework the parent registers into: GB 2312 is classified 'ISO-2022-compatible', its grid is ISO 2022's grid, and its ISO-2022-CN form invokes the set by the framework's escapes. The evaluator prices whether the registration framework is a direct parent of a set that also lives independently (its EUC-CN form owes 2022 nothing operationally), or the set's diplomatic context.",
+       "source_title": "GB 2312, Wikipedia ('Characters in GB/T 2312 are arranged in a 94x94 grid (as in ISO 2022), and the two-byte code point of each character is expressed in the quwei form, which specifies a row and the position of the character within the row (This structure is the same as used by other East Asian sets)'; classification: ISO-2022-compatible DBCS; registry alias iso-ir-58; 'Preceded by: Chinese telegraph code'; 6,763 Chinese characters on two levels, the first arranged by reading, the second by radical then strokes)",
+       "source_url": "https://en.wikipedia.org/wiki/GB_2312",
+       "link_existing_id": "iso-2022-1973-1973"
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "ISO 2022 (1973)"
+      ],
+      "matched_node_id": "iso-2022-1973-1973",
       "pending_judge": false
      }
     ],
