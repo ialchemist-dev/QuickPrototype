@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T06:34:18+00:00",
-  "expansions_done": 407,
-  "raw_candidates_seen": 11726,
+  "updated_at": "2026-12-04T06:37:41+00:00",
+  "expansions_done": 408,
+  "raw_candidates_seen": 11731,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -50342,6 +50342,31 @@
     "name": "The Royal Society's experimental programme under Newton (1703)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T06:34:18+00:00"
+   },
+   {
+    "parent_id": "guericke-s-sulphur-ball-electrostatic-generator-1663-1663",
+    "name": "Gilbert's classification of electrics (1600)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T06:37:24+00:00"
+   },
+   {
+    "parent_id": "guericke-s-sulphur-ball-electrostatic-generator-1663-1663",
+    "name": "Guericke's air pump (1650)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T06:37:24+00:00"
+   },
+   {
+    "parent_id": "guericke-s-sulphur-ball-electrostatic-generator-1663-1663",
+    "name": "Kepler's celestial physics (1609)",
+    "reason": "mediated_via: Gilbert's terrella (1600)",
+    "at": "2026-12-04T06:37:24+00:00",
+    "mediated_via": "Gilbert's terrella (1600)"
+   },
+   {
+    "parent_id": "guericke-s-sulphur-ball-electrostatic-generator-1663-1663",
+    "name": "Cabeo's description of electrical repulsion (1629)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T06:37:24+00:00"
    }
   ]
  },
@@ -67462,7 +67487,7 @@
    "prior_state": "Before 1663, electrical phenomena were hand-rubbed curiosities recorded since antiquity, with no apparatus.",
    "status": "provisional",
    "depth": 29,
-   "expanded": false,
+   "expanded": true,
    "priority": 5.5,
    "sources": [
     {
@@ -67945,6 +67970,35 @@
    },
    "merged_into": null,
    "created_at": "2026-12-04T06:30:59+00:00"
+  },
+  "gilbert-s-terrella-1600-1600": {
+   "id": "gilbert-s-terrella-1600-1600",
+   "name": "Gilbert's terrella (1600)",
+   "aliases": [],
+   "year": 1600,
+   "domain": "magnetism",
+   "type": "device",
+   "definition": "Gilbert's terrella (1600): a sphere of lodestone - a 'little earth' - turned and probed with needles to display the earth's magnetic powers in miniature, the model-experiment at the centre of De Magnete.",
+   "bottleneck": "Before Gilbert's terrella, the earth's powers could not be experimented on, because the planet itself is not a bench object and no one had thought to model a world in a sphere of its own stuff.",
+   "leap": "Gilbert (1600) made the terrella: a sphere of lodestone, a 'little earth', turned and probed with needles to display the earth's magnetic powers in miniature - the model-experiment at the centre of De Magnete.",
+   "prior_state": "Before 1600, the earth's magnetism was a property of compasses and travellers' tales; no model of the planet existed to be experimented with.",
+   "status": "provisional",
+   "depth": 30,
+   "expanded": false,
+   "priority": 5.5,
+   "sources": [
+    {
+     "title": "National MagLab, Magnet Academy - Sulfur Globe, 1660 ('Like William Gilbert's terrella, von Guericke considered his sulfur globe a model of the Earth. Instead of being magnetic, however, von Guericke's globe was electric'; the globe cast in a glass mould, broken open, perforated for an iron rod; described in Experimenta Nova, 1672, 'the same work in which von Guericke discusses his more famous device, the vacuum pump')",
+     "url": "https://nationalmaglab.org/magnet-academy/history-of-electricity-magnetism/museum/sulfur-globe-1660/"
+    }
+   ],
+   "verification": {
+    "outcome": "provisional",
+    "notes": "",
+    "at": "2026-12-04T06:37:41+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-04T06:37:24+00:00"
   }
  },
  "edges": [
@@ -142392,6 +142446,103 @@
     "counterfactual": "Remove Hauksbee's tube demonstrations and the insulation finding has no setting: it was drawn from the horizontal-line trials, and the trials are the tube's trials - Gray's 1729 instrument was 'a flint glass tube similar to the one used by Hauksbee' (EBSCO), taken up because he had heard of Hauksbee's demonstrations, and the support contrast (twine loops drain the virtue to the beam; silk carries it 253 metres) can only appear inside an experiment that sends the tube's virtue over distance. At exp-399 the same complex carried the tube into Gray's conduction on exactly this reasoning; the insulation finding is the same trials' second discovery, and the pricing is uniform. The substitutability objection (any charge source would do) is answered as there: the path taken is the tube's, and the gate prices paths taken.",
     "mediator": null,
     "evidence": "EBSCO, Gray research starter (the 1706 demonstrations as Gray's prompt; the similar tube); Camenzind, Much Ado About Almost Nothing ch. 1 (the trials' narrative)."
+   }
+  },
+  {
+   "predecessor_id": "gilbert-s-terrella-1600-1600",
+   "successor_id": "guericke-s-sulphur-ball-electrostatic-generator-1663-1663",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "It made the parent's conception possible: a planet's powers exhibited on a small turned sphere of the planet's own stuff - before the terrella, no one modelled a world to experiment on it, and Guericke's globe is that thought with electricity in magnetism's place.",
+     "source": "National MagLab, Magnet Academy; Dictionary of Scientific Biography, Guericke",
+     "falsification": "This pass dies if the globe's earth-model conception is shown to derive from a non-Gilbertian source."
+    },
+    "Q2": {
+     "verdict": "partial",
+     "evidence": "The terrella opened model-experiment as a space in physics generally; for this parent it is the template.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary on this record: two independent sources state the descent in terms, Guericke's treatise argues inside Gilbert's programme, and no rival template for a model earth exists in the period.",
+     "source": "National MagLab; Dictionary of Scientific Biography",
+     "falsification": "This pass dies if Guericke's globe is re-documented as an independent conception."
+    },
+    "Q4": {
+     "verdict": "fail",
+     "evidence": "No cost collapse of its own.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "partial",
+     "evidence": "The terrella's needles were a register of the model's powers - the globe inherits the display logic.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "It supplied the explanatory programme the generator embodies: the virtutes mundanae, a body's powers radiating through space, exhibited by a model - Guericke's globe is that programme's second instance and its author's stated motive.",
+     "source": "Dictionary of Scientific Biography, Guericke (the virtutes and the modification, in terms)",
+     "falsification": "This pass dies if the virtutes framing is shown to be a later historian's gloss on the Experimenta Nova."
+    },
+    "Q7": {
+     "verdict": "pass",
+     "evidence": "Sphere-on-a-mount, turned against a probe or a hand, is the interface: the terrella's form is the generator's form, and through it the whole globe-machine line's.",
+     "source": "National MagLab (the globe's construction: cast, perforated, mounted on an iron rod)",
+     "falsification": "This pass dies if the mounted-sphere form is shown to originate elsewhere."
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "The model-earth reached navigation and geomagnetism in Gilbert's own line, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "A turnable model makes its powers re-exhibitable at will - the loop the generator inherits.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "The terrella displaced textual authority as the way to argue about the earth's powers.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The root artefact of the machine line this graph traces: terrella to sulphur globe to Hauksbee's machine to the whole generator tradition.",
+     "source": "National MagLab; the graph's structure",
+     "falsification": "This pass dies if the generator line is re-rooted."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "Model-experiment, once made, never left physics.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 5.5,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T06:37:24+00:00",
+   "leap": {
+    "prior_state": "Before 1663, electrical phenomena were hand-rubbed curiosities recorded since antiquity, with no apparatus - electricity could not be generated by any device, because the amber effect existed only as hand-rubbing of small pieces.",
+    "jump": "Guericke (c. 1663) mounted a sulphur sphere on a shaft, turned it against the hand, and produced attractions, repulsions, sounds and a carried-along feather - the first electrostatic generator, and the machine form every successor modified.",
+    "date": 1663
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove Gilbert's terrella and the sulphur globe loses both its form and its reason: the record states the descent twice over - 'Like William Gilbert's terrella, von Guericke considered his sulfur globe a model of the Earth. Instead of being magnetic, however, von Guericke's globe was electric' (MagLab), and the DSB gives the design step, Guericke 'sought to modify Gilbert's magnetism experiments by making use of materials mimicking the actual composition of the earth', casting his mineral-and-sulphur sphere to show the virtutes mundanae. A sphere of earth-stuff, mounted, turned, exhibiting a planet's powers: every element of the generator's conception is the terrella's, with the power swapped. Without the template there is no model earth to electrify, and the first generator is not built - certainly not by this maker, whose book argues with Gilbert throughout.",
+    "mediator": null,
+    "evidence": "National MagLab, Magnet Academy (the terrella parallel in terms); Dictionary of Scientific Biography, Guericke (the modification of Gilbert's experiments, in terms)."
    }
   }
  ],
@@ -550519,6 +550670,187 @@
       "reason": "dated on/after parent year 1729"
      }
     ],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "guericke-s-sulphur-ball-electrostatic-generator-1663-1663": {
+   "raw_candidates": [
+    {
+     "name": "Gilbert's terrella (1600)",
+     "year": 1600,
+     "domain": "magnetism",
+     "lens": "L2",
+     "type": "device",
+     "definition": "Gilbert's terrella (1600): a sphere of lodestone - a 'little earth' - turned and probed with needles to display the earth's magnetic powers in miniature, the model-experiment at the centre of De Magnete.",
+     "causal_claim": "The parent's form and programme, on the record: 'Like William Gilbert's terrella, von Guericke considered his sulfur globe a model of the Earth. Instead of being magnetic, however, von Guericke's globe was electric' (MagLab); and the DSB states the design step - Guericke 'sought to modify Gilbert's magnetism experiments by making use of materials mimicking the actual composition of the earth', casting his mineral-and-sulphur sphere to show the virtutes mundanae. A sphere of earth-stuff, mounted and turned to exhibit a planet's powers: the terrella is the generator's template, with the power changed from magnetic to electric.",
+     "source_title": "National MagLab, Magnet Academy - Sulfur Globe, 1660 ('Like William Gilbert's terrella, von Guericke considered his sulfur globe a model of the Earth. Instead of being magnetic, however, von Guericke's globe was electric'; the globe cast in a glass mould, broken open, perforated for an iron rod; described in Experimenta Nova, 1672, 'the same work in which von Guericke discusses his more famous device, the vacuum pump')",
+     "source_url": "https://nationalmaglab.org/magnet-academy/history-of-electricity-magnetism/museum/sulfur-globe-1660/"
+    },
+    {
+     "name": "Gilbert's classification of electrics (1600)",
+     "year": 1600,
+     "domain": "electricity",
+     "lens": "L6",
+     "type": "discovery",
+     "definition": "Gilbert's classification of electrics (1600): De Magnete's division of bodies into electrics (amber, jet, glass, sulphur, resins and gems, which attract when rubbed) and non-electrics - the taxonomy that organised electrical thought for a hundred and thirty years, and that Gray's result dissolved.",
+     "causal_claim": "Filed as the material line: sulphur stands in Gilbert's electrics list, and the globe is rubbed precisely because its stuff is an electric - one modern account calls sulphur 'one of the more plentiful electrics of his time' in explaining the choice. The routing question is stated: the DSB ties the sphere's composition to mimicking the earth (minerals with a large proportion of sulphur), so the material choice is overdetermined - earth-model first, electric second. For the gate. (This candidate was priced at exp-407 as the background Gray's finding dissolved; the relation here is different and is priced on its own record.)",
+     "source_title": "Dictionary of Scientific Biography, Guericke (his celestial physics 'turned to the earlier work of Gilbert and Kepler'; Kircher had refuted their magnetic hypotheses; 'joining the argument, Guericke sought to modify Gilbert's magnetism experiments by making use of materials mimicking the actual composition of the earth - to this end Guericke cast a sphere composed of a variety of minerals with a large proportion of sulfur... and showed that it possessed the virtutes mundanae')",
+     "source_url": "https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/guericke-gericke-otto-von"
+    },
+    {
+     "name": "Guericke's air pump (1650)",
+     "year": 1650,
+     "domain": "pneumatics",
+     "lens": "L9",
+     "type": "device",
+     "definition": "Guericke's air pump (c. 1650): the first vacuum pump - the machine of the Magdeburg hemispheres, whose demonstrations of air pressure and the vacuum made Guericke's European reputation and fill the book (Experimenta Nova, 1672) in which the sulphur globe is also described.",
+     "causal_claim": "Filed as the maker's own prior machine work: the globe's shaft, frame and bearings are the mechanical practice of the pump years, and both machines live in the same treatise. The routing question is stated: the globe's documented motive is cosmological (the virtutes mundanae, via Gilbert), not pneumatic - no source obtained derives the generator from the pump. For the gate.",
+     "source_title": "National MagLab, Magnet Academy - Sulfur Globe, 1660 ('Like William Gilbert's terrella, von Guericke considered his sulfur globe a model of the Earth. Instead of being magnetic, however, von Guericke's globe was electric'; the globe cast in a glass mould, broken open, perforated for an iron rod; described in Experimenta Nova, 1672, 'the same work in which von Guericke discusses his more famous device, the vacuum pump')",
+     "source_url": "https://nationalmaglab.org/magnet-academy/history-of-electricity-magnetism/museum/sulfur-globe-1660/"
+    },
+    {
+     "name": "Kepler's celestial physics (1609)",
+     "year": 1609,
+     "domain": "astronomy",
+     "lens": "L19",
+     "type": "theory",
+     "definition": "Kepler's celestial physics (1609): the Astronomia Nova's programme of a physics of the heavens - planets moved and held by forces radiating from the sun and their own bodies, action across empty space given physical form.",
+     "causal_claim": "Filed as the cosmological co-source, with its routing stated: the DSB names Gilbert AND Kepler as the earlier work Guericke turned to for bodies interacting across empty space - but the globe itself, the artefact this parent is, takes Gilbert's form (a model earth on a mount). The evaluator prices whether Kepler reaches the generator directly or through the Gilbertian programme Guericke was modifying.",
+     "source_title": "Dictionary of Scientific Biography, Guericke (his celestial physics 'turned to the earlier work of Gilbert and Kepler'; Kircher had refuted their magnetic hypotheses; 'joining the argument, Guericke sought to modify Gilbert's magnetism experiments by making use of materials mimicking the actual composition of the earth - to this end Guericke cast a sphere composed of a variety of minerals with a large proportion of sulfur... and showed that it possessed the virtutes mundanae')",
+     "source_url": "https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/guericke-gericke-otto-von"
+    },
+    {
+     "name": "Cabeo's description of electrical repulsion (1629)",
+     "year": 1629,
+     "domain": "electricity",
+     "lens": "L17",
+     "type": "discovery",
+     "definition": "Cabeo's description of electrical repulsion (1629): Niccolo Cabeo's Philosophia Magnetica described an electrified body repelling light bodies after contact - the first published notice of electrical repulsion, thirty years before Guericke's globe made it a phenomenon to experiment with.",
+     "causal_claim": "Filed as the anticipation, with its routing stated: the engineering history notes that the conduction and repulsion Guericke described 'had been described earlier by Cabeo in 1629', and that Gilbert had denied repulsion's existence. No document obtained shows Guericke reading Cabeo; Guericke's repulsion (attracted, contact, then repelled; the feather floating) is presented in his book as his globe's own behaviour. For the gate.",
+     "source_title": "History of Electrical Engineering - Otto von Guericke ('in this machine are also described electrical conduction and electric repulsion, which had been described earlier by Cabeo in 1629. Gilbert had not only failed to notice repulsion, he denied its existence; Guericke recognized the significance of repulsion and experimented with it'; the globe lifted from its supports and carried about the room; the feather repelled and floating)",
+     "source_url": "https://www.scribd.com/document/325728048/History-of-Electrical-Engineering-Otto-Von-Guericke"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "gilbert-s-terrella-1600-1600",
+      "candidate": {
+       "name": "Gilbert's terrella (1600)",
+       "year": 1600,
+       "domain": "magnetism",
+       "lens": "L2",
+       "type": "device",
+       "definition": "Gilbert's terrella (1600): a sphere of lodestone - a 'little earth' - turned and probed with needles to display the earth's magnetic powers in miniature, the model-experiment at the centre of De Magnete.",
+       "causal_claim": "The parent's form and programme, on the record: 'Like William Gilbert's terrella, von Guericke considered his sulfur globe a model of the Earth. Instead of being magnetic, however, von Guericke's globe was electric' (MagLab); and the DSB states the design step - Guericke 'sought to modify Gilbert's magnetism experiments by making use of materials mimicking the actual composition of the earth', casting his mineral-and-sulphur sphere to show the virtutes mundanae. A sphere of earth-stuff, mounted and turned to exhibit a planet's powers: the terrella is the generator's template, with the power changed from magnetic to electric.",
+       "source_title": "National MagLab, Magnet Academy - Sulfur Globe, 1660 ('Like William Gilbert's terrella, von Guericke considered his sulfur globe a model of the Earth. Instead of being magnetic, however, von Guericke's globe was electric'; the globe cast in a glass mould, broken open, perforated for an iron rod; described in Experimenta Nova, 1672, 'the same work in which von Guericke discusses his more famous device, the vacuum pump')",
+       "source_url": "https://nationalmaglab.org/magnet-academy/history-of-electricity-magnetism/museum/sulfur-globe-1660/"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Gilbert's terrella (1600)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "gilbert-s-classification-of-electrics-1600-1600",
+      "candidate": {
+       "name": "Gilbert's classification of electrics (1600)",
+       "year": 1600,
+       "domain": "electricity",
+       "lens": "L6",
+       "type": "discovery",
+       "definition": "Gilbert's classification of electrics (1600): De Magnete's division of bodies into electrics (amber, jet, glass, sulphur, resins and gems, which attract when rubbed) and non-electrics - the taxonomy that organised electrical thought for a hundred and thirty years, and that Gray's result dissolved.",
+       "causal_claim": "Filed as the material line: sulphur stands in Gilbert's electrics list, and the globe is rubbed precisely because its stuff is an electric - one modern account calls sulphur 'one of the more plentiful electrics of his time' in explaining the choice. The routing question is stated: the DSB ties the sphere's composition to mimicking the earth (minerals with a large proportion of sulphur), so the material choice is overdetermined - earth-model first, electric second. For the gate. (This candidate was priced at exp-407 as the background Gray's finding dissolved; the relation here is different and is priced on its own record.)",
+       "source_title": "Dictionary of Scientific Biography, Guericke (his celestial physics 'turned to the earlier work of Gilbert and Kepler'; Kircher had refuted their magnetic hypotheses; 'joining the argument, Guericke sought to modify Gilbert's magnetism experiments by making use of materials mimicking the actual composition of the earth - to this end Guericke cast a sphere composed of a variety of minerals with a large proportion of sulfur... and showed that it possessed the virtutes mundanae')",
+       "source_url": "https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/guericke-gericke-otto-von"
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "Gilbert's classification of electrics (1600)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "guericke-s-air-pump-1650-1650",
+      "candidate": {
+       "name": "Guericke's air pump (1650)",
+       "year": 1650,
+       "domain": "pneumatics",
+       "lens": "L9",
+       "type": "device",
+       "definition": "Guericke's air pump (c. 1650): the first vacuum pump - the machine of the Magdeburg hemispheres, whose demonstrations of air pressure and the vacuum made Guericke's European reputation and fill the book (Experimenta Nova, 1672) in which the sulphur globe is also described.",
+       "causal_claim": "Filed as the maker's own prior machine work: the globe's shaft, frame and bearings are the mechanical practice of the pump years, and both machines live in the same treatise. The routing question is stated: the globe's documented motive is cosmological (the virtutes mundanae, via Gilbert), not pneumatic - no source obtained derives the generator from the pump. For the gate.",
+       "source_title": "National MagLab, Magnet Academy - Sulfur Globe, 1660 ('Like William Gilbert's terrella, von Guericke considered his sulfur globe a model of the Earth. Instead of being magnetic, however, von Guericke's globe was electric'; the globe cast in a glass mould, broken open, perforated for an iron rod; described in Experimenta Nova, 1672, 'the same work in which von Guericke discusses his more famous device, the vacuum pump')",
+       "source_url": "https://nationalmaglab.org/magnet-academy/history-of-electricity-magnetism/museum/sulfur-globe-1660/"
+      },
+      "members": [
+       2
+      ],
+      "member_names": [
+       "Guericke's air pump (1650)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "kepler-s-celestial-physics-1609-1609",
+      "candidate": {
+       "name": "Kepler's celestial physics (1609)",
+       "year": 1609,
+       "domain": "astronomy",
+       "lens": "L19",
+       "type": "theory",
+       "definition": "Kepler's celestial physics (1609): the Astronomia Nova's programme of a physics of the heavens - planets moved and held by forces radiating from the sun and their own bodies, action across empty space given physical form.",
+       "causal_claim": "Filed as the cosmological co-source, with its routing stated: the DSB names Gilbert AND Kepler as the earlier work Guericke turned to for bodies interacting across empty space - but the globe itself, the artefact this parent is, takes Gilbert's form (a model earth on a mount). The evaluator prices whether Kepler reaches the generator directly or through the Gilbertian programme Guericke was modifying.",
+       "source_title": "Dictionary of Scientific Biography, Guericke (his celestial physics 'turned to the earlier work of Gilbert and Kepler'; Kircher had refuted their magnetic hypotheses; 'joining the argument, Guericke sought to modify Gilbert's magnetism experiments by making use of materials mimicking the actual composition of the earth - to this end Guericke cast a sphere composed of a variety of minerals with a large proportion of sulfur... and showed that it possessed the virtutes mundanae')",
+       "source_url": "https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/guericke-gericke-otto-von"
+      },
+      "members": [
+       3
+      ],
+      "member_names": [
+       "Kepler's celestial physics (1609)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "cabeo-s-description-of-electrical-repulsion-1629-1629",
+      "candidate": {
+       "name": "Cabeo's description of electrical repulsion (1629)",
+       "year": 1629,
+       "domain": "electricity",
+       "lens": "L17",
+       "type": "discovery",
+       "definition": "Cabeo's description of electrical repulsion (1629): Niccolo Cabeo's Philosophia Magnetica described an electrified body repelling light bodies after contact - the first published notice of electrical repulsion, thirty years before Guericke's globe made it a phenomenon to experiment with.",
+       "causal_claim": "Filed as the anticipation, with its routing stated: the engineering history notes that the conduction and repulsion Guericke described 'had been described earlier by Cabeo in 1629', and that Gilbert had denied repulsion's existence. No document obtained shows Guericke reading Cabeo; Guericke's repulsion (attracted, contact, then repelled; the feather floating) is presented in his book as his globe's own behaviour. For the gate.",
+       "source_title": "History of Electrical Engineering - Otto von Guericke ('in this machine are also described electrical conduction and electric repulsion, which had been described earlier by Cabeo in 1629. Gilbert had not only failed to notice repulsion, he denied its existence; Guericke recognized the significance of repulsion and experimented with it'; the globe lifted from its supports and carried about the room; the feather repelled and floating)",
+       "source_url": "https://www.scribd.com/document/325728048/History-of-Electrical-Engineering-Otto-Von-Guericke"
+      },
+      "members": [
+       4
+      ],
+      "member_names": [
+       "Cabeo's description of electrical repulsion (1629)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
     "prefiltered": []
    },
    "judge_queue": [],
