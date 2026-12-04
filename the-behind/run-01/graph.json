@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T10:24:19+00:00",
-  "expansions_done": 514,
-  "raw_candidates_seen": 11942,
+  "updated_at": "2026-12-04T10:25:44+00:00",
+  "expansions_done": 515,
+  "raw_candidates_seen": 11943,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -51096,6 +51096,12 @@
     "name": "The Common Crawl web archive (2007)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T10:24:19+00:00"
+   },
+   {
+    "parent_id": "arcade-learning-environment-bellemare-et-al-2013",
+    "name": "The Stella Atari 2600 emulator (1996)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T10:25:44+00:00"
    }
   ]
  },
@@ -54161,7 +54167,7 @@
    "prior_state": "Per-paper game selections and ad-hoc evaluation protocols.",
    "status": "provisional",
    "depth": 4,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.0,
    "sources": [
     {
@@ -570235,6 +570241,55 @@
       ],
       "member_names": [
        "The Common Crawl web archive (2007)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "arcade-learning-environment-bellemare-et-al-2013": {
+   "raw_candidates": [
+    {
+     "name": "The Stella Atari 2600 emulator (1996)",
+     "year": 1996,
+     "domain": "software",
+     "lens": "L8",
+     "type": "instrument",
+     "definition": "Stella (1996- ): the open-source emulator of the Atari 2600 console - faithful, fast and embeddable, the emulation layer the ALE wraps as its world.",
+     "causal_claim": "The emulation substrate, priced on its merits: the ALE's worlds ARE Stella's emulated machines - the paper declares the dependence, and the platform's fidelity is the emulator's fidelity. Against a pass, the substrate pricing (exp-501/511/515, now a settled line): the ALE's contribution - the agent interface, the game set curation, the evaluation methodology - is built ON the emulator, which supplies the worlds but not the benchmark; worlds without protocol are the prior_state's chaos with better graphics. The worlds' engine: partial.",
+     "source_title": "The platform's documented substrate: the ALE is built on Stella, the open-source Atari 2600 emulator (Stephen Anthony's long-running project) - the paper states the dependence directly: the environment wraps Stella's emulation of the 2600 hardware, exposing its screen, RAM and joystick interface to agents; without a faithful, fast, embeddable emulator of a dead console there is no platform, the games' ROMs being unplayable artefacts without it",
+     "source_url": "https://arxiv.org/abs/1207.4708"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "the-stella-atari-2600-emulator-1996-1996",
+      "candidate": {
+       "name": "The Stella Atari 2600 emulator (1996)",
+       "year": 1996,
+       "domain": "software",
+       "lens": "L8",
+       "type": "instrument",
+       "definition": "Stella (1996- ): the open-source emulator of the Atari 2600 console - faithful, fast and embeddable, the emulation layer the ALE wraps as its world.",
+       "causal_claim": "The emulation substrate, priced on its merits: the ALE's worlds ARE Stella's emulated machines - the paper declares the dependence, and the platform's fidelity is the emulator's fidelity. Against a pass, the substrate pricing (exp-501/511/515, now a settled line): the ALE's contribution - the agent interface, the game set curation, the evaluation methodology - is built ON the emulator, which supplies the worlds but not the benchmark; worlds without protocol are the prior_state's chaos with better graphics. The worlds' engine: partial.",
+       "source_title": "The platform's documented substrate: the ALE is built on Stella, the open-source Atari 2600 emulator (Stephen Anthony's long-running project) - the paper states the dependence directly: the environment wraps Stella's emulation of the 2600 hardware, exposing its screen, RAM and joystick interface to agents; without a faithful, fast, embeddable emulator of a dead console there is no platform, the games' ROMs being unplayable artefacts without it",
+       "source_url": "https://arxiv.org/abs/1207.4708"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "The Stella Atari 2600 emulator (1996)"
       ],
       "matched_node_id": null,
       "pending_judge": false
