@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T07:16:44+00:00",
-  "expansions_done": 422,
-  "raw_candidates_seen": 11783,
+  "updated_at": "2026-12-04T07:19:29+00:00",
+  "expansions_done": 423,
+  "raw_candidates_seen": 11785,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -67297,7 +67297,7 @@
    "prior_state": "Before 1756, electrical stimulation of living tissue was a medical parlour practice, not a physiological experiment series.",
    "status": "provisional",
    "depth": 26,
-   "expanded": false,
+   "expanded": true,
    "priority": 5.0,
    "sources": [
     {
@@ -67398,6 +67398,10 @@
     {
      "title": "1911 Encyclopaedia Britannica, Electroscope (the condensing electroscope's procedure: plates separated by a shellac film, lower plate earthed while charging, then insulated and the upper raised - capacity vastly decreased, charge the same, potential raised, leaves diverge; 'Volta added the condenser (Phil. Trans., 1782)')",
      "url": "https://britannica11.org/article/09-0256-fa8858"
+    },
+    {
+     "title": "From substance fermentation to action potential in modern science, Rev. Fac. Med. 2018 ('In 1752, Albrecht von Haller... concluded that only some parts of the body showed sensitivity and that it was a specific property of the nerves, while other parts showed irritability and responded to different stimuli, such as electricity, by contracting; this property is exclusive to the muscles. In 1756, the Italian anatomist Leopoldo Caldani, captivated by Haller's work, designed an experiment to verify this theory, for which he used an electric current obtained from a Leyden jar for the first time to stimulate muscle tissue in experimental animals, proving that the muscles reacted by contracting')",
+     "url": "http://www.scielo.org.co/scielo.php?script=sci_arttext&pid=S0120-00112018000400623&lng=en&nrm=isoCuadernos&tlng=en"
     }
    ],
    "verification": {
@@ -68674,6 +68678,35 @@
    },
    "merged_into": null,
    "created_at": "2026-12-04T07:12:18+00:00"
+  },
+  "haller-s-doctrine-of-irritability-and-sensibility-1752-1752": {
+   "id": "haller-s-doctrine-of-irritability-and-sensibility-1752-1752",
+   "name": "Haller's doctrine of irritability and sensibility (1752)",
+   "aliases": [],
+   "year": 1752,
+   "domain": "physiology",
+   "type": "theory",
+   "definition": "Haller's doctrine of irritability and sensibility (1752): Albrecht von Haller's experimental division of the body's parts into the irritable (muscle fibres, contracting when stimulated, electricity among the stimuli) and the sensible (nerves, transmitting impressions) - the founding framework of modern physiology.",
+   "bottleneck": "Before Haller's doctrine, the body's responses to stimulation had no physiological grammar, because 'animal spirits' and vague vital properties explained contraction and sensation together, so no experiment could ask which tissue does which.",
+   "leap": "Haller (1752) divided the body's parts experimentally into the irritable (muscle fibre, contracting on stimulation - electricity expressly among the stimuli) and the sensible (nerve, transmitting impressions), founding the framework of modern physiology.",
+   "prior_state": "Before 1752, contraction was a property of the living body in general, assigned to spirits or souls, not to a tissue.",
+   "status": "provisional",
+   "depth": 27,
+   "expanded": false,
+   "priority": 4.0,
+   "sources": [
+    {
+     "title": "From substance fermentation to action potential in modern science, Rev. Fac. Med. 2018 ('In 1752, Albrecht von Haller... concluded that only some parts of the body showed sensitivity and that it was a specific property of the nerves, while other parts showed irritability and responded to different stimuli, such as electricity, by contracting; this property is exclusive to the muscles. In 1756, the Italian anatomist Leopoldo Caldani, captivated by Haller's work, designed an experiment to verify this theory, for which he used an electric current obtained from a Leyden jar for the first time to stimulate muscle tissue in experimental animals, proving that the muscles reacted by contracting')",
+     "url": "http://www.scielo.org.co/scielo.php?script=sci_arttext&pid=S0120-00112018000400623&lng=en&nrm=isoCuadernos&tlng=en"
+    }
+   ],
+   "verification": {
+    "outcome": "provisional",
+    "notes": "",
+    "at": "2026-12-04T07:19:29+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-04T07:19:13+00:00"
   }
  },
  "edges": [
@@ -145449,6 +145482,200 @@
     "counterfactual": "Remove the pile and Arago's experiment cannot be performed at all: magnetising a needle inside a helix, and holding a conductor in iron filings to watch them cling, both require a current that flows steadily for minutes - the pile is the only source of such a current in 1820, and every experiment of the annus mirabilis (Oersted's deflection first of all) is run from one. An instrument without which the phenomenon cannot be produced, in a period with no substitute, is a direct enabler on this run's instrument pricing (compare the Sprengel regime at exp-418, partial only because a proximate apparatus node stood between; here the pile faces the whole 1820 cluster directly).",
     "mediator": null,
     "evidence": "The graph's pile node record; the parent node's definition (a current through a helix - a sustained current by construction)."
+   }
+  },
+  {
+   "predecessor_id": "haller-s-doctrine-of-irritability-and-sensibility-1752-1752",
+   "successor_id": "caldani-s-experiments-on-electricity-and-animal-irritability-1756",
+   "verdicts": {
+    "Q1": {
+     "verdict": "partial",
+     "evidence": "The doctrine made nothing physically possible; the possibility is the jar's. What it made possible is the QUESTION in experimental form.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked electrophysiology as a space: once muscle is irritable fibre and nerve is sensible conductor, electrical stimulation becomes a probe with a predicted anatomy of answers - the space Galvani's whole career occupies.",
+     "source": "Rev. Fac. Med. 2018, From substance fermentation to action potential",
+     "falsification": "This pass dies if the stimulation programme is shown to proceed from a non-Hallerian physiology."
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary on this record: the series' documented purpose is the doctrine's verification; no rival framework is named in any source for the Bologna work.",
+     "source": "Rev. Fac. Med. 2018, From substance fermentation to action potential; Wikipedia, Leopoldo Marco Antonio Caldani",
+     "falsification": "This pass dies if Caldani's 1756-57 texts are shown to frame the work independently of Haller."
+    },
+    "Q4": {
+     "verdict": "fail",
+     "evidence": "No cost effect.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "fail",
+     "evidence": "No register.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "Irritability/sensibility IS the model: a two-tissue physiology in which a contraction on stimulation is a datum about fibre, and a conducted impression a datum about nerve - the interpretive frame every result of the series is stated in, and the frame Galvani inherits.",
+     "source": "Rev. Fac. Med. 2018, From substance fermentation to action potential",
+     "falsification": "This pass dies if the series' results are shown to be reported in a spirits vocabulary instead."
+    },
+    "Q7": {
+     "verdict": "fail",
+     "evidence": "No interface.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "The doctrine's reach was European physiology entire, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "A stated doctrine with named properties made claims checkable by replication - Caldani's series is itself the check.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced animal-spirits physiology in the schools that adopted it.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The animal-electricity line runs Haller's doctrine through Caldani's stimulation practice to Galvani's Commentarius - this parent's child in the graph, by Galvani's own discipleship under Caldani - and the Haller edge is the line's root link.",
+     "source": "The graph's structure (Galvani 1791 as this parent's child); Wikipedia, Leopoldo Marco Antonio Caldani",
+     "falsification": "This pass dies if the Galvani line is re-rooted outside the Bologna school."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "Tissue irritability never left physiology.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 4.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T07:19:13+00:00",
+   "leap": {
+    "prior_state": "Before 1756, electrical stimulation of living tissue was a medical parlour practice, not a physiological experiment series.",
+    "jump": "Caldani's Bologna experiments (1756) applied electricity to the nerves and muscles of frogs and other animals inside the irritability programme - establishing, in Galvani's own school and city, the electrical-stimulation practice the Commentarius takes up a generation later.",
+    "date": 1756
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove Haller's doctrine and Caldani's series has no question, no vocabulary and no correspondent: the experiments were designed 'to verify this theory' (the 2018 review's words for Caldani's purpose), executed with Fontana 'to verify and amplify Haller's findings' (the biography), inside a correspondence with Haller that begins in 1756 itself and runs twenty years. The parent node's own bottleneck states the dependence - the stimulation question could not be posed until 'Haller's irritability doctrine had been joined to electrical stimulation'. A doctrine that supplies an experiment series' question, terms and refereeing correspondent is its direct parent.",
+    "mediator": null,
+    "evidence": "Rev. Fac. Med. 2018 (Caldani's stated purpose); Wikipedia, Caldani (the correspondence and the Fontana collaboration)."
+   }
+  },
+  {
+   "predecessor_id": "the-leyden-jar-1745-1745",
+   "successor_id": "caldani-s-experiments-on-electricity-and-animal-irritability-1756",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "It made the dosable discharge exist: stimulation as a repeatable, placeable, timeable act - the precondition of a stimulation SERIES rather than parlour shocks.",
+     "source": "Rev. Fac. Med. 2018",
+     "falsification": "This pass dies if Caldani's stimuli are shown to have been delivered with no storage device and no loss to the series' design."
+    },
+    "Q2": {
+     "verdict": "partial",
+     "evidence": "It unblocked electrical experiment generally; the physiological use is this parent's.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary on this record: the sources name the jar (or its machine-charge practice) as the stimulus source for the first muscle-stimulation experiments, and no other storage device existed.",
+     "source": "Rev. Fac. Med. 2018; The real Dr Frankenstein (PMC)",
+     "falsification": "This pass dies if a rival stimulus instrument for the 1756 series is documented."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "Stored charge cut the cost of a stimulus to a jar's charging.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "fail",
+     "evidence": "No register in the physiology.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "fail",
+     "evidence": "No model passed.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q7": {
+     "verdict": "partial",
+     "evidence": "Jar-to-preparation is the first electrophysiological delivery interface.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "The jar's reach was all of electrical science, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "A repeatable stimulus made contraction claims checkable - the series' own form.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced direct machine sparks as the experimenter's discharge.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The jar's physiological career runs from this series through Galvani's atmospheric and artificial electricity trials to the whole electrophysiology line - and the jar is already the graph's most-connected instrument node; this edge is its Bologna link.",
+     "source": "The graph's structure",
+     "falsification": "This pass dies if the electrophysiology line is re-rooted to another stimulus source."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "Stored charge never left physics.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 4.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T07:19:13+00:00",
+   "leap": {
+    "prior_state": "Before 1756, electrical stimulation of living tissue was a medical parlour practice, not a physiological experiment series.",
+    "jump": "Caldani's Bologna experiments (1756) applied electricity to the nerves and muscles of frogs and other animals inside the irritability programme - establishing, in Galvani's own school and city, the electrical-stimulation practice the Commentarius takes up a generation later.",
+    "date": 1756
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove the Leyden jar and Caldani's series loses its stimulus as an experimental variable: the 2018 review states he 'used an electric current obtained from a Leyden jar for the first time to stimulate muscle tissue in experimental animals', and the Frankenstein literature generalises the instrument's role - 'the recently invented Leyden jar enabled a sudden electrical discharge to pass to tissues under experiment which then led to the use of this tool in electrophysiological experiments'. A stimulation series needs a discharge that can be stored, carried to the preparation and released at a chosen point and moment; in 1756 the jar is the only device that provides one (the electrified-rod accounts in other sources are the jar-and-machine practice's other face - charge delivered from the same stored source). No substitute, named in the sources for this very practice: direct.",
+    "mediator": null,
+    "evidence": "Rev. Fac. Med. 2018 (the jar named as Caldani's stimulus source); The real Dr Frankenstein (PMC) (the jar as electrophysiology's enabling tool)."
    }
   }
  ],
@@ -555701,6 +555928,90 @@
       "reason": "dated on/after parent year 1820"
      }
     ],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "caldani-s-experiments-on-electricity-and-animal-irritability-1756": {
+   "raw_candidates": [
+    {
+     "name": "Haller's doctrine of irritability and sensibility (1752)",
+     "year": 1752,
+     "domain": "physiology",
+     "lens": "L1",
+     "type": "theory",
+     "definition": "Haller's doctrine of irritability and sensibility (1752): Albrecht von Haller's experimental division of the body's parts into the irritable (muscle fibres, contracting when stimulated, electricity among the stimuli) and the sensible (nerves, transmitting impressions) - the founding framework of modern physiology.",
+     "causal_claim": "The parent's programme and stated purpose: Caldani, 'captivated by Haller's work, designed an experiment to verify this theory' (the 2018 review), began a twenty-year correspondence with Haller in 1756 itself, and ran the Bologna experiments with Fontana 'to verify and amplify Haller's findings' (Caldani's biography). Remove the doctrine and the experiments have no question: they exist to test whether electricity is among the stimuli to which irritable fibre answers.",
+     "source_title": "From substance fermentation to action potential in modern science, Rev. Fac. Med. 2018 ('In 1752, Albrecht von Haller... concluded that only some parts of the body showed sensitivity and that it was a specific property of the nerves, while other parts showed irritability and responded to different stimuli, such as electricity, by contracting; this property is exclusive to the muscles. In 1756, the Italian anatomist Leopoldo Caldani, captivated by Haller's work, designed an experiment to verify this theory, for which he used an electric current obtained from a Leyden jar for the first time to stimulate muscle tissue in experimental animals, proving that the muscles reacted by contracting')",
+     "source_url": "http://www.scielo.org.co/scielo.php?script=sci_arttext&pid=S0120-00112018000400623&lng=en&nrm=isoCuadernos&tlng=en"
+    },
+    {
+     "name": "The Leyden jar (1745)",
+     "year": 1745,
+     "domain": "electricity",
+     "lens": "L10",
+     "type": "device",
+     "definition": "The Leyden jar (1745): the first capacitor - a glass jar with inner and outer foil coatings that stores a frictional machine's charge and releases it in a single controlled discharge; the instrument that made electricity storable, portable and dosable, and the discharge source of the first electrophysiology.",
+     "causal_claim": "LINK candidate (live node). The parent's stimulus instrument: the 2018 review states Caldani 'used an electric current obtained from a Leyden jar for the first time to stimulate muscle tissue in experimental animals', and the Frankenstein literature concurs on the instrument class ('the recently invented Leyden jar enabled a sudden electrical discharge to pass to tissues under experiment which then led to the use of this tool in electrophysiological experiments'). The evaluator prices whether the discharge source that made stimulation repeatable and dosable is a direct enabler of the first stimulation series, or the era's generic electricity supply.",
+     "source_title": "From substance fermentation to action potential in modern science, Rev. Fac. Med. 2018 ('In 1752, Albrecht von Haller... concluded that only some parts of the body showed sensitivity and that it was a specific property of the nerves, while other parts showed irritability and responded to different stimuli, such as electricity, by contracting; this property is exclusive to the muscles. In 1756, the Italian anatomist Leopoldo Caldani, captivated by Haller's work, designed an experiment to verify this theory, for which he used an electric current obtained from a Leyden jar for the first time to stimulate muscle tissue in experimental animals, proving that the muscles reacted by contracting')",
+     "source_url": "http://www.scielo.org.co/scielo.php?script=sci_arttext&pid=S0120-00112018000400623&lng=en&nrm=isoCuadernos&tlng=en",
+     "link_existing_id": "the-leyden-jar-1745-1745"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "haller-s-doctrine-of-irritability-and-sensibility-1752-1752",
+      "candidate": {
+       "name": "Haller's doctrine of irritability and sensibility (1752)",
+       "year": 1752,
+       "domain": "physiology",
+       "lens": "L1",
+       "type": "theory",
+       "definition": "Haller's doctrine of irritability and sensibility (1752): Albrecht von Haller's experimental division of the body's parts into the irritable (muscle fibres, contracting when stimulated, electricity among the stimuli) and the sensible (nerves, transmitting impressions) - the founding framework of modern physiology.",
+       "causal_claim": "The parent's programme and stated purpose: Caldani, 'captivated by Haller's work, designed an experiment to verify this theory' (the 2018 review), began a twenty-year correspondence with Haller in 1756 itself, and ran the Bologna experiments with Fontana 'to verify and amplify Haller's findings' (Caldani's biography). Remove the doctrine and the experiments have no question: they exist to test whether electricity is among the stimuli to which irritable fibre answers.",
+       "source_title": "From substance fermentation to action potential in modern science, Rev. Fac. Med. 2018 ('In 1752, Albrecht von Haller... concluded that only some parts of the body showed sensitivity and that it was a specific property of the nerves, while other parts showed irritability and responded to different stimuli, such as electricity, by contracting; this property is exclusive to the muscles. In 1756, the Italian anatomist Leopoldo Caldani, captivated by Haller's work, designed an experiment to verify this theory, for which he used an electric current obtained from a Leyden jar for the first time to stimulate muscle tissue in experimental animals, proving that the muscles reacted by contracting')",
+       "source_url": "http://www.scielo.org.co/scielo.php?script=sci_arttext&pid=S0120-00112018000400623&lng=en&nrm=isoCuadernos&tlng=en"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Haller's doctrine of irritability and sensibility (1752)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "the-leyden-jar-1745-1745",
+      "candidate": {
+       "name": "The Leyden jar (1745)",
+       "year": 1745,
+       "domain": "electricity",
+       "lens": "L10",
+       "type": "device",
+       "definition": "The Leyden jar (1745): the first capacitor - a glass jar with inner and outer foil coatings that stores a frictional machine's charge and releases it in a single controlled discharge; the instrument that made electricity storable, portable and dosable, and the discharge source of the first electrophysiology.",
+       "causal_claim": "LINK candidate (live node). The parent's stimulus instrument: the 2018 review states Caldani 'used an electric current obtained from a Leyden jar for the first time to stimulate muscle tissue in experimental animals', and the Frankenstein literature concurs on the instrument class ('the recently invented Leyden jar enabled a sudden electrical discharge to pass to tissues under experiment which then led to the use of this tool in electrophysiological experiments'). The evaluator prices whether the discharge source that made stimulation repeatable and dosable is a direct enabler of the first stimulation series, or the era's generic electricity supply.",
+       "source_title": "From substance fermentation to action potential in modern science, Rev. Fac. Med. 2018 ('In 1752, Albrecht von Haller... concluded that only some parts of the body showed sensitivity and that it was a specific property of the nerves, while other parts showed irritability and responded to different stimuli, such as electricity, by contracting; this property is exclusive to the muscles. In 1756, the Italian anatomist Leopoldo Caldani, captivated by Haller's work, designed an experiment to verify this theory, for which he used an electric current obtained from a Leyden jar for the first time to stimulate muscle tissue in experimental animals, proving that the muscles reacted by contracting')",
+       "source_url": "http://www.scielo.org.co/scielo.php?script=sci_arttext&pid=S0120-00112018000400623&lng=en&nrm=isoCuadernos&tlng=en",
+       "link_existing_id": "the-leyden-jar-1745-1745"
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "The Leyden jar (1745)"
+      ],
+      "matched_node_id": "the-leyden-jar-1745-1745",
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
     "prefiltered": []
    },
    "judge_queue": [],
