@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T10:23:03+00:00",
-  "expansions_done": 513,
-  "raw_candidates_seen": 11941,
+  "updated_at": "2026-12-04T10:24:19+00:00",
+  "expansions_done": 514,
+  "raw_candidates_seen": 11942,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -51090,6 +51090,12 @@
     "name": "Jigsaw's Perspective API toxicity classifier (2017)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T10:23:03+00:00"
+   },
+   {
+    "parent_id": "dirt-cheap-web-scale-parallel-text-from-the-common-crawl-smi-2013",
+    "name": "The Common Crawl web archive (2007)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T10:24:19+00:00"
    }
   ]
  },
@@ -60046,7 +60052,7 @@
    "prior_state": "Parallel corpora built only from curated institutional sources (proceedings, commentary).",
    "status": "provisional",
    "depth": 3,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.0,
    "sources": [],
    "verification": {
@@ -570180,6 +570186,55 @@
       ],
       "member_names": [
        "Jigsaw's Perspective API toxicity classifier (2017)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "dirt-cheap-web-scale-parallel-text-from-the-common-crawl-smi-2013": {
+   "raw_candidates": [
+    {
+     "name": "The Common Crawl web archive (2007)",
+     "year": 2007,
+     "domain": "datasets",
+     "lens": "L19",
+     "type": "corpus",
+     "definition": "The Common Crawl (2007- ): the openly released, billion-page archive of the web - the raw mass from which web-scale resources are mined.",
+     "causal_claim": "The substrate quarry, priced on its merits: the paper is unintelligible without the archive (its title names it; its method is a mining of it; its resource is an extraction from it) - dependence total and declared. Against a pass, the substrate pricing (exp-501's host, exp-511's base): a quarry supplies the material, not the method - the pair-finding and alignment are the paper's, and the same archive under other methods yields other resources. The material's archive: partial.",
+     "source_title": "The mining's documented substrate: the Common Crawl (founded 2007; the multi-billion-page web archive, openly released) is the paper's raw material and its title's object - the method (identifying translated document pairs across the crawl by URL and language signals, then aligning their sentences) presupposes the archive's existence, scale and openness; before the crawl there was no web-scale uncurated text mass in which parallel pairs could hide in industrial quantity, the prior_state's curated corpora (Europarl and kin) being precisely the institutional alternative the crawl route bypasses",
+     "source_url": "https://commoncrawl.org/"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "the-common-crawl-web-archive-2007-2007",
+      "candidate": {
+       "name": "The Common Crawl web archive (2007)",
+       "year": 2007,
+       "domain": "datasets",
+       "lens": "L19",
+       "type": "corpus",
+       "definition": "The Common Crawl (2007- ): the openly released, billion-page archive of the web - the raw mass from which web-scale resources are mined.",
+       "causal_claim": "The substrate quarry, priced on its merits: the paper is unintelligible without the archive (its title names it; its method is a mining of it; its resource is an extraction from it) - dependence total and declared. Against a pass, the substrate pricing (exp-501's host, exp-511's base): a quarry supplies the material, not the method - the pair-finding and alignment are the paper's, and the same archive under other methods yields other resources. The material's archive: partial.",
+       "source_title": "The mining's documented substrate: the Common Crawl (founded 2007; the multi-billion-page web archive, openly released) is the paper's raw material and its title's object - the method (identifying translated document pairs across the crawl by URL and language signals, then aligning their sentences) presupposes the archive's existence, scale and openness; before the crawl there was no web-scale uncurated text mass in which parallel pairs could hide in industrial quantity, the prior_state's curated corpora (Europarl and kin) being precisely the institutional alternative the crawl route bypasses",
+       "source_url": "https://commoncrawl.org/"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "The Common Crawl web archive (2007)"
       ],
       "matched_node_id": null,
       "pending_judge": false
