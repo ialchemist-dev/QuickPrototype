@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T12:52:42+00:00",
-  "expansions_done": 597,
-  "raw_candidates_seen": 12026,
+  "updated_at": "2026-12-04T12:56:38+00:00",
+  "expansions_done": 598,
+  "raw_candidates_seen": 12027,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -51552,6 +51552,12 @@
     "name": "The Survey of English Usage (Quirk, 1959)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T12:52:42+00:00"
+   },
+   {
+    "parent_id": "modeling-high-dimensional-discrete-data-with-multi-layer-neu-2000",
+    "name": "Distributed representations (Hinton, McClelland & Rumelhart)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T12:56:38+00:00"
    }
   ]
  },
@@ -54303,7 +54309,7 @@
    "prior_state": "Tabular and counting estimators for discrete joint distributions, defeated by sparsity.",
    "status": "provisional",
    "depth": 5,
-   "expanded": false,
+   "expanded": true,
    "priority": 3.5,
    "sources": [
     {
@@ -575815,6 +575821,57 @@
        "The Survey of English Usage (Quirk, 1959)"
       ],
       "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "modeling-high-dimensional-discrete-data-with-multi-layer-neu-2000": {
+   "raw_candidates": [
+    {
+     "name": "Distributed representations (Hinton, McClelland & Rumelhart)",
+     "year": 1986,
+     "domain": "machine learning",
+     "lens": "L1",
+     "type": "doctrine",
+     "definition": "Distributed representations (1986): the PDP doctrine that symbols are patterns over shared units, letting networks generalise across similar configurations - the substrate of neural density estimation.",
+     "causal_claim": "The representational substrate, priced on its merits: the 2000 recipe (factorise the joint, estimate conditionals with MLPs) escapes sparsity only because distributed inputs let each conditional borrow strength across configurations - the PDP doctrine is the work's enabling premise, fourteen years standard by 2000. Against a pass, the substrate pricing (exp-501/595): the doctrine supplies the representational faith; the factorisation recipe and its demonstration on high-dimensional discrete joints are the brothers' contribution, not the PDP volumes' content. The substrate: partial. Filed as a LINK to the live node under its exact graph name (graph read directly: the node is 'Distributed representations (Hinton, McClelland & Rumelhart)').",
+     "source_title": "The representational substrate: distributed representations (Hinton, McClelland & Rumelhart, 1986, the PDP volumes) - the doctrine that concepts and symbols live as patterns over shared units, so a network's conditional estimates generalise across similar configurations; the 2000 paper's factorisation works because conditionals estimated by multi-layer networks over distributed inputs share statistical strength across the sparse joint's cells - the paper's escape from the tabular curse the parent's prior_state names is the PDP doctrine applied to density estimation",
+     "source_url": "https://www.cs.toronto.edu/~hinton/absps/pdp3.pdf",
+     "link_existing_id": "distributed-representations-hinton-mcclelland-rumelhart-1986"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "distributed-representations-hinton-mcclelland-rumelhart-1986",
+      "candidate": {
+       "name": "Distributed representations (Hinton, McClelland & Rumelhart)",
+       "year": 1986,
+       "domain": "machine learning",
+       "lens": "L1",
+       "type": "doctrine",
+       "definition": "Distributed representations (1986): the PDP doctrine that symbols are patterns over shared units, letting networks generalise across similar configurations - the substrate of neural density estimation.",
+       "causal_claim": "The representational substrate, priced on its merits: the 2000 recipe (factorise the joint, estimate conditionals with MLPs) escapes sparsity only because distributed inputs let each conditional borrow strength across configurations - the PDP doctrine is the work's enabling premise, fourteen years standard by 2000. Against a pass, the substrate pricing (exp-501/595): the doctrine supplies the representational faith; the factorisation recipe and its demonstration on high-dimensional discrete joints are the brothers' contribution, not the PDP volumes' content. The substrate: partial. Filed as a LINK to the live node under its exact graph name (graph read directly: the node is 'Distributed representations (Hinton, McClelland & Rumelhart)').",
+       "source_title": "The representational substrate: distributed representations (Hinton, McClelland & Rumelhart, 1986, the PDP volumes) - the doctrine that concepts and symbols live as patterns over shared units, so a network's conditional estimates generalise across similar configurations; the 2000 paper's factorisation works because conditionals estimated by multi-layer networks over distributed inputs share statistical strength across the sparse joint's cells - the paper's escape from the tabular curse the parent's prior_state names is the PDP doctrine applied to density estimation",
+       "source_url": "https://www.cs.toronto.edu/~hinton/absps/pdp3.pdf",
+       "link_existing_id": "distributed-representations-hinton-mcclelland-rumelhart-1986"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Distributed representations (Hinton, McClelland & Rumelhart)"
+      ],
+      "matched_node_id": "distributed-representations-hinton-mcclelland-rumelhart-1986",
       "pending_judge": false
      }
     ],
