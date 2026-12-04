@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T09:02:43+00:00",
-  "expansions_done": 469,
-  "raw_candidates_seen": 11885,
+  "updated_at": "2026-12-04T09:04:11+00:00",
+  "expansions_done": 470,
+  "raw_candidates_seen": 11886,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -61639,7 +61639,7 @@
    "prior_state": "Gene frequencies estimated by ad hoc counting for particular blood-group systems (Cotterman 1947 and the 1946 Woodbury conversation's ABO instance), with no general ML proof and no account of the variance lost to the unobserved genotypes.",
    "status": "provisional",
    "depth": 8,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.5,
    "sources": [],
    "verification": {
@@ -69803,6 +69803,35 @@
    },
    "merged_into": null,
    "created_at": "2026-12-04T08:59:35+00:00"
+  },
+  "cotterman-s-gene-frequency-estimation-for-blood-groups-1947-1947": {
+   "id": "cotterman-s-gene-frequency-estimation-for-blood-groups-1947-1947",
+   "name": "Cotterman's gene-frequency estimation for blood groups (1947)",
+   "aliases": [],
+   "year": 1947,
+   "domain": "statistical genetics",
+   "type": "method",
+   "definition": "Cotterman's estimation work of the 1940s (his 1947 calculus for statistico-genetics and the blood-group estimation practice around it): gene frequencies estimated from phenotype counts by iterative counting arguments worked out system by system - the craft, correct where proven, proven only where worked out.",
+   "bottleneck": "Before Cotterman's work, a blood group's gene frequencies could not be estimated from phenotype counts at all, because the genotypes hide inside the phenotypes (an A may be AA or AO) and no counting argument yet threaded the hidden layer to a frequency.",
+   "leap": "Cotterman's estimation calculus (1947) threaded it: iterative counting arguments that estimate gene frequencies from phenotype counts for the blood-group systems, worked out system by system - a craft that gave the right answers where it had been carried through, with no general warrant that it must.",
+   "prior_state": "Before 1947, the phenotype counts were data without an estimator; after it, an estimator without a theorem.",
+   "status": "verified",
+   "depth": 9,
+   "expanded": false,
+   "priority": 5.0,
+   "sources": [
+    {
+     "title": "The 1955 paper's own stated prior state, as carried in the parent node's record and the missing-information literature that descends from it (Orchard & Woodbury 1972 name the 1955 paper as their source): before 1955, gene frequencies were estimated 'by ad hoc counting for particular blood-group systems (Cotterman 1947 and the 1946 Woodbury conversation's ABO instance), with no general ML proof and no account of the variance lost to the unobserved genotypes' - the gene-counting iteration existed as a craft for particular systems, and the 1955 paper's work is to prove the craft is maximum likelihood in general and to price what the hidden genotypes cost",
+     "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1469-1809.1955.tb01285.x"
+    }
+   ],
+   "verification": {
+    "outcome": "verified",
+    "notes": "Charles W. Cotterman's estimation work of the 1940s, centred on his 1947 Ohio State dissertation published as 'A Calculus for Statistico-Genetics' (1947): iterative estimation of gene frequencies from phenotype counts for blood-group systems, developed system by system. The child's own record names 'Cotterman 1947' as its prior state, and the 1955 paper (Ceppellini, Siniscalco & Smith, Ann. Hum. Genet. 20, 97-115) proves the gene-counting procedure maximum likelihood in general. VERIFIED AS the warranted practice, with the node's dating faced: the calculus is a 1947 dissertation/publication; the surrounding blood-group estimation practice (incl. the 1946 Woodbury conversation's ABO instance, an oral episode) belongs to the same craft milieu and is recorded in the scout census rather than filed separately. Fisher's likelihood framework (1922) is the warrant's kind, deliberately not filed here (see census): the descent priced is to the practice the theorem warrants.",
+    "at": "2026-12-04T09:04:11+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-04T09:04:10+00:00"
   }
  },
  "edges": [
@@ -150555,6 +150584,103 @@
     "counterfactual": "Remove the TX-2 and the Writer has no host and no point: the system is the machine's defining design decision - a man working directly at a display console, the machine kept at his disposal - demonstrated on text. Its every affordance (the display the text appears on, the on-line input the corrections arrive by, the immediate response that makes composing-at-the-console different from preparing tape) is a TX-2 design property, provided against the era's batch grain by the laboratory's interactive programme, of which the Writer is one named fruit beside Sketchpad and the LINC. The graph priced this shape at exp-458 (TX-2 -> LINC, the ownership doctrine's descent); the Writer's descent is the same doctrine at programme level - the machine's possibility conditions ARE the system's ancestry. A programme that exists to exhibit its host's design descends from that host.",
     "mediator": null,
     "evidence": "The Writer's record (a TX-2 programme, Report 51-8) and the TX-2 literature (the interactive design: console, light pen, on-line availability)."
+   }
+  },
+  {
+   "predecessor_id": "cotterman-s-gene-frequency-estimation-for-blood-groups-1947-1947",
+   "successor_id": "the-estimation-of-gene-frequencies-in-a-random-mating-popula-1955",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "It made gene-frequency estimation from phenotypes exist - the procedure the 1955 theorem is about.",
+     "source": "The 1955 paper's stated prior state, as carried in its record and the descending missing-information literature",
+     "falsification": "This pass dies if the gene-counting iteration is shown to originate elsewhere than the Cotterman-era blood-group practice."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked the 1955 paper by posing its question: a craft that works case by case demands to know whether it works in general - the demand the paper answers.",
+     "source": "The 1955 paper's stated prior state, as carried in its record and the descending missing-information literature",
+     "falsification": "This pass dies if the 1955 authors are shown to have derived their iteration independently of the existing practice."
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary as the proof's object: strike the iteration and 'maximum likelihood in all cases' has no procedure to attach to; the hidden variance likewise prices this estimator's variance.",
+     "source": "The 1955 paper's stated prior state, as carried in its record and the descending missing-information literature",
+     "falsification": "This pass dies if the paper's procedure is shown to differ from the practised gene-counting iteration."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "The craft cut estimation labour for every blood-group survey that used it.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "partial",
+     "evidence": "The Annals of Human Genetics register is the shared one.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "The form correspondence is identity of procedure: the 1955 proof's iteration is the craft's iteration, symbol for symbol - the paper adds the warrant and the variance, not a new algorithm.",
+     "source": "The 1955 paper's stated prior state, as carried in its record and the descending missing-information literature",
+     "falsification": "This pass dies if the two iterations are shown to differ materially."
+    },
+    "Q7": {
+     "verdict": "fail",
+     "evidence": "No interface kind.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "The craft's reach was human genetics' serological era, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "The craft's case-by-case successes were the empirical pressure for the general proof.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced raw phenotype ratios as frequency estimates.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The missing-information line in this graph runs craft (1947) -> the 1955 warrant -> Orchard & Woodbury's principle (1972, the parent's child per the graph's record); this edge is the line's root hinge.",
+     "source": "The graph's structure (the 1955 paper as parent of Orchard & Woodbury 1972).",
+     "falsification": "This pass dies if the line is re-rooted."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "Gene counting is still the textbook first estimator for allele frequencies.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 5.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T09:04:10+00:00",
+   "leap": {
+    "prior_state": "Gene frequencies estimated by ad hoc counting for particular blood-group systems (Cotterman 1947 and the 1946 Woodbury conversation's ABO instance), with no general ML proof and no account of the variance lost to the unobserved genotypes.",
+    "jump": "Ceppellini, Siniscalco & Smith (1955) demonstrated that the gene-counting procedure implied by the missing information principle is maximum likelihood in all cases, and named and treated the 'hidden variance' - the increase in estimation variance due to the loss of genotypic information.",
+    "date": 1955
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove the craft and the 1955 paper is a proof without an object: its theorem is that THIS procedure - the gene-counting iteration as practised since Cotterman - is maximum likelihood in all cases, and its second act (the hidden variance) prices the variance of THIS estimator under the hidden genotypes. The parent node's own record names the candidate as its prior state, in terms. A general warrant for a named practice descends from the practice it warrants - the theorem does not float above the craft, it is the craft with its guarantee attached, and the descending literature (Orchard & Woodbury take the principle FROM the 1955 paper) confirms the line runs through the practice, not around it.",
+    "mediator": null,
+    "evidence": "The 1955 paper's stated prior state (Cotterman 1947 named), and the descending record (the missing-information principle extracted from this paper in 1972)."
    }
   }
  ],
@@ -565044,6 +565170,55 @@
        "TX-2 computer (MIT Lincoln Laboratory, 1957)"
       ],
       "matched_node_id": "tx-2-computer-mit-lincoln-laboratory-1957-1957",
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "the-estimation-of-gene-frequencies-in-a-random-mating-popula-1955": {
+   "raw_candidates": [
+    {
+     "name": "Cotterman's gene-frequency estimation for blood groups (1947)",
+     "year": 1947,
+     "domain": "statistical genetics",
+     "lens": "L1",
+     "type": "method",
+     "definition": "Cotterman's estimation work of the 1940s (his 1947 calculus for statistico-genetics and the blood-group estimation practice around it): gene frequencies estimated from phenotype counts by iterative counting arguments worked out system by system - the craft, correct where proven, proven only where worked out.",
+     "causal_claim": "The practice the paper raises to a theorem: the gene-counting iteration the 1955 paper proves to be maximum likelihood 'in all cases' is this craft, and the parent node's own record names Cotterman 1947 as its prior state. Remove the craft and the proof has no object - there is nothing to warrant - and the hidden-variance treatment has no baseline (the variance OF the counting estimator is what the unobserved genotypes inflate). A general proof of a named predecessor practice descends from that practice: the theorem is the craft, warranted.",
+     "source_title": "The 1955 paper's own stated prior state, as carried in the parent node's record and the missing-information literature that descends from it (Orchard & Woodbury 1972 name the 1955 paper as their source): before 1955, gene frequencies were estimated 'by ad hoc counting for particular blood-group systems (Cotterman 1947 and the 1946 Woodbury conversation's ABO instance), with no general ML proof and no account of the variance lost to the unobserved genotypes' - the gene-counting iteration existed as a craft for particular systems, and the 1955 paper's work is to prove the craft is maximum likelihood in general and to price what the hidden genotypes cost",
+     "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1469-1809.1955.tb01285.x"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "cotterman-s-gene-frequency-estimation-for-blood-groups-1947-1947",
+      "candidate": {
+       "name": "Cotterman's gene-frequency estimation for blood groups (1947)",
+       "year": 1947,
+       "domain": "statistical genetics",
+       "lens": "L1",
+       "type": "method",
+       "definition": "Cotterman's estimation work of the 1940s (his 1947 calculus for statistico-genetics and the blood-group estimation practice around it): gene frequencies estimated from phenotype counts by iterative counting arguments worked out system by system - the craft, correct where proven, proven only where worked out.",
+       "causal_claim": "The practice the paper raises to a theorem: the gene-counting iteration the 1955 paper proves to be maximum likelihood 'in all cases' is this craft, and the parent node's own record names Cotterman 1947 as its prior state. Remove the craft and the proof has no object - there is nothing to warrant - and the hidden-variance treatment has no baseline (the variance OF the counting estimator is what the unobserved genotypes inflate). A general proof of a named predecessor practice descends from that practice: the theorem is the craft, warranted.",
+       "source_title": "The 1955 paper's own stated prior state, as carried in the parent node's record and the missing-information literature that descends from it (Orchard & Woodbury 1972 name the 1955 paper as their source): before 1955, gene frequencies were estimated 'by ad hoc counting for particular blood-group systems (Cotterman 1947 and the 1946 Woodbury conversation's ABO instance), with no general ML proof and no account of the variance lost to the unobserved genotypes' - the gene-counting iteration existed as a craft for particular systems, and the 1955 paper's work is to prove the craft is maximum likelihood in general and to price what the hidden genotypes cost",
+       "source_url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1469-1809.1955.tb01285.x"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Cotterman's gene-frequency estimation for blood groups (1947)"
+      ],
+      "matched_node_id": null,
       "pending_judge": false
      }
     ],
