@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T08:36:55+00:00",
-  "expansions_done": 456,
-  "raw_candidates_seen": 11867,
+  "updated_at": "2026-12-04T08:39:11+00:00",
+  "expansions_done": 457,
+  "raw_candidates_seen": 11869,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -50822,6 +50822,12 @@
     "name": "Thompson's energy spectrum of sputtered atoms (1968)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T08:36:43+00:00"
+   },
+   {
+    "parent_id": "lss-theory-of-ion-penetration-and-stopping-lindhard-scharff-1963",
+    "name": "The Thomas-Fermi statistical atom (1927)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T08:39:01+00:00"
    }
   ]
  },
@@ -69594,7 +69600,7 @@
    "prior_state": "Before 1963, stopping power was a table, not a theory.",
    "status": "verified",
    "depth": 8,
-   "expanded": false,
+   "expanded": true,
    "priority": 5.0,
    "sources": [
     {
@@ -69609,6 +69615,35 @@
    },
    "merged_into": null,
    "created_at": "2026-12-04T08:36:43+00:00"
+  },
+  "bohr-s-theory-of-the-penetration-of-atomic-particles-through-1948": {
+   "id": "bohr-s-theory-of-the-penetration-of-atomic-particles-through-1948",
+   "name": "Bohr's theory of the penetration of atomic particles through matter (1948)",
+   "aliases": [],
+   "year": 1948,
+   "domain": "atomic physics",
+   "type": "theory",
+   "definition": "Bohr's penetration theory (1948, Kgl. Danske Videnskab. Selskab, Mat.-Fys. Medd. 18, no. 8): Niels Bohr's systematic treatment of how charged particles lose energy in matter - the classical analysis of nuclear and electronic stopping, the capture-and-loss of electrons, and the statistical frame in which penetration phenomena became one subject - the founding document of modern stopping theory, from the institute where Lindhard then worked.",
+   "bottleneck": "Before Bohr's 1948 treatise, the slowing of charged particles in matter was a set of disconnected results, because stopping had grown up separately for alpha particles, electrons and fission fragments, in different approximations, with no single analysis of the collision processes - nuclear encounters, electronic excitation, electron capture and loss - that share one passage through matter.",
+   "leap": "Bohr's penetration theory (1948) made the passage one subject: a systematic classical analysis of energy loss, treating the projectile's collisions with nuclei and with the atomic electrons in one frame, with the statistical reasoning that turned penetration from a catalogue into a theory - the programme and the concepts (stopping as a cross-section science) that the postwar generation, Lindhard at Bohr's own institute first among them, inherited.",
+   "prior_state": "Before 1948, stopping was measured; it was not yet understood as one problem.",
+   "status": "verified",
+   "depth": 9,
+   "expanded": false,
+   "priority": 4.5,
+   "sources": [
+    {
+     "title": "Mark T. Robinson, 'The Physics of Ion Sputtering' (ORNL, 1984): the scattering theory behind the sputtering framework is 'discussed by Bohr (1948), Lindhard et al. (1963, 1963), Sigmund (1981), and Robinson (1981)' - Bohr's 1948 penetration theory named as the systematic analysis LSS carries forward; 'Sigmund's theory of sputtering is based on a systematic analysis of atomic scattering (Bohr 1948, Lindhard et al. 1963, 1968)'",
+     "url": "https://www.osti.gov/servlets/purl/6901435"
+    }
+   ],
+   "verification": {
+    "outcome": "verified",
+    "notes": "Filed from Robinson's ORNL review and the NIFS compilation.",
+    "at": "2026-12-04T08:39:11+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-04T08:39:01+00:00"
   }
  },
  "edges": [
@@ -149585,6 +149620,103 @@
     "counterfactual": "Remove LSS and Sigmund's theory has no machinery: Robinson's review states the construction in terms - the theory 'is based on a systematic analysis of atomic scattering (Bohr 1948, Lindhard et al. 1963, 1968)', and 'Sigmund uses Lindhard's cross section to construct a linearized Boltzmann transport theory of the sputtering'. The yield formula itself is the receipt: Y proportional to alpha times S_n(E) - Lindhard's nuclear stopping cross section - over U_s. Sigmund's contribution is the transport solution and the cascade picture; every quantity transported is LSS's. A theory whose inputs are another theory's outputs, by its reviewers' plain statement, descends from it directly.",
     "mediator": null,
     "evidence": "Robinson's review (the basis statement; the cross-section construction); the NIFS compilation (the yield formula with S_n; the theory 'based on the theory of nuclear stopping and radiation damage developed by Lindhard et al.')."
+   }
+  },
+  {
+   "predecessor_id": "bohr-s-theory-of-the-penetration-of-atomic-particles-through-1948",
+   "successor_id": "lss-theory-of-ion-penetration-and-stopping-lindhard-scharff-1963",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "It made penetration a single theoretical subject - stopping as cross-section science; before 1948 the phenomena were a catalogue, as the bottleneck states.",
+     "source": "Robinson, 'The Physics of Ion Sputtering' (ORNL, 1984)",
+     "falsification": "This pass dies if an earlier unified stopping treatise (treating nuclear and electronic loss in one frame) is produced."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked the postwar systematisation directly: LSS is its programme executed with better machinery, by its author's own institute's next generation.",
+     "source": "Robinson, 'The Physics of Ion Sputtering' (ORNL, 1984)",
+     "falsification": "This pass dies if the LSS papers are shown to frame their problem independently of Bohr's (e.g. against his analysis rather than from it)."
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary as the problem statement: LSS's questions (the partition of energy loss, the universal stopping functions) are Bohr's questions with new tools; the tools without the questions produce no LSS.",
+     "source": "Energy Dependence of Ion-Induced Sputtering Yields (IPPJ-AM-52, 1987)",
+     "falsification": "This pass dies if Lindhard's formation and citations are shown to bypass Bohr's treatise (the Copenhagen record says the opposite)."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "A unified stopping theory cut the cost of shielding, range and detector design across nuclear physics.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "partial",
+     "evidence": "The Mat.-Fys. Medd. series was the register - Bohr's treatise and the LSS papers in the same academy's pages.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "partial",
+     "evidence": "The frame correspondence is real (one passage, two loss channels, statistical treatment) though the machinery differs - priced partial here, the descent carried by Q1-Q3.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q7": {
+     "verdict": "fail",
+     "evidence": "No interface kind.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "Bohr's treatise reached all of radiation physics, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "A stated theory made stopping measurements checkable against computation - the standard LSS inherits and sharpens.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced the disconnected regime rules of pre-war stopping practice.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The stopping line runs Bohr 1948 -> LSS 1963 -> Sigmund 1969 -> the etching physics of this graph's child line; this edge is the line's root link, documented by the field's reviewer in one sentence with the parent's own.",
+     "source": "The graph's structure (exp-456).",
+     "falsification": "This pass dies if the line is re-rooted."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "Bohr's penetration frame never left radiation and ion-solid physics.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 4.5,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T08:39:01+00:00",
+   "leap": {
+    "prior_state": "Before 1963, stopping power was a table, not a theory.",
+    "jump": "LSS theory (1963-68) unified the patchwork: from the Thomas-Fermi atom's screened potential, universal nuclear and electronic stopping cross sections and a range theory - the quantitative grammar in which ion-solid interactions are still written.",
+    "date": 1963
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove Bohr's 1948 treatise and LSS loses its programme and its concepts: the field's own reviewer writes the lineage as a single breath - the scattering analysis is 'Bohr (1948), Lindhard et al. (1963, 1963)' - and the institutional facts match the textual ones (Lindhard formed at Bohr's Copenhagen institute; both bodies of work in the Danish academy's series). What LSS adds is machinery Bohr lacked - the Thomas-Fermi universal cross sections, the low-velocity completion - applied to Bohr's problem: one theory of how a particle's energy is divided between nuclei and electrons along its path. A systematisation that states its predecessor's programme as its own, from the predecessor's institute, by the predecessor's intellectual heirs, is direct descent in the strongest form the history of theory affords.",
+    "mediator": null,
+    "evidence": "Robinson's review (the Bohr-first lineage statement); the NIFS compilation (LSS as the low-energy completion of the stopping programme, Bethe-Bloch holding the high range)."
    }
   }
  ],
@@ -563248,6 +563380,88 @@
       ],
       "member_names": [
        "Thompson's energy spectrum of sputtered atoms (1968)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "lss-theory-of-ion-penetration-and-stopping-lindhard-scharff-1963": {
+   "raw_candidates": [
+    {
+     "name": "Bohr's theory of the penetration of atomic particles through matter (1948)",
+     "year": 1948,
+     "domain": "atomic physics",
+     "lens": "L1",
+     "type": "theory",
+     "definition": "Bohr's penetration theory (1948, Kgl. Danske Videnskab. Selskab, Mat.-Fys. Medd. 18, no. 8): Niels Bohr's systematic treatment of how charged particles lose energy in matter - the classical analysis of nuclear and electronic stopping, the capture-and-loss of electrons, and the statistical frame in which penetration phenomena became one subject - the founding document of modern stopping theory, from the institute where Lindhard then worked.",
+     "causal_claim": "The parent's named foundation: Robinson's review lists the scattering analysis behind the whole framework as 'Bohr (1948), Lindhard et al. (1963, 1963)...' - Bohr's paper first, as the theory LSS systematises and extends to low velocities; and the institutional line is direct (Lindhard at Bohr's Copenhagen institute, the Danish academy series publishing both). LSS's programme - one scattering theory for stopping, ranges and damage - is Bohr's 1948 programme completed with the Thomas-Fermi machinery Bohr's classical treatment lacked. Remove Bohr 1948 and LSS loses its problem statement and its stopping concepts, however much machinery it adds.",
+     "source_title": "Mark T. Robinson, 'The Physics of Ion Sputtering' (ORNL, 1984): the scattering theory behind the sputtering framework is 'discussed by Bohr (1948), Lindhard et al. (1963, 1963), Sigmund (1981), and Robinson (1981)' - Bohr's 1948 penetration theory named as the systematic analysis LSS carries forward; 'Sigmund's theory of sputtering is based on a systematic analysis of atomic scattering (Bohr 1948, Lindhard et al. 1963, 1968)'",
+     "source_url": "https://www.osti.gov/servlets/purl/6901435"
+    },
+    {
+     "name": "The Thomas-Fermi statistical atom (1927)",
+     "year": 1927,
+     "domain": "atomic physics",
+     "lens": "L4",
+     "type": "theory",
+     "definition": "The Thomas-Fermi atom (1927): the statistical model of the atom as an electron gas in its own screened potential - giving the universal screening function for atomic interactions, the atom as a computable object, used wherever atoms collide.",
+     "causal_claim": "The parent's named instrument: LSS's cross sections are derived 'based on the Thomas-Fermi atomic model', and the screening function inside every LSS stopping formula is Thomas-Fermi's. Priced on its merits: an atomic model is a tool the theory selects, one of mathematical physics' common instruments (Fermi's and Thomas's paper is not about stopping, ions or solids at all) - the theory's originality lies in what it builds with the tool. The graph's settled pricing of instruments applies (compare Fourier at exp-452).",
+     "source_title": "Energy Dependence of Ion-Induced Sputtering Yields (IPPJ-AM-52, 1987): 'Lindhard, Scharff, and Schiott (LSS) derived the universal electronic and nuclear stopping power formulae based on the Thomas-Fermi atomic model at the low velocity range. The Bethe-Bloch and the LSS formulae are underlying stopping power formulae in the high and low energy ranges, respectively' - LSS as the low-velocity completion of the stopping programme Bohr and Bethe founded",
+     "source_url": "https://nifs-repository.repo.nii.ac.jp/record/2001660/files/ippj-am-52.pdf"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "bohr-s-theory-of-the-penetration-of-atomic-particles-through-1948",
+      "candidate": {
+       "name": "Bohr's theory of the penetration of atomic particles through matter (1948)",
+       "year": 1948,
+       "domain": "atomic physics",
+       "lens": "L1",
+       "type": "theory",
+       "definition": "Bohr's penetration theory (1948, Kgl. Danske Videnskab. Selskab, Mat.-Fys. Medd. 18, no. 8): Niels Bohr's systematic treatment of how charged particles lose energy in matter - the classical analysis of nuclear and electronic stopping, the capture-and-loss of electrons, and the statistical frame in which penetration phenomena became one subject - the founding document of modern stopping theory, from the institute where Lindhard then worked.",
+       "causal_claim": "The parent's named foundation: Robinson's review lists the scattering analysis behind the whole framework as 'Bohr (1948), Lindhard et al. (1963, 1963)...' - Bohr's paper first, as the theory LSS systematises and extends to low velocities; and the institutional line is direct (Lindhard at Bohr's Copenhagen institute, the Danish academy series publishing both). LSS's programme - one scattering theory for stopping, ranges and damage - is Bohr's 1948 programme completed with the Thomas-Fermi machinery Bohr's classical treatment lacked. Remove Bohr 1948 and LSS loses its problem statement and its stopping concepts, however much machinery it adds.",
+       "source_title": "Mark T. Robinson, 'The Physics of Ion Sputtering' (ORNL, 1984): the scattering theory behind the sputtering framework is 'discussed by Bohr (1948), Lindhard et al. (1963, 1963), Sigmund (1981), and Robinson (1981)' - Bohr's 1948 penetration theory named as the systematic analysis LSS carries forward; 'Sigmund's theory of sputtering is based on a systematic analysis of atomic scattering (Bohr 1948, Lindhard et al. 1963, 1968)'",
+       "source_url": "https://www.osti.gov/servlets/purl/6901435"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Bohr's theory of the penetration of atomic particles through matter (1948)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "the-thomas-fermi-statistical-atom-1927-1927",
+      "candidate": {
+       "name": "The Thomas-Fermi statistical atom (1927)",
+       "year": 1927,
+       "domain": "atomic physics",
+       "lens": "L4",
+       "type": "theory",
+       "definition": "The Thomas-Fermi atom (1927): the statistical model of the atom as an electron gas in its own screened potential - giving the universal screening function for atomic interactions, the atom as a computable object, used wherever atoms collide.",
+       "causal_claim": "The parent's named instrument: LSS's cross sections are derived 'based on the Thomas-Fermi atomic model', and the screening function inside every LSS stopping formula is Thomas-Fermi's. Priced on its merits: an atomic model is a tool the theory selects, one of mathematical physics' common instruments (Fermi's and Thomas's paper is not about stopping, ions or solids at all) - the theory's originality lies in what it builds with the tool. The graph's settled pricing of instruments applies (compare Fourier at exp-452).",
+       "source_title": "Energy Dependence of Ion-Induced Sputtering Yields (IPPJ-AM-52, 1987): 'Lindhard, Scharff, and Schiott (LSS) derived the universal electronic and nuclear stopping power formulae based on the Thomas-Fermi atomic model at the low velocity range. The Bethe-Bloch and the LSS formulae are underlying stopping power formulae in the high and low energy ranges, respectively' - LSS as the low-velocity completion of the stopping programme Bohr and Bethe founded",
+       "source_url": "https://nifs-repository.repo.nii.ac.jp/record/2001660/files/ippj-am-52.pdf"
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "The Thomas-Fermi statistical atom (1927)"
       ],
       "matched_node_id": null,
       "pending_judge": false
