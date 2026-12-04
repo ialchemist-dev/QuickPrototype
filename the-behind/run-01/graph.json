@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T07:41:06+00:00",
-  "expansions_done": 430,
-  "raw_candidates_seen": 11806,
+  "updated_at": "2026-12-04T07:43:36+00:00",
+  "expansions_done": 431,
+  "raw_candidates_seen": 11809,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -50608,6 +50608,24 @@
     "name": "Skinner, The Behavior of Organisms (1938)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T07:38:56+00:00"
+   },
+   {
+    "parent_id": "planner-hewitt-1969-1969",
+    "name": "LISP (McCarthy, 1960)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T07:43:36+00:00"
+   },
+   {
+    "parent_id": "planner-hewitt-1969-1969",
+    "name": "Robinson's resolution principle (1965)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T07:43:36+00:00"
+   },
+   {
+    "parent_id": "planner-hewitt-1969-1969",
+    "name": "Fitch's natural deduction system (1952)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T07:43:36+00:00"
    }
   ]
  },
@@ -64068,7 +64086,7 @@
    "prior_state": "Logical theorem proving divorced from program control; AI knowledge stated declaratively with no invocation discipline.",
    "status": "provisional",
    "depth": 6,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.5,
    "sources": [
     {
@@ -557542,6 +557560,123 @@
        "Skinner, The Behavior of Organisms (1938)"
       ],
       "matched_node_id": "the-behavior-of-organisms-skinner-1938-1938",
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "planner-hewitt-1969-1969": {
+   "raw_candidates": [
+    {
+     "name": "LISP (McCarthy, 1960)",
+     "year": 1960,
+     "domain": "programming languages",
+     "lens": "L4",
+     "type": "artifact",
+     "definition": "LISP (McCarthy, 1960): the list-processing language of recursive procedures on symbolic expressions - the procedural paradigm's epitome and the implementation substrate of the MIT AI languages, Micro-Planner included.",
+     "causal_claim": "LINK candidate (live node). The parent's substrate and paradigm in one: Planner is a language in the Lisp line - its plans are procedures, its database manipulations are list operations, and its implemented subset (Micro-Planner, Sussman/Charniak/Winograd) was written in Lisp. Hewitt's own history frames the design space as Lisp's procedural paradigm against resolution's logical one, with Planner the hybrid built from the procedural side. Remove Lisp and there is no medium in which pattern-directed invocation of procedures is a language rather than a notation.",
+     "source_title": "Carl Hewitt, Middle History of Logic Programming (arXiv:0904.3036) ('The two major paradigms... The procedural paradigm was epitomized by Lisp [McCarthy et. al. 1962] which featured recursive procedures that operated on list structures. The logical paradigm was epitomized by uniform resolution theorem provers [Robinson 1965]... In the resolution paradigm, the use of procedural knowledge was considered to be \"cheating\" [Green 1969]. Planner was the first programming language based on the pattern-directed invocation of procedural plans from assertions and goals')",
+     "source_url": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/0904/0904.3036v2.pdf",
+     "link_existing_id": "lisp-1960"
+    },
+    {
+     "name": "Robinson's resolution principle (1965)",
+     "year": 1965,
+     "domain": "logic",
+     "lens": "L19",
+     "type": "method",
+     "definition": "Robinson's resolution principle (1965): a single inference rule (resolution on clauses in normal form, with unification) proposed as a uniform proof procedure for all of first-order deduction - the logical paradigm's engine, embodied in the era's theorem provers (Green's QA3 among them).",
+     "causal_claim": "Filed as the paradigm PLANNER was invented to reject: 'Planner was invented for the purposes of the procedural embedding of knowledge and was a rejection of the resolution uniform proof procedure paradigm' - clausal form hides information's structure; a single rule hides proofs' structure; proof by contradiction fails on practically inconsistent knowledge bases. The evaluator prices whether the rejected orthodoxy that a hybrid defines itself against is a direct enabler, or the defined-against frame (the Hebb pricing), noting that Planner keeps a procedural reading of implication - the logic side survives inside it, transformed.",
+     "source_title": "Planner (programming language), Wikipedia ('Planner was invented for the purposes of the procedural embedding of knowledge and was a rejection of the resolution uniform proof procedure paradigm [Robinson 1965], which converted everything to clausal form and used only resolution as the rule of inference... Planner featured a procedural interpretation of logical sentences where an implication (P implies Q) can be procedurally interpreted using pattern-directed invocation: forward chaining (antecedently) and backward chaining (consequently). In this respect, the development of Planner was influenced by natural deductive logical systems (especially the one by Frederic Fitch [1952]). The procedural paradigm was epitomized by Lisp [McCarthy et al. 1962]; a subset called Micro-Planner was implemented by Sussman, Charniak and Winograd and used in SHRDLU')",
+     "source_url": "https://en.wikipedia.org/wiki/Planner_programming_language"
+    },
+    {
+     "name": "Fitch's natural deduction system (1952)",
+     "year": 1952,
+     "domain": "logic",
+     "lens": "L19",
+     "type": "theory",
+     "definition": "Fitch's natural deduction (Symbolic Logic, 1952): Frederic Fitch's system of deduction by assumption and discharge - reasoning forward from asserted hypotheses and backward from goals within subordinate proofs - the proof practice whose manners mirror Planner's antecedent and consequent theorems.",
+     "causal_claim": "Filed on the reference source's own attribution: 'In this respect, the development of Planner was influenced by natural deductive logical systems (especially the one by Frederic Fitch [1952])' - the four procedural readings of an implication (assert P then assert Q; goal Q then goal P) are natural deduction's forward and backward motion made computational. The evaluator prices whether a named influence on the design's logical form is a direct parent, or an influence at textbook remove.",
+     "source_title": "Planner (programming language), Wikipedia ('Planner was invented for the purposes of the procedural embedding of knowledge and was a rejection of the resolution uniform proof procedure paradigm [Robinson 1965], which converted everything to clausal form and used only resolution as the rule of inference... Planner featured a procedural interpretation of logical sentences where an implication (P implies Q) can be procedurally interpreted using pattern-directed invocation: forward chaining (antecedently) and backward chaining (consequently). In this respect, the development of Planner was influenced by natural deductive logical systems (especially the one by Frederic Fitch [1952]). The procedural paradigm was epitomized by Lisp [McCarthy et al. 1962]; a subset called Micro-Planner was implemented by Sussman, Charniak and Winograd and used in SHRDLU')",
+     "source_url": "https://en.wikipedia.org/wiki/Planner_programming_language"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "lisp-mccarthy-1960-1960",
+      "candidate": {
+       "name": "LISP (McCarthy, 1960)",
+       "year": 1960,
+       "domain": "programming languages",
+       "lens": "L4",
+       "type": "artifact",
+       "definition": "LISP (McCarthy, 1960): the list-processing language of recursive procedures on symbolic expressions - the procedural paradigm's epitome and the implementation substrate of the MIT AI languages, Micro-Planner included.",
+       "causal_claim": "LINK candidate (live node). The parent's substrate and paradigm in one: Planner is a language in the Lisp line - its plans are procedures, its database manipulations are list operations, and its implemented subset (Micro-Planner, Sussman/Charniak/Winograd) was written in Lisp. Hewitt's own history frames the design space as Lisp's procedural paradigm against resolution's logical one, with Planner the hybrid built from the procedural side. Remove Lisp and there is no medium in which pattern-directed invocation of procedures is a language rather than a notation.",
+       "source_title": "Carl Hewitt, Middle History of Logic Programming (arXiv:0904.3036) ('The two major paradigms... The procedural paradigm was epitomized by Lisp [McCarthy et. al. 1962] which featured recursive procedures that operated on list structures. The logical paradigm was epitomized by uniform resolution theorem provers [Robinson 1965]... In the resolution paradigm, the use of procedural knowledge was considered to be \"cheating\" [Green 1969]. Planner was the first programming language based on the pattern-directed invocation of procedural plans from assertions and goals')",
+       "source_url": "https://storage.googleapis.com/arxiv-dataset/arxiv/arxiv/pdf/0904/0904.3036v2.pdf",
+       "link_existing_id": "lisp-1960"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "LISP (McCarthy, 1960)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "robinson-s-resolution-principle-1965-1965",
+      "candidate": {
+       "name": "Robinson's resolution principle (1965)",
+       "year": 1965,
+       "domain": "logic",
+       "lens": "L19",
+       "type": "method",
+       "definition": "Robinson's resolution principle (1965): a single inference rule (resolution on clauses in normal form, with unification) proposed as a uniform proof procedure for all of first-order deduction - the logical paradigm's engine, embodied in the era's theorem provers (Green's QA3 among them).",
+       "causal_claim": "Filed as the paradigm PLANNER was invented to reject: 'Planner was invented for the purposes of the procedural embedding of knowledge and was a rejection of the resolution uniform proof procedure paradigm' - clausal form hides information's structure; a single rule hides proofs' structure; proof by contradiction fails on practically inconsistent knowledge bases. The evaluator prices whether the rejected orthodoxy that a hybrid defines itself against is a direct enabler, or the defined-against frame (the Hebb pricing), noting that Planner keeps a procedural reading of implication - the logic side survives inside it, transformed.",
+       "source_title": "Planner (programming language), Wikipedia ('Planner was invented for the purposes of the procedural embedding of knowledge and was a rejection of the resolution uniform proof procedure paradigm [Robinson 1965], which converted everything to clausal form and used only resolution as the rule of inference... Planner featured a procedural interpretation of logical sentences where an implication (P implies Q) can be procedurally interpreted using pattern-directed invocation: forward chaining (antecedently) and backward chaining (consequently). In this respect, the development of Planner was influenced by natural deductive logical systems (especially the one by Frederic Fitch [1952]). The procedural paradigm was epitomized by Lisp [McCarthy et al. 1962]; a subset called Micro-Planner was implemented by Sussman, Charniak and Winograd and used in SHRDLU')",
+       "source_url": "https://en.wikipedia.org/wiki/Planner_programming_language"
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "Robinson's resolution principle (1965)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "fitch-s-natural-deduction-system-1952-1952",
+      "candidate": {
+       "name": "Fitch's natural deduction system (1952)",
+       "year": 1952,
+       "domain": "logic",
+       "lens": "L19",
+       "type": "theory",
+       "definition": "Fitch's natural deduction (Symbolic Logic, 1952): Frederic Fitch's system of deduction by assumption and discharge - reasoning forward from asserted hypotheses and backward from goals within subordinate proofs - the proof practice whose manners mirror Planner's antecedent and consequent theorems.",
+       "causal_claim": "Filed on the reference source's own attribution: 'In this respect, the development of Planner was influenced by natural deductive logical systems (especially the one by Frederic Fitch [1952])' - the four procedural readings of an implication (assert P then assert Q; goal Q then goal P) are natural deduction's forward and backward motion made computational. The evaluator prices whether a named influence on the design's logical form is a direct parent, or an influence at textbook remove.",
+       "source_title": "Planner (programming language), Wikipedia ('Planner was invented for the purposes of the procedural embedding of knowledge and was a rejection of the resolution uniform proof procedure paradigm [Robinson 1965], which converted everything to clausal form and used only resolution as the rule of inference... Planner featured a procedural interpretation of logical sentences where an implication (P implies Q) can be procedurally interpreted using pattern-directed invocation: forward chaining (antecedently) and backward chaining (consequently). In this respect, the development of Planner was influenced by natural deductive logical systems (especially the one by Frederic Fitch [1952]). The procedural paradigm was epitomized by Lisp [McCarthy et al. 1962]; a subset called Micro-Planner was implemented by Sussman, Charniak and Winograd and used in SHRDLU')",
+       "source_url": "https://en.wikipedia.org/wiki/Planner_programming_language"
+      },
+      "members": [
+       2
+      ],
+      "member_names": [
+       "Fitch's natural deduction system (1952)"
+      ],
+      "matched_node_id": null,
       "pending_judge": false
      }
     ],
