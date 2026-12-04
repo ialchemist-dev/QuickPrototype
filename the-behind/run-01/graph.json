@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T07:48:26+00:00",
-  "expansions_done": 433,
-  "raw_candidates_seen": 11816,
+  "updated_at": "2026-12-04T07:50:37+00:00",
+  "expansions_done": 434,
+  "raw_candidates_seen": 11819,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -50645,6 +50645,18 @@
     "name": "Actor model",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T07:48:26+00:00"
+   },
+   {
+    "parent_id": "widrow-hoff-adaptive-switching-circuits-1960-the-delta-rule-1960",
+    "name": "Rosenblatt's perceptron (1958)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T07:50:37+00:00"
+   },
+   {
+    "parent_id": "widrow-hoff-adaptive-switching-circuits-1960-the-delta-rule-1960",
+    "name": "Cauchy's method of steepest descent (1847)",
+    "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
+    "at": "2026-12-04T07:50:37+00:00"
    }
   ]
  },
@@ -58572,7 +58584,7 @@
    "prior_state": "Fixed-weight adaptive circuits, and the perceptron's threshold-unit correction rule, which gives no graded error signal for differentiable units.",
    "status": "verified",
    "depth": 6,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.5,
    "sources": [
     {
@@ -62962,7 +62974,12 @@
    "depth": 10,
    "expanded": true,
    "priority": 5.5,
-   "sources": [],
+   "sources": [
+    {
+     "title": "Least Squares: From Householder QR and ADALINE to DeltaNet (knlp.io) ('The 1960 paper describes steepest descent on mean-square neuron error and emphasizes that one pattern per iteration is enough to obtain the required derivative signal'; the stationary point of the mean-square surface is x* = R^-1 h - the Wiener normal-equation solution - which the batch methods solve directly and the delta rule approaches by repeated local corrections: 'The important connection is the objective, not an identity between algorithms')",
+     "url": "https://knlp.io/least_squares_lineage.html"
+    }
+   ],
    "verification": {
     "outcome": "provisional",
     "notes": "Adversarial verification, session 133 (exp-276), parent: Bode & Shannon, simplified derivation of linear least-squares smoothing and prediction theory (1950). ADMITTED 5.5. Grounding: the parent's own Summary read (quoted in the Bell System Monograph 1732 listing): 'the central results of the Wiener-Kolmogoroff smoothing and prediction theory for stationary time series are developed by a new method... does not involve integral equations or the autocorrelation function'; the candidate monograph's preface and contents read in full this session (archive.org text); Kalman's 1960 introduction (read in full at exp-264) and the agreeing surveys (Friedland 2002: the Wiener-Hopf equation 'was elegantly solved in the frequency domain by Bode and Shannon (1950) using the spectral shaping method'; Fomin & Ruzhansky on the Bode-Shannon formula). GROUNDING GAP (stated plainly): the parent paper's full text was NOT obtained (Proc. IRE paywall) - the edge is priced on the paper's own Summary, its verbatim-quoted white-noise passage (via Fageot et al., arXiv:1702.05003), and four agreeing characterisations; no absence claim in this expansion rests on the parent's full text, and the two re-hearing conditions below are keyed to obtaining it. ATTACK 1 (the exp-264 tension, the serious one): at Kalman (exp-264) Wiener was REJECTED 3.0 as the most contestable negative - 'problem posed, machinery not consumed', with a standing condition 'first in line if pure problem-posers are ever admitted'. Does this admission smuggle the problem-poser in? NO, and the distinction is documentary: Kalman's paper REPLACED Wiener's machinery (projection + covariance recursion) and consumed only the problem; Bode & Shannon's paper RE-DERIVES Wiener's results - its stated content is the theory itself, its novelty confined to the derivation route. A child that re-derives the parent's results consumes the parent's theory; a child that replaces the machinery does not. The exp-264 record stands untouched for the Kalman edge; variance between edges is priced, not smoothed. ATTACK 2 (Q3 multiple): Kolmogorov's independent founding is real; Q3 scored partial on BOTH founders' edges symmetrically, and both are admitted - the joint-eponym object is consumed whole. ATTACK 3 (mediation via Levinson 1947 / via the 1942 report): Levinson is a parallel simplification riding as appendixes inside this candidate's own book - a satellite, not a conduit; the 1942 report is this same work's classified first form, priced at this parent as mediated via THIS node. ATTACK 4 (date/direction): 1949 precedes the parent's April 1950 issue; the classified 1942 form removes any direction doubt. Outcome PROVISIONAL (grounding gap on the parent's full text + the Q3 multiple). Carried: the Wiener & Hopf technique's (1931) and the 1942 report's direct hearings belong to this node's own expansion; the exp-264 Wiener problem-poser re-hearing condition is NOT discharged by this admission - it concerned the Kalman edge's pricing rule, which is unchanged.",
@@ -146886,6 +146903,103 @@
     "counterfactual": "Remove Smalltalk-76 and ThingLab does not exist as a system: the thesis abstract states the implementation outright ('ThingLab is implemented in the Smalltalk-76 programming language'), and the paper names Smalltalk 'the other main influence on the design' - ThingLab's objects, its part-whole and inheritance hierarchies, and its interactive kit-building are Smalltalk-76's machinery, extended by constraints and prototypes. Medium and object model both descend directly; the attribution is the author's own.",
     "mediator": null,
     "evidence": "Stanford thesis abstract (implementation in terms); Borning, ThingLab (the 'other main influence' attribution)."
+   }
+  },
+  {
+   "predecessor_id": "wiener-extrapolation-interpolation-and-smoothing-of-stationa-1949",
+   "successor_id": "widrow-hoff-adaptive-switching-circuits-1960-the-delta-rule-1960",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "It made the optimum exist as a definite object - R^-1 h - converting adaptation from wandering into descent toward a known point; LMS's convergence theory is the study of approaching Wiener's solution.",
+     "source": "Least Squares: From Householder QR and ADALINE to DeltaNet (knlp.io)",
+     "falsification": "This pass dies if the MSE surface's minimum is shown to differ from the Wiener-Hopf solution."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked adaptive filtering as a discipline: once the optimum is defined, the engineering question becomes how to reach it without knowing the statistics - Widrow's question exactly.",
+     "source": "Least Squares: From Householder QR and ADALINE to DeltaNet (knlp.io); Study notes on Widrow & Hoff, Adaptive Switching Circuits (1960)",
+     "falsification": "This pass dies if adaptive filtering is shown to originate outside the Wiener problem."
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary on this record: the delta rule is defined by its target surface, whose minimum is Wiener's; a different optimum would make a different rule.",
+     "source": "Least Squares: From Householder QR and ADALINE to DeltaNet (knlp.io)",
+     "falsification": "This pass dies if Widrow's derivation is shown to proceed from a non-Wiener criterion."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "Wiener's closed form cut the cost of filter design from search to algebra, where statistics were known.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "fail",
+     "evidence": "No register.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "Least-mean-square optimality is the shared model entire: ADALINE's cost function is Wiener's criterion, minimised by Wiener's own quantity.",
+     "source": "Least Squares: From Householder QR and ADALINE to DeltaNet (knlp.io)",
+     "falsification": "This pass dies if ADALINE's MSE is shown to be a different criterion from Wiener's."
+    },
+    "Q7": {
+     "verdict": "fail",
+     "evidence": "No interface.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "Wiener's reach was all of signal processing, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "A defined optimum made adaptive performance measurable against a bound.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced empirical filter-shaping in its domain.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The learning-rule line runs Wiener's optimum through the delta rule to backpropagation and TD learning (this parent's children in the graph); the Wiener edge is its root link.",
+     "source": "The graph's structure (RHW 1986 and Sutton 1988 as this parent's children); Least Squares: From Householder QR and ADALINE to DeltaNet (knlp.io)",
+     "falsification": "This pass dies if the line is re-rooted."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "The Wiener filter never left signal processing.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 4.5,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T07:50:37+00:00",
+   "leap": {
+    "prior_state": "Fixed-weight adaptive circuits, and the perceptron's threshold-unit correction rule, which gives no graded error signal for differentiable units.",
+    "jump": "Widrow & Hoff's delta rule (the LMS rule of the ADALINE paper, 1960): change each weight in proportion to (target - output) x input - gradient descent on squared error for a single adaptive element.",
+    "date": 1960
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove Wiener's optimum and the delta rule is motion without a destination: the mean-square surface whose gradient LMS descends has its minimum at exactly Wiener's solution - the least-squares lineage study states the identity in terms (the stationary point is R^-1 h; batch methods solve it directly, 'the delta rule approaches it by repeated local corrections') - and Widrow's stated problems (noise cancellation, echo suppression, prediction) are Wiener's filtering problem under unknown, drifting statistics, which is the only reason an iterative route to Wiener's point was worth inventing. A rule whose entire content is 'approach that optimum online' descends directly from the theory that defines the optimum.",
+    "mediator": null,
+    "evidence": "Least Squares lineage study (the stationary point as the Wiener solution; the delta rule as its iterative approach); the ADALINE study notes (Widrow's adaptive-filtering motivations)."
    }
   }
  ],
@@ -558419,6 +558533,123 @@
        "Actor model"
       ],
       "matched_node_id": "actor-model-1973",
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "widrow-hoff-adaptive-switching-circuits-1960-the-delta-rule-1960": {
+   "raw_candidates": [
+    {
+     "name": "Wiener, Extrapolation, Interpolation, and Smoothing of Stationary Time Series (1949)",
+     "year": 1949,
+     "domain": "signal processing",
+     "lens": "L1",
+     "type": "theory",
+     "definition": "Wiener's optimal filtering theory (1949 book; wartime report 1942): for a stationary signal in stationary noise, the least-mean-square optimal linear filter is determined by the Wiener-Hopf equations - the closed-form optimum of the adaptive-filtering problem, x* = R^-1 h in matrix form.",
+     "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. The parent's target: the delta rule is the iterative route to Wiener's optimum - the stationary point of ADALINE's mean-square surface IS the Wiener solution (the least-squares lineage study states it in terms: the batch methods solve R^-1 h directly, 'the delta rule approaches it by repeated local corrections'), and Widrow's problem (adaptive filtering: noise cancellation, echo suppression, prediction) is Wiener's problem with the statistics unknown and drifting. Remove Wiener's optimum and LMS is a descent toward nothing definable.",
+     "source_title": "Least Squares: From Householder QR and ADALINE to DeltaNet (knlp.io) ('The 1960 paper describes steepest descent on mean-square neuron error and emphasizes that one pattern per iteration is enough to obtain the required derivative signal'; the stationary point of the mean-square surface is x* = R^-1 h - the Wiener normal-equation solution - which the batch methods solve directly and the delta rule approaches by repeated local corrections: 'The important connection is the objective, not an identity between algorithms')",
+     "source_url": "https://knlp.io/least_squares_lineage.html",
+     "link_existing_id": "wiener-extrapolation-interpolation-and-smoothing-of-stationa-1949"
+    },
+    {
+     "name": "Rosenblatt's perceptron (1958)",
+     "year": 1958,
+     "domain": "machine learning",
+     "lens": "L19",
+     "type": "artifact",
+     "definition": "Rosenblatt's perceptron (1958): the first trainable pattern-classification machine - a threshold element whose weights are corrected only when it misclassifies, by an amount independent of the error's size, with a convergence theorem for separable data.",
+     "causal_claim": "Filed as the sibling and foil: same years, same single element, opposite philosophy of the error signal - the perceptron's rule is 'binary and discontinuous', the delta rule's graded and proportional, and the parent node's own prior state names the perceptron rule as what the delta rule supersedes ('gives no graded error signal'). But the Stanford derivation runs from adaptive filtering, not from Cornell's machine; Rumelhart-Hinton-Williams later file the delta rule as the perceptron procedure's variation. The evaluator prices whether the contemporary rival a rule defines its error signal against is a direct parent, or the defined-against sibling.",
+     "source_title": "Study notes on Widrow & Hoff, 'Adaptive Switching Circuits', IRE WESCON Convention Record, Part 4 (1960), pp. 96-104 (the work 'was driven by practical engineering problems: noise cancellation, echo suppression, and signal prediction' in adaptive filtering; the contrast with Rosenblatt's perceptron drawn explicitly - its rule 'binary and discontinuous', weights updated only on mistakes, while Widrow and Hoff define a continuous cost, mean squared error, and adjust weights to minimise it; the delta rule as the gradient step on that cost)",
+     "source_url": "https://github.com/anshumanhq/from-biological-neurons-to-llms/blob/HEAD/research/papers/1960_Widrow_Hoff_ADALINE/notes.md"
+    },
+    {
+     "name": "Cauchy's method of steepest descent (1847)",
+     "year": 1847,
+     "domain": "mathematics",
+     "lens": "L19",
+     "type": "method",
+     "definition": "Cauchy's steepest descent (1847): the 'methode generale' note proposing to minimise a function by successive steps against its gradient - the first statement of gradient descent as a general method.",
+     "causal_claim": "Filed as the named method's ancestor: the gradient-descent history records the 1960 paper as an 'explicit \"method of steepest descent\" on a parabolic mean-square-error surface' - Widrow and Hoff's own method attribution is Cauchy's method, applied to a surface of their construction. The evaluator prices whether a method named in the paper, but common mathematical property for a century by 1960, is a direct parent or the form's ancestor (the Boltzmann pricing at exp-432).",
+     "source_title": "The Gradient Descent Concept, a history chapter (timeline: 'August 1960: Widrow and Hoff present Adaptive Switching Circuits at the IRE WESCON convention: Adaline; explicit \"method of steepest descent\" on a parabolic mean-square-error surface'; Cauchy's 1847 note as the method's origin; Robbins & Monro's 1951 stochastic approximation as the noisy-observation sibling)",
+     "source_url": "https://kube-dojo.github.io/ai-history/ch-15-the-gradient-descent-concept/"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "wiener-extrapolation-interpolation-and-smoothing-of-stationa-1949",
+      "candidate": {
+       "name": "Wiener, Extrapolation, Interpolation, and Smoothing of Stationary Time Series (1949)",
+       "year": 1949,
+       "domain": "signal processing",
+       "lens": "L1",
+       "type": "theory",
+       "definition": "Wiener's optimal filtering theory (1949 book; wartime report 1942): for a stationary signal in stationary noise, the least-mean-square optimal linear filter is determined by the Wiener-Hopf equations - the closed-form optimum of the adaptive-filtering problem, x* = R^-1 h in matrix form.",
+       "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. The parent's target: the delta rule is the iterative route to Wiener's optimum - the stationary point of ADALINE's mean-square surface IS the Wiener solution (the least-squares lineage study states it in terms: the batch methods solve R^-1 h directly, 'the delta rule approaches it by repeated local corrections'), and Widrow's problem (adaptive filtering: noise cancellation, echo suppression, prediction) is Wiener's problem with the statistics unknown and drifting. Remove Wiener's optimum and LMS is a descent toward nothing definable.",
+       "source_title": "Least Squares: From Householder QR and ADALINE to DeltaNet (knlp.io) ('The 1960 paper describes steepest descent on mean-square neuron error and emphasizes that one pattern per iteration is enough to obtain the required derivative signal'; the stationary point of the mean-square surface is x* = R^-1 h - the Wiener normal-equation solution - which the batch methods solve directly and the delta rule approaches by repeated local corrections: 'The important connection is the objective, not an identity between algorithms')",
+       "source_url": "https://knlp.io/least_squares_lineage.html",
+       "link_existing_id": "wiener-extrapolation-interpolation-and-smoothing-of-stationa-1949"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Wiener, Extrapolation, Interpolation, and Smoothing of Stationary Time Series (1949)"
+      ],
+      "matched_node_id": "wiener-extrapolation-interpolation-and-smoothing-of-stationa-1949",
+      "pending_judge": false
+     },
+     {
+      "cand_id": "rosenblatt-s-perceptron-1958-1958",
+      "candidate": {
+       "name": "Rosenblatt's perceptron (1958)",
+       "year": 1958,
+       "domain": "machine learning",
+       "lens": "L19",
+       "type": "artifact",
+       "definition": "Rosenblatt's perceptron (1958): the first trainable pattern-classification machine - a threshold element whose weights are corrected only when it misclassifies, by an amount independent of the error's size, with a convergence theorem for separable data.",
+       "causal_claim": "Filed as the sibling and foil: same years, same single element, opposite philosophy of the error signal - the perceptron's rule is 'binary and discontinuous', the delta rule's graded and proportional, and the parent node's own prior state names the perceptron rule as what the delta rule supersedes ('gives no graded error signal'). But the Stanford derivation runs from adaptive filtering, not from Cornell's machine; Rumelhart-Hinton-Williams later file the delta rule as the perceptron procedure's variation. The evaluator prices whether the contemporary rival a rule defines its error signal against is a direct parent, or the defined-against sibling.",
+       "source_title": "Study notes on Widrow & Hoff, 'Adaptive Switching Circuits', IRE WESCON Convention Record, Part 4 (1960), pp. 96-104 (the work 'was driven by practical engineering problems: noise cancellation, echo suppression, and signal prediction' in adaptive filtering; the contrast with Rosenblatt's perceptron drawn explicitly - its rule 'binary and discontinuous', weights updated only on mistakes, while Widrow and Hoff define a continuous cost, mean squared error, and adjust weights to minimise it; the delta rule as the gradient step on that cost)",
+       "source_url": "https://github.com/anshumanhq/from-biological-neurons-to-llms/blob/HEAD/research/papers/1960_Widrow_Hoff_ADALINE/notes.md"
+      },
+      "members": [
+       1
+      ],
+      "member_names": [
+       "Rosenblatt's perceptron (1958)"
+      ],
+      "matched_node_id": null,
+      "pending_judge": false
+     },
+     {
+      "cand_id": "cauchy-s-method-of-steepest-descent-1847-1847",
+      "candidate": {
+       "name": "Cauchy's method of steepest descent (1847)",
+       "year": 1847,
+       "domain": "mathematics",
+       "lens": "L19",
+       "type": "method",
+       "definition": "Cauchy's steepest descent (1847): the 'methode generale' note proposing to minimise a function by successive steps against its gradient - the first statement of gradient descent as a general method.",
+       "causal_claim": "Filed as the named method's ancestor: the gradient-descent history records the 1960 paper as an 'explicit \"method of steepest descent\" on a parabolic mean-square-error surface' - Widrow and Hoff's own method attribution is Cauchy's method, applied to a surface of their construction. The evaluator prices whether a method named in the paper, but common mathematical property for a century by 1960, is a direct parent or the form's ancestor (the Boltzmann pricing at exp-432).",
+       "source_title": "The Gradient Descent Concept, a history chapter (timeline: 'August 1960: Widrow and Hoff present Adaptive Switching Circuits at the IRE WESCON convention: Adaline; explicit \"method of steepest descent\" on a parabolic mean-square-error surface'; Cauchy's 1847 note as the method's origin; Robbins & Monro's 1951 stochastic approximation as the noisy-observation sibling)",
+       "source_url": "https://kube-dojo.github.io/ai-history/ch-15-the-gradient-descent-concept/"
+      },
+      "members": [
+       2
+      ],
+      "member_names": [
+       "Cauchy's method of steepest descent (1847)"
+      ],
+      "matched_node_id": null,
       "pending_judge": false
      }
     ],
