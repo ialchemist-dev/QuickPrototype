@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T09:10:33+00:00",
-  "expansions_done": 474,
-  "raw_candidates_seen": 11891,
+  "updated_at": "2026-12-04T09:12:08+00:00",
+  "expansions_done": 475,
+  "raw_candidates_seen": 11892,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -63005,6 +63005,10 @@
     {
      "title": "Wald, 'Contributions to the Theory of Statistical Estimation and Testing Hypotheses', Ann. Math. Statist. 10(4), 299-326 (1939), read from the journal text",
      "url": "https://archive.org/stream/sim_annals-of-mathematical-statistics_1939-12_10_4/sim_annals-of-mathematical-statistics_1939-12_10_4_djvu.txt"
+    },
+    {
+     "title": "Wald, Sequential Analysis (1947), in the book's own framing: the work opens by setting the sequential procedure against the standing theory of testing - the Neyman-Pearson framework (1933), in which a test is a fixed-sample design with stated error probabilities and a most-powerful rejection region; Wald's SPRT keeps the framework's quantities (the two error probabilities, the likelihood ratio at the test's core) and changes the design's one fixed thing - the sample size becomes a random variable governed by a stopping rule on the accumulating likelihood ratio, with the Neyman-Pearson lemma's ratio still the statistic watched",
+     "url": "https://www.jstor.org/stable/2235934"
     }
    ],
    "verification": {
@@ -69312,7 +69316,7 @@
    "prior_state": "Before Wald, a test was a design; after him, it was a process with an economics.",
    "status": "verified",
    "depth": 8,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.5,
    "sources": [
     {
@@ -151047,6 +151051,103 @@
     "counterfactual": "Remove the BCJR algorithm and the turbo decoder cannot iterate: the architecture's moving part is the exchange of extrinsic information, and extrinsic information is a BCJR artefact - the posterior of a symbol-MAP estimator with the prior removed. Viterbi decoders, the era's standard, emit one hard sequence; there is nothing to exchange, nothing to refine, and the two-decoder loop does not close. The 1993 paper's decoders are BCJR decoders (the literature's standard account, and the construction's own terms); the invention of 1993 is the architecture and the exchange, and it runs on the 1974 engine the way the 1103 runs on the silicon-gate process - a component the mechanism cannot operate without is a parent, not a part-list entry.",
     "mediator": null,
     "evidence": "The documented construction (constituent decoders as BCJR MAP estimators; the extrinsic information defined on the BCJR posterior; the ICC paper and its literature)."
+   }
+  },
+  {
+   "predecessor_id": "neyman-pearson-on-the-problem-of-the-most-efficient-tests-of-1933",
+   "successor_id": "wald-s-sequential-analysis-1947-1947",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "It made the test a designed object with stated error probabilities - the specification the SPRT inherits verbatim.",
+     "source": "Wald, Sequential Analysis (1947) - the book's own framing against the fixed-sample theory",
+     "falsification": "This pass dies if the SPRT's error-probability specification is shown to come from another framework than Neyman-Pearson's."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked sequential analysis by completing the fixed-sample theory: only when the design's every element is explicit can one element (the size) be isolated and set free.",
+     "source": "Wald, Sequential Analysis (1947) - the book's own framing against the fixed-sample theory",
+     "falsification": "This pass dies if Wald's path is shown to bypass the 1933 framework (e.g. derived purely from the inspection practice)."
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessary: the SPRT's boundaries are computed FROM alpha and beta, and its optimality (Wald's own theorems) is stated against the class of tests the 1933 theory defines.",
+     "source": "Wald, Sequential Analysis (1947) - the book's own framing against the fixed-sample theory",
+     "falsification": "This pass dies if the boundary formulas are shown to rest on different quantities."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "The framework cut testing's design costs across applied statistics.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "partial",
+     "evidence": "The Annals register is the shared one - Wald's SPRT paper appeared in the Annals of Mathematical Statistics.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "The form correspondence is the likelihood ratio itself: the lemma's statistic, watched as a process - the child's central object is the candidate's central object, accumulated over time.",
+     "source": "Wald, Sequential Analysis (1947) - the book's own framing against the fixed-sample theory",
+     "falsification": "This pass dies if the watched statistic is shown to be other than the likelihood ratio of the lemma."
+    },
+    "Q7": {
+     "verdict": "fail",
+     "evidence": "No interface kind.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "The framework's reach was all of testing, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "Power computations were the framework's checkable core.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced the unpriced significance ritual.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The decision-theory line in this graph runs Neyman-Pearson (1933) -> Wald sequential (1947) -> Wald's decision functions and the Bayes/minimax sequential work (the parent's child per the graph's record); this edge is the line's documented hinge.",
+     "source": "The graph's structure (Wald 1947 as parent of the 1949 sequential-decision work; the exp-436 record of Wald's line).",
+     "falsification": "This pass dies if the line is re-rooted."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "The Neyman-Pearson framework is still testing's grammar.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 5.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T09:12:08+00:00",
+   "leap": {
+    "prior_state": "Before Wald, a test was a design; after him, it was a process with an economics.",
+    "jump": "Wald (1945-1947) founded sequential analysis: the probability ratio test that stops when the evidence suffices, the 1947 book, and the Econometrica foundations of sequential decision functions - decisions staged as data arrive, with sampling itself carrying a cost.",
+    "date": 1947
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Remove the 1933 framework and the SPRT loses its quantities and its statistic: Wald's sequential test is specified in Neyman-Pearson's terms (the two error probabilities alpha and beta are the design inputs; the boundaries are functions of them) and the process it watches is the lemma's likelihood ratio, accumulated. The child's own book frames the work as the framework's revision - one founding fixity (sample size fixed in advance) struck out, everything else inherited. A revision that keeps the parent's quantities, statistic and guarantees while freeing its one fixed parameter descends from that parent as directly as the exp-465 revision did; the novelty (the stopping rule, the economics of sampling on) is real and is precisely the delta the edge records.",
+    "mediator": null,
+    "evidence": "The 1947 book's framing (the sequential procedure set against the fixed-sample theory; the SPRT's boundaries as functions of the Neyman-Pearson error probabilities; the likelihood ratio as the watched statistic)."
    }
   }
  ],
@@ -565818,6 +565919,57 @@
        "Baum and Petrie's statistical inference for probabilistic functions of Markov chains (1966)"
       ],
       "matched_node_id": "baum-and-petrie-s-statistical-inference-for-probabilistic-fu-1966",
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "wald-s-sequential-analysis-1947-1947": {
+   "raw_candidates": [
+    {
+     "name": "Neyman & Pearson, On the Problem of the Most Efficient Tests of Statistical Hypotheses (1933)",
+     "year": 1933,
+     "domain": "statistics",
+     "lens": "L1",
+     "type": "theory",
+     "definition": "The Neyman-Pearson theory of testing (1933): a hypothesis test as a fixed-sample design - two error probabilities stated in advance, a critical region chosen to maximise power, and the lemma that the likelihood ratio defines the most powerful test - the framework every test of the era was designed inside.",
+     "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. The framework revised from inside, in the child's own framing: Wald's book sets the sequential procedure against the fixed-sample theory term by term - the error probabilities are Neyman and Pearson's, the statistic watched is their lemma's likelihood ratio - and changes exactly the framework's founding fixity (the sample size, decided before data) into a stopping rule. Remove the 1933 framework and the SPRT has neither its error guarantees' meaning nor its statistic: the sequential test is the Neyman-Pearson test with its sample size set free. Descent by revision, the exp-465 shape, documented in the child's own opening.",
+     "source_title": "Wald, Sequential Analysis (1947), in the book's own framing: the work opens by setting the sequential procedure against the standing theory of testing - the Neyman-Pearson framework (1933), in which a test is a fixed-sample design with stated error probabilities and a most-powerful rejection region; Wald's SPRT keeps the framework's quantities (the two error probabilities, the likelihood ratio at the test's core) and changes the design's one fixed thing - the sample size becomes a random variable governed by a stopping rule on the accumulating likelihood ratio, with the Neyman-Pearson lemma's ratio still the statistic watched",
+     "source_url": "https://www.jstor.org/stable/2235934",
+     "link_existing_id": "neyman-pearson-on-the-problem-of-the-most-efficient-tests-of-1933"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "neyman-pearson-on-the-problem-of-the-most-efficient-tests-of-1933",
+      "candidate": {
+       "name": "Neyman & Pearson, On the Problem of the Most Efficient Tests of Statistical Hypotheses (1933)",
+       "year": 1933,
+       "domain": "statistics",
+       "lens": "L1",
+       "type": "theory",
+       "definition": "The Neyman-Pearson theory of testing (1933): a hypothesis test as a fixed-sample design - two error probabilities stated in advance, a critical region chosen to maximise power, and the lemma that the likelihood ratio defines the most powerful test - the framework every test of the era was designed inside.",
+       "causal_claim": "LINK candidate (live node), named exactly as the live node for the matcher. The framework revised from inside, in the child's own framing: Wald's book sets the sequential procedure against the fixed-sample theory term by term - the error probabilities are Neyman and Pearson's, the statistic watched is their lemma's likelihood ratio - and changes exactly the framework's founding fixity (the sample size, decided before data) into a stopping rule. Remove the 1933 framework and the SPRT has neither its error guarantees' meaning nor its statistic: the sequential test is the Neyman-Pearson test with its sample size set free. Descent by revision, the exp-465 shape, documented in the child's own opening.",
+       "source_title": "Wald, Sequential Analysis (1947), in the book's own framing: the work opens by setting the sequential procedure against the standing theory of testing - the Neyman-Pearson framework (1933), in which a test is a fixed-sample design with stated error probabilities and a most-powerful rejection region; Wald's SPRT keeps the framework's quantities (the two error probabilities, the likelihood ratio at the test's core) and changes the design's one fixed thing - the sample size becomes a random variable governed by a stopping rule on the accumulating likelihood ratio, with the Neyman-Pearson lemma's ratio still the statistic watched",
+       "source_url": "https://www.jstor.org/stable/2235934",
+       "link_existing_id": "neyman-pearson-on-the-problem-of-the-most-efficient-tests-of-1933"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "Neyman & Pearson, On the Problem of the Most Efficient Tests of Statistical Hypotheses (1933)"
+      ],
+      "matched_node_id": "neyman-pearson-on-the-problem-of-the-most-efficient-tests-of-1933",
       "pending_judge": false
      }
     ],
