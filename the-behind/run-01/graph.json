@@ -13,9 +13,9 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T10:39:27+00:00",
-  "expansions_done": 522,
-  "raw_candidates_seen": 11950,
+  "updated_at": "2026-12-04T10:41:26+00:00",
+  "expansions_done": 523,
+  "raw_candidates_seen": 11951,
   "rejected": [
    {
     "parent_id": "the-modern-ai-agent-2023",
@@ -61263,7 +61263,7 @@
    "prior_state": "HTTP/1.0 (RFC 1945, 1996) practice: one request per connection, the page-reload web.",
    "status": "provisional",
    "depth": 5,
-   "expanded": false,
+   "expanded": true,
    "priority": 4.0,
    "sources": [
     {
@@ -70470,6 +70470,35 @@
    },
    "merged_into": null,
    "created_at": "2026-12-04T10:00:57+00:00"
+  },
+  "http-1-0-rfc-1945-1996-1996": {
+   "id": "http-1-0-rfc-1945-1996-1996",
+   "name": "HTTP/1.0 (RFC 1945, 1996)",
+   "aliases": [],
+   "year": 1996,
+   "domain": "internet protocols",
+   "type": "specification",
+   "definition": "HTTP/1.0 (RFC 1945, 1996): the documented form of the Web's transfer protocol as practised - request/response, methods, status codes and headers, one request per connection.",
+   "bottleneck": "Before HTTP/1.0's documentation (RFC 1945, 1996), the Web's transfer protocol was an implementation, not a specification, because the protocol in use since 1991 had never been written down as a standard others could implement against - interoperability was imitation of CERN's and NCSA's code.",
+   "leap": "RFC 1945 (1996) wrote the protocol down: HTTP as practised - the request/response model, methods, status codes, the header framework - giving the Web a specification that could be implemented, extended and, in the event, revised by its own authors three years later.",
+   "prior_state": "Before 1945, HTTP was what the servers did; after it, HTTP was a text - and texts can be revised.",
+   "status": "verified",
+   "depth": 6,
+   "expanded": false,
+   "priority": 6.0,
+   "sources": [
+    {
+     "title": "RFC 2616's own statement of descent: 'The Hypertext Transfer Protocol (HTTP) is an application-level protocol... This specification defines the protocol referred to as HTTP/1.1, and is an update to RFC 2068, which was a revision of RFC 1945' - the 1.1 specification presents itself as the revision of the 1.0 protocol that RFC 1945 (Berners-Lee, Fielding & Frystyk, 1996) documented; Fielding is an author of 1945 and editor of 2616; the revision inherits the protocol's substance (methods, status codes, header framework, request/response model) and revises its connection semantics (persistent by default), caching, and content negotiation",
+     "url": "https://www.rfc-editor.org/rfc/rfc2616"
+    }
+   ],
+   "verification": {
+    "outcome": "verified",
+    "notes": "Hostile check attempted: is 1.1 a fresh protocol that merely cites 1945 (succession), or 1945's text revised (descent)? RFC 2616's own front matter settles it: the specification 'is an update to RFC 2068, which was a revision of RFC 1945' - the version chain is the documents' stated succession, and Fielding is an author of 1945 (with Berners-Lee and Frystyk) and editor of 2616. The inherited substance is checkable section by section: the request/response model, method definitions, status-code classes and the header framework in 2616 are 1945's framework carried forward, while the connection chapter is rewritten (persistent connections by default replacing 1.0's close-per-request practice) - inheritance plus amendment, the revision shape. One precision faced: RFC 1945 documented HTTP 'as practised' (it is an Informational RFC describing existing practice, including the 1.0 label retroactively) - the node is the protocol's documented form, and the revision chain runs through it regardless. Survives hostile review.",
+    "at": "2026-12-04T10:41:26+00:00"
+   },
+   "merged_into": null,
+   "created_at": "2026-12-04T10:41:18+00:00"
   }
  },
  "edges": [
@@ -153162,6 +153191,103 @@
     "counterfactual": "The method consumed whole: InstructGPT's three stages are Stiennon's three stages (demonstration fine-tune, ranking-trained reward model, PPO against it), the paper presents them as the summarisation pipeline generalised, and the personnel and labelling apparatus carry over. Remove Stiennon and InstructGPT has no method - only a base model and a wish; the counterfactual is the bottleneck's own (alignment unoperationalised). This is the exp-473 shape: the child's mechanism IS the parent's construction, applied to a wider class - generalisation of a consumed method, as BCJR's recursion was consumed by the turbo loop. Direct descent, documented by the child's own methods section.",
     "mediator": null,
     "evidence": "The InstructGPT paper's methods (the pipeline's stages and their provenance); Stiennon et al. (2020) as the pipeline's first full run."
+   }
+  },
+  {
+   "predecessor_id": "http-1-0-rfc-1945-1996-1996",
+   "successor_id": "http-1-1-fielding-et-al-rfc-2616-1999-1999",
+   "verdicts": {
+    "Q1": {
+     "verdict": "pass",
+     "evidence": "HTTP/1.0 removed the child's lack: before 1945 there was no specification to revise - the deployed, documented protocol is what made a versioned successor (and its deployed base of clients and servers) possible; 2616's own history sentence runs through 1945.",
+     "source": "RFC 2616 (Fielding et al., 1999), abstract and revision history",
+     "falsification": "Falsified if RFC 2616 presented 1.1 as a new protocol unrelated to 1945's, or if its text shared no substantive sections with the 1.0 specification."
+    },
+    "Q2": {
+     "verdict": "pass",
+     "evidence": "It unblocked the revision itself and everything calibrated to it: the State Application Framework's channel design (this node's child) is calibrated to semantics that exist only as amendments of the 1.0 protocol's connection practice.",
+     "source": "RFC 2616 (Fielding et al., 1999), abstract and revision history",
+     "falsification": "Falsified if the 1.1 connection semantics had been specified for a different protocol lineage, with 1945's practice irrelevant to them."
+    },
+    "Q3": {
+     "verdict": "pass",
+     "evidence": "Necessity is definitional: a revision is of its predecessor - 1.1's methods, status codes and header framework are 1.0's, and its novel clauses are amendments whose meaning is fixed by the text they amend (persistent-by-default means: not 1.0's close-by-default).",
+     "source": "RFC 1945 (Berners-Lee, Fielding & Frystyk, 1996); RFC 2616 (Fielding et al., 1999), abstract and revision history",
+     "falsification": "Falsified if the 1.1 text could be implemented correctly by a reader who had never seen any 1.0 material and treated the shared sections as new inventions."
+    },
+    "Q4": {
+     "verdict": "partial",
+     "evidence": "1.0's documentation cut interoperability costs across the exploding Web.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q5": {
+     "verdict": "pass",
+     "evidence": "The register is identical and institutional: an IETF RFC in the same series, same document conventions, an overlapping editor carrying the practice from one text to the next.",
+     "source": "RFC 1945 (Berners-Lee, Fielding & Frystyk, 1996); RFC 2616 (Fielding et al., 1999), abstract and revision history",
+     "falsification": "Falsified if 2616 had issued from a different standards body with no personnel or textual continuity with 1945."
+    },
+    "Q6": {
+     "verdict": "pass",
+     "evidence": "Form correspondence is textual: 2616's structure follows the protocol description 1945 fixed, section family by section family (message, request, response, headers, connections), with the connection chapter rewritten - the revision's shape is the original's shape, amended.",
+     "source": "RFC 1945 (Berners-Lee, Fielding & Frystyk, 1996); RFC 2616 (Fielding et al., 1999), abstract and revision history",
+     "falsification": "Falsified if 2616's organisation bore no structural relation to 1945's."
+    },
+    "Q7": {
+     "verdict": "partial",
+     "evidence": "The wire interface is inherited - the same request line and header syntax the world's servers already spoke.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q8": {
+     "verdict": "partial",
+     "evidence": "1.0's reach was the whole mid-90s Web, transitively.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q9": {
+     "verdict": "partial",
+     "evidence": "1945 set the reference description implementations were judged against until 2068/2616 superseded it.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q10": {
+     "verdict": "partial",
+     "evidence": "It displaced imitation-of-code as the interoperability standard.",
+     "source": "",
+     "falsification": ""
+    },
+    "Q11": {
+     "verdict": "pass",
+     "evidence": "The line's link is literal: 1945 -> 2068 -> 2616 is the protocol's own version chain, and this graph's edge (1.1 -> the 2001 framework calibrated to it) hangs from the chain's end - the parent is the link's previous link.",
+     "source": "RFC 2616 (Fielding et al., 1999), abstract and revision history",
+     "falsification": "Falsified if the version chain were a later historiographic invention rather than the documents' own stated succession."
+    },
+    "Q12": {
+     "verdict": "partial",
+     "evidence": "1.0's text remains the implemented floor legacy systems speak.",
+     "source": "",
+     "falsification": ""
+    }
+   },
+   "score": 6.0,
+   "gate": {
+    "q1_or_q2": true,
+    "q3_ok": true,
+    "directness_ok": true,
+    "passed": true
+   },
+   "created_at": "2026-12-04T10:41:18+00:00",
+   "leap": {
+    "prior_state": "HTTP/1.0 (RFC 1945, 1996) practice: one request per connection, the page-reload web.",
+    "jump": "RFC 2616 (June 1999) specified HTTP/1.1 with persistent connections by default and the two-connection guidance for single-user clients - the connection semantics State's founders calibrated their held-pair, recycled-before-timeout duplex channel to, two years later.",
+    "date": 1999
+   },
+   "directness": {
+    "verdict": "pass",
+    "counterfactual": "Descent by revision, on the documents' own testimony: RFC 2616 presents itself as the update of RFC 2068, 'which was a revision of RFC 1945'; Fielding authored 1945 and edited 2616. The child inherits the parent's substance entire (the request/response model, methods, status codes, header framework are 1.0's, carried into 1.1's text) and revises the layer this node is defined by - the connection semantics, inverted from close-by-default to persistent-by-default, with caching and negotiation formalised on the inherited frame. The exp-465 shape: the child's content is the parent's corrected continuation by an overlapping hand, not a successor erected on the parent's problem (contrast exp-521's LCP, where the solution concept was discarded; here the protocol IS the solution concept, kept and amended). Pass.",
+    "mediator": null,
+    "evidence": "RFC 2616's revision statement (update of 2068, a revision of 1945) and the shared editorship; the inherited protocol core visible section by section in both texts."
    }
   }
  ],
@@ -570751,6 +570877,55 @@
        "ALGOL 60 (1960)"
       ],
       "matched_node_id": "algol-60-1960",
+      "pending_judge": false
+     }
+    ],
+    "judge_queue": [],
+    "auto_merges": [],
+    "dropped": [],
+    "prefiltered": []
+   },
+   "judge_queue": [],
+   "judgments_applied": true,
+   "stage": "evaluated"
+  },
+  "http-1-1-fielding-et-al-rfc-2616-1999-1999": {
+   "raw_candidates": [
+    {
+     "name": "HTTP/1.0 (RFC 1945, 1996)",
+     "year": 1996,
+     "domain": "internet protocols",
+     "lens": "L2",
+     "type": "specification",
+     "definition": "HTTP/1.0 (RFC 1945, 1996): the documented form of the Web's transfer protocol as practised - request/response, methods, status codes and headers, one request per connection.",
+     "causal_claim": "Descent by revision, claimed for the gate: RFC 2616 calls itself the revision of the protocol RFC 1945 documented, with Fielding an author of the first and editor of the second; the child inherits the protocol's substance whole and revises the part this node is defined by (connection semantics: persistent by default, the two-connection guidance) plus caching and negotiation. The exp-465 shape (Russell passing facing Frege): the child's content is the parent's corrected continuation, not a successor on the parent's problem.",
+     "source_title": "RFC 2616's own statement of descent: 'The Hypertext Transfer Protocol (HTTP) is an application-level protocol... This specification defines the protocol referred to as HTTP/1.1, and is an update to RFC 2068, which was a revision of RFC 1945' - the 1.1 specification presents itself as the revision of the 1.0 protocol that RFC 1945 (Berners-Lee, Fielding & Frystyk, 1996) documented; Fielding is an author of 1945 and editor of 2616; the revision inherits the protocol's substance (methods, status codes, header framework, request/response model) and revises its connection semantics (persistent by default), caching, and content negotiation",
+     "source_url": "https://www.rfc-editor.org/rfc/rfc2616"
+    }
+   ],
+   "resolution": {
+    "embedder": "tfidf-fallback",
+    "distinct": [
+     {
+      "cand_id": "http-1-0-rfc-1945-1996-1996",
+      "candidate": {
+       "name": "HTTP/1.0 (RFC 1945, 1996)",
+       "year": 1996,
+       "domain": "internet protocols",
+       "lens": "L2",
+       "type": "specification",
+       "definition": "HTTP/1.0 (RFC 1945, 1996): the documented form of the Web's transfer protocol as practised - request/response, methods, status codes and headers, one request per connection.",
+       "causal_claim": "Descent by revision, claimed for the gate: RFC 2616 calls itself the revision of the protocol RFC 1945 documented, with Fielding an author of the first and editor of the second; the child inherits the protocol's substance whole and revises the part this node is defined by (connection semantics: persistent by default, the two-connection guidance) plus caching and negotiation. The exp-465 shape (Russell passing facing Frege): the child's content is the parent's corrected continuation, not a successor on the parent's problem.",
+       "source_title": "RFC 2616's own statement of descent: 'The Hypertext Transfer Protocol (HTTP) is an application-level protocol... This specification defines the protocol referred to as HTTP/1.1, and is an update to RFC 2068, which was a revision of RFC 1945' - the 1.1 specification presents itself as the revision of the 1.0 protocol that RFC 1945 (Berners-Lee, Fielding & Frystyk, 1996) documented; Fielding is an author of 1945 and editor of 2616; the revision inherits the protocol's substance (methods, status codes, header framework, request/response model) and revises its connection semantics (persistent by default), caching, and content negotiation",
+       "source_url": "https://www.rfc-editor.org/rfc/rfc2616"
+      },
+      "members": [
+       0
+      ],
+      "member_names": [
+       "HTTP/1.0 (RFC 1945, 1996)"
+      ],
+      "matched_node_id": null,
       "pending_judge": false
      }
     ],
