@@ -277,7 +277,16 @@ class Graph:
         depth_cap = cfg.get("depth_cap", 10)
         out = [n for n in self.live_nodes()
                if not n["expanded"] and not n.get("dead") and n["depth"] < depth_cap]
-        out.sort(key=lambda n: (-n["priority"], n["depth"], n["name"]))
+        if cfg.get("frontier_order", "best") == "breadth":
+            # Breadth-first traversal (owner decision 2026-12-06): work
+            # the shallowest layer first so coverage widens before any
+            # single chain drills deeper; admission priority breaks
+            # ties within a layer, name last for determinism.
+            out.sort(key=lambda n: (n["depth"], -n["priority"], n["name"]))
+        else:
+            # Best-first (the pre-2026-12-06 default): highest admission
+            # score first, depth and name as tiebreaks.
+            out.sort(key=lambda n: (-n["priority"], n["depth"], n["name"]))
         return out
 
     def in_degree(self, node_id):
