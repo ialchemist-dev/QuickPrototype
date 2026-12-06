@@ -8,12 +8,14 @@
   "node_budget": 2000,
   "min_gate_survivors": 5,
   "year_floor": 1500,
-  "depth_cap_note": "REMOVED by owner decision 2026-11-25 (Jerry: no depth limit). Pipeline graph.py reads depth_cap as an integer bound (frontier: depth < depth_cap; null/missing would crash or default to 10), so the cap is set to 1000 = non-binding/unbounded in practice. De Moivre (1738, depth 10) is an ordinary expandable frontier node again."
+  "depth_cap_note": "REMOVED by owner decision 2026-11-25 (Jerry: no depth limit). Pipeline graph.py reads depth_cap as an integer bound (frontier: depth < depth_cap; null/missing would crash or default to 10), so the cap is set to 1000 = non-binding/unbounded in practice. De Moivre (1738, depth 10) is an ordinary expandable frontier node again.",
+  "frontier_order": "breadth",
+  "frontier_order_note": "Set by owner decision 2026-12-06 (Jerry, on inspecting the rendered tree: the search kept drilling deeper along strong chains while many nodes sat unexpanded - change the search strategy). graph.py frontier() reads config key 'frontier_order': 'breadth' sorts the frontier by (depth asc, -priority, name) so the shallowest layer is worked first and coverage widens before any chain drills deeper; 'best' (or a missing key) keeps the original best-first sort (-priority, depth, name). Run-01 runs 'breadth' from 2026-12-06 (run 3, session 195) onward."
  },
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-04T15:29:03+00:00",
+  "updated_at": "2026-12-06T22:24:15+00:00",
   "expansions_done": 669,
   "raw_candidates_seen": 12098,
   "rejected": [
