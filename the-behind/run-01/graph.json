@@ -15,7 +15,7 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-06T22:28:45+00:00",
+  "updated_at": "2026-12-06T22:32:41+00:00",
   "expansions_done": 669,
   "raw_candidates_seen": 12098,
   "rejected": [
@@ -52408,8 +52408,8 @@
    "sources": [],
    "verification": {
     "outcome": "provisional",
-    "notes": "Verification for the GPT-3 edge. Mediation attack via Kaplan scaling laws (Jan 2020) fails: Kaplan quantified the size trend, but GPT-2 is the artifact GPT-3 actually scaled - same architecture, same tokenizer, same conditioning mechanism; a measurement of the trend is not a channel replacing the artifact. Multiples test fails to land: no other 2019 system demonstrated zero-shot task transfer by conditioning (T5 fine-tuned per task). Q1 attack partially lands as before (GPT-2's zero-shot was weak; the flip completes at GPT-3's scale) - priced in. Date/direction verified (Feb 2019 -> May 2020). This edge gives GPT-2 in-degree 2 (ICL + GPT-3): the run's third convergence. Provisional.",
-    "at": "2026-11-24T22:57:18+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks against both admitting edges (In-context learning 2020; GPT-3 2020). Outcome UNCHANGED in grade (provisional) but the mediation picture CHANGES: the prior record held the Kaplan mediation attack FAILED; fresh evidence upgrades it to a landed downgrade. Attack 1 (Q1): partially lands as before - GPT-2's zero-shot transfer was real but weak (far below fine-tuned specialists); the flip completes only at GPT-3's scale. Priced in. Attack 2 (multiples): no rival 2019 system showed zero-shot task transfer by conditioning (T5 fine-tuned per task); fails to land, as prior. Attack 3 (date/direction): Feb 2019 -> May 2020, same lab/recipe; fails. Attack 4 (mediation) NOW LANDS as downgrade via Kaplan et al., 'Scaling Laws for Neural Language Models' (23 Jan 2020): multiple retrospective accounts state GPT-3's design 'was informed by the power-law scaling results published four months earlier' and that Kaplan is 'the reason the next model was a hundred times bigger' - i.e., the DECISION and sizing of the GPT-2->GPT-3 leap ran through Kaplan, an intervening milestone between the two artifacts. Not kill_edge: GPT-3 also directly reuses GPT-2's architecture, BPE tokenizer and conditioning mechanism ('uses the same model and architecture as GPT-2'), so a direct channel exists and dominates the artifact lineage; the mediated path dominates only the scale decision. Downgrade recorded against the GPT-3 edge as the most consequential successor; the same Kaplan channel applies in miniature to the ICL edge (ICL is GPT-3's demonstration), noted here per the one-mediation-per-entry rule.",
+    "at": "2026-12-06T22:32:41+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-24T22:30:57+00:00"
@@ -52557,8 +52557,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Session 87 adversarial verification of the T5 (2019) LINK admission (score 3.5). Four attacks run. (1) SELF-CARRIAGE / VALUE-ADDED: C4's contribution is the parent's own cleaning heuristics (s.2.2, 'inspired by past work' - Grave et al. 2018; Smith et al. 2013) - pressed: is the leap C4's rather than the crawl's? The admission is of the substrate the construction acts on; the counterfactual stands on the paper's own s.3.7 argument (at ~1T tokens the compared variants 'would be repeated hundreds of times' and repetition is harmful, s.3.4.2), which is a property of the crawl's scale, not of the cleaning. (2) SUBSTITUTABILITY: the s.3.4 comparison shows other corpora win on some tasks (RealNews-like on ReCoRD) - the class/instance pressure is real for task-specific claims but the headline configuration (single corpus, trillion-token training) is where the paper's own evidence makes the crawl necessary. (3) MEDIATION: none - C4 is built directly from the April 2019 web-extracted text. (4) MATERIAL-vs-MILESTONE GRAIN: a corpus is material, and the run admits data milestones when the specific corpus is the documented enabling step (the C4 construction + the s.3.7 scale argument meet that bar here, unlike the compared variants judged in the same pool). Outcome: PROVISIONAL, capped by the value-added split between the crawl's scale and the parent's cleaning.",
-    "at": "2026-11-26T04:21:07+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks on both admitting edges (GPT-3 2020 and T5/C4 2019). (1) Q1: web-scale text existed before (Internet Archive/Wayback crawls, Google's proprietary crawl, ClueWeb 2009); what was missing was an OPEN regularly refreshed crawl - impossibility was institutional, not technical, so Q1 stays partial. (2) Multiples/substitutability on Q3: confirmed and strengthened - GPT-2 deliberately used WebText instead of Common Crawl, and CCNet (Wenzek et al. 2019) independently derived an LM corpus from Common Crawl the same year as C4; for GPT-3 the paper's own Table 2.2 (410B filtered tokens, 60% weighted mix, 41 shards 2016-2019, 45TB->570GB after OpenAI's own filtering) makes this instance load-bearing, but the class was ripe. (3) Date/direction: founded 2007 by Gil Elbaz, collection began May 2008 (CC-MAIN-2008-2009, ~1.8B pages) - the node's 2008 year is defensible as collection start, not a kill; direction crawl->both parents documented in the papers. (4) Mediation: on the T5 edge via C4 - fails, C4 is the parent's own construction on the April 2019 crawl (prior record's value-added split between crawl scale and T5's cleaning heuristics stands and caps the node); on the GPT-3 edge via OpenAI's filtering classifier - fails, that filtering is likewise the parent's own artifact. No mediator named; prior provisional CONFIRMED for both edges, no change.",
+    "at": "2026-12-06T22:32:25+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-24T22:57:08+00:00"
@@ -52586,8 +52586,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Q1 attack partially lands: GPT-3 could in principle have run dense-only at higher cost, so the flip is about practicality at 175B/2048 context - Q3 stays partial. Multiples test: Longformer and BigBird (2020) are coeval successors, not simultaneous rivals - they postdate GPT-3's design and cannot mediate it. Date/direction verified (Child et al. 2019 -> Brown et al. 2020, which names the debt in sec. 2.1). Mediation attack via the Transformer fails: the sparse patterns are GPT-3's own modification layer on top of the architecture, consumed directly from the Sparse Transformer paper. Provisional.",
-    "at": "2026-11-24T22:57:18+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks against the GPT-3 edge. (1) Q1: attack STRENGTHENED with prior art the prior record did not cite - Image Transformer (Parmar et al. 2018) already used local/blocked attention and Transformer-XL (2018/19) attacked the same long-sequence cost from the recurrence side, so sparse/local attention was not impossible before Apr 2019; Child et al.'s specific contribution is the factorized strided+local factorization reducing O(n^2) to O(n sqrt(n)) (arXiv:1904.10509, 23 Apr 2019). GPT-3 could in principle have run dense-only at 2048 context at higher cost - practicality, not impossibility. (2) Multiples on Q3: Longformer and BigBird (2020) remain coeval successors postdating GPT-3's design, not simultaneous rivals; but the 2018 prior art above independently downgrades necessity to ripe. (3) Date/direction: 2019 paper -> Brown et al. 2020 s.2.1 explicit debt ('alternating dense and locally banded sparse attention patterns... similar to the Sparse Transformer') confirmed, direction clean. (4) Mediation: via the vanilla Transformer - fails, the sparse patterns are GPT-3's modification layer consumed directly from Child et al., not carried through any intermediate milestone. Prior provisional CONFIRMED, no change.",
+    "at": "2026-12-06T22:32:25+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-24T22:57:08+00:00"
@@ -52619,8 +52619,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Verdict: provisional. Link edge; PPO's own expansion (TRPO/GAE/REINFORCE/PG-theorem) was completed in session 4.",
-    "at": "2026-11-25T00:23:22+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks against both admitting edges (RLHF 2022; Stiennon et al. 2020). Outcome UNCHANGED (provisional); the prior record was terse ('link edge'), so the attack record is filled in here. Attack 1 (Q1) LANDS in part: stable policy-gradient updates were NOT impossible before PPO - TRPO (Schulman et al. 2015, same lead author) already delivered trust-region stability and monotonic-improvement guarantees, at the price of second-order conjugate-gradient machinery. PPO's leap is a cost/simplicity collapse (clipped surrogate, first-order), not an impossibility flip; Q1 partial as evaluated. Attack 2 (multiples on Q3): ACKTR (Wu et al., NIPS 2017) is a same-year scalable trust-region alternative from a different group, and TRPO itself remained usable - the trust-region-stability problem was ripe and multiply solved in 2017; necessity capped at partial. Attack 3 (date/direction): arXiv July 2017 precedes Ziegler 2019 / Stiennon 2020 / InstructGPT 2022; all three lineage papers name PPO as their optimizer. Fails. Attack 4 (mediation): candidates Ziegler et al. (for the RLHF edge) and TRPO/GAE (as upstream components) both fail - InstructGPT's RL stage runs PPO itself (PPO-ptx is a PPO variant, not an intermediary), and TRPO is PPO's predecessor, not a channel between PPO and its children. No mediation object. Provisional on Q1/Q3 ripeness.",
+    "at": "2026-12-06T22:32:41+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-24T22:59:23+00:00"
@@ -52652,8 +52652,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Session 79 adversarial verification (RUNBOOK 6.4) of the Christiano et al. (2017) LINK edge into Ziegler et al. (2019) (score 8.0). Outcome PROVISIONAL: downgrade pressure recorded on the edge. Attack 1 (multiples on Q3): Boehm et al. (2019) - named in the parent itself as concurrent work learning a reward function from human evaluations for summarization - and Jaques et al. (2019) in dialog are genuine multiples of the preference construction in the parent's own year; both were calendar-dropped at resolve at this parent, so their pressure is recorded here rather than at evaluation: they cap the edge's exclusivity (Q3 scored partial) but neither supplies the parent's protocol, which the text takes from the 2017 paper. Attack fails to kill. Attack 2 (date/direction): 2017 precedes 2019; direction is documented in the child's own Methods ('Following Christiano et al. (2017), we ask human labelers to pick which of several values of y_i is the best') and in the loss's form (the 4-way softmax generalization of the pairwise choice loss). Attack fails. Attack 3 (mediation via the programme papers - Leike et al. 2018; amplification; debate): the parent cites the programme stratum, and a strict reading could route the FRAMING through Leike et al.'s research-direction paper. Answered on the discrimination recorded at that filing: the programme paper poses the direction but contains no protocol, loss or quantity for the parent to consume; the parent's elicitation protocol and loss are Christiano's documents' content. The framing pressure is real, so a downgrade challenge is recorded with Leike et al. named; the edge stands. Attack 4 (presupposition via the choice-model stratum): Bradley-Terry is uncited in the parent (find-verified) and was mediated THROUGH this node in this expansion - the stratum's channel runs through Christiano, strengthening rather than weakening the edge. Attack fails. Re-hearing condition: a document showing the parent's protocol or loss taken from an intermediate source (a survey, the programme papers, or Boehm et al.) rather than from Christiano et al. (2017) itself.",
-    "at": "2026-11-26T01:13:30+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks against all three admitting edges (RLHF 2022; Stiennon et al. 2020; Ziegler et al. 2019), engaging the prior session-79 record, which verified the Ziegler edge in detail and recorded the Leike et al. downgrade. Outcome UNCHANGED (provisional, Leike downgrade retained as the entry's mediation object). Attack 1 (Q1) lands in part, more than the prior record priced: Christiano et al.'s own related-work section concedes the basic approach 'has been explored in the past' - Akrour et al. (2011/2012/2014) preference-based policy learning, Wilson et al. (2012) policy learning from trajectory preference queries, Wirth & Furnkranz - so learning from comparisons was not impossible before 2017; the paper's own claim is scale ('by far the most complex behaviors yet learned from human feedback', deep RL, <1% feedback). Q1 was scored pass on the Ziegler edge; this prior-art line caps it in substance. Attack 2 (multiples): prior record's Boehm et al. (2019) and Jaques et al. (2019) pressure re-checked - they are multiples of the 2019 parent, not of the 2017 node, and neither supplies Ziegler's protocol/loss; Sadigh et al. (2017) active preference-based reward learning is a genuine same-year parallel but in robotics, not the consumed channel. Exclusivity capped, channel intact. Attack 3 (date/direction): June 2017 precedes all children; Ziegler's Methods open 'Following Christiano et al. (2017)'. Fails. Attack 4 (mediation): via Leike et al. (2018) re-run for the Ziegler edge - the programme paper poses the framing/direction but contains no protocol, loss or quantity to consume, while the parent's elicitation protocol and 4-way-softmax loss are Christiano's; framing pressure real, so downgrade retained (not kill_edge). For the Stiennon/RLHF edges, mediation via Ziegler et al. was also tested and fails as a kill: Christiano is a co-author of Stiennon et al. and led that project - a direct personal channel bypasses the Ziegler paper. One mediation object reported (Ziegler edge, most consequential), per applier constraint.",
+    "at": "2026-12-06T22:32:41+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-24T22:59:23+00:00"
@@ -52685,8 +52685,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Multiples attack fails: no rival full-recipe RLHF demonstration at this scale existed in 2020; the node survives necessity as a unique artifact (graded partial only because the recipe components predate it). Mediation attack via Ziegler et al. fails: the scale-up, reward-model-quality characterization, and beating human reference summaries are this paper's own contribution - and it is InstructGPT's direct template (six shared authors). Verdict: provisional.",
-    "at": "2026-11-24T23:02:08+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks against both admitting edges (RLHF 2022; InstructGPT 2022). Outcome UNCHANGED (provisional), prior reasoning confirmed. Attack 1 (Q1): the bottleneck as stated (RLHF had not beaten strong supervised baselines at scale; reward over-optimization uncharacterized) was an unproven-ness, not an impossibility - every recipe component (comparisons, Bradley-Terry RM, PPO, KL penalty) existed from Christiano/Ziegler; the leap is the at-scale demonstration and characterization. Attack lands only as originally priced (Q3 partial for component precedence). Attack 2 (multiples): fresh check finds no rival full-recipe RLHF demonstration at 1.3B-6.7B scale in 2020 - the artifact was unique in its year; fails to land, as prior. Attack 3 (date/direction): arXiv Sep 2020 (NeurIPS 2020) precedes InstructGPT (Mar 2022); direction documented by InstructGPT's own methods and six shared authors. Fails. Attack 4 (mediation): via Ziegler et al. re-run and fails again - Stiennon's own contributions (batch comparison collection, labeler programme, RM-quality and over-optimization characterization, beating human reference summaries) are not Ziegler's, and Ziegler is a predecessor component, not a channel that replaces this node between it and InstructGPT; the InstructGPT edge consumes Stiennon's pipeline directly. No mediation object. Provisional stands because the node's necessity rests on a demonstration whose components predate it.",
+    "at": "2026-12-06T22:32:41+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-24T22:59:23+00:00"
@@ -52718,8 +52718,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Verdict: provisional. Direct scale predecessor; Q3 held at partial by the Boehm/Jaques multiples.",
-    "at": "2026-11-25T00:23:22+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks against both admitting edges (Stiennon 2020, score 7.0, and RLHF/InstructGPT 2022). Outcome remains provisional, but the record changes: a mediation attack now lands on the RLHF edge that the thin prior record (which only cited Boehm/Jaques multiples) did not address. (1) Q1: first LM application of preference reward learning stands - no earlier LM fine-tuned from human comparisons found. (2) Multiples: Boehm et al. EMNLP 2019 summarization reward from human ratings and Jaques et al. human-judgment rewards confirm ripeness; Q3 partial stands. (3) Date/direction: arXiv:1909.08593 Sep 2019 precedes both successors. (4) Mediation: for Ziegler -> RLHF/InstructGPT, Stiennon et al. 2020 is the dominant intermediate - InstructGPT's pipeline is described as following Ziegler AND Stiennon, its RM loss and PPO/KL setup are specifically 'as in Stiennon et al.', and Stiennon is the large-scale validated form of the recipe InstructGPT actually copied; however InstructGPT also directly cites and follows Ziegler et al. 2019's KL-penalized PPO formulation, so mediation is not complete - downgrade, not kill_edge. The direct Ziegler -> Stiennon edge itself is unmediated and strong (Stiennon: 'We follow the works of Ziegler et al.').",
+    "at": "2026-12-06T22:32:12+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-24T22:59:23+00:00"
@@ -52876,8 +52876,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Multiples attack partially lands: Luong et al. (2015) published alternative attention forms within a year and Parikh et al. (2016) showed attention-only models for NLI - the idea was ripe; necessity graded partial. But Bahdanau et al. is the cited origin of the mechanism the Transformer generalizes, and the mediation attack via seq2seq fails (attention is precisely the addition seq2seq lacked). Verdict: provisional.",
-    "at": "2026-11-24T23:06:44+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks against the edge into Transformer architecture (2017). Outcome UNCHANGED in grade (provisional) but STRENGTHENED: a new downgrade mediation lands that the prior record did not capture. Prior notes cited Luong et al. (2015) and Parikh et al. (2016) as ripeness multiples; fresh search sharpens this. Attack 1 (Q1 prior art): Graves (2013) handwriting synthesis already had a differentiable soft alignment window - Bahdanau et al. themselves discuss it as the closest earlier approach, and Sutskever et al. call Bahdanau's model a variant of 'the differentiable attention of Graves (2013)'. The fixed-vector bottleneck was real, but differentiable alignment was not strictly impossible before; Q1 softens. Attack 2 (multiples): Luong et al. (2015) systematized global/local attention within a year - ripe, as prior record held. Attack 3 (date/direction): arXiv 1 Sep 2014, precedes 2017; direction documented in Vaswani et al.'s lineage. Fails. Attack 4 (mediation) LANDS as downgrade: Bahdanau attention is CROSS-attention (decoder over encoder states); the Transformer's defining operation is SELF-attention, which entered via a separate 2016 line - Cheng, Dong & Lapata (Jan 2016) intra-attention in LSTM-Networks for machine reading, Parikh et al. (2016) decomposable attention (co-authored by Transformer co-author Uszkoreit, credited with convincing him attention without recurrence could suffice), and Lin et al. (Mar 2017) structured self-attentive embeddings. So a large part of what the Transformer took from 'attention' reached it through this self-attention line, not directly from Bahdanau. Not kill_edge: the Transformer's encoder-decoder cross-attention IS Bahdanau's mechanism directly, so a direct channel also exists - downgrade, node capped provisional.",
+    "at": "2026-12-06T22:32:41+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-24T23:06:38+00:00"
@@ -52905,8 +52905,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Multiples/precursor note: Kalchbrenner & Blunsom (2013) had a recurrent encoder-decoder for translation a year earlier; Sutskever et al. is the canonical consumed artifact (deep LSTMs, end-to-end, near-SOTA) that defined the template. Mediation attack via LSTM fails: the encoder-decoder framing, not the cell, is the contribution. Verdict: provisional.",
-    "at": "2026-11-24T23:06:44+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks against the edge into Transformer architecture (2017). Outcome UNCHANGED (provisional), with the prior multiples note STRENGTHENED by a second, earlier-dated precursor. Attack 1 (Q1): the encoder-decoder transduction framing was not impossible - nor even new - in Sep 2014: Kalchbrenner & Blunsom (2013) had a recurrent continuous translation model, as the prior record noted. Attack 2 (multiples on Q3) lands harder than the prior record stated: Cho et al.'s RNN Encoder-Decoder (arXiv 1406.1078, June 2014 - three months BEFORE Sutskever et al., arXiv Sep 2014) proposed exactly two RNNs, one encoding a variable-length sequence to a fixed vector and one decoding it, jointly trained on conditional probability - the same framing, used to score phrase pairs in SMT. Sutskever et al.'s defensible contribution is the canonical consumed artifact: deep (4-layer) LSTMs, source reversal, standalone end-to-end translation beating phrase-based SMT - not invention of the encoder-decoder frame. Necessity stays 'ripe'/shared; node may not be verified on necessity grounds. Attack 3 (date/direction): Sep 2014 is correct for the artifact as defined; direction into the Transformer (its task framing, WMT benchmarks and baselines are seq2seq-defined) is correct. Attack 4 (mediation): via Bahdanau attention / GNMT fails - the mediated form (attention-augmented seq2seq) is what the Transformer re-architected, but the encoder-decoder skeleton, task framing and evaluation regime reach it directly from seq2seq; via LSTM fails for the prior record's reason (the framing, not the cell, is the contribution). No mediation object. Provisional stands.",
+    "at": "2026-12-06T22:32:41+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-24T23:06:38+00:00"
@@ -53308,8 +53308,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "retro-sweep verification (v4 s6.4, all four attacks run). (1) Q1 attack: Q1 was only ever partial - the claim is impractical-to-executable, not impossible-to-possible; the admission rests on Q2 (generativity of the tensor-core training recipe), which the attack does not reach: Volta-class cards did become the presupposed plant of every frontier run 2017-2020. (2) Multiples test on Q3: Google's TPU v3 is an independent, near-simultaneous alternative at the same scale class (BERT/T5-class training), so necessity is 'ripe', Q3 stays partial, and the node may not be verified on necessity grounds - outcome capped at provisional on this ground. (3) Date/direction: V100 announced May 2017 (Volta, GTC); GPT-3's paper (2020) names V100 GPUs as its training hardware - date defensible, causal direction correct, consumption documented in the primary source rather than inferred. (4) Mediation attack: two intermediates attempted. (a) The Azure supercomputer - coeval with the parent and an assembly OF V100s, not an independent milestone between the card and the run; the card is consumed as the cluster's unit. (b) CUDA - a parallel software layer, not a step the card's contribution passes through: the tensor-core throughput and HBM2 bandwidth that the counterfactual turns on are the hardware's own, whichever stack schedules them. Neither attack shows the V100 enabling GPT-3 ONLY through an intermediate; attack does not land, no mediation object recorded. Status: provisional.",
-    "at": "2026-11-25T01:15:03+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks. Outcome unchanged (provisional), confirming the prior retro-sweep record. (1) Q1: only partial - impractical-to-executable, admission via Q2 tensor-core recipe generativity. (2) Multiples: re-confirmed independent near-simultaneous alternatives - Google TPU v2 (May 2017, 128x128 matrix unit) and TPU v3 (2018, ~123 BF16 TFLOPS/chip, HBM2) trained BERT/T5-class models at the same scale class, so necessity is ripe and verified is barred. (3) Date/direction: V100 announced 10 May 2017 with 640 Tensor Cores / 125 TFLOPS / 900 GB/s HBM2; GPT-3 paper states training on V100s on a Microsoft cluster - direction and consumption documented. (4) Mediation: Azure/Microsoft cluster and CUDA re-tried as prior did - cluster is an assembly of V100s and CUDA is a parallel software layer, neither is a milestone through which the card's throughput/bandwidth passes only. No mediation object.",
+    "at": "2026-12-06T22:32:12+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-25T01:14:46+00:00"
@@ -53341,8 +53341,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Verification of the NEW EDGE V100 -> P100 (the node itself was verified at its Transformer admission and at its own expansion). Four attacks. (1) Q1 attack: the edge claims no flip by P100 for V100 - the admission basis is ancestor-modified mechanism retention, documented section by section in the whitepaper (UM access counters over Pascal's page migration; MPS clients 16 -> 48; 'the same SECDED ECC protection ... in Pascal GP100'; 'maintains the same SXM2 board form factor as Tesla P100'); the attack does not reach it. (2) Multiples test on Q3: the carried mechanisms (UM, MPS, ECC scheme, FP16 datapath) are single-vendor internal designs with no independent multiple; necessity stays partial only because a clean-sheet design is conceivable in the abstract. (3) Date/direction: GP100 Apr 2016 precedes GV100 May 2017; direction is the whitepaper's own ('builds upon the advances of its predecessor, the Pascal GP100 GPU'). (4) Mediation attack - the strongest: via the separately-filed components (NVLink, HBM2, CoWoS), i.e. is the product-level edge redundant? It fails: the components are GP100's constituents, and the P100 edge carries a distinct stratum none of them carries - the unified-memory/page-migration design, MPS, the ECC scheme, the board form and the FP16 datapath lineage. The run's own practice admits distinct edges for distinct mechanism families at one parent (the Fisher trio at the treatise). Edge stands, provisional.",
-    "at": "2026-11-25T13:34:38+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks against both admitting edges (Transformer 2017 and V100 2017). Outcome unchanged (provisional). (1) Q1: P100 flipped no impossibility alone; it priced the Transformer's cost claim (8xP100, 12h base / 3.5 days big, Vaswani sec 5.2). (2) Multiples: re-confirmed Google TPU fleet and K80 clusters as slower alternatives - necessity ripe for trainability, specific only to the cost claim. (3) Date/direction: NVIDIA launch 5 Apr 2016 (HBM2 720 GB/s, NVLink, CoWoS) precedes both successors; V100 whitepaper itself narrates 'builds upon its predecessor Pascal GP100'. (4) Mediation: for Transformer, DGX-1 is an assembly of P100s, not an independent milestone; for V100, prior's component attack (NVLink/HBM2/CoWoS as constituents, not intermediates) re-checked and stands - the P100 edge carries UM/page-migration, MPS, ECC, SXM2 form and FP16 lineage none of the component edges carries. No mediation object; strongest edge considered was V100, no kill/downgrade warranted.",
+    "at": "2026-12-06T22:32:12+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-25T01:29:08+00:00"
@@ -53370,8 +53370,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Multiples test on Q3: the same sweep's EN-FR corpus demonstrates the architecture's portability, so necessity attaches to the headline result as claimed (28.4 BLEU on this set), not to the architecture - Q3 stays partial, provisional. Mediation attack: via the WMT 2014 task (the distribution channel) - fails: the corpus is the consumed artifact itself (paper section 5.1), and the task was separately rejected in this sweep as arena rather than enabler; via Common Crawl (a component corpus) - fails: components of an artifact are ingredients of the candidate, not milestones between it and the parent. No mediator named; edge stands, provisional.",
-    "at": "2026-11-25T01:29:28+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks against the Transformer edge. (1) Q1: re-checked prior art - the component corpora (Europarl v7, Koehn 2005; News Commentary; parallel Common Crawl, Smith et al. 2013) all predate WMT14 and WMT shared tasks ran since 2006, so a shared parallel corpus was not impossible before 2014, merely unstandardized at this exact configuration; Q1 partial stands. (2) Multiples on Q3: confirmed - WMT13 supplied essentially the same Europarl/CommonCrawl data and the EN-FR 36M-pair set in the same task shows interchangeability; necessity attaches to the 28.4 BLEU claim as priced on this set, not to the architecture, exactly as the prior record held. Ripe, not unique. (3) Date/direction: 2014 task and Vaswani et al. s.5.1 consumption confirmed, direction corpus->paper clean. (4) Mediation: re-ran via the WMT task organization and via BPE (Sennrich et al. 2016; the paper's 32k shared BPE was learned on this corpus) - both fail: the task is the distribution arena and BPE is a preprocessing of the consumed artifact itself, neither is a milestone carrying the corpus's effect. Prior provisional CONFIRMED, no change.",
+    "at": "2026-12-06T22:32:25+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-25T01:29:08+00:00"
@@ -53399,8 +53399,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Multiples test on Q3: FAIR (ConvS2S, same year) and DeepMind held similar ingredients, so the institutional conjunction was ripe in 2-3 labs - Q3 stays partial. Mediation attack: via the GNMT production program or the TensorFlow team - fails as mediation: those are the institution's own programs, not independent milestones between it and the paper; the channel is direct (all eight authors' affiliations: Google Brain / Google Research). Residual risk recorded: institutional nodes sit one step from the 'generic infrastructure' failure mode; the admission rests on the specificity of the conjunction (founded 2011 team + fleet + production NMT program) and on design v4 decision 1 (institutional enablers admissible). Capped at provisional.",
-    "at": "2026-11-25T01:29:28+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks against the Transformer edge. (1) Q1: fails for the node itself, as scored - an institution flips no impossibility; the admission rests on Q2 generativity, so verified is unreachable on necessity grounds. (2) Multiples on Q3: re-confirmed ripe - DeepMind (founded 2010), Microsoft Research and FAIR (2013) held overlapping ingredients, and FAIR produced the rival ConvS2S the same year (2017); the Brain conjunction (fleet + production NMT program + team) was one of 2-3 plausible homes. (3) Date/direction: formed 2011 as a Dean/Corrado/Ng part-time collaboration / Google X project, DistBelief built on Google infrastructure - 2011 defensible, not a kill; direction institution->paper documented by all eight authors' Google Brain/Google Research affiliations. (4) Mediation: re-ran via TensorFlow/Tensor2Tensor and via the GNMT program - both fail as mediation, they are the institution's own programs and tooling, not independent milestones between Brain and the paper; the channel (authorship, fleet, the GNMT baseline the paper prices itself against) is direct. Residual generic-infrastructure risk from the prior record stands. Prior provisional CONFIRMED, no change.",
+    "at": "2026-12-06T22:32:25+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-25T01:29:08+00:00"
@@ -53432,8 +53432,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Verification of the NEW Stiennon edge specifically (the node's RLHF edge was verified separately in this sweep). Multiples test on Q3: DeepMind's preference-learning line (Ibarz et al. 2018) shows the direction was ripe in at least two labs, so necessity stays partial and the node stays provisional. Mediation attack on this edge: via Ziegler et al. 2019 or Christiano et al. 2017 - fails as mediation: those are the institution's own artifacts, the program's intermediate papers, not independent milestones between the org and this paper; the channel is direct (authorship, employment, labeler budget, fleet). The edge records the program-level enabler one level above the recipe lineage, consistent with the RLHF edge admitted and verified earlier in this sweep. No mediator named; edge stands, provisional.",
-    "at": "2026-11-25T01:39:08+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks on all three admitting edges (RLHF 2022, Stiennon et al. 2020, OpenAI Charter 2018). (1) Q1: fails for the node on every edge - an institution flips no impossibility; admissions rest on Q2 programme generativity. (2) Multiples on Q3: re-confirmed ripe - DeepMind's parallel preference-learning line (Ibarz et al. 2018) and Sparrow (2022), plus Anthropic founded by OpenAI alumni (2021), show the direction was ripe in at least two labs; for the Charter edge, parallel 2017-18 lab principles documents (e.g. Partnership on AI, DeepMind ethics statements) likewise cap necessity at documentary, not field-wide. (3) Dates/direction: founding announced 11 Dec 2015; Charter Apr 2018 self-describes as the strategy 'refined over the past two years' - dates and direction clean on all edges. (4) Mediation: re-ran per edge - via Christiano 2017/Ziegler 2019 (RLHF and Stiennon edges) and via GPT-3 (RLHF edge: InstructGPT fine-tunes GPT-3) - all fail as complete mediation: those are the institution's own programme artifacts, and OpenAI also supplied a direct channel independent of any one of them (labeler budget, fleet, the API whose traffic supplied InstructGPT's prompts, authorship/employment throughout); for the Charter edge no mediator exists, the Charter is the founding act's own document. Strongest attack remains Q3 ripeness. Prior provisional CONFIRMED on all edges, no change and no mediation object (the GPT-3 channel is one of several direct programme channels, not the dominant sole path).",
+    "at": "2026-12-06T22:32:25+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-25T01:33:23+00:00"
@@ -53461,8 +53461,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Multiples test on Q3: Perspective API scoring and ad-hoc prompt sets could substitute as toxicity measures, so necessity attaches to the harmlessness claim as reported (InstructGPT's toxicity numbers are RTP numbers), not to harmlessness measurement as such; Q3 stays partial, provisional. Mediation attack: via GPT-3 (the models RTP was first run against) - fails: the parent itself consumes the instrument in its own evaluation (Ouyang et al. 2022 report toxicity on RTP), which is direct consumption of the artifact, not a channel through another milestone. No mediator named; edge stands, provisional.",
-    "at": "2026-11-25T01:33:34+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks against the RLHF edge. (1) Q1: fails for the node, as scored - a testbed flips no impossibility; admission rests on Q2/Q5 (generativity/measurability). (2) Multiples/substitutes on Q3: re-confirmed and sharpened - toxicity measurement predates RTP via Jigsaw's Perspective API (2017) and the Jigsaw/Civil Comments corpora (2019), and Wallace et al. (2019) had already demonstrated toxic degeneration with synthetic trigger prompts for GPT-2; RTP's novelty is the naturalistic 100K-prompt instrument (drawn from OpenWebText, scored by Perspective), so necessity attaches to InstructGPT's harmlessness claim as reported on RTP, not to toxicity measurement as such. Ripe. (3) Date/direction: Findings of EMNLP 2020 confirmed; Ouyang et al. 2022 consume RTP directly in their toxicity evaluation, direction clean. (4) Mediation: re-ran via Perspective API - fails: Perspective is RTP's scoring instrument/ingredient (its prompts and continuations carry Perspective scores) and the scorer in the parent's evaluation, not a milestone between the dataset and the parent; via GPT-3 (the models RTP was first run against) - fails for the prior record's reason, the parent consumes the instrument itself. Prior provisional CONFIRMED, no change.",
+    "at": "2026-12-06T22:32:25+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-25T01:33:23+00:00"
@@ -53490,8 +53490,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Re-hearing verification (v4 s6.4, all four attacks run, for the Transformer edge; the GPT-3 edge was verified separately in this session). (1) Q1 attack: Q1 was only ever partial; admission rests on Q2, unreached by the attack. (2) Multiples test on Q3: TPU v1 existed in-house (inference-only) and TPU v2 was announced weeks before the paper - necessity stays 'ripe' (Q3 partial as evaluated). (3) Date/direction: platform 2007 -> paper 2017; the paper's own section 5.2 prices the leap on the platform's hardware. (4) Mediation attacks answered: via the P100 (layer independence - remove the card and CUDA carries the training on the prior generation, slower; remove CUDA and no card of the era runs the code); via TensorFlow (the framework composes ON the platform - it mediates the parent's code, not the platform's enablement). Node stays provisional.",
-    "at": "2026-11-25T01:55:12+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks against both admitting edges (GPT-3 2020, score 7.0; Transformer 2017, score 6.5), engaging the prior re-hearing record. Outcome UNCHANGED (provisional). Attack 1 (Q1): fresh search confirms GPGPU was possible pre-CUDA only as graphics-API/shader work and via BrookGPU (Buck et al., SIGGRAPH 2004) - the flip is impractical-to-practical, Q1 partial as evaluated; attack reaches nothing the admission rests on (Q2). Attack 2 (multiples on Q3): re-confirmed and strengthened - OpenCL (Khronos, ratified Dec 2008) was a standing vendor-neutral alternative, and Google's training-capable TPU v2 was announced May 2017, weeks before the Transformer paper; later benchmarking even shows Transformer training faster on TPU v2 than GPU. Necessity stays 'ripe' in the field (though no non-CUDA path existed for OpenAI's actual 2020 V100 run). Attack 3 (date/direction): CUDA announced Nov 2006 with the G80, public beta Feb 2007, 1.0 June 2007 - the 2007 date is defensible; direction platform->papers documented (Vaswani s5.2 prices the leap in P100/CUDA time). Attack 4 (mediation): re-ran via P100/V100 (fails - layer independence, as prior: remove the card, CUDA carries the run on the prior generation; remove CUDA, no card runs the code), via TensorFlow/cuDNN-class libraries (fails - they compose ON the platform and mediate the parents' code, not the platform's enablement). No mediation object. Provisional stands on Q3 ripeness.",
+    "at": "2026-12-06T22:32:41+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-25T01:53:25+00:00"
@@ -53625,8 +53625,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Verifier (v4 s6.4, all four attacks). (1) Q1 attack: Q1 was only ever partial - structured exchange existed (XML); no part of the admission rests on impossibility, attack lands on nothing. (2) Multiples on Q3: YAML (2001) is a near-simultaneous rival for the same role and XML remained viable - necessity is ripe/substitutable, so the node may not be verified on necessity grounds; capped at provisional. (3) Date/direction: the merged candidate set spanned the format's 2001 extraction and its 2006 RFC formalization; the node is dated by the formalization (RFC 4627, July 2006), the document the drafts cite - recorded here; direction (format -> its schema language) is correct. (4) Mediation attack: ECMAScript named as candidate M fails - JSON was extracted FROM the literals, and the schema consumes the extracted format directly; extraction is the opposite direction from mediation. No mediation object. Outcome: provisional.",
-    "at": "2026-11-25T02:24:26+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks against both admitting edges (JSON Schema 2010; Zyp's 2007 proposal). Outcome UNCHANGED (provisional), prior reasoning confirmed with fresh evidence. Attack 1 (Q1): structured exchange existed (XML) - no impossibility flip was ever claimed; Q1 partial stands. Attack 2 (multiples on Q3): fresh search re-confirms YAML (2001) as a coeval human-friendly rival for the same role and XML as a viable incumbent; JSON was the ripe, substitutable path - the node may not be verified on necessity grounds, exactly as the prior record held. Attack 3 (date/direction): fresh chronology confirms Crockford's first JSON message/extraction in 2001 and RFC 4627 in July 2006 (an Informational RFC, later superseded by RFC 7159/8259); the node is dated by the formalization the schema drafts cite normatively, which is defensible, and format->schema direction is correct. Attack 4 (mediation): ECMAScript re-tested as candidate M and fails again - JSON was extracted FROM ECMAScript literals (ECMA-262 3rd ed. 1999), extraction is the reverse direction from mediation, and both successors consume the RFC's instance model directly (draft-zyp cites RFC 4627). No mediation object. Provisional stands on the Q3 ripeness cap alone.",
+    "at": "2026-12-06T22:32:41+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-25T02:24:02+00:00"
@@ -53657,8 +53657,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Verifier (all four attacks). (1) Q1 attack: Q1 was partial - DTD validation existed; the admission rests on Q2 (the schema-language model), attack lands on nothing load-bearing. (2) Multiples on Q3: RELAX NG (same year, 2001) is an independent rival model and Kwalify/Rx later re-derived JSON validation - necessity ripe; capped at provisional. (3) Date/direction: May 2001 Recommendation, solid; the transposition direction (XSD facet model -> JSON Schema keywords) is documented in side-by-side comparisons. (4) Mediation attack: RELAX NG named as M fails - the draft's type/facet vocabulary is XSD Part 2's model, not RELAX NG's pattern model; the two are siblings, and the consumed model is XSD's own. No mediation object. Outcome: provisional.",
-    "at": "2026-11-25T02:24:26+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks with web searches. Outcome unchanged (provisional). (1) Q1: confirmed DTD validation pre-existed, so no impossibility flip; admission rests on Q2 datatype/facet model as prior held. (2) Multiples: RELAX NG confirmed simultaneous (OASIS unified TREX+RELAX June 2001, spec Dec 3 2001) - necessity ripe, capping verified; note RELAX NG itself plugs in XSD Part 2 datatypes rather than reinventing them, which strengthens XSD's datatype centrality but does not remove the rival-model multiple. (3) Date/direction: May 2001 Recommendation solid, transposition to JSON Schema keywords documented. (4) Mediation: RELAX NG as M re-checked and again fails - JSON Schema's facet vocabulary is XSD's, not RELAX NG's pattern model; siblings, not a chain. No mediation object.",
+    "at": "2026-12-06T22:32:12+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-25T02:24:02+00:00"
@@ -53686,8 +53686,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Verifier (all four attacks). (1) Q1 attack: Q1 was partial - inline duplication always worked; the admission rests on Q2/Q7 (referencing as the composition mechanism), attack lands on nothing load-bearing. (2) Multiples on Q3: named-type reuse existed in XSD and RELAX NG for their own formats - the JSON-native path was ripe, not unique in principle; capped at provisional. (3) Date/direction: SitePen/Dojo JSON Referencing is documented in 2008, before draft-00 (Dec 2009); direction (convention -> $ref in the drafts, same author) is correct. (4) Mediation attack: the Dojo Toolkit named as M - considered and not landed: the candidate IS the convention, the toolkit is its venue, and the author carried the mechanism itself into the draft (the BrookGPU carrier precedent distinguishes a carried mechanism from a mediated one). No mediation object. Outcome: provisional.",
-    "at": "2026-11-25T02:24:26+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks. Outcome unchanged (provisional). (1) Q1: partial as prior held - inline duplication always worked; admission via Q2/Q7 composition. (2) Multiples: XSD named types and RELAX NG named patterns gave reuse in their own formats, so the JSON-native path was ripe, not unique in principle. (3) Date/direction: re-confirmed SitePen 'JSON Referencing in Dojo' 17 June 2008, Kris Zyp (SitePen) as author, predating draft-zyp-json-schema-00 (2009/2010); the later JSON Reference drafts (Bryan & Zyp, 2011-12) formalize the same $ref syntax, confirming the lineage direction. (4) Mediation: Dojo Toolkit as M re-tried and again fails - the toolkit is the venue, the convention is the mechanism, carried by its own author into the draft. No mediation object.",
+    "at": "2026-12-06T22:32:12+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-25T02:24:02+00:00"
@@ -53715,8 +53715,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Verifier (all four attacks). (1) Q1 attack: lands in part - Kwalify (2005) had already shipped declarative validation of JSON data, so no impossibility claim stands; Q1 was scored partial for exactly this reason and the admission rests on Q2 (first formulation of the JSON-native vocabulary task, the formulation the lineage descends from). (2) Multiples on Q3: Kwalify (2005) and Rx (2008) are independent formulations in the same half-decade - necessity ripe; capped at provisional. (3) Date/direction: 2 October 2007 per the JSON Schema project's own history; direction (proposal -> same author's 2009-10 drafts) is documented by the project itself. (4) Mediation attack: Persevere named as M fails on chronology - the proposal (Oct 2007) precedes Persevere's presentation (2008); Persevere implemented the proposal, it did not carry it. No mediation object. Outcome: provisional.",
-    "at": "2026-11-25T02:24:26+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks against the JSON Schema (2010) edge. (1) Q1: prior attack re-confirmed - Kwalify (2005) already shipped declarative schema validation covering JSON data, so validation was not impossible; the admission rests on Q2 (first JSON-native, in-JSON vocabulary formulation), as the prior record held. (2) Multiples on Q3: re-checked Kwalify (2005) and Rx (2008) - independent formulations in the same half-decade, necessity ripe; this proposal is the one the lineage actually descends from. (3) Date/direction: 2 Oct 2007 per the JSON Schema project's own history; draft-zyp-json-schema-00 is dated 4 Dec 2009 (IETF announcement) by the same author, so direction proposal->drafts is documented and the date is not a kill. (4) Mediation: re-ran via Persevere (2008) - fails on chronology as before, the proposal precedes and Persevere implemented it; no other milestone sits between the 2007 text and the 2009 drafts, the carrier is Zyp himself. Prior provisional CONFIRMED, no change.",
+    "at": "2026-12-06T22:32:25+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-25T02:24:02+00:00"
@@ -56527,8 +56527,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Q1 attack lands as pre-scored: a benchmark flips nothing by itself (Q1 partial; the admission runs through Q2 generativity and Q5 measurability). Multiples test: SVAMP, ASDiv, MAWPS, and AQuA all existed, so necessity is ripe - recorded; the headline comparison (surpassing finetuned GPT-3 with a verifier) is nevertheless a GSM8K-specific statement. Mediation attack via the Cobbe paper answered by the method/dataset discrimination recorded in both evaluations. The arena discrimination was applied in the same expansion to SVAMP, ASDiv, MAWPS, BIG-bench, StrategyQA, and CommonsenseQA, all rejected - GSM8K is admitted on the distinguishing facts: purpose-built for the exact capability, headline result produced on it, training split and solution style consumed in the parent's prompts. Date (Oct 2021) and direction sound. Provisional.",
-    "at": "2026-11-25T07:38:57+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks. Outcome unchanged (provisional). (1) Q1: benchmark alone flips nothing, as prior scored (partial; admission via Q2/Q5). (2) Multiples: re-confirmed SVAMP (Patel et al. 2021, built on ASDiv-A), ASDiv-A (2020), MAWPS and AQuA pre-existed, and MATH (Hendrycks et al. 2021) is a same-year reasoning benchmark - necessity ripe, never verified on necessity grounds. (3) Date/direction: Oct 2021 (arXiv:2110.14168) precedes CoT Jan 2022; CoT's abstract/Figure 2 headline is explicitly a GSM8K claim surpassing finetuned GPT-3 with a verifier. (4) Mediation: via the companion Cobbe method paper fails - it is the same publication/artifact, not an independent intermediate milestone; CoT also consumes GSM8K's train split and solution style directly. No mediation object.",
+    "at": "2026-12-06T22:32:12+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-25T07:38:20+00:00"
@@ -56556,8 +56556,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Multiples test on Q3 lands as recorded: the rationale-finetuning line (Ling 2017, Cobbe 2021) is a genuine parallel route to intermediate steps, so necessity is ripe - the node stands on its documented channel (the parent's prior_state names it; Appendix C.3 calls it the closest program-execution work; shared co-author Bosma; acknowledged discussions with three further scratchpad co-authors), not on uniqueness. Q1 attack partially lands: scratchpads' few-shot evidence was narrow (polynomial evaluation) and its headline addition/execution results were trained - the existence proof is real but thinner than the parent's use of it. Mediation attack via Austin et al. (2021) fails: Austin is deeper in the same line (the parent engages the line through this paper), and the Austin candidate was itself rejected as mediated via this node in this expansion. Date (30 Nov 2021) and direction sound. Provisional.",
-    "at": "2026-11-25T07:38:57+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks. Outcome unchanged (provisional). (1) Q1: partially lands as prior recorded - few-shot evidence was narrow (polynomial evaluation), headline addition/execution results were finetuned; existence proof real but thin. (2) Multiples: Ling et al. 2017 rationale finetuning and Cobbe et al. 2021 are a genuine parallel route to intermediate steps - necessity ripe. (3) Date/direction: arXiv:2112.00114, 30 Nov 2021, precedes CoT 28 Jan 2022; CoT Appendix C.3 calls Nye et al. the closest program-execution work, shared co-author Bosma and acknowledged discussions confirm direction. (4) Mediation: via Austin et al. 2021 re-tried and fails as prior held - Austin is upstream in the same line and CoT engages the line through this paper, not through Austin as an intermediate carrying scratchpads to CoT. No mediation object.",
+    "at": "2026-12-06T22:32:12+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-25T07:38:20+00:00"
@@ -56585,8 +56585,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Mediation attack via GSM8K considered and answered by the components discrimination: the dataset candidate carries the benchmark and its data channels; this edge carries the method (rationale finetuning of a pretrained model plus verification), the surpassed incumbent system, and the exemplar style the parent's robustness study adopts ('following the style of solutions given in Cobbe et al. (2021)'). Q1 attack partially lands: the flip was regime-bound (finetuning), already scored partial. Multiples: Ling et al. is the recorded origin of the rationale idea - this node is the extension, not the origin, and is scored as such. Date and direction sound. Provisional.",
-    "at": "2026-11-25T07:38:57+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks. Outcome unchanged (provisional). (1) Q1: partially lands as prior scored - the flip was within the finetuning regime; CoT's frozen-model flip is its own. (2) Multiples: Ling et al. 2017 originated rationale generation (train-from-scratch on AQuA) and scratchpads are a parallel route - this node is the extension to a finetuned pretrained model at dataset scale, scored as such, necessity ripe. (3) Date/direction: arXiv:2110.14168 Oct 2021 precedes CoT Jan 2022; CoT's Related Work narrates 'Cobbe et al. extend Ling et al.' and its abstract headline is surpassing finetuned GPT-3 with a verifier. (4) Mediation: via GSM8K (the companion dataset node from the same paper) re-tried and fails as prior held - the dataset carries the benchmark/data channels while this edge carries the method, the surpassed incumbent, and the exemplar style CoT's robustness study explicitly adopts ('following the style of solutions given in Cobbe et al.'); same-paper split is not an independent intermediate milestone. No mediation object.",
+    "at": "2026-12-06T22:32:12+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-25T07:38:20+00:00"
@@ -56614,8 +56614,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Survivor of the hosted-llm-apis-openai-api-2020 expansion (session 27), score 6.0. Multiples test on Q3: no rival 2019 frontier staged release is documented - OpenAI's was the era's worked example, and later labs' graduated-access policies cite the pattern, not a parallel invention; Q3 stays partial because other resolutions of the GPT-3 distribution problem existed (repeat staging, exclusive licensing). Mediation attack 1 (via GPT-3): FAILS - the components discrimination holds; GPT-3 is the artifact distributed, this candidate is the distribution policy, and the parent's leap is a distribution form. Mediation attack 2 (via the 2019 misuse wave): FAILS - the specific-document rule; the diagnosis the parent's design answers is the institution's own staged-release record, and the wave candidate was separately rejected in this expansion as an era condition without a document. Q1 attack: the flip is completed by the parent, not by this candidate - sustained in part; the edge claims ancestry of the distribution form (graduated, monitored, revocable access), which the announcement's own safety paragraphs ('private beta rather than general availability', termination of harmful use-cases) continue verbatim in logic. The attack caps the claim at the form, which is what the edge asserts. Stays provisional.",
-    "at": "2026-11-25T07:47:47+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks against the edge into Hosted LLM APIs (OpenAI API, 2020). Outcome UNCHANGED (provisional), prior session-27 record confirmed with fresh evidence. Attack 1 (Q1) partially lands as before: 'too dangerous to release' did not make a frontier model strictly unusable pre-2019 (restricted/partner sharing existed), and the flip to no-weights revocable access is completed by the parent, not by this node - the edge claims ancestry of the graduated-access FORM, which is what survives. Attack 2 (multiples on Q3): fresh search shows Hugging Face and AI2/UW 'explicitly adopted similar staged release approaches' (OpenAI's Aug 2019 follow-up) - adoption of this node's pattern, not independent parallel invention, so no new multiples pressure; Q3 stays partial because other GPT-3 distribution resolutions existed (repeat staging; Microsoft's exclusive license, Sep 2020). Attack 3 (date/direction): staged sequence documented by OpenAI itself - 124M Feb 2019, 355M May, 774M Aug 2019, full 1.5B on 5 Nov 2019 - preceding the API's 11 June 2020 private-beta launch; direction (policy form -> service form, same institution) documented in the API announcement's vetting/revocation language. Fails. Attack 4 (mediation): via GPT-3 fails again on the components discrimination (GPT-3 is the artifact distributed; this node is the distribution policy the parent's leap is made of); via the 2019 misuse wave fails on the specific-document rule (an era condition, not an artifact). No mediation object. Provisional stands.",
+    "at": "2026-12-06T22:32:41+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-25T07:47:21+00:00"
@@ -56643,8 +56643,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Survivor of the hosted-llm-apis-openai-api-2020 expansion (session 27), score 3.5 - a thin institutional-organizational admission, recorded as such. Double-count attack (the LP is just the OpenAI institution node under another name): ANSWERED on separability - the LP is a distinct, dated (March 2019), separately announced legal artifact with a function the 2015 founding does not have (raising capped investment capital); the institution node itself was refused at this parent in the same expansion precisely because its separable artifacts, this one included, are judged individually. Mediation attack (via the Microsoft partnership): FAILS on direction - the partnership is downstream of the LP (the July 2019 investment required the capped-profit vehicle), so the LP is the partnership's precondition, not its product. Q3 attack: a nonprofit could in principle have run a cost-recovery service - sustained in part; necessity stays partial (shared with the release-risk line), and the score stays low. The edge's claim is narrow: organizational precondition (capital vehicle + commercial mandate), not technical ancestry. Stays provisional.",
-    "at": "2026-11-25T07:47:47+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks against the Hosted LLM APIs (OpenAI API, 2020) edge. (1) Q1: partial stands - the LP flipped only OpenAI's internal capital impossibility, not a field capability. (2) Multiples/alternatives on Q3: re-confirmed - continued nonprofit fundraising, staying small, or other vehicles existed; Khosla Ventures (~$50M) was in fact an LP investor before Microsoft, so capital formation was not single-channel. (3) Date/direction: LP created 11 Mar 2019, capped returns at 100x, nonprofit board retaining control; API launched 11 June 2020 as the first commercial product - dates clean. (4) Mediation attack LANDS AS DOWNGRADE, revising the prior record's dismissal: the prior verifier rejected a Microsoft mediator 'on direction', but the chronology is exactly a mediation chain - LP (Mar 2019) -> Microsoft $1B investment into the LP plus the Azure partnership (22 July 2019) -> GPT-3-scale compute and the June 2020 API; the investment legally required the capped-profit vehicle and the API's product (the GPT-3 family) was trained on the Microsoft-funded Azure infrastructure, so the mediated path dominates the capital/compute channel. It is not kill_edge: the LP also had a direct channel - it is itself the legal/commercial entity that launched the API and created the commercial mandate, and it had non-Microsoft investors. Edge stays, node capped at provisional (unchanged outcome, now with the mediation object recorded).",
+    "at": "2026-12-06T22:32:25+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-25T07:47:21+00:00"
@@ -58111,8 +58111,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Four attacks run. (1) Q1 attack: T5's Q1 was scored partial at evaluation (it flipped no impossibility itself; it made the single-model multi-task training object exist) - the admission rests on Q2 (generativity of the unified format), which survives attack: every subsequent multitask/instruction system (T0, the parent) works in the text-to-text frame. (2) Multiples test on Q3: the same modification was performed independently on T5 itself by T0 (Oct 2021, AFTER the parent - a multiple in the same season, capping necessity at 'ripe', already reflected in Q3 partial); decaNLP (2018) and UnifiedQA (2020) are relatives, not multiples of the recipe. Necessity stays partial; the node does not stand on necessity grounds. (3) Date/direction: T5 is dated by its carrying publication (arXiv:1910.10683, Oct 2019); the direction T5 -> FLAN is documented in the parent paper's own mixture construction (examples-proportional mixing with a mixing-rate maximum, adopted from Raffel et al.) and its format design. (4) Mediation attack: three candidate mediators tried and refused - LaMDA-PT carries the parent's weights and architecture but not its mixture recipe or task format (the recipe channel runs paper-to-paper); T0 postdates the parent (Oct vs Sep 2021) and cannot mediate; Natural Instructions is a parallel same-year formulation whose crowdsourced instructions are not the parent's channel (the parent's templates are author-written). STRONGEST ATTACK (recorded, answered, caps at provisional): the components attack - that the text-to-text format and mixing recipe are components inside the parent's training run rather than its presupposition. Answered by the Cook-at-REYES discrimination: a component is consumed inside the leap's mechanism (a technique the run uses), while the format-plus-recipe defines what the parent's training object IS - remove it and there is no mixture to instruction-tune on, only a base model and 62 unrelated datasets. The edge stands as the parent's recipe-and-format ancestry; the attack is recorded here so a future design review can re-hear it.",
-    "at": "2026-11-25T12:26:18+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks. Outcome unchanged (provisional). (1) Q1: partial as prior scored - T5 made the single-model multi-task training object exist; admission via Q2 unified-format generativity. (2) Multiples: T0 (Oct 2021) re-confirmed performing the same prompted-multitask modification independently on T5 itself (11B, BigScience), and decaNLP (2018)/UnifiedQA (2020) are relatives - necessity ripe. Note a sharpening found in re-check: FLAN's base model is LaMDA-PT 137B, a decoder-only model, NOT T5 - so the T5 channel is strictly the format-plus-mixing-recipe channel the prior claimed, not weights/architecture; that narrows but does not break the edge as documented (FLAN adopts examples-proportional mixing with a cap from Raffel et al. and generalizes T5's text-to-text rendering to instructions). (3) Date/direction: arXiv:1910.10683 Oct 2019 precedes FLAN Sep 2021. (4) Mediation: LaMDA-PT, T0 (postdates FLAN), and Natural Instructions re-tried as prior did - none carries the recipe/format channel; T0 cannot mediate a September paper from October. No mediation object; the components-vs-presupposition attack remains the strongest residual, answered in the prior record.",
+    "at": "2026-12-06T22:32:12+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-25T12:26:08+00:00"
@@ -58135,8 +58135,8 @@
    "sources": [],
    "verification": {
     "outcome": "provisional",
-    "notes": "Four attacks run. (1) Q1 attack: Q1 was scored partial at evaluation (ORQA's flip is the latent-retrieval formulation, not the generative capability, which is the parent's own) - the admission rests on Q2 generativity, which survives: REALM and the parent were built in ORQA's space within a year. (2) Multiples test on Q3: REALM (Feb 2020, date-dropped here) performed the same formulation modification in parallel - a genuine multiple, already reflected in Q3 partial; the edge does not stand on necessity. (3) Date/direction: ORQA is dated by its carrying publications (arXiv:1906.00300, Jun 2019; ACL 2019); the direction ORQA -> RAG is documented in the parent's methods text ('Following Lee et al. ... we use the December 2018 dump') and introduction. (4) Mediation attack via DPR: DPR carries the parent's retriever weights and its index, but the two channels claimed for ORQA - the corpus convention and the latent-retrieval formulation - both exist inside ORQA before DPR (ORQA's retriever is ICT-pretrained, its corpus is the same dump in the same passage form), and the parent's citation for the corpus runs to Lee et al., not to Karpukhin et al. Attack fails. Strongest residual attack (recorded): that ORQA contributes 'only' the formulation while every working part of the parent comes from elsewhere (DPR's retriever, BART, the corpus artifact) - answered by the design/component distinction: a formulation is not a component inside the runs, it is what the runs instantiate; the same attack would dissolve the Cook-at-REYES presupposition edge. Outcome provisional, as for all nodes in this run.",
-    "at": "2026-11-25T12:35:56+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks. Outcome unchanged (provisional). (1) Q1: partial as prior scored - latent-retrieval formulation, not generative capability. (2) Multiples: REALM (arXiv Feb 2020) re-confirmed as a genuine near-simultaneous carrier of the same latent-retrieval formulation (it even reports ORQA baselines), so Q3 partial / ripe stands. (3) Date/direction: arXiv:1906.00300 June 2019 / ACL 2019 precedes RAG May 2020; RAG's text names 'REALM and ORQA, two recently introduced models that combine masked language models with a differentiable retriever' as its predecessors. (4) Mediation: via DPR re-tried - RAG does use DPR as its retriever component, but ORQA's two claimed channels (latent-variable marginalization formulation and the Dec 2018 Wikipedia passage corpus convention) exist in ORQA before DPR and RAG cites Lee et al. for the corpus; DPR is a component supplier, not a complete mediator. Via REALM also fails: RAG cites ORQA directly alongside REALM. Prior's attack-fails conclusion stands. No mediation object.",
+    "at": "2026-12-06T22:32:12+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-25T12:35:41+00:00"
@@ -58159,8 +58159,8 @@
    "sources": [],
    "verification": {
     "outcome": "provisional",
-    "notes": "Four attacks run; this is the expansion's MOST CONTESTABLE admission and is flagged as such. (1) Q1 attack: partial at evaluation; the admission rests on Q2 (programme generativity: probing, KILT, knowledge editing, and the retrieval response inside the same laboratory). The Q2 attack - that the retrieval response would have happened without LAMA - cannot be fully closed; it is answered only by the documentary chain (same lab, Petroni on both papers, the parent's introduction adopting the parametric/non-parametric framing and its three failure modes as design requirements). (2) Multiples on Q3: the closed-book QA programme (Roberts et al., Feb 2020, date-dropped here) posed the same underlying question with the opposite answer - a rival, not a multiple; it strengthens that the problem was posed, not who posed it. Q3 stays partial. (3) Date/direction: EMNLP 2019 (arXiv Sep 2019), clean; direction is programme-internal and documented by authorship and framing adoption. (4) Mediation attack via ORQA/REALM: both are method papers of 2019/2020 that presuppose the problem rather than pose it; neither carries the problem document's framing into the parent - the carrier is the laboratory's own programme, whose dated document is LAMA itself. Attack fails. The Hochreiter-condition attack (diagnosis answered is not derivation) was the strongest: it is answered in the verdict by the adoption of LAMA's terms as the parent architecture's organizing distinction, but a future design review could reasonably re-hear this edge as fail-closed partial; the re-hearing condition is a showing that the parent's framing language circulated independently of the LAMA programme before Sep 2019. Outcome provisional.",
-    "at": "2026-11-25T12:35:56+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks against the RAG (2020) edge; this remains the batch's most contestable admission (score 2.0). (1) Q1: partial stands - LAMA flipped no capability, it made the parent's problem statable. (2) Multiples on Q3: STRENGTHENED - beyond the prior record's closed-book QA rival (Roberts et al., Feb 2020), REALM (Guu et al., arXiv 10 Feb 2020, Google) independently posed the identical framing ('knowledge stored implicitly in the parameters... train ever-larger networks') from outside the FAIR programme, showing the problem-posing was ripe across labs by early 2020; necessity stays partial. (3) Date/direction: LAMA arXiv Sep 2019 / EMNLP-IJCNLP 2019 confirmed (Petroni et al., FAIR/UCL; BERT-large P@1 32.3 on T-REx, in fact below the 33.8 oracle baseline on re-check, which weakens the headline but not the framing claim); direction into RAG documented by shared authorship (Petroni and Lewis on both) and RAG's adoption of the parametric/non-parametric memory distinction as its organizing frame. (4) Mediation: re-ran via ORQA (2019) and REALM (Feb 2020) - both presuppose the problem rather than carry LAMA's framing into RAG, fails as before; new candidate via DPR (Karpukhin et al., Apr 2020) - DPR is genuinely RAG's retriever, but it mediates RAG's technical channel, not LAMA's problem-side channel (DPR does not descend from LAMA), so it does not mediate THIS edge. The Hochreiter-condition concern from the prior record (diagnosis answered vs derivation) remains the strongest standing attack. Prior provisional CONFIRMED, no change.",
+    "at": "2026-12-06T22:32:25+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-25T12:35:41+00:00"
@@ -60403,8 +60403,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Session 79 adversarial verification (RUNBOOK 6.4) of the NEW node Swagger specification 2.0 (2014) and its edge into the OpenAPI Specification (2016) (score 8.0). Outcome PROVISIONAL: the own-version attack partially lands and a downgrade challenge is recorded on the edge. Attack 1 (multiples on Q3): RAML (2013) and API Blueprint (2013) are coeval description formats - both refused at this parent as compared rivals with no channel. They cap exclusivity (Q3 scored partial at evaluation); they do not supply the standardized document. Attack fails to displace. Attack 2 (date/direction): 2.0 (2014-09-08) precedes the parent (2016); the direction is documented by the donation (November 2015) and the rename (1 January 2016). Attack fails. Attack 3 (own-version / mediation via the OpenAPI Initiative): PARTIALLY LANDS in its own-version form. The candidate is the parent's own prior version, and inside a self-authored codification that shape fails (Kleene 1936 at Kleene 1952; Cook & Torrance 1982 at Shade Trees). The discrimination is documentary: 2.0 is a separable published artifact with its own document, revision history and independent tooling ecosystem, and between it and the parent stand acts no self-codification has - acquisition by SmartBear from Reverb (March 2015), donation to a foundation, and adoption as founding standard by nine companies - an independent grading voice of the kind that carried Kleene 1935 at lambda calculus and D3D8 at D3D9. The mediation form of the attack fails outright: the Initiative is the parent's own organizational form (self-carriage, judged a fail-closed partial in this expansion), not an intervening artifact - the donated object was this document. The edge stands; the node is capped PROVISIONAL with the own-version downgrade challenge on record. Attack 4 (mediation via JSON Schema, reverse direction): the parent's data half runs through JSON Schema, admitted separately in this expansion; the two channels are discriminated in both evaluations (object model vs schema vocabulary) and neither mediates the other. Attack fails. Re-hearing condition: a document showing the Initiative's founding specification text was drafted fresh from the founding members' input rather than taken over from the Swagger 2.0 document.",
-    "at": "2026-11-26T01:04:37+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks against the edge into OpenAPI Specification (2016). Outcome UNCHANGED (provisional, with the prior downgrade mediation re-confirmed). Attack 1 (Q1 prior art): WADL/WSDL confirmed machine-readable but unadopted for REST (WADL 'not widely adopted', not human-readable, per contemporaneous API-description comparisons) - the impossibility claim was always bounded to adopted tooling use, so the attack lands only as originally priced. Attack 2 (multiples on Q3): fresh search re-confirms RAML (initial commit Sep 2013) and API Blueprint (Apr 2013) as coeval, actively compared rivals to Swagger 2.0 (released 2014-09-08) - necessity stays 'ripe', Q3 partial as evaluated; neither rival supplied the document the OpenAPI Initiative standardized. Attack 3 (date/direction): 2014-09-08 precedes the 2015 donation and 2016 rename; direction documented. Fails. Attack 4 (mediation): re-checked the prior OpenAPI Initiative downgrade - the Initiative is the parent's organizational form, not an intervening artifact (the donated object was this document), so kill_edge is NOT warranted, but the own-version shape (the candidate is the parent's own prior version, separated only by acquisition/donation/foundation adoption) still caps the node at provisional. Mediation object retained as downgrade, as in the prior record.",
+    "at": "2026-12-06T22:32:41+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-26T01:04:10+00:00"
@@ -73380,7 +73380,14 @@
     "counterfactual": "Remove GPT-2 and GPT-3 has no artifact to scale: GPT-3 reuses GPT-2's decoder architecture, BPE tokenizer, and conditioning-based task specification, at ~100x the parameters - the leap is GPT-2's recipe at scale.",
     "mediator": null,
     "evidence": "Brown et al. (2020): GPT-3 'uses the same model and architecture as GPT-2' with the sparse-attention modification; the few-shot phenomenon is GPT-2's zero-shot conditioning scaled."
-   }
+   },
+   "mediation_challenges": [
+    {
+     "mediator": "Kaplan et al. (2020), Scaling Laws for Neural Language Models",
+     "action": "downgrade",
+     "at": "2026-12-06T22:32:41+00:00"
+    }
+   ]
   },
   {
    "predecessor_id": "common-crawl-2008",
@@ -73962,7 +73969,14 @@
     "counterfactual": "Remove Ziegler et al. and preference-based reward learning has no demonstrated language-model instance before Stiennon; the KL-penalized PPO formulation for LMs originates here.",
     "mediator": null,
     "evidence": "Ziegler et al. (2019) abstract: 'we build on advances in generative pretraining of language models to apply reward learning' to four language tasks, with PPO and a KL penalty - the exact formulation Stiennon and InstructGPT inherited."
-   }
+   },
+   "mediation_challenges": [
+    {
+     "mediator": "Learning to summarize from human feedback (Stiennon et al., 2020)",
+     "action": "downgrade",
+     "at": "2026-12-06T22:32:12+00:00"
+    }
+   ]
   },
   {
    "predecessor_id": "large-scale-pretraining-gpt-3-2020",
@@ -74544,7 +74558,14 @@
     "counterfactual": "Remove Bahdanau attention and the Transformer loses its core mechanism's origin: self-attention is encoder-decoder attention turned inward, and the 2017 paper's lineage runs directly through attention-based NMT.",
     "mediator": null,
     "evidence": "Vaswani et al. (2017) situate the Transformer in the attention-mechanism line from Bahdanau et al. (2014): 'attention mechanisms have become an integral part of compelling sequence modeling... allowing modeling of dependencies without regard to distance'."
-   }
+   },
+   "mediation_challenges": [
+    {
+     "mediator": "Self-attention precursors: Cheng et al. (2016) intra-attention / LSTM-Networks, with Parikh et al. (2016) decomposable attention",
+     "action": "downgrade",
+     "at": "2026-12-06T22:32:41+00:00"
+    }
+   ]
   },
   {
    "predecessor_id": "sequence-to-sequence-learning-2014",
@@ -90698,7 +90719,14 @@
     "counterfactual": "Remove OpenAI LP and the June 2020 launch has neither its capital nor its mandate: the Microsoft $1B (July 2019) was invested into the capped-profit structure, and a pure nonprofit with donation funding does not build a metered commercial service as its next act - the announcement itself frames the API as the company's first commercial product, a category the LP created.",
     "mediator": null,
     "evidence": "A separable published artifact (the March 2019 restructuring, announced as its own document) with a documented function: raise investment capital for compute while the nonprofit retains control. The mediation attack via the Microsoft partnership fails on direction: the partnership is downstream of the LP (the investment required the vehicle), so the LP is not carried by it. The LP is the parent's organizational precondition, distinct from the parent itself - the discrimination the institution rule requires."
-   }
+   },
+   "mediation_challenges": [
+    {
+     "mediator": "Microsoft $1B investment and Azure partnership (July 2019)",
+     "action": "downgrade",
+     "at": "2026-12-06T22:32:25+00:00"
+    }
+   ]
   },
   {
    "predecessor_id": "openai-charter-2018",
@@ -106050,6 +106078,11 @@
      "mediator": "OpenAPI Initiative",
      "action": "downgrade",
      "at": "2026-11-26T01:04:37+00:00"
+    },
+    {
+     "mediator": "OpenAPI Initiative",
+     "action": "downgrade",
+     "at": "2026-12-06T22:32:41+00:00"
     }
    ]
   },
@@ -106154,6 +106187,11 @@
      "mediator": "Leike et al., Scalable agent alignment via reward modeling",
      "action": "downgrade",
      "at": "2026-11-26T01:13:30+00:00"
+    },
+    {
+     "mediator": "Leike et al., Scalable agent alignment via reward modeling",
+     "action": "downgrade",
+     "at": "2026-12-06T22:32:41+00:00"
     }
    ]
   },
