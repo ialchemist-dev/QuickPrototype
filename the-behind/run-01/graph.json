@@ -15,7 +15,7 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-06T22:32:41+00:00",
+  "updated_at": "2026-12-06T22:37:24+00:00",
   "expansions_done": 669,
   "raw_candidates_seen": 12098,
   "rejected": [
@@ -52441,8 +52441,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "LINK survivor of the gpt-2-staged-release expansion (session 28), score 3.0 - the edge records GPT-1's release practice as the ancestor the parent modified. Q1 attack: GPT-1's release was not the era's only full release (BERT, November 2018, is the same default at another lab, rejected in this expansion as the defined-against exemplar); the edge survives because the parent's own prior_state names the GPT-1 practice specifically ('Immediate full publication of model checkpoints (the GPT-1 practice)') and the February post frames GPT-2 as GPT's direct scale-up inside the same lab. Multiples test on Q3: necessity partial as scored - the parent could have defined itself against BERT alone, but did not. Date/direction: June 2018 release precedes February 2019; direction is practice-to-modification, documented. Mediation attack (via the GPT-2 model): FAILS on the year-bound record - the model is coeval-year (2019) and was date-dropped at resolve in this expansion; the edge claimed here is to the predecessor release act, not to the model, and the model's technical lineage is carried by its own node's other edges. Outcome provisional.",
-    "at": "2026-11-25T07:55:13+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks against both admitting edges (GPT-2, score 8.0; GPT-2 staged release, score 3.0). Q1 attack re-confirmed: pretrain-then-fine-tune transfer was not impossible before June 2018 - Dai & Le-style LM pretraining preceded it and ULMFiT carried the full recipe in January 2018. Multiples test LANDS harder than the prior record stated: web search confirms four groups converged on the same recipe within ten months of 2018 (ULMFiT Jan, ELMo Feb, GPT-1 Jun, BERT Oct), so the paradigm was ripe; necessity survives only inside the OpenAI lineage, exactly as the prior provisional held. Date/direction check out (June 2018 precedes Feb 2019; GPT-2 paper frames itself as scaling GPT-1). Mediation attack on both edges fails: no milestone sits between GPT-1 and GPT-2 (same lab, same decoder/objective lineage), and the staged-release edge's claimed mediator (the GPT-2 model itself) remains coeval-year and date-dropped, as the prior record argued. Outcome unchanged: provisional, capped by the multiples/ripeness attack.",
+    "at": "2026-12-06T22:37:01+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-24T22:48:42+00:00"
@@ -52747,8 +52747,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Linked EXISTING at GAE (session 91, exp-191), score 4.5. Attack on Q2 (self-carriage): TRPO is the same group's immediately prior paper (shared first author), and creator-carried candidates have failed before (Liang et al. 2018 at ASDiv). The discrimination: there the carried scheme was one annotation axis of the parent; here the carried artifact is the parent experiments' ENTIRE optimization procedure - secs.5-6 run TRPO updates with the parent's estimator supplying its advantage term, so the consumption is total, documented and separable (TRPO is a standalone published artifact). Q11 was already scored fail for the non-independence, and Q1 fail (nothing of TRPO is inside the estimator); the admission rests on Q2 alone, as recorded. Mediation attack: via the natural policy gradient (TRPO's own ancestor) - the parent consumed TRPO the artifact, not its lineage; ancestry of the consumer does not mediate the consumption. Date/direction: 2015 < 2016. Edge stands.",
-    "at": "2026-11-28T08:47:52+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks against both admitting edges (TRPO -> PPO 2017, score 6.5; TRPO -> GAE 2016, score 4.5). (1) Q1 attack lands in part: Kakade & Langford (2002) conservative policy iteration already gave a monotonic-improvement guarantee for mixture policies and Kakade (2001/2002) the natural policy gradient; TRPO's Theorem 1 explicitly extends their guarantee to general stochastic policies - so stable improvement was not impossible before 2015, TRPO made it practical for deep nets. This keeps Q3/Q1 at partial. (2) Multiples: REPS (Peters et al. 2010) and natural actor-critic were near-contemporary trust-region-flavoured methods - the move was ripe, though no identical KL-constrained deep algorithm appeared simultaneously. (3) Date/direction: ICML 2015 precedes GAE (2016) and PPO (2017); PPO paper frames itself as TRPO's first-order simplification - direction correct. (4) Mediation: re-pressed the prior record's natural-policy-gradient ancestry argument for the GAE edge - ancestry is not mediation of consumption (GAE secs.5-6 run TRPO updates directly); for the PPO edge, GAE does not mediate (PPO's design target is TRPO's stability, stated directly). No mediation object. Prior provisional outcome (self-carriage concern at GAE, Q11 fail there) stands unchanged.",
+    "at": "2026-12-06T22:36:52+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-24T23:05:05+00:00"
@@ -52780,8 +52780,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Verifier attacks run (sec.6.4). (1) Q1 attack: the score-function/likelihood-ratio gradient estimator existed in the simulation literature (Glynn's likelihood-ratio method, c.1990) - a ripeness note against Williams' originality in the abstract, but the parent's documents cite and instantiate Williams (1992)'s RL formulation by name (secs.4.2-4.3), so the edge's channel is documentary and stands; the note caps the outcome at provisional. (2) Multiples on Q3: no independent near-simultaneous discoverer of the REINFORCE algorithm class in RL; Gullapalli's relative proceeded separately and is recorded as a fail-closed partial at this parent. (3) Date/direction: 1992 < 1998, influence runs Williams -> Kimura & Kobayashi per the paper's own derivation statements. (4) Mediation attack: TD(lambda) does not mediate this edge - the eligibility variable and the gradient identity are consumed directly from Williams (1992); TD(lambda) supplies the critic side and trace semantics on its own separately-admitted channel. Attack fails.",
-    "at": "2026-11-28T09:26:35+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks against all three edges (REINFORCE -> Kimura & Kobayashi 1998; -> policy gradient theorem, Sutton et al. 2000; -> PPO 2017), engaging the prior record (which verified the Kimura edge). (1) Q1 attack lands in part, as prior held: the likelihood-ratio/score-function estimator existed in simulation (Glynn 1990 - 'perhaps first described in Glynn90, then popularized in REINFORCE', per MIT's RL text) and Williams built on Barto, Sutton & Anderson's associative reinforcement learning (1983); Williams' contribution is the RL formulation/eligibility machinery, not the bare identity. (2) Multiples on Q3: no simultaneous independent REINFORCE-class algorithm in RL (Gullapalli's line proceeded empirically without the identity) - multiples attack fails, per prior. (3) Date/direction: Machine Learning 1992 precedes all successors; Kimura secs.4.2-4.3 and Sutton et al. sec.1 both derive from Williams by name - direction correct. (4) Mediation attack LANDS on the PPO edge (downgrade): the brief's PPO-edge directness is a bare lineage claim ('the entire lineage descends from it') - PPO (2017) does not instantiate or cite REINFORCE as its mechanism; what PPO actually consumes arrived through TRPO (2015), whose surrogate objective descends through the policy gradient theorem (Sutton et al. 2000). The mediated path dominates that edge. A direct channel survives in form (PPO's gradient is still a score-function estimator), so downgrade, not kill_edge. The Kimura (1998) and Sutton (2000) edges are direct and unmediated (named derivation in the papers' own text; TD(lambda) mediation re-pressed and fails, per prior). Outcome unchanged: provisional, with the mediation object recorded against the PPO successor.",
+    "at": "2026-12-06T22:36:52+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-24T23:05:05+00:00"
@@ -52804,8 +52804,8 @@
    "sources": [],
    "verification": {
     "outcome": "provisional",
-    "notes": "GAE initially missed the (Q1 OR Q2) gate with both graded partial; on re-examination of the primary source, Q2 was corrected to pass before the single clean application of verdicts: the paper's demonstrated effect was policy optimization on high-dimensional continuous control (3D locomotion) previously impractical, i.e. a generativity flip for the family, and PPO's objective is defined over GAE advantages in standard practice. Mediation attack via TRPO fails: estimator and optimizer are distinct contributions, published separately, consumed together. Verdict: provisional.",
-    "at": "2026-11-24T23:05:15+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks on GAE -> PPO (2017). Outcome UNCHANGED (provisional). Attack 1 (Q1 prior art): partially lands as before - the GAE paper's own abstract calls the estimator 'analogous to TD(lambda)', and exponentially weighted TD-error accumulation descends from Sutton's TD(lambda)/eligibility-trace line; GAE's contribution is the bias/variance-justified application of that weighting to the advantage function inside the policy-gradient theorem's Psi slot, not the weighting idea ex nihilo, so Q1 stays partial. Attack 2 (multiples on Q3): no independent near-simultaneous carrier of the lambda-weighted advantage estimator found (A3C's n-step returns, 2016, are a cruder fixed-horizon alternative, not the same advance); Q3 stays partial on the estimator's replaceability in principle, not on a multiple. Attack 3 (date/direction): the 2016 year is the ICLR 2016 publication; arXiv v1 is 8 Jun 2015, which only strengthens precedence over PPO (Jul 2017); PPO's standard implementations compute GAE advantages directly; fails. Attack 4 (mediation via TRPO): re-tried and fails as in the prior record - PPO consumes GAE as a named component, not only through TRPO's experiments; estimator and optimizer are distinct contributions. No mediation; provisional on Q1/Q3 partials.",
+    "at": "2026-12-06T22:37:24+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-24T23:05:05+00:00"
@@ -52847,8 +52847,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Linked EXISTING at GAE (session 91, exp-191), score 6.0. Attack on Q1 (the presupposition attack): is the theorem merely the field's frame, like the MDP (rejected this expansion)? No - the discrimination is documented in the verdicts: the MDP is assumed in one line by every RL paper, whereas the theorem's expression is restated in sec.2, its Psi-slot is the paper's explicit design variable in sec.3 ('which Psi gives an unbiased gradient'), and every experimental update instantiates the theorem's form. The paper works ON the theorem, not merely inside its world. Mediation attack: via Sutton & Barto (carrier, same answer as the TD(lambda) edge); via REINFORCE - the theorem generalizes REINFORCE, but the parent's channel is the theorem's own expression, cited directly to Sutton et al. (2000) in secs.1-2, and REINFORCE was separately rejected as mediated BY this theorem. Multiples: many consumers, node-level fact. Date/direction: 2000 < 2016. Edge stands.",
-    "at": "2026-11-28T08:47:52+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks on the policy gradient theorem against all five admitting edges (Kakade Natural PG 2001, Kakade & Langford CPI 2002, TRPO 2015, GAE 2016, PPO 2017), re-checking the prior provisional (which was argued on the GAE edge). Outcome UNCHANGED (provisional), with the multiples attack strengthened. Attack 1 (Q1): REINFORCE (Williams, 1992) already obtained unbiased policy-gradient estimates without differentiating the state distribution, and the likelihood-ratio/score-function trick is older still; the theorem's genuine flip is narrower - the general function-approximation form plus compatible-approximation exactness and the first convergence proof for arbitrary differentiable approximation - so Q1 stays partial, as scored on most edges. Attack 2 (multiples on Q3): LANDS from the primary source itself - Sutton et al. acknowledge in the paper that 'Konda and Tsitsiklis (in prep.) independently developed a very similar result to ours', that Jaakkola, Singh & Jordan (1995) proved a very similar result for a special (tabular POMDP) case, and cite Baxter & Bartlett (in prep.) alongside; near-simultaneous independent derivation is documented by the authors, so necessity is 'ripe', never verified-grade. Attack 3 (date/direction): the paper is NeurIPS 12 (conference 1999, proceedings 2000) - the 2000 year is defensible as filed, and all five successors (2001-2017) postdate it and cite/restate its expression; fails. Attack 4 (mediation, per edge): via REINFORCE fails (the theorem generalizes REINFORCE; successors cite the theorem's own expression, e.g. TRPO s.2 and GAE s.3's Psi-slot design question, CPI s.6's credited definitions); via Sutton & Barto fails (textbook is a carrier, not a milestone); via TRPO for the PPO edge tried - PPO is framed as capturing TRPO's benefits, but its objective is still stated over the theorem's surrogate/advantage form and the theorem reaches it through several independent edges, so no single mediated path dominates enough to record; no mediation object set. Provisional on the documented multiples.",
+    "at": "2026-12-06T22:37:24+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-24T23:05:05+00:00"
@@ -52934,8 +52934,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Verdict: provisional. Time-floor node (1952) gains a third consumer edge (after Christiano via RLHF expansion and now Stiennon).",
-    "at": "2026-11-25T00:23:22+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks against both edges (BT -> Christiano 2017; BT -> Stiennon 2020). (1) Q1 attack LANDS against the node's bottleneck as worded: Thurstone's law of comparative judgment (1927) already gave a probabilistic paired-comparison model (normal ogive), and Zermelo (1929) used essentially the same likelihood for chess ratings - so 'no probabilistic model existed' is false; BT's contribution is the logistic form + incomplete-block-design estimation framework. Node exists as described, so not killed, but capped. (2) Multiples on Q3: Luce (1959) independently derived the identical form from his choice axiom (hence 'Bradley-Terry-Luce') within the same decade - necessity downgraded to 'ripe/canonical', consistent with Q3=partial on both edges. (3) Date/direction: Biometrika 1952 correct; Christiano et al. explicitly state their preference predictor 'follows the Bradley-Terry model... specialization of the Luce-Shephard choice rule' - direction correct and documentary. (4) Mediation attack LANDS on the Stiennon edge (downgrade): Stiennon et al. did not reach back to 1952 directly - they copied the full RLHF recipe (comparisons -> BT reward model -> PPO) as built by Christiano et al. (2017) and instantiated for language by Ziegler et al. (2019); the brief's own Christiano-edge evidence concedes BT 'reached RLHF packaged inside Christiano et al.'s reward-learning method'. A direct channel remains (Stiennon's RM loss is the BT likelihood verbatim), so downgrade, not kill_edge. The Christiano edge itself is direct (explicit citation/form). Outcome unchanged: provisional, now with mediation object on the Stiennon edge.",
+    "at": "2026-12-06T22:36:52+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-24T23:08:05+00:00"
@@ -52958,8 +52958,8 @@
    "sources": [],
    "verification": {
     "outcome": "provisional",
-    "notes": "Q1 attack partially lands: IRL's expert demonstrations are often unavailable - which is precisely the limitation Christiano et al. cite as motivation; the flip IRL itself made (reward as recoverable object) stands. Mediation attack via apprenticeship learning fails on direction (apprenticeship learning is IRL's descendant, not its mediator). Verdict: provisional.",
-    "at": "2026-11-24T23:08:14+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks on IRL (Ng & Russell, 2000) -> Deep RL from human preferences (Christiano et al., 2017). Outcome UNCHANGED (provisional), with the prior-art attack strengthened. Attack 1 (Q1): lands harder than the prior record noted - recovering a reward/cost from observed behaviour was posed as inverse optimal control by Kalman (1964) and Russell (1998) himself proposed IRL as a machine-learning problem two years earlier; Ng & Russell 2000 is the first MDP/IRL algorithm suite (LP characterization of compatible rewards), not the first conception that behaviour carries a recoverable objective, so the leap narrows to first algorithms. Attack 2 (multiples/rival channel on Q3): Christiano et al.'s own related work documents a long preference-learning line (Akrour et al. 2011/2012, Wilson et al. 2012, Pilarski et al. 2011) that supplies the child's actual method ancestry independently of IRL; IRL is cited in the introduction as the demonstration-based alternative the paper departs from - a real but contrastive channel, so necessity stays partial/'ripe'. Attack 3 (date/direction): ICML 2000 precedes 2017 and the child cites Ng & Russell (2000) by name; fails. Attack 4 (mediation): apprenticeship learning (Abbeel & Ng, 2004) re-tried and fails on direction (it is IRL's descendant); the preference-learning literature is a rival branch, not a milestone IRL acts through, so it is recorded under attack 2, not as a mediator. No mediation.",
+    "at": "2026-12-06T22:37:24+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-24T23:08:05+00:00"
@@ -52982,8 +52982,8 @@
    "sources": [],
    "verification": {
     "outcome": "provisional",
-    "notes": "Signal-type caveat recorded: TAMER's feedback is evaluative (+/-) rather than comparative; Christiano et al.'s comparisons are its scalable successor, not a copy - the edge records the human-feedback channel's origin. Multiples: COACH (2017) is coeval with Christiano, not with TAMER. Verdict: provisional.",
-    "at": "2026-11-24T23:08:14+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks. Q1 lands in part, confirming the prior signal-type caveat: human evaluative feedback predates TAMER (Isbell et al. 2001; Thomaz & Breazeal 2008 interactive shaping), so feedback was not impossible before, only unformalized as a modeled reward function; TAMER's own 2008 ICDL version also predates the 2009 K-CAP paper, though the 2009 framework date is defensible. Multiples: no independent 2009 multiple, but the preference-comparison line (Akrour et al. 2011-2014, Wilson et al. 2012) developed in parallel. Date/direction: 2009 precedes 2017, direction not reversed. Mediation attack LANDS as downgrade (new evidence beyond the prior record): Christiano et al.'s own related work states their algorithm 'follows the same basic approach as Akrour et al. (2012) and (2014)' and its elicitation 'closely follows Wilson et al. (2012)', while TAMER is cited only by contrast (ratings vs comparisons, live observation). The comparison-form channel into the successor therefore runs mainly through preference-based RL, not TAMER; TAMER retains a direct channel as the cited origin of learning a reward function from human feedback, so the edge is downgraded, not killed. Outcome unchanged: provisional.",
+    "at": "2026-12-06T22:37:02+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-24T23:08:05+00:00"
@@ -53011,8 +53011,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Verdict: provisional. Notable: this node gives the attention lineage a 1997 trunk on the encoder side, complementing the 2013 mechanism-side survivor.",
-    "at": "2026-11-24T23:24:16+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks against the sole admitting edge (Bahdanau attention, score 7.0); the prior record was a bare provisional with no attacks documented, so all four were run fresh. Q1 attack partially lands: future context was not strictly impossible before 1997 - time-delay networks and delayed-output RNNs could access limited future context at the cost of fixed windows/delays; Schuster & Paliwal removed the fixed-window restriction rather than creating context access ex nihilo. Multiples test partially lands: Baldi et al. (1999) independently introduced bidirectional dynamics for protein structure prediction within two years - one clear independent near-simultaneous inventor in the same decade, downgrading necessity toward 'ripe' though not the two-others threshold. Date/direction check out (IEEE Trans. Signal Processing 1997; Bahdanau s.3.1 builds RNNsearch annotations as concatenated forward/backward states). Mediation attack via bidirectional LSTM (Graves & Schmidhuber, 2005) FAILS: Bahdanau's encoder is a bidirectional RNN with GRU-style gated units, not a BiLSTM, so the BiLSTM does not carry this edge. Outcome unchanged: provisional, on the Q1 softening and the Baldi multiple.",
+    "at": "2026-12-06T22:37:01+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-24T23:23:56+00:00"
@@ -53040,8 +53040,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Verdict: provisional. The strongest survivor of this expansion: the only candidate with a named, mechanism-level citation channel into the parent paper.",
-    "at": "2026-11-24T23:24:16+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks against the sole admitting edge (Bahdanau attention, score 7.0); prior record was a bare provisional calling this the strongest survivor of its expansion. Q1 attack partially lands: learned alignment as such was not impossible before 2013 - HMM/CTC pipelines learned alignments by marginalization (Graves's own 2006/2012 work); what Graves 2013 added is the differentiable soft window inside a generator, a narrower flip than the bottleneck sentence claims. Multiples test partially lands: content-based differentiable addressing appeared near-simultaneously in the Neural Turing Machine (Graves, Wayne & Danihelka, Oct 2014), and Cho et al. (2014) already discuss Graves 2013 as 'a similar approach of aligning an output symbol with an input symbol' - the alignment idea was in the air, though Bahdanau et al. do engage Graves's window by name as the restrictive (monotonic, position-based) predecessor their content-based search generalizes, which search re-confirms. Date/direction check out (arXiv Aug 2013 precedes Sep 2014). Mediation attack fails: nothing sits between the soft window and Bahdanau's generalization of it. Outcome unchanged: provisional - the citation channel is genuine and mechanism-level, but Q1 narrowness and the multiples pressure bar 'verified'.",
+    "at": "2026-12-06T22:37:01+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-24T23:23:56+00:00"
@@ -53073,8 +53073,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Verifier attacks: (1) Q1 attack partially lands - Hessian-free-trained plain RNNs (Martens & Sutskever, 2011) later generated long-range text without LSTM, so the 1997 flip is about learnable long-lag storage, not generation per se; necessity was already graded partial for this reason. (2) Multiples test: no simultaneous independent co-inventor of the gated CEC cell in the 1990s; the design is Hochreiter & Schmidhuber's singular contribution. (3) Date 1997 and causal direction (cell consumed verbatim in the paper's Sec. 2.1 equations) check out. (4) Mediation attack: the strongest candidate M is the modern cell form (forget gate 2000 + peepholes 2002) sitting between the 1997 paper and Graves' equations - but those variants were evaluated in this same expansion and gate-rejected as components of the LSTM leap; the 1997 core (CEC plus input/output gating) is directly consumed, so the mediation is not complete and the edge stands. Provisional on the Q1/necessity attack.",
-    "at": "2026-11-24T23:54:01+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks against both admitting edges (seq2seq, score 7.0; Graves 2013, score 6.5), engaging the prior record, which had considered the modern-cell mediation (forget gate 2000 + peepholes 2002) and judged it incomplete. This sweep STRENGTHENS that attack into a recorded downgrade: search confirms the 1997 cell had NO forget gate (fixed self-weight of 1; the cell could never reset and saturates on continual streams), Gers et al. (2000) added it, and the Greff et al. (2015) ablation of LSTM variants found removing the forget gate significantly hurts performance on all datasets - it is one of the two components the cell cannot do without. Both children consume the modern form: Graves 2013's equations and Sutskever et al. 2014's multilayer stacks are forget-gate LSTMs, so a large part of the causal channel runs 1997 CEC -> forget-gate LSTM (2000) -> child. Not kill_edge: the 1997 core (constant error carousel plus input/output gating) is genuinely present in and necessary to the modern cell, so a direct channel remains - downgrade only. Prior Q1 attack also re-confirmed (Hessian-free plain RNNs, Martens & Sutskever 2011, later learned long-range generation without LSTM, softening the impossibility claim). Multiples: no 1990s co-inventor of the gated CEC cell found. Date/direction check out. Outcome unchanged: provisional, now with the forget-gate mediation recorded on the seq2seq edge (the same mediation applies to the Graves edge, per the one-entry rule recorded here).",
+    "at": "2026-12-06T22:37:01+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-24T23:37:19+00:00"
@@ -53102,8 +53102,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Q1 attack: RNNLM flipped no impossibility (n-grams predicted next words), consistent with Q1=partial as evaluated. Multiples test on Q3: feedforward conditional LMs (Devlin-style joint models) were a live alternative in the abstract, but for this parent the paper's decoder is explicitly defined as an RNNLM conditioned on the input, citing the Mikolov line - necessity holds for the artifact as built, not as the only conceivable path. Date check: 2010 Interspeech paper, defensible. Mediation attack on RNNLM->seq2seq: candidate mediators Mikolov & Zweig context-RNNLM (2012) and Auli et al. (2013) carried conditioning for rescoring with topic/source features, a different conditioning source than the encoder state; the direct channel (the decoder's entire form is an RNNLM) dominates, so the attack does not land - no mediation object. Outcome provisional.",
-    "at": "2026-11-24T23:37:37+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks against RNNLM -> seq2seq (2014). (1) Q1 attack LANDS in part, confirming the prior provisional cap: Elman (1990, 'Finding structure in time') already trained a simple recurrent network to predict the next word, and Jordan (1986) preceded him; Mikolov himself acknowledges Elman in interview. So unbounded-history next-word prediction was not impossible before 2010 - Mikolov's leap is scale/performance (perplexity 171 vs 221 for 5-gram, WER cut), exactly Q1=partial as scored. (2) Multiples on Q3: no independent 2010-scale RNNLM rival in the same decade-window sense (Elman/Jordan are 20+ years earlier, different scale), so necessity is not downgraded to 'ripe' on multiples, but prior art caps originality. (3) Date/direction: Interspeech 2010 defensible; seq2seq paper defines its decoder as an RNNLM conditioned on the input, citing the Mikolov line - direction correct. (4) Mediation: re-checked prior candidates (Mikolov & Zweig 2012, Auli 2013 - different conditioning source, attack fails as before) and pressed Cho et al. RNN Encoder-Decoder (June 2014) and Kalchbrenner & Blunsom (2013) as mediators - they are parallel encoder-decoder formulations, not the carrier of the RNNLM into Sutskever et al., whose own 2011 'Generating Text with RNNs' is the direct channel. No mediation object. Outcome unchanged: provisional (Q1 prior-art landing).",
+    "at": "2026-12-06T22:36:52+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-24T23:37:19+00:00"
@@ -53246,8 +53246,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Verdict: provisional. First node admitted under the v3.1 DATA lens (steering note applied mid-expansion); the data-lens admission is expected to be re-examined when the lens framework redesign lands.",
-    "at": "2026-11-25T00:23:22+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks on Webis-TLDR-17 -> Learning to summarize from human feedback (Stiennon et al., 2020); the prior record was thin (provisional under the v3.1 DATA lens, flagged for re-examination), so this sweep supplies the missing attack record. Outcome UNCHANGED (provisional). Attack 1 (Q1): the corpus is real and as described - 3,848,330 Reddit posts with author-written summaries (Volske et al., Workshop on New Frontiers in Summarization, 2017), and Stiennon et al. confirm the stated reason for choosing it (CNN/DM's lead-3 baseline saturates and is even preferred to its references); but the flip is task-enabling, not impossibility - feedback training on CNN/DM was possible (Ziegler et al. used both), so Q1 stays short of a clean pass. Attack 2 (multiples on Q3): no rival pre-2020 social-media summarization corpus at this scale found; necessity nevertheless stays partial as scored - the child re-filtered the corpus itself (to 123,169 posts for supervised/comparison use) and could in principle have commissioned a bespoke corpus at higher cost. Attack 3 (date/direction): 2017 precedes 2020; the child cites Volske et al. as its dataset source [63] and draws SFT, comparison and RL data from it; fails. Attack 4 (mediation via Ziegler et al. 2019): fails - Ziegler mediates the human-feedback METHOD lineage, but the data channel is direct: Stiennon et al. consume the corpus itself, not Ziegler's derivative of it. No mediation.",
+    "at": "2026-12-06T22:37:24+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-25T00:22:48+00:00"
@@ -53554,8 +53554,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Verified provisional. Q1 attack: shader-era GPGPU (2003-2006) softens 'impossible' to 'impractical' — the node's narrower claim (no shipping device offered general C with pointers, shared memory and scatter) survives the attack, and the bottleneck sentence is written in the impractical form. Multiples test on Q3: ATI Xenos (2005) is a genuine multiple for the unified-shader idea, but it was console-locked and never a host for a PC compute platform, so necessity for this device stands with the multiple recorded. Date and direction check out: 8 Nov 2006, CUDA 1.0's only documented target. Mediation attack fails: the DirectX 10 mandate sits upstream of the G80, not between the G80 and CUDA; no intermediate milestone carries this edge.",
-    "at": "2026-11-25T02:13:11+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks against the sole admitting edge (CUDA GPU computing, score 7.0), engaging the prior record. Q1 attack re-confirmed and slightly strengthened by search: GPGPU was a going concern before Nov 2006 (the term dates to 2002; Brook/BrookGPU and ATI CTM gave it research credibility), so 'impossible' stays softened to 'impractical' - but the node's narrower claim survives: no pre-G80 shipping device offered general C with pointers, shared memory and scatter (global load/store), which forum/retrospective sources identify as G80's own additions beyond DirectX 10's requirements. Multiples test re-confirmed: ATI Xenos (Xbox 360, 2005) shipped unified shaders a year earlier - a genuine multiple for the unified-shader idea, console-locked and never a PC compute host, so necessity for this device stands with the multiple recorded; ATI's R600 (2007) followed within months. Date/direction check out (8 Nov 2006 launch; CUDA 1.0's only documented target). Mediation attack re-checked and still fails: DirectX 10's unified shader model sits upstream of/parallel to the G80, not between G80 and CUDA. Outcome unchanged: provisional.",
+    "at": "2026-12-06T22:37:01+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-25T02:12:54+00:00"
@@ -53588,8 +53588,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Verified provisional. Q1 attack: Brook's own flip was partial (it flipped the model, not the native capability) and is recorded as such. Multiples test on Q3 lands as designed: Sh (Waterloo, 2004) is an independent simultaneous stream model, so necessity stays 'ripe' (Q3 partial) — the discriminator is the carrier channel, Buck himself, which Sh lacks. Date and direction check out: SIGGRAPH 2004, author moved to NVIDIA the same year and led CUDA. Mediation attack fails: the only candidate intermediate, NVIDIA's internal G80/CUDA program, is the parent's own production, not a milestone; PeakStream and RapidMind are parallel branches, not intermediates.",
-    "at": "2026-11-25T02:13:11+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks on BrookGPU -> CUDA (2007). Outcome UNCHANGED (provisional). Attack 1 (Q1): stays partial - Brook flipped the programming model, not the native capability, which arrived only with CUDA/G80. Attack 2 (multiples on Q3): LANDS as in the prior record and is now confirmed from Brook's own paper, which discusses McCool et al.'s Sh (2002; 'Shader Algebra' 2004) as a coeval stream/shader system - Brook distinguishes itself (Sh is shading-focused, lacking gathers and reductions) but the near-simultaneous independent stream model keeps necessity at 'ripe'; the discriminator remains the personal carrier channel Sh lacked (Ian Buck moved to NVIDIA in 2004 and led CUDA, confirmed in NVIDIA's own retrospective). Attack 3 (date/direction): SIGGRAPH 2004 precedes CUDA 2007; direction is author-carried and documented; fails. Attack 4 (mediation): PeakStream and RapidMind re-checked - both are parallel commercial branches (RapidMind is Sh's descendant, not a Brook->CUDA intermediate), and NVIDIA's internal G80 program is the successor's own production, not a milestone between; attack fails. Provisional on the multiples ground.",
+    "at": "2026-12-06T22:37:24+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-25T02:12:54+00:00"
@@ -53744,8 +53744,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Multiples test on Q3: Crockford's own account records several independent discoveries of the literal-as-data use, and the YAML design brief (May 2001) is a parallel data-first formulation - the USE was ripe; this node claims the PUBLICATION (name, grammar, license on one page), for which no earlier public specification exists, so Q3 stays partial and the node stays provisional. Mediation attack 1: via State Software (the company whose project hosted the first use) - fails: the page is precisely the act that detached the format from the company; RFC 4627 codifies the page's grammar, not the company's unshipped framework. Mediation attack 2: via the eval() parsing recipe - fails on direction: the recipe consumed the published grammar; the page does not reach the RFC through its own consumer. Identity attack (the closest call of this expansion): the page and the RFC could be read as one advance dated 2002 - but the parent node is dated at its formalization (2006) by the run's own record, and the 2002 publication has its own leap (folklore to public spec) and its own prior state; recorded here so the distinction is a decision, not an oversight. No mediator named; edge stands, provisional.",
-    "at": "2026-11-25T02:43:14+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks against the sole admitting edge (JSON RFC 4627, score 7.5). Prior record's multiples finding re-confirmed: Crockford's own account records independent discoveries of the literal-as-data use, and YAML (2001) is a parallel data-first formulation - the use was ripe; the node claims the publication, which has no earlier public rival. Prior mediation attacks (via State Software, via the eval() recipe) re-checked and still fail for the reasons recorded. New date pressure found this sweep: secondary sources disagree on the site's launch - Wikipedia's JSON history says json.org was launched in 2001, while the tamnd history says Crockford bought the domain late in 2002 and put the grammar on one page; the 2002 node date is defensible for the grammar page but not airtight, which independently bars 'verified'. Date/direction otherwise hold (page precedes and is codified by RFC 4627, July 2006, whose grammar matches the page's). No mediator named; edge stands. Outcome unchanged: provisional.",
+    "at": "2026-12-06T22:37:01+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-25T02:42:55+00:00"
@@ -53777,8 +53777,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Multiples test on Q3: the first edition existed and implementation behavior was observable, so a determined author could in principle have specified from those; but ES1 was already drifting from practice and the behaviors diverged, leaving the 1999 text the only current and citable basis - Q3 stays partial, node stays provisional. Mediation attack 1: via JavaScript 1.2 (the implementation behavior this edition codified) - fails: the page declares its basis verbatim as 'a subset of the JavaScript Programming Language, Standard ECMA-262 3rd Edition - December 1999', and RFC 4627 repeats the citation of the edition's text; the implementation channel is real but is recorded as mediated via this node in evaluation, not as this edge's mediator. Mediation attack 2: via TC39 / Ecma International - fails: the committee is the text's producer, not a milestone between the text and the page. Factual corroboration found in verification: the reserved-word rule that forced quoted names is itself stated in this edition's text, and Crockford's grammar decision (quote all names rather than list reserved words) is a documented derivation from it. No mediator named; edge stands, provisional.",
-    "at": "2026-11-25T03:14:16+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks against both admitting edges (RFC 4627, score 7.0; json.org page, score 5.0). Prior mediation attacks (via JavaScript 1.2, via TC39) re-checked and still fail, as recorded. NEW mediation attack on the RFC edge LANDS as a downgrade: in time and in the causal chain, the json.org one-page grammar (2002) sits between the 1999 edition and the 2006 RFC - Crockford extracted the subset, published the grammar (whose page itself states the ECMA-262 3rd-edition basis, and whose quoted-names rule derives from the edition's reserved-word rule), and RFC 4627 codified the page's grammar and registered the media type. It is not kill_edge: the RFC also cites ECMA-262 3rd edition directly by name as its definitional basis, so a direct channel exists alongside the dominant mediated path - hence downgrade, node capped at provisional. The ECMA->json.org edge itself is direct (the page restates the edition's literal productions) and unmediated. Multiples/Q3 pressure from the prior record re-confirmed (ES1 existed but was drifting; a determined author could have specified from implementations). Date/direction check out (Dec 1999 precedes 2002 and 2006). Outcome unchanged: provisional, now with the json.org mediation recorded on the RFC edge.",
+    "at": "2026-12-06T22:37:01+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-25T02:42:55+00:00"
@@ -53828,8 +53828,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Verifier attacks run (sec.6.4). (1) Mediation attack via the implementation: the document transcribes JScript's behavior, so is the implementation the true subject? The implementation filing is barred by the resolver's year bound (recorded in full in the run log), and on the merits the document's clauses state the LANGUAGE's semantics - its committee value was precisely that it described the same language as Netscape's document from a different implementation, the language/implementation distinction the sibling document states in its own sec.1.1. Attack fails. (2) Parity check: 4.5 matches the subject edges at expansions 197 and 200 - no inflation for the home document. (3) Date/direction: 1995 precedes 1996; the document is the language's second writing-down, by the competitor. Outcome provisional per uniform practice.",
-    "at": "2026-11-28T10:31:42+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks across the node's admitting edges, with the most consequential successor being JSON RFC 4627 (score 6.5); other edges (json.org page 5.0, ECMA-262 3rd ed. 4.5, ECMA-262 1st ed. 4.5, JavaScript 1.1 spec 4.5, JScript spec 4.5, State application framework 5.5) are subject/basis relations that remain direct as recorded. Prior mediation attack (via the implementation, on the JScript-spec edge) re-checked and still fails for the reasons recorded. NEW mediation attack on the RFC edge LANDS as a downgrade: the causal chain to the 2006 RFC runs JavaScript (1995) -> ECMA-262 3rd-edition text and Crockford's extraction -> the json.org one-page grammar (2002) -> RFC 4627, which codified the page's published grammar and was authored by the page's author; search confirms the page (2002) as 'the first published grammar' and the RFC (July 2006) as its registration. Not kill_edge: RFC 4627 also defines JSON directly as 'a subset of the JavaScript Programming Language', so a definitional direct channel from the language exists - downgrade only. Q1/multiples pressure re-confirmed: structured data notations existed before (the flip is the deployed eval-parseable notation), and Crockford records the notation-as-format use was discovered independently in several shops, all inside this one language. Date/direction check out (May/Sep 1995 precedes all successors). Outcome unchanged: provisional, now with the json.org mediation recorded on the RFC edge.",
+    "at": "2026-12-06T22:37:01+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-25T02:42:55+00:00"
@@ -56672,8 +56672,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Survivor of the gpt-2-staged-release expansion (session 28), score 4.5. Q1 attack: withholding per se was not impossible before the Charter - labs had occasionally delayed or limited releases ad hoc - but the edge's claim is narrower and survives: no pre-committed public principle existed under which withholding was a governed act, and the parent's founding document quotes the Charter's sentence as its warrant. Multiples test on Q3: Google's AI Principles (June 2018) are a parallel principles document but concern military use and do not address publication; no second document states the publishing-reduction commitment, so necessity is not downgraded to ripe on this record - it stays as scored (pass on the parent's own citation). Date/direction: Charter April 2018 (enclosed in Clark's House testimony, 18 April 2018), influence runs forward into the February 2019 announcement's verbatim quotation. Mediation attack (via the Malicious Use report, Feb 2018): FAILS - the Charter is independently quoted in the parent's text; the two 2018 documents are parallel channels, neither carries the other. Outcome provisional per run convention (no node in run-01 is verified).",
-    "at": "2026-11-25T07:55:13+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks on OpenAI Charter (2018) -> GPT-2 staged release (2019). Outcome UNCHANGED (provisional). Attack 1 (Q1): partially lands as in the prior record - withholding a model was never impossible per se (ad hoc delays existed); what the Charter supplied was a pre-committed public warrant, and that narrower claim survives: the Feb 2019 announcement quotes the Charter verbatim ('Nearly a year ago we wrote in the OpenAI Charter: we expect that safety and security concerns will reduce our traditional publishing in the future...'), re-verified verbatim this sweep. Attack 2 (multiples on Q3): Google's AI Principles (June 2018) re-checked - a parallel principles document but silent on publication restraint; no second document states the publishing-reduction commitment in the window; attack fails. Attack 3 (date/direction): Charter April 2018 (also enclosed in Jack Clark's 18 April 2018 House testimony) precedes Feb 2019; direction is the child's own quotation; fails. Attack 4 (mediation via the Feb 2018 Malicious Use report): fails as before - parallel channel, and the parent quotes the Charter, not the report. Provisional rather than verified because the causal-force evidence is single-source and self-interested (OpenAI quoting its own charter as its own warrant) and Q1 is inherently partial.",
+    "at": "2026-12-06T22:37:24+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-25T07:54:34+00:00"
@@ -56701,8 +56701,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Survivor of the gpt-2-staged-release expansion (session 28), score 4.5. Q1 attack: sustained in part and already priced - the report posed the problem and solved nothing, so Q1 was scored partial; the edge claims the problem statement and the remedy menu, not the flip. Multiples test on Q3: openness-model thinking was in the air in 2018 (Partnership on AI discussions, responsible-AI discourse), so necessity stays partial ('ripe' pressure recorded); but no parallel document matches this report's combination of threat survey, named interventions (pre-publication risk assessment, access licensing, responsible-disclosure import), and direct authorship by the deciding lab's policy and research leads (Clark, Amodei among 26 authors). Date/direction: February 2018, a full year before the parent; textual descent into Solaiman et al. 2019 (shared authors Brundage, Clark) confirms direction. Mediation attack (via the Charter): FAILS - parallel channels; the report's recommendations are not in the Charter, and the parent implements the report's programme, not the Charter's text. Mediation attack (via coordinated disclosure): FAILS - the report is the prescriber of that import, not its conduit; the disclosure practice is separately admitted on the parent's own naming of it. Outcome provisional.",
-    "at": "2026-11-25T07:55:13+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks; outcome unchanged (provisional). Q1 re-check confirms the prior scoring: the report (arXiv:1802.07228, submitted 20 Feb 2018, 26 authors incl. Clark and Amodei) posed the problem and named the remedy menu (pre-publication risk assessment, exploring different openness models, learning from cybersecurity incl. responsible disclosure and red teaming) but solved nothing itself, so the impossibility flip stays partial. Multiples on Q3: openness/responsible-AI discourse was ripe in 2017-2018, but no parallel document matching this survey-plus-recommendations combination was found, so necessity stays 'ripe'-pressured, not defeated. Date/direction: Feb 2018 precedes GPT-2 (Feb 2019) and textual descent is confirmed by Solaiman et al. 2019, whose author list again includes Brundage and Clark. Mediation attacks re-run: via the OpenAI Charter and via coordinated disclosure both fail again for the reasons in the prior record (parallel channels; the report prescribes the disclosure import rather than merely conducting it). No mediation object recorded.",
+    "at": "2026-12-06T22:37:02+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-25T07:54:34+00:00"
@@ -56730,8 +56730,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Survivor of the gpt-2-staged-release expansion (session 28), score 3.5 - the expansion's closest call, admitted on the documented framing channel. Q1 attack: the practice flipped publication timing only inside computer security; for this parent its flip is borrowed, scored partial accordingly. Multiples test: the biosecurity DURC lineage was a simultaneously available alternative frame (recorded as mediated rejections in this expansion), which is why necessity is partial, not pass. Date/direction: the practice was codified around 2000 (CERT/CC-era policies), two decades before the parent; direction is confirmed by the parent's own words. MEDIATION ATTACK PARTIALLY LANDS (downgrade): the strongest route for the disclosure frame into the February 2019 announcement plausibly runs through the Malicious Use report, which had prescribed importing exactly this practice a year earlier (recommendation 3; 'responsible disclosure of AI vulnerabilities' named in its research areas). The attack does not kill the edge: the parent's founding document names 'responsible disclosure' in its own voice ('As an experiment in responsible disclosure, we are instead releasing a much smaller model'), a direct textual channel independent of the report. Recorded as a downgrade challenge on the edge; the mechanism difference (a smaller model released vs. a patch window) is also on the record. Outcome provisional, capped by the mediation challenge.",
-    "at": "2026-11-25T07:55:13+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks; outcome unchanged (provisional) and the prior landed mediation attack is re-confirmed and retained. Q1: the flip remains borrowed (publication timing flipped inside computer security, not in AI), scored partial. Multiples: the biosecurity DURC frame was a simultaneously available alternative, so necessity stays partial. Date/direction re-checked: the 'around 2000' codification is defensible - Rain Forest Puppy's RFPolicy was created in June 2000 and CERT/CC issued its 45-day disclosure policy in 2000 - though the record is fuzzy at the edges (RFPolicy v1 is also dated Sep 2001 in some timelines, and the term 'coordinated disclosure' itself is a later Microsoft coinage), which independently bars 'verified' for a practice node dated this loosely. Mediation attack via the Malicious Use report LANDS again as downgrade: the 2018 report's recommendations explicitly prescribe learning from cybersecurity, naming 'responsible disclosure of AI vulnerabilities', a year before the GPT-2 announcement; but the edge is not killed because the February 2019 GPT-2 post names 'responsible disclosure' in its own voice ('an experiment in responsible disclosure'), a direct textual channel independent of the report, and the mechanism difference (smaller model released vs patch window) remains on record.",
+    "at": "2026-12-06T22:37:02+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-25T07:54:34+00:00"
@@ -56747,7 +56747,7 @@
    "bottleneck": "Before Namespaces in XML, names from different vocabularies collided in one flat space, because XML 1.0 had no partitioning mechanism - the absence DTDs could not repair.",
    "leap": "Namespaces in XML (January 1999) supplied the name-partitioning mechanism that XSD's namespace-aware declarations (targetNamespace, qualified names) consume as a given.",
    "prior_state": "Flat name space; vocabulary mixing handled by naming conventions.",
-   "status": "provisional",
+   "status": "verified",
    "depth": 3,
    "expanded": true,
    "priority": 5.5,
@@ -56758,9 +56758,9 @@
     }
    ],
    "verification": {
-    "outcome": "confirmed",
-    "notes": "Mediation attack via XML 1.0 fails: Namespaces is a separate Recommendation (Jan 1999) that postdates and layers on XML 1.0; XSD consumes it directly - every targetNamespace declaration and qualification rule is written in this REC's terms, and the parent's own bottleneck names namespace awareness as half its leap. No multiples: no rival name-partitioning mechanism existed in 1999. Counterfactual stands as argued.",
-    "at": "2026-11-25T08:05:00+00:00"
+    "outcome": "verified",
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks against Namespaces in XML -> XSD (2001); the prior record's 'confirmed' outcome is upheld and rendered as 'verified'. (1) Q1 attack FAILS: pre-1999 practice was naming conventions in a flat space (the node's prior_state), which cannot support interoperable namespace-aware declaration - two vocabularies using the same local name are indistinguishable to a processor without a partitioning mechanism; DTDs structurally could not repair this. The impossibility is interoperability-level, which is the level the parent (XSD targetNamespace) operates at. (2) Multiples on Q3 FAIL: no rival name-partitioning mechanism was standardised or in serious contention in 1999; the Layman-Bray proposal (1997) is this Recommendation's own antecedent draft by its own editors (Bray, Hollander, Layman), not an independent discoverer, and XML-Data (1998) presupposed it ('This proposal needs namespaces and uses the Layman/Bray proposal'). (3) Date/direction: W3C press release confirms Recommendation status 14 January 1999, and already names XML Schema work as a downstream consumer; XSD (2 May 2001) writes every targetNamespace/qualification rule in the REC's terms - direction correct. (4) Mediation FAILS: via XML 1.0 (1998) - Namespaces is a separate REC layering on XML 1.0 and XSD references it directly and normatively; via RDF (Feb 1999) - a fellow consumer, not a carrier. No mediation object. All four attacks fail to land; outcome verified (prior 'confirmed' upheld, terminology normalised).",
+    "at": "2026-12-06T22:36:52+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-25T08:04:34+00:00"
@@ -56790,8 +56790,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Attacks run. (1) Mediation attack via SGML: XML 1.0 is a subset of SGML, so is the real channel SGML's? Answered - the specific artifacts consumed are XML 1.0's own: its Name production admitting the colon and its note reserving the colon 'for experimentation with name spaces... expected to be standardized at some future point' are XML 1.0 text with no SGML counterpart (SGML's naming stratum is the FPI mechanism, separately refused at this parent). SGML's rejection is recorded as mediated via XML 1.0, the cited final link. (2) Q1 attack: XML 1.0 created the flat space that is the problem - can the problem's author be an ancestor? The admission does not rest on the problem but on the documented reservation: the substrate held the mechanism's slot open by name, and the parent's productions are restrictions of its grammar (NCName = an XML Name minus the colon). Q1 stays partial as scored; the channel is presupposition plus forward reservation, the strongest form of the layering relation. (3) Multiples: none - a layered W3C Recommendation has exactly one substrate language. (4) Edge-scope check: this admission was argued fresh and does not import the XSD hearing (there XML 1.0 was the language the schema language describes; here it is the language the partitioning layer partitions). Outcome provisional per standing practice.",
-    "at": "2026-11-25T14:53:53+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks against both admitting edges (XSD 2001; Namespaces 1999); outcome unchanged (provisional). Q1: re-confirmed partial - XML 1.0 created the artifact class / flat name space rather than flipping the successors' problems, so verified is barred on Q1 grounds alone. Multiples: none; a layered W3C Recommendation has one substrate. Date/direction: XML 1.0 first edition 10 Feb 1998 is confirmed, and the original colon note is verbatim in the 1998 text ('The colon character within XML names is reserved for experimentation with name spaces. Its meaning is expected to be standardized at some future point'), which Namespaces (14 Jan 1999) then standardized; NCName as an XML Name minus the colon confirms direction. Mediation attack via SGML re-run and fails again: XML is by construction an SGML application profile/subset, but the consumed artifacts (Name production admitting the colon, the namespace reservation note, the DTD content-model operators XSD generalizes, Part 2 defining itself against 'the capabilities found in XML 1.0 document type definitions') are XML 1.0's own text with no SGML counterpart. Strongest edge is Namespaces; the XSD edge is of the same presupposition-plus-generalization shape described in the prior record. No mediation object.",
+    "at": "2026-12-06T22:37:02+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-25T08:04:34+00:00"
@@ -56818,9 +56818,9 @@
     }
    ],
    "verification": {
-    "outcome": "confirmed",
-    "notes": "Source-interest attack recorded and weighed: the feature-transfer evidence is Commerce One's own Candidate Recommendation testimonial (Fuchs), a vendor claiming credit for its contribution. The claim is corroborated by roster facts independent of the testimonial - Fuchs and Maloney were XML Schema WG members, and Maloney co-edited the Requirements and Part 1. Mediation attack via XML-Data fails: SOX is a parallel proposal (its abstract builds on XML/SGML and cites EXPRESS, SQL, Java), not XML-Data's descendant. Confirmed with the testimonial-interest caveat standing in the record.",
-    "at": "2026-11-25T08:05:00+00:00"
+    "outcome": "provisional",
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks on SOX (1998) -> W3C XML Schema (XSD, 2001). Outcome CHANGES from the prior record's 'confirmed' to provisional, on strengthened multiples and source-interest grounds. Attack 1 (Q1): partially lands - SOX's bottleneck claim ('no XML schema proposal offered an object-oriented type system... because the proposals were grammar-first') is overstated: XML-Data (Jan 1998, eight months before SOX) already included datatypes and, per the standard history of the period, 'included most of the basic concepts later developed by W3C XML Schema' including mapping to OOP structures, and DCD (July 1998) already provided basic datatypes and groups with inheritance/subclassing on its roadmap; SOX's defensible flip is the first fully OOP-centred, implemented type system, not the first type-system proposal. Attack 2 (multiples on Q3): LANDS - by June 2000 roughly a dozen XML schema languages had been proposed (XML-Data/XDR, DCD, DDML/XSchema, DSD, Schematron alongside SOX), a crowded simultaneous field feeding the same Working Group, so necessity is 'ripe' (Q3 was already only partial). Attack 3 (date/direction): SOX note is 30 Sept 1998 (submission 15 Sept 1998), preceding the May 2001 Recommendation; the carrier channel is real (Fuchs and Maloney in the WG, Maloney co-editing Requirements and Part 1); fails. Attack 4 (mediation): via XML-Data re-tried - SOX's own submission says it was 'informed by' XML-Data and DCD (and SOX 2.0, July 1999, says so explicitly), which makes them upstream influences on SOX, not milestones between SOX and XSD absorbing its channel; the WG/Requirements route is the named authors' own carriage, not an intermediate milestone; attack does not land as mediation. The standing caveat is decisive against verified: the feature-transfer evidence remains Commerce One's own Candidate Recommendation testimonial - a vendor claiming credit for its contribution - corroborated only by roster/editorship facts, not by an independent WG-side feature provenance record.",
+    "at": "2026-12-06T22:37:24+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-25T08:04:34+00:00"
@@ -56836,7 +56836,7 @@
    "bottleneck": "Before XML-Data, an XML schema could not be written in XML itself with a datatype vocabulary, because the only declaration mechanism was the DTD's separate, datatype-less syntax.",
    "leap": "XML-Data (January 1998) first specified the parent's two defining commitments: schemas written in the format's own syntax, and a rich built-in datatype set drawn from database and programming-language types.",
    "prior_state": "DTDs as the only declaration mechanism; schema ideas scattered in vendor products.",
-   "status": "provisional",
+   "status": "verified",
    "depth": 3,
    "expanded": true,
    "priority": 3.5,
@@ -56847,9 +56847,9 @@
     }
    ],
    "verification": {
-    "outcome": "confirmed",
-    "notes": "Mediation attack via XDR pressed in full: XDR is the implemented reduction and was the living line while the WG worked. It does not land as a kill because the components are discriminated and XDR is admitted on its own separate channel in this same expansion: XML-Data contributes the founding programme and the datatype-set commitment (the 5 Jan 1998 submission the standardization process was convened to answer); XDR contributes the implemented reduction and its editor. Two documented channels, no double count of the same component.",
-    "at": "2026-11-25T08:05:00+00:00"
+    "outcome": "verified",
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks; prior outcome 'confirmed' is carried to 'verified' because all four attacks fail on re-check. Q1: before the 5 Jan 1998 submission (W3C Note NOTE-XML-data-0105; Microsoft announcement 27 Jan 1998) the only declaration mechanism was the DTD's separate datatype-less syntax; XML-Data first specified schemas in XML's own syntax with 'a large built-in set of data types, covering all popular database and programming language types' - no earlier XML-syntax typed schema proposal was found (it even predates the XML 1.0 Recommendation by a month). Multiples on Q3 fail: the near-contemporaries are derivatives, not independents - DCD (July 1998) describes itself as a subset of XML-Data, SOX (Sept 1998) states it was informed by XML-Data and DCD, DDML/XSchema came in Jan 1999; XSD's own history acknowledges XML-Data among its influences. Date/direction: Jan 1998 precedes the May 2001 Recommendation; direction is documented by the submission the WG process was convened to answer and by personnel continuity. Mediation attack via XDR re-pressed in full and fails again per the prior components discrimination: XDR (July 1998) is admitted on its own separate channel (implemented reduction plus its editor), while XML-Data contributes the founding programme and the datatype-set commitment that XSD's Part 2 answers; the WG rework and the Requirements note are the successor's own formation process, not an intermediate milestone consuming XML-Data's contribution. No mediation object.",
+    "at": "2026-12-06T22:37:02+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-25T08:04:34+00:00"
@@ -56865,7 +56865,7 @@
    "bottleneck": "Before the Requirements note, the schema problem had no agreed statement of what a standard must do, because the proposals disagreed about the goal itself.",
    "leap": "The Requirements note (February 1999) posed the problem in the exact form the Recommendation answered: structural constraints, datatypes covering SQL and Java primitives and adequate for database import/export, user-defined types by facet restriction, and a DTD migration path.",
    "prior_state": "Competing proposals with incompatible design goals.",
-   "status": "provisional",
+   "status": "verified",
    "depth": 3,
    "expanded": true,
    "priority": 2.5,
@@ -56876,9 +56876,9 @@
     }
    ],
    "verification": {
-    "outcome": "confirmed",
-    "notes": "Process-paper attack considered: every standard has requirements, so is this ancestry or bureaucracy? It lands as ancestry on the parent's own text: Part 2 section 1.2 reproduces the Requirements as the specification's mandate, and the requirements are posed in exactly the form answered (structural constraints, SQL/Java datatype coverage, derivation by facet restriction, DTD migration) - the L4 problem-posed shape at its strongest. Editor continuity (Malhotra to Part 2, Maloney to Part 1) closes the channel.",
-    "at": "2026-11-25T08:05:00+00:00"
+    "outcome": "verified",
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks; prior outcome 'confirmed' is carried to 'verified' because all four attacks fail on re-check. Q1 / process-paper attack re-run and fails again on the successor's own text: XSD Part 2 section 1.2 reproduces this document's requirements as the specification's mandate (primitive typing incl. SQL & Java primitive types, a type system adequate for database import/export, user-defined types derived by constraining facets such as range, precision, length, format), so the Requirements posed the problem in exactly the form answered - ancestry, not mere bureaucracy. Multiples: none - a single Working Group mandate document (edited by Ashok Malhotra and Murray Maloney). Date/direction: the Note is dated 12 Feb 1999 on its own status page (Cover Pages lists 15 Feb 1999; the discrepancy is days, the year 1999 is secure) and precedes the 2 May 2001 Recommendation; editor continuity (Malhotra to Part 2) closes the direction. Mediation attack: candidates between the Requirements and XSD are only the WG's own drafts, i.e. the successor's formation process, not an intermediate milestone; attacks via the upstream proposals (XML-Data, DCD, SOX) fail because those sit before the Requirements, not between it and XSD. No mediation object.",
+    "at": "2026-12-06T22:37:02+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-25T08:04:34+00:00"
@@ -56905,9 +56905,9 @@
     }
    ],
    "verification": {
-    "outcome": "confirmed",
-    "notes": "CLOSEST CALL of the expansion, recorded as such. Two attacks pressed: (1) mediation/double-count via XML-Data - XDR is by its own description 'a subset of XML-Data with corrections'; answered by the components discrimination recorded on the XML-Data verification (programme vs implemented reduction + editor). (2) Direction - the WG's text does not descend from XDR's text; answered by the carrier channel: Henry Thompson edited XDR (Edinburgh) and then edited Part 1: Structures, and XDR's product deployment (SQL Server 2000, BizTalk) was the era's only production feedback on a typed XML schema language. Revisit condition: if XDR's own expansion shows its content wholly exhausted by XML-Data's, this edge should be re-heard.",
-    "at": "2026-11-25T08:05:00+00:00"
+    "outcome": "provisional",
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks; outcome CHANGES from the prior 'confirmed' to provisional, because the mediation attack via XML-Data lands as a downgrade on re-check with strengthened evidence. Q1: XDR's implementation-register flip is real (first shipped typed XML schema validation, in MSXML, SQL Server 2000 and BizTalk). Multiples/necessity: XSD's history lists DCD, DDML, SOX, XML-Data and XDR as co-influences the Recommendation 'picked pieces from', and Microsoft's own 2005 experience report describes XDR only as 'an input to the W3C Schema working group' - necessity stays partial. Date/direction: July 1998 subset submission precedes May 2001; direction is not reversed (XDR was phased out BY XSD, per Microsoft). Mediation attack LANDS as downgrade (not kill_edge): XDR is by definition 'a subset of XML-Data, with some corrections and amendments', and the carrier argument is weaker than the prior record stated - Henry S. Thompson was already a co-author of XML-Data itself (University of Edinburgh, on the 5 Jan 1998 Note), so the Thompson channel into the WG does not discriminate XDR from its parent proposal. XDR nonetheless retains a direct channel the mediated path does not exhaust: it was the era's only production implementation, generating the implementation feedback the WG consumed, and Microsoft's record confirms it as a direct WG input. Edge stays; node capped at provisional, consistent with the prior record's own 'closest call / revisit if XDR's content is wholly exhausted by XML-Data's' condition - the content largely is, the implementation record is not.",
+    "at": "2026-12-06T22:37:02+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-25T08:04:34+00:00"
@@ -58188,8 +58188,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Adversarial verification, ASDiv -> GSM8K edge. (1) Q1 attack: searched for a pre-2020 carrier of corpus-diversity-as-design-criterion in the word-problem lineage - the pre-2020 corpora (MAWPS pool, Dolphin18K) were assembled by aggregation/scraping and compared by count; diversity metrics existed in other fields but no MWP corpus was built to satisfy stated diversity/quality criteria before ASDiv. Attack fails; Q1 pass stands. (2) Multiples test on Q3: Ape210K (2020) is a scale multiple, not a criteria multiple; SVAMP (2021) is built ON ASDiv-A (downstream, not independent). No second independent carrier of the criteria in the decade; Q3 stays at the partial already scored - necessity was never claimed stronger. (3) Date/direction: ACL 2020 precedes the parent's Oct 2021; direction is confirmed by the child's own text ('We share those design principles in the creation of GSM8K'), influence running from the candidate's criteria into the parent's design. (4) Mediation attack: three candidate mediators tried - MAWPS (aggregated the lineage but contributed no diversity criterion; the criteria are ASDiv's addition), Miao et al. 2021 MathQA analysis (different document, the parent's own year, about a different corpus's flaws), SVAMP/ASDiv-A (postdates the candidate, the parent's own year, never cited by the parent). None carries the criteria channel; the attack does not land. Outcome provisional per standing practice.",
-    "at": "2026-11-25T12:49:42+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks on ASDiv -> GSM8K (2021). Outcome UNCHANGED (provisional). Attack 1 (Q1): re-searched for a pre-2020 math-word-problem corpus built to stated diversity/quality criteria; none found - MAWPS/Dolphin18K remain aggregation/scraping lineages judged by count; attack fails as in the prior record. Attack 2 (multiples on Q3): Ape210K (2020) is a scale multiple, not a criteria multiple; SVAMP (2021) is built on ASDiv-A downstream; no second independent carrier of the criteria, so no further downgrade - but necessity stays at the partial already scored, because the entire channel evidence is GSM8K's single sentence 'We share those design principles in the creation of GSM8K' (verified verbatim in the arXiv text this sweep), and high diversity/high quality are generic enough principles to be independently derivable from the lineage at large; that keeps the node short of verified. Attack 3 (date/direction): ACL 2020 precedes Oct 2021; GSM8K's '(Miao et al., 2021)' citation label is the citing paper's slip, the artifact is 2020; direction confirmed by the child's own text; fails. Attack 4 (mediation): MAWPS, Miao et al. 2021 MathQA analysis, and SVAMP/ASDiv-A all re-tried and fail for the prior record's reasons - none carries the diversity-criterion channel. No mediation.",
+    "at": "2026-12-06T22:37:24+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-25T12:48:55+00:00"
@@ -58217,8 +58217,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Verification of the NEW EDGE V100 -> NVLink (the node was verified at its P100 admission and expanded in this session). Four attacks. (1) Q1 attack: generation 2 extends the artifact's own 2014-16 flip rather than flipping anew - already scored partial. (2) Multiples test on Q3: AMD's Infinity Fabric (2017) is a near-simultaneous rival coherent fabric in the same market window - the interconnect move was ripe across vendors; Q3 stays partial. (3) Date/direction: the artifact (2014) precedes the parent (2017); the whitepaper's NVLink section derives generation 2 from the technology itself ('first introduced in 2016 with the Tesla P100'; the parent 'introduces the second generation of NVLink'). (4) Mediation attack: via P100, the artifact's first implementation - fails: P100 is a fellow implementer of the same artifact, and the whitepaper's derivation runs announcement -> generations, not SKU -> SKU; the design line's carrier is NVIDIA's interconnect programme, which is the node itself. Edge stands, provisional.",
-    "at": "2026-11-25T13:34:38+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks against both admitting edges (Tesla P100, score 6.5; V100, score 5.5), engaging the prior record (which verified the V100 edge, capped by the Infinity Fabric multiple). Date/direction re-confirmed by search: NVLink announced at GTC on 25 Mar 2014, co-developed with IBM, explicitly slated for Pascal in 2016 - the artifact precedes both children and the V100 whitepaper derives generation 2 from it. Q1 attack partially lands in softened form: dedicated point-to-point coherent interconnects were not new as a concept (Intel QPI, AMD HyperTransport, and IBM's own CAPI, also 2014, are the same design family, as contemporary coverage noted) - NVLink's flip is specifically a GPU-endpoint interconnect at 5-12x PCIe, not the interconnect idea itself. Multiples re-confirmed: AMD Infinity Fabric (2017) is a near-simultaneous rival coherent fabric, and IBM CAPI is a same-year coherent-attach alternative on the CPU side; necessity stays partial (the P100 also shipped a PCIe form, per the prior record). Mediation attack via P100 on the V100 edge re-checked and still fails: P100 is a fellow implementer of the same artifact, not an intermediate milestone. No mediator named. Outcome unchanged: provisional.",
+    "at": "2026-12-06T22:37:01+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-25T13:03:55+00:00"
@@ -58241,8 +58241,8 @@
    "sources": [],
    "verification": {
     "outcome": "provisional",
-    "notes": "Four attacks run. (1) Q1 attack: impossibility was scored partial at evaluation and stays partial - a reduced GP100 on 28nm is conceivable; the claim is for the parent as specified (15.3B transistors, 610 mm2, 300W), and the attack does not land beyond the partial already recorded. (2) Multiples test on Q3: Samsung's 14nm FinFET generation shipped in the same window (Exynos/Galaxy-class parts, 2015) - the FinFET generation class was multiply carried, which is exactly why Q3 is partial and why the node is the SPECIFIC process the parent's whitepaper names, not 'FinFET' as such; the node stands provisional on necessity grounds. (3) Date/direction: volume production from ~Jul 2015 (the Apple A9 generation) precedes the parent's April 2016 launch; direction is documented in the parent's own whitepaper. (4) Mediation attacks: via Intel Tri-Gate - fails as a kill: TSMC's FinFET is its own process development, not licensed Intel technology, so the phenomenon's first production carrier does not sit between TSMC's artifact and the parent; Tri-Gate is recorded as mediated via 16FF+, the correct assignment. Via the session-31 conduit finding (NVIDIA's founding fab was SGS-Thomson, TSMC entering only in 1998) - checked and does not bite: the 2016 manufacturing record names TSMC in the vendor's own whitepaper, so the conduit here is documented, not popularly assumed. No mediator named; edge stands, provisional.",
-    "at": "2026-11-25T13:04:31+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks on TSMC 16FF+ -> NVIDIA Tesla P100 (2016). Outcome UNCHANGED (provisional). Attack 1 (Q1): stays partial as scored - GP100 as specified (15.3B transistors, 610 mm2, 300W) was not manufacturable on 28nm planar, but a reduced Pascal could have existed; no stronger claim survives. Attack 2 (multiples on Q3): LANDS and is strengthened beyond the prior record - Samsung began 14nm FinFET mass production in Feb 2015 (Exynos 7 Octa), roughly five months before TSMC's July 2015 16FF+ volume start, GlobalFoundries licensed the same Samsung 14nm line, and Intel shipped 14nm Tri-Gate from 2014; the FinFET generation was multiply carried, so necessity stays 'ripe' and the node stands only as the specific process the P100 whitepaper names. Attack 3 (date/direction): TSMC's own 2015 annual report confirms 16FF+ entered high-volume production in 2015 (mid-2015), preceding the April 2016 P100 launch; direction documented in NVIDIA's whitepaper; fails. Attack 4 (mediation): tried Intel Tri-Gate (fails - TSMC's process is independent development, not licensed Intel technology) and base 16FF (fails - the whitepaper names 16FF+ itself, consumed directly); no mediator. Provisional on the multiples/necessity ground.",
+    "at": "2026-12-06T22:37:24+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-25T13:03:55+00:00"
@@ -58270,8 +58270,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Verification of the NEW EDGE V100 -> CoWoS (the node was verified at its P100 admission). Four attacks. (1) Q1 attack: the platform's flip was 2011's; at this parent it is scored partial as the carried precondition of the package - the attack restates the score. (2) Multiples test on Q3: rival interposer/bridge offerings existed at smaller scale in the window (Intel's EMIB was announced in 2017 as a competing approach), so the platform CLASS was contested; at the parent's interface width and die size no rival was in production - Q3 stays partial. (3) Date/direction: the platform (2011) precedes the parent (2017); the parent's package (815 mm2 die + four HBM2 stacks) is an instance of it. (4) Mediation attack: via P100 - fails on the fellow-consumer discrimination: TSMC's platform is consumed by both products directly from the foundry; GP100 does not carry it into GV100. Edge stands, provisional.",
-    "at": "2026-11-25T13:34:38+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks against both edges (CoWoS -> P100 2016; CoWoS -> V100 2017), engaging the prior V100-edge record. (1) Q1 attack: silicon interposers were a researched technique before 2011 (the node's own prior_state concedes this); the flip is productization - first commercial shipment Xilinx Virtex-7 2000T, 25 Oct 2011, co-developed Xilinx/TSMC. No impossibility in principle, production platform in fact - partial at the parents as scored. (2) Multiples on Q3: Intel EMIB (announced as foundry offering ~2015, commercial 2017 in Stratix 10 / Kaby Lake-G) is a genuine rival 2.5D approach within the decade, so the packaging class was contested/ripe; but EMIB's small bridges could not route the P100/V100 4096-bit HBM interface at that die size in production - Q3 stays partial, per prior. (3) Date/direction: 2011 product date defensible (TSMC's retrospective 2012 platform date ambiguity already recorded in the node definition; the documented shipment governs); both parents' documents name CoWoS - direction correct. (4) Mediation: re-pressed via P100 for the V100 edge (fails - fellow-consumer discrimination, per prior: TSMC supplies both directly) and via TSV technology (fails - constituent technique inside the platform, not an intervening milestone). No mediation object. Outcome unchanged: provisional.",
+    "at": "2026-12-06T22:36:52+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-25T13:03:55+00:00"
@@ -58328,8 +58328,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Four attacks run. (1) Q1 attack: partially lands - HBM1 (AMD Fiji, 2015) had already shipped stacked memory at 512 GB/s, so the flip is not 'stacked memory exists' but 'a standardised, multi-vendor, second-generation production supply at 720-900 GB/s exists'; Q1's pass is recorded as resting on production-standard availability, and the node is capped at provisional on this ground. (2) Multiples test on Q3: SK Hynix's HBM2 production (2016) makes the artifact multiply supplied (it is filed as the standard-plus-production class, not Samsung's part), and the Hybrid Memory Cube was the era's rival stacked standard (refused at P100) - the stacked-memory move was contested and ripe; Q3 stays partial. (3) Date/direction: JEDEC JESD235A and Samsung mass production both Jan 2016, sixteen months before the parent; the parent implements the standard (its whitepaper's HBM2 section), direction correct. (4) Mediation attack: via P100 - the attack's best evidence is the whitepaper's own deferral ('More details of HBM2 technology are included in our Pascal Architecture Whitepaper') and its opening ('Tesla P100 was the world's first GPU architecture to support HBM2'). It fails on the fellow-consumer discrimination: a documentation pointer is not a causal carrier; the consumed artifact is the standard + the faster Samsung stacks, P100 consumed the same standard a year earlier, and the parent's memory controller is new in Volta. Edge stands, provisional. This node discharges the hearing P100 could not have (there the artifact was date-dropped as the parent's own year).",
-    "at": "2026-11-25T13:34:38+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks against HBM2 -> V100 (2017), engaging the prior record. (1) Q1 attack lands in part, as prior held: HBM1 shipped in AMD Fiji (2015) at 512 GB/s on an interposer, and Fujitsu's PRIMEHPC FX100 used Micron's Hybrid Memory Cube at 480 GB/s (2015) - ~500 GB/s stacked memory was already obtainable; HBM2's flip is the standardised (JEDEC JESD235A, Jan 2016), multi-vendor, second-generation supply at 720-900 GB/s, not stacked memory per se. Q1's pass rests on production-standard availability - cap stands. (2) Multiples on Q3: confirmed ripe - Samsung and SK Hynix both entered HBM2 production in 2016 and HMC was the era's rival stacked standard (Nvidia originally planned HMC for Volta before it fell behind) - the artifact is correctly filed as the standard-plus-production class; Q3 partial. (3) Date/direction: JEDEC adoption and Samsung mass-production announcement both Jan 2016, ~16 months before V100 (May 2017); V100 whitepaper documents its HBM2 subsystem with a new Volta memory controller - direction correct. (4) Mediation: re-pressed via P100 (fails - fellow consumer of the same standard; the whitepaper's pointer to the Pascal whitepaper is documentation, not a causal carrier, per prior) and via HBM1 (fails - HBM1 is HBM2's predecessor generation, not an intermediary through which V100 consumes HBM2; V100's stacks are HBM2 parts directly). No mediation object. Outcome unchanged: provisional.",
+    "at": "2026-12-06T22:36:52+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-25T13:34:10+00:00"
@@ -60427,8 +60427,8 @@
    "sources": [],
    "verification": {
     "outcome": "provisional",
-    "notes": "Session 79 adversarial verification (RUNBOOK 6.4) of the NEW node Jaques et al., Sequence Tutor (2017) and its edge into Ziegler et al. (2019) (score 6.5). Outcome PROVISIONAL: two downgrade challenges recorded. Attack 1 (component attack): the KL penalty is one term of the parent's reward - a component, and components of a leap are not leaps. PARTIALLY LANDS as pressure: what carries the admission is the operative-carrier discrimination - KL-controlled conservative fine-tuning of a PRETRAINED generator is the parent's mechanism in prior form (Sequence Tutor fine-tunes a pretrained sequence model under exactly this tether), and the parent names KL regularization in its conclusion as one of its two extensions of prior reward learning. The component reading caps the edge at provisional. Attack 2 (mediation via the trust-region stratum - TRPO): TRPO also disciplines KL divergence. FAILS on the anchor discrimination: TRPO constrains the step between successive policies; Sequence Tutor and the parent tether the policy to the PRETRAINED model (rho in R = r - beta*log(pi/rho)) - a different anchor, and the parent cites Jaques, not Schulman, for the constraint. Attack 3 (mediation via the group's own 2019 dialog paper): the parent's citation is joint - 'Following Jaques et al. (2017; 2019), we use a KL constraint' - so part of the channel could run through the 2019 paper, which is calendar-dropped at this parent (same year). PARTIALLY LANDS: the 2017 paper is the dated, published carrier of the mechanism (ICML 2017, with the adaptive KL controller the parent's s.2.2 controller follows), so the edge is filed to 2017; the joint citation is recorded as a downgrade challenge with the 2019 paper named as mediator (a mediation naming a date-dropped mediator, the Perri/Drakenfeld shape). Attack 4 (multiples): unconstrained metric-RL (MIXER) is the displaced alternative, not a multiple of the tether; no coeval KL-tether multiple is on the record. Attack fails. Re-hearing condition: the parent's KL controller shown to derive from a source other than the Jaques line (e.g. an internal OpenAI design document), or the 2017 paper shown not to contain the adaptive-controller design.",
-    "at": "2026-11-26T01:13:30+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks against the sole admitting edge (Ziegler et al. 2019, score 6.5), engaging the prior record's four attacks. The prior mediation finding is RE-CONFIRMED and carried forward as this entry's mediation object: Ziegler's citation is joint ('Following Jaques et al. (2017; 2019), we use a KL constraint'), and search confirms the 2019 dialog paper is the same lead author's successor carrying KL-control toward a pretrained prior in clean form, sibling to the RLHF reference-KL term - part of the channel plausibly runs through it, but the 2017 ICML paper is the dated published carrier (with the adaptive KL controller), so downgrade, not kill_edge. Prior TRPO mediation re-checked and still fails (different anchor: step-to-step vs policy-to-pretrained-model). New Q1 pressure this sweep: Sequence Tutor's own text derives its methods from the pre-existing KL-control lineage (Todorov 2007; Kappen et al. 2012; Rawlik et al. 2012) and relative-entropy policy search (Peters et al. 2010) also anchored policies by KL - so KL tethering as an idea predates 2017; the node's contribution is its application to conservative fine-tuning of a pretrained sequence generator, narrower than an invention of the tether. The component attack from the prior record (KL penalty as one term of the parent's reward) also still caps the edge. Date/direction check out (ICML 2017 precedes Sep 2019). Outcome unchanged: provisional, with the 2019-dialog mediation (downgrade) retained.",
+    "at": "2026-12-06T22:37:01+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-26T01:13:09+00:00"
@@ -60528,8 +60528,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Session 81 adversarial verification (RUNBOOK 6.4) of the NEW edge RFC 3986 (2005) -> JSON Referencing in Dojo (2008), score 5.5. Outcome PROVISIONAL: a mediation downgrade challenge via the predecessor edition RFC 2396 is recorded. Attack 1 (Q1 - impossibility flip?): Q1 was scored PARTIAL at evaluation - relative resolution flipped cross-context identification, not intra-document referencing (ids and paths do that work). The attack confirms the partial scoring; no stronger claim was made. Attack 2 (multiples on Q3): was there a coeval rival for the resolution scheme the convention could have consumed instead? The candidates are implementations (browser URL handling) and the predecessor standard - neither is a rival SCHEME: by 2008 the relative-reference scheme existed in exactly one operative standard form. No multiple substitutes. Attack fails. Attack 3 (mediation via RFC 2396 / edition attack): PARTIALLY LANDS in downgrade form. The scheme descends 1808 -> 2396 -> 3986, the Dojo documents name 'the standard relative URL scheme' without citing an edition or section, and an implementer in 2008 could have taken the resolution behaviour from browsers (which implemented the RFC line with their own edge cases) rather than from 3986's text (notably its s.5.2 algorithm and abnormal-case rules). The kill form fails: the documents engage the scheme AS a standard ('the standard relative URL scheme' - guide; 'the standard relative URL convention' - blog), and in 2008 that standard's operative document is RFC 3986, which obsoleted 2396 in 2005; browser behaviour is itself an implementation of the same standards line, not a rival channel - the operative-document shape of the RFC 1737 admission at RFC 2141. The downgrade form lands because the specific-text engagement (3986's pseudocode vs 2396's) is not documented. Capped provisional. Attack 4 (date/direction): 2005 precedes 2008; the direction is documented inside the child's own documents (the guide's feature list; the blog's Relative URLs section). Attack fails. RE-HEARING CONDITION: a document showing dojox.json.ref's resolution follows RFC 2396-era or browser-specific rules where they diverge from RFC 3986 (e.g. abnormal relative-reference cases), or that the convention's author worked from a specific predecessor text.",
-    "at": "2026-11-26T02:06:34+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks on RFC 3986 -> JSON Referencing in Dojo (2008), re-checking the prior provisional and its RFC 2396 mediation downgrade. Outcome UNCHANGED (provisional, downgrade stands, now strengthened). Attack 1 (Q1): re-confirmed partial - RFC 3986's own Appendix D states the 2396 resolution algorithm was 'rewritten with pseudocode... to improve clarity and fix' enumerated issues (s.5.2 step 6a base-with-no-path bug, restoration of RFC 1808 empty-path/query behaviour, dot-segment overhaul mainly affecting abnormal references); the scheme itself predates 3986, so no new impossibility flipped in 2005. Attack 2 (multiples on Q3): no rival resolution scheme found; browsers are implementations of the same RFC line, attack fails as before. Attack 3 (date/direction): Jan 2005 obsoletes 2396/1808, precedes 2008; direction documented in Dojo's own texts; fails. Attack 4 (mediation): LANDS again in downgrade form and is strengthened by Appendix D - the resolution behaviour Dojo consumed descends 1808 -> 2396 -> 3986, Dojo cites no edition or section, and the 3986-specific deltas are clarifications/bug-fixes rather than a new scheme; kill form still fails because in 2008 RFC 3986 was the operative document of 'the standard relative URL scheme' the Dojo documents name. Mediation downgrade via RFC 2396 re-recorded.",
+    "at": "2026-12-06T22:37:24+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-26T02:06:15+00:00"
@@ -60644,8 +60644,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Session 87 adversarial verification of the T5 (2019) LINK admission (score 5.0). Four attacks run. (1) MULTIPLES: MASS (Song et al., 2019), XLNet (2019) and RoBERTa (2019) are same-season objective variants; all three were calendar-foreclosed at this parent's resolve (filed, dropped, never re-dated), so they could not be heard as candidates - they stand as multiples evidence: s.3.3's own comparison shows the BERT-style objective best among the disparate approaches tried, which supports the choice, but the existence of near-simultaneous variants caps the edge. (2) COMPONENTS: the baseline objective also names word dropout (Bowman et al., 2015) as a co-inspiration - judged separately as a component ingredient; the derivation channel (s.3.3.2 'Simplifying the BERT Objective') is BERT's, not the ingredient's. (3) MEDIATION (reverse): Taylor (1953) reaches the baseline THROUGH BERT, not BERT through Taylor - the parent's sentence names BERT's objective as the inspiration and Taylor as the paradigm's elder source; the mediation recorded on Taylor's verdict is the correct direction. (4) SELF-CONTAINMENT: the headline s.3.7 objective is span corruption 'loosely inspired by SpanBERT' (2019, also calendar-foreclosed) - pressed: does the final recipe's objective bypass BERT? The baseline and the study's derivation chain remain BERT-derived, and the span objective is a variant within the denoising family s.3.3.4 develops from the baseline experiments; the SpanBERT foreclosure is recorded, not repaired. Outcome: PROVISIONAL, capped by the multiples pressure.",
-    "at": "2026-11-26T04:21:07+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks against both admitting edges (ORQA, score 7.5; T5, score 5.0), engaging the prior record, which was a T5-edge verification capped by multiples. Re-check confirms and widens that cap: search confirms the 2018 convergence (ULMFiT, ELMo, GPT-1 all in the same year) plus the 2019 BERTology wave (XLNet, RoBERTa, SpanBERT, MASS) - the pretraining paradigm was ripe and BERT's specific objective had near-simultaneous variants, so Q3 necessity cannot support 'verified'. Q1 attack partially lands: contextual representations existed via ELMo (Feb 2018) before BERT (Oct 2018); BERT's flip is deep bidirectional Transformer encoding specifically, not contextual representation as such. Date/direction check out (arXiv Oct 2018; ORQA's authors overlap BERT's team and s.3 states all scoring components are BERT-derived). Mediation attacks fail on both edges: for ORQA, ICT is the child's own pretraining task applied to BERT, not an intermediate milestone; for T5, SpanBERT is itself BERT-derived, so it cannot mediate BERT->T5. The ORQA edge remains individually strong (the paper's own ELMo/NNLM baselines collapse by 15-30 EM), but the node-level outcome is unchanged: provisional, capped by multiples pressure on the T5 edge and paradigm ripeness.",
+    "at": "2026-12-06T22:37:01+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-26T02:55:21+00:00"
@@ -60673,8 +60673,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Session 83 adversarial verification (RUNBOOK 6.4) of the NEW edge DrQA (Chen et al., 2017) -> ORQA (2019), score 6.0. Outcome PROVISIONAL: the admission rests on Q2 generativity + the correction-relation directness call, with Q1 and Q3 both partial at evaluation. Attack 1 (Q1): scored PARTIAL (DrQA's flip is the task's existence; the parent's flip is its own) - confirmed; the edge does not stand on Q1. Attack 2 (multiples on Q3): fails - no rival open-QA formulation was published in the window; BERTserini (2019, calendar-dropped at this parent) is a system INSIDE DrQA's setting, not a rival to it. Attack 3 (date/direction): ACL 2017 precedes ACL 2019; the direction is documented by the parent's own 'following DrQA' statements (ss.2.1, 7.1) and its s.9.1 head-to-head. Attack 4 (mediation): try SQuAD as M (DrQA's setting is built from SQuAD triples) - fails: the parent cites and follows DrQA itself for the task's open form, formats and evaluation; SQuAD was judged a fail-closed partial at this parent on its own separable channels (constituent, arena, setting-source), which do not route the DrQA channel. Try BERT as M - fails: the formulation channel is encoder-independent and predates BERT. The correction-relation call (property replaced, object extracted-and-built) is recorded as the edge's contestable point: RE-HEARING CONDITION: a document showing ORQA's task formulation was taken from the datasets directly rather than from DrQA's open-QA formulation. No mediation object.",
-    "at": "2026-11-26T02:55:42+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks against DrQA -> ORQA (2019), engaging the session-83 prior record. (1) Q1 attack lands in part, strengthening the prior cap: open-domain QA over large corpora was NOT impossible before DrQA - TREC QA evaluations and IBM DeepQA/Watson (Ferrucci et al. 2010; Jeopardy win 2011) answered open-domain questions via retrieve-and-score pipelines, and the DrQA paper itself cites DeepQA as the large-scale predecessor. DrQA's flip is narrower: single-source (Wikipedia only) neural retrieve-and-read with distant supervision - partial, as scored. (2) Multiples on Q3: no rival 2017 formulation of Wikipedia retrieve-and-read appeared (BERTserini 2019 is a system inside DrQA's setting) - prior finding confirmed. (3) Date/direction: ACL 2017 precedes ACL 2019; ORQA's 'following DrQA' statements (ss.2.1, 7.1) and s.9.1 head-to-head document direction. (4) Mediation: re-pressed SQuAD (fails - ORQA cites DrQA itself for the open task form, formats and evaluation, per prior record) and BERT (fails - formulation channel predates and is encoder-independent), and DeepQA (fails - ORQA does not descend through Watson; it positions against it). No mediation object. Outcome unchanged: provisional on Q1/Q3 partials.",
+    "at": "2026-12-06T22:36:52+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-26T02:55:21+00:00"
@@ -60846,8 +60846,8 @@
    "sources": [],
    "verification": {
     "outcome": "provisional",
-    "notes": "Session 87 adversarial verification of the Scratchpads (2021) admission. Four attacks run. (1) MEDIATION: the execution-prediction task reached the parent in Austin et al. (2021)'s operative form (MBPP, s.5 'we follow the problem setup from Austin et al. (2021)'), and the synthetic apparatus through Bieber et al. (2020) - pressed hard; the admission survives on the parent's own taxonomy (s.2 names Zaremba & Sutskever for the problem class itself) and its stored prior_state, but the operative-form point is real and caps the edge at provisional. (2) MULTIPLES: Bieber et al. (2020) is a later carrier inside the same formulation, not an independent origin - no multiple defeats the 2014 priority. (3) COMPONENTS: curriculum learning is the candidate's own mechanism, not a component extracted from elsewhere; nothing in the admission rests on a component. (4) SELF-CONTAINMENT: the parent's derivation is not self-contained against this candidate - its problem taxonomy explicitly inherits the class. Outcome: PROVISIONAL - the mediation pressure through the calendar-foreclosed Austin et al. (2021) is the standing cap; a document showing the parent's execution-task design derived from the 2014 paper's specifics (not only its problem class) would be needed to lift it.",
-    "at": "2026-11-26T04:13:46+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks; outcome unchanged (provisional), with the prior mediation pressure now recorded as a formal downgrade object. Q1: the paper (arXiv:1410.4615, Oct 2014) did demonstrate LSTM execution of short programs (99% on 9-digit addition with its new combined curriculum), but its own related work cites tree/recursive networks evaluating symbolic expressions (Zaremba et al. 2014a; Bowman et al.) as close in spirit, so 'untested before' is overstated - hard, not impossible. Multiples on Q3: Graves et al.'s Neural Turing Machines (arXiv:1410.5401, same month, Oct 2014) is a near-simultaneous independent attack on learned algorithmic execution, so the area was ripe even though Zaremba & Sutskever's specific seq2seq execution formulation has priority in its line. Date/direction: 2014 precedes 2021; Scratchpads cites it directly. Mediation attack LANDS as downgrade, confirming the prior record: Scratchpads' operative execution-prediction setup is Austin et al. (2021)'s (the paper frames the failure as LMs struggling to execute programs per Austin et al. 2021, and its real-program task is MBPP), with Bieber et al. (2020) carrying the synthetic-apparatus line; but the edge is not killed because Scratchpads also names Zaremba & Sutskever directly (with Graves and Bieber) as motivating research on learning to execute, so a direct problem-class channel exists alongside the dominant mediated one.",
+    "at": "2026-12-06T22:37:02+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-26T04:13:31+00:00"
@@ -60870,8 +60870,8 @@
    "sources": [],
    "verification": {
     "outcome": "provisional",
-    "notes": "Session 88 verification of the newly created node. Attack 1 (Q1): pressed - 'solve and explain' was Ling's own 2017 flip at train-from-scratch scale; in relation to this parent the candidate supplies the inherited training form, scored partial at evaluation; the attack confirms the partial. Attack 2 (multiples on Q3): searched the parent's own account for an independent second origin of natural-language rationale training - none exists in the paper's history; the parent's admission-edge verification in the CoT line already records 'Ling et al. is the recorded origin of the rationale idea - this node is the extension, not the origin'. Attack 3 (date/direction): 2017 precedes 2021; direction is stated by the parent's stored prior_state (train-from-scratch rationale generation (Ling et al., 2017)) and by s.3.1's treatment. Attack 4 (mediation): via AQuA-RAT - fails: AQuA-RAT is the candidate's corpus, refused at this same parent as a defined-against data incumbent; the parent consumes the METHOD (train to generate NL solutions) while rejecting the corpus, so the corpus is not an intermediary of the method channel - the two filings of the same paper were deliberately judged separately; via GSM8K - fails: the dataset is the parent's own creation and cannot mediate a 2017 method into its creator. No mediator named. Provisional. Stored-record note: the created node's sources list is EMPTY (the standing pipeline.py:300-302 creation wart) - logged in the run log, never hand-edited; its leap/prior_state/bottleneck/definition were spot-checked non-empty.",
-    "at": "2026-11-26T04:31:38+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks; outcome unchanged (provisional). Q1 re-check adds prior-art pressure the prior record did not cite: training with human rationales was not new in 2017 - Zaidan et al. (2007) introduced annotator rationales for supervised learning (and later surveys list Zaidan 2007, Ling 2017, Cobbe 2021 as one rationale-supervision line) - so Ling et al.'s flip is specific to generating rationales for algebraic word problems / program induction on AQuA-RAT (~100K problems), not to rationale supervision as such; Q1 stays partial in relation to the successor. Multiples on Q3: no independent second origin for NL rationale generation for word problems was found in the successor's account. Date/direction: ACL 2017 (arXiv:1705.04146) precedes Cobbe et al. 2021, and the successor's stored prior state names train-from-scratch rationale generation (Ling et al. 2017) as what it extends. Mediation attacks re-run: via AQuA-RAT fails again (the corpus is the candidate's own artifact, treated by the successor as a defined-against data incumbent while the method is consumed); via GSM8K fails (the successor's own dataset cannot mediate a 2017 method into its creator). The standing cap is that necessity attaches to the method's form for only the finetuning-baseline half of the successor's leap, not to the verifier half. No mediation object.",
+    "at": "2026-12-06T22:37:02+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-26T04:31:21+00:00"
@@ -60894,8 +60894,8 @@
    "sources": [],
    "verification": {
     "outcome": "provisional",
-    "notes": "Session 88 verification. Attack 1 (Q1): pressed - was the comparability flip the series' or the corpora's own? The Findings record the series' objectives (evaluate the state of the art, disseminate common test sets and public training data with published performance numbers, refine evaluation methodologies) and the task page states the corpus-creation goal; the flip from the stored prior state (incompatible private data) to a common evidence base is the formulation's, while Europarl's separate flip (open data availability) is admitted on its own edge - the two are discriminated, neither collapses into the other. Attack 2 (multiples on Q3): shared-task formulations existed in adjacent fields (TREC in IR/QA), so the FORM has multiples; for machine translation in 2006-2014 no second venue assembled shared corpora, and necessity was scored partial (class-level) at evaluation - the multiples pressure is the recorded cap. Attack 3 (date/direction): 2006 precedes 2014; direction is documented - the parent's own documents (task page, Findings) are series documents and state the corpus as the series' product. Attack 4 (mediation): via the WMT 2013 edition - fails (an edition is an instance of the series, not an intermediary between the series and its next product); via MosesCore/European Commission - fails (funding, refused separately at this parent). The arena discrimination stands on the verdict: the 2014 TASK's refusal at the Transformer sweep was arena-for-a-model; this edge is formulation-to-its-own-product. No mediator named. Provisional. Stored-record note: the created node's sources list is EMPTY (the standing pipeline.py:300-302 creation wart) - logged in the run log, never hand-edited; leap/prior_state/bottleneck/definition spot-checked non-empty.",
-    "at": "2026-11-26T04:40:25+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks against WMT series -> WMT 2014 EN-DE corpus, engaging the session-88 prior record. (1) Q1 attack lands in part: common-data comparative MT evaluation was not impossible before 2006 - NIST OpenMT evaluations ran from 2001 (DARPA TIDES) with LDC-supplied common data and published scores, and TREC had institutionalised the shared-task form in IR/QA from 1992. The 2005 Koehn & Monz paper itself contrasts its task with 'the bigger NIST competition'. WMT's distinct flip is the low-barrier, training-data-providing, European-languages annual workshop form - real, but a variant of an existing institution, consistent with Q1 not carrying the edge alone. (2) Multiples on Q3: NIST OpenMT is a genuine simultaneous institutional rival (not merely an adjacent-field analogue as the prior record framed TREC), so necessity is downgraded toward 'ripe' at the class level; for the specific product (a freely released shared training corpus as the task's own artifact) no rival produced the 2014 corpus. Q3 stays partial. (3) Date/direction: 2006 precedes 2014; the corpus's documents are series documents - direction correct. (4) Mediation: re-pressed via WMT 2013 edition (fails - an instance, not an intermediary, per prior) and via Europarl (fails - data component, separately admitted, does not carry the institutional formulation). No mediation object. Outcome unchanged: provisional, with the NIST multiples pressure strengthened in the record.",
+    "at": "2026-12-06T22:36:52+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-26T04:40:01+00:00"
@@ -60923,8 +60923,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Session 89 adversarial verification of the WMT shared task series (2006) LINK admission (score 5.5). This record supersedes the node-level session-88 verification (the WMT 2014 edge) per the established overwrite convention; the session-88 record remains archived in the expansion-186 run-log record, and both edges stand. Four attacks run. (1) MEDIATION via the 2005 first edition: pressed - the 2006 paper is a follow-up to the 2005 task, so is the corpus channel mediated by the earlier edition? Fails: mediation through the parent's own earlier edition is not mediation by a separate milestone, and the 2006 document restates the channel in its own text ('Training and testing is based on the Europarl corpus'); the 2005 paper states it independently ('We selected Europarl, a freely available parallel corpus in eleven languages'). (2) MULTIPLES on Q3: Hansard-class proceedings corpora pressed - the Canadian Hansard is French-English only and could not fill an eleven-language, six-pair slot; no other free multi-language corpus existed in 2005-2006; necessity remains class-level, so the provisional cap stands (the same cap as at the WMT 2014 admission). (3) Q1 DISCRIMINATION: pressed - is the flip the corpus's or the series' own? The edge rests on the data-provision channel, not on attributing the evaluation flip to the corpus; the two flips are discriminated exactly as on the WMT 2014 edge record. (4) DATE/DIRECTION: 2005 precedes 2006; the channel documents are the founding papers themselves, read in full this session. No mediation actions. Provisional.",
-    "at": "2026-11-26T05:00:39+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks against both edges (Europarl -> WMT 2014 EN-DE corpus; Europarl -> WMT series 2006), engaging the session-89 prior record. (1) Q1 attack lands in part: large sentence-aligned parallel corpora existed before 2005 - the Canadian Hansard (Brown et al. 1991, used to train IBM's first SMT models) and CRATER - so the bottleneck's 'no large open parallel corpus' holds only with the qualifiers the prior record already imposed: Hansard is French-English only and LDC-distributed, and no free 11-language corpus existed. Europarl's flip is multilingual scale + free release, not the parallel-corpus idea. (2) Multiples on Q3: JRC-Acquis (2006) and later DGT-TM (2007) show EU-institution corpora were a ripe move, but neither could fill the 2005-06 or the WMT founding slot; necessity stays class-level partial, as prior. (3) Date/direction: MT Summit 2005 precedes both successors; WMT14 task page names Europarl v7 as the EN-DE main component - direction correct. (4) Mediation: re-pressed via WMT 2013 edition (fails - component carried unchanged, per prior) and via the WMT series itself for the 2014 edge (fails - the series is a fellow admitting parent, not a transformer of the corpus artifact). No mediation object. Outcome unchanged: provisional.",
+    "at": "2026-12-06T22:36:52+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-26T04:40:01+00:00"
@@ -60947,8 +60947,8 @@
    "sources": [],
    "verification": {
     "outcome": "provisional",
-    "notes": "Session 88 verification. Attack 1 (Q1): pressed - web mining for bitext has earlier research instances (the STRAND line from 1999), so the candidate did not invent crawl mining; the edge rests on production: the parent's Common Crawl component is THIS extraction, named on the task page as the new 2013 resource carried into 2014, and Q1 was scored partial at evaluation. Attack 2 (multiples on Q3): STRAND-era mining is the multiples pressure on the form; it does not touch the production channel for this component, and necessity was scored partial (class-level). Attack 3 (date/direction): 2013 precedes 2014; direction documented (task page lists the Common Crawl corpus as provided training data; Smith et al. is its producing paper). Attack 4 (mediation): via Common Crawl (the raw archive) - fails as a mediator of THIS edge and is recorded in reverse: the archive's own candidacy at this parent was refused as mediated via Smith et al., because the parent consumes the extraction, not the archive; the T5 admission of Common Crawl (child's own cleaning pipeline) stands edge-scoped. No mediator named. Provisional. Stored-record note: sources list EMPTY (standing creation wart) - logged, never hand-edited; other stored fields spot-checked non-empty.",
-    "at": "2026-11-26T04:40:25+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks; outcome unchanged (provisional). Q1 re-check strengthens the prior attack: Smith et al.'s own paper states it is an 'open-source extension of the STRAND algorithm' and that web parallel-text mining was originally explored by Resnik (1999), Nie et al. (1999), Chen & Nie (2000) and Resnik & Smith (2003) - so crawl/web mining was not impossible before 2013; the node's contribution is scale and cost (32 TB mined in under a day for about $500) plus the released extraction. Multiples on Q3: the STRAND line is prior art on the method form, so necessity stays class-level partial, as scored. Date/direction: ACL 2013 precedes WMT 2014 and the task page's 'new data resource from 2013' carried into 2014 is this extraction. Mediation attack via the raw Common Crawl archive fails again (the successor consumes the extraction, not the archive); a new mediation attempt via STRAND also fails for this edge - STRAND sits upstream of Smith et al., not between Smith et al. and WMT 2014, whose Common Crawl component is Smith et al.'s produced artifact directly. No mediation object.",
+    "at": "2026-12-06T22:37:02+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-26T04:40:01+00:00"
@@ -74267,7 +74267,14 @@
     "counterfactual": "Remove REINFORCE and the policy-gradient family has no founding estimator; every later member (actor-critic, TRPO, PPO) is a variance/stability refinement of Williams' likelihood-ratio gradient.",
     "mediator": null,
     "evidence": "Williams (1992) is cited as the origin of policy-gradient estimation throughout the lineage, including Sutton et al. (2000) and the TRPO/PPO papers' related work."
-   }
+   },
+   "mediation_challenges": [
+    {
+     "mediator": "TRPO (trust region policy optimization, Schulman et al., 2015)",
+     "action": "downgrade",
+     "at": "2026-12-06T22:36:52+00:00"
+    }
+   ]
   },
   {
    "predecessor_id": "generalized-advantage-estimation-gae-2016",
@@ -74953,7 +74960,14 @@
     "counterfactual": "Remove TAMER and human feedback has no precedent as a first-class RL training signal; Christiano et al.'s comparisons are the scalable successor of TAMER's evaluative channel.",
     "mediator": null,
     "evidence": "Knox & Stone's TAMER (2009) is the canonical citation for learning from human evaluative feedback in the RLHF lineage's related work; Christiano et al. cite the human-feedback line TAMER founded."
-   }
+   },
+   "mediation_challenges": [
+    {
+     "mediator": "Preference-based reinforcement learning (Akrour et al., 2011-2014; Wilson et al., 2012)",
+     "action": "downgrade",
+     "at": "2026-12-06T22:37:02+00:00"
+    }
+   ]
   },
   {
    "predecessor_id": "bidirectional-recurrent-neural-networks-1997",
@@ -75244,7 +75258,14 @@
     "counterfactual": "Remove LSTM and the 4-layer encoder-decoder cannot carry long-sentence information across the fixed vector: plain RNNs were proven unable to learn such lags, and the paper names LSTM's long-range ability as the reason for the design.",
     "mediator": null,
     "evidence": "Sutskever et al. build both encoder and decoder from multilayer LSTMs and cite LSTM's success on long-range temporal dependencies as the motivation; no other milestone sits between the 1997 cell and its direct consumption in 2014."
-   }
+   },
+   "mediation_challenges": [
+    {
+     "mediator": "LSTM with forget gate (Gers, Schmidhuber & Cummins, 2000)",
+     "action": "downgrade",
+     "at": "2026-12-06T22:37:01+00:00"
+    }
+   ]
   },
   {
    "predecessor_id": "recurrent-neural-network-language-model-mikolov-2010",
@@ -76020,7 +76041,14 @@
     "counterfactual": "Remove the Bradley-Terry model and the parent's reward model has no loss: Stiennon et al. train the RM with exactly the pairwise logistic (Bradley-Terry) loss on human comparisons, written out in the paper.",
     "mediator": null,
     "evidence": "Stiennon et al.: the reward model is trained with loss(r) = -E[log sigma(r(x,y_i) - r(x,y_{1-i}))] over human-preferred pairs - the Bradley-Terry likelihood verbatim."
-   }
+   },
+   "mediation_challenges": [
+    {
+     "mediator": "Deep RL from human preferences (Christiano et al., 2017)",
+     "action": "downgrade",
+     "at": "2026-12-06T22:36:52+00:00"
+    }
+   ]
   },
   {
    "predecessor_id": "ppo-proximal-policy-optimization-2017",
@@ -78179,7 +78207,14 @@
     "counterfactual": "Remove the 3rd edition and RFC 4627 loses its normative basis: the RFC defines JSON as a subset of ECMA-262 3rd edition by name; without a stable, vendor-neutral grammar text there is nothing citable to subset. No milestone sits between the cited text and the RFC.",
     "mediator": null,
     "evidence": "RFC 4627 and json.org both anchor the format to 'the JavaScript Programming Language, Standard ECMA-262 3rd Edition - December 1999'."
-   }
+   },
+   "mediation_challenges": [
+    {
+     "mediator": "The json.org one-page grammar (2002)",
+     "action": "downgrade",
+     "at": "2026-12-06T22:37:01+00:00"
+    }
+   ]
   },
   {
    "predecessor_id": "javascript-1995",
@@ -78276,7 +78311,14 @@
     "counterfactual": "Remove JavaScript and there is no literal notation deployed in every browser for Crockford to discover in 2001; the format is by definition a subset of this language. The standard (ECMA-262) describes the same substance but is not a causal intermediary - the discovery and first use ran on the implemented language. No milestone sits between the language and its extracted subset.",
     "mediator": null,
     "evidence": "RFC 4627: JSON is 'based on a subset of the JavaScript Programming Language'; Crockford: 'I discovered JSON. I had the naming rights... it already existed in nature' - inside JavaScript."
-   }
+   },
+   "mediation_challenges": [
+    {
+     "mediator": "The json.org one-page grammar (2002)",
+     "action": "downgrade",
+     "at": "2026-12-06T22:37:01+00:00"
+    }
+   ]
   },
   {
    "predecessor_id": "windows-graphics-foundation-direct3d-10-specification-effort-2005",
@@ -91023,6 +91065,11 @@
      "mediator": "The Malicious Use of Artificial Intelligence (Brundage et al., 2018)",
      "action": "downgrade",
      "at": "2026-11-25T07:55:13+00:00"
+    },
+    {
+     "mediator": "The Malicious Use of Artificial Intelligence (Brundage et al., 2018)",
+     "action": "downgrade",
+     "at": "2026-12-06T22:37:02+00:00"
     }
    ]
   },
@@ -91703,7 +91750,14 @@
     "counterfactual": "Remove XDR and the parent loses its only implemented predecessor line: the reduction that proved which parts of XML-Data worked in products, and - decisively - the personal carrier, Henry Thompson, who edited XDR at Edinburgh and then edited Part 1: Structures itself. This is the thinnest admission in the expansion and is recorded as such: the channel is the editor plus the implementation record, not textual descent.",
     "mediator": null,
     "evidence": "Carrier + implementation channel: Thompson's editorship runs XDR (1998) to Part 1 (2001) without an intermediate artifact; XDR's product deployment (SQL Server 2000, BizTalk) is the era's only production feedback on a typed XML schema language before the Recommendation."
-   }
+   },
+   "mediation_challenges": [
+    {
+     "mediator": "XML-Data (Microsoft et al., 1998)",
+     "action": "downgrade",
+     "at": "2026-12-06T22:37:02+00:00"
+    }
+   ]
   },
   {
    "predecessor_id": "thurstone-s-law-of-comparative-judgment-1927",
@@ -106296,6 +106350,11 @@
      "mediator": "Jaques et al., Way Off-Policy Batch Deep Reinforcement Learning of Implicit Human Preferences in Dialog (2019)",
      "action": "downgrade",
      "at": "2026-11-26T01:13:30+00:00"
+    },
+    {
+     "mediator": "Jaques et al., Way Off-Policy Batch Deep Reinforcement Learning of Implicit Human Preferences in Dialog (2019)",
+     "action": "downgrade",
+     "at": "2026-12-06T22:37:01+00:00"
     }
    ]
   },
@@ -106816,6 +106875,11 @@
      "mediator": "RFC 2396, Uniform Resource Identifiers: Generic Syntax (Berners-Lee, Fielding & Masinter, 1998)",
      "action": "downgrade",
      "at": "2026-11-26T02:06:34+00:00"
+    },
+    {
+     "mediator": "RFC 2396, Uniform Resource Identifiers: Generic Syntax (Berners-Lee, Fielding & Masinter, 1998)",
+     "action": "downgrade",
+     "at": "2026-12-06T22:37:24+00:00"
     }
    ]
   },
@@ -108286,7 +108350,14 @@
     "counterfactual": "Remove the 2014 formulation and the parent's s.2 loses one of its two named problem classes: the execution-prediction task exists in the literature only because this paper posed it as trainable, and the parent's stored prior_state names it as the prior form of its own work.",
     "mediator": null,
     "evidence": "Parent s.2 ('learning to execute (Zaremba & Sutskever, 2014; Bieber et al., 2020)'), s.1 and the stored prior_state. Mediation checked: Bieber et al. (2020) carries the synthetic apparatus and Austin et al. (2021) the MBPP form, but the parent cites Zaremba & Sutskever directly for the problem class itself - the formulation channel is textual and direct, not only inherited through the later carriers; the carrier pressure is recorded for verification."
-   }
+   },
+   "mediation_challenges": [
+    {
+     "mediator": "Austin et al. (2021), Program Synthesis with Large Language Models (MBPP execution-prediction setup)",
+     "action": "downgrade",
+     "at": "2026-12-06T22:37:02+00:00"
+    }
+   ]
   },
   {
    "predecessor_id": "transformer-architecture-2017",
