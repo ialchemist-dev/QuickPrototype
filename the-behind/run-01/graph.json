@@ -15,7 +15,7 @@
  "run_state": {
   "profile": "full",
   "started_at": "2026-11-24T22:07:37+00:00",
-  "updated_at": "2026-12-06T22:24:15+00:00",
+  "updated_at": "2026-12-06T22:28:45+00:00",
   "expansions_done": 669,
   "raw_candidates_seen": 12098,
   "rejected": [
@@ -51974,6 +51974,14 @@
     "name": "PLANNER (Hewitt, 1969)",
     "reason": "directness gate: not established as a direct enabler of the parent's leap (fail or partial)",
     "at": "2026-12-04T15:29:03+00:00"
+   },
+   {
+    "parent_id": "the-modern-ai-agent-2023",
+    "name": "Transformer architecture",
+    "reason": "mediated_via: Large-scale pretraining (GPT-3)",
+    "mediated_via": "Large-scale pretraining (GPT-3)",
+    "via_verifier": true,
+    "at": "2026-12-06T22:28:45+00:00"
    }
   ]
  },
@@ -51994,7 +52002,11 @@
    "expanded": true,
    "priority": 0.0,
    "sources": [],
-   "verification": null,
+   "verification": {
+    "outcome": "provisional",
+    "notes": "Run-3 breadth verification sweep: re-ran attacks 1-3 against the root's own record (mediation attack does not apply - root, no admitting edge; stated per brief). No prior verification existed. Attack 1 (Q1) partially lands: perceive-plan-act agents long predate LLMs (Shakey/STRIPS and SHRDLU, 1971), and a transformer-as-action-agent was publicly demonstrated before 2023 (Adept ACT-1, Sep 2022), so 'impossible before' holds only for the open-ended LLM substrate, not for agents as such - exactly the bound in the node's bottleneck/leap text. Attack 2 (multiples/ripeness): the 2023 form was ripe and multiply instantiated almost simultaneously (BabyAGI 28 Mar 2023, AutoGPT 30 Mar 2023, ChatGPT plugins, LangChain agents from late 2022), so 2023 names a consolidation year, not a single invention. Attack 3 (date/direction): 2023 is defensible as the consolidation date (ChatGPT Nov 2022, GPT-4 and AutoGPT Mar 2023, OpenAI function calling 13 Jun 2023 described via JSON Schema), but the defining loop pattern is ReAct, Oct 2022, so the year is a framing choice rather than a sharp origin - not wrong enough to kill, not clean enough to verify. Outcome provisional.",
+    "at": "2026-12-06T22:28:45+00:00"
+   },
    "merged_into": null,
    "created_at": "2026-11-24T22:07:37+00:00"
   },
@@ -52029,8 +52041,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Q1 attack partially lands and is recorded: the capability was latent in the model rather than created by the prompt format - the paper's own framing is that reasoning 'emerges naturally in sufficiently large language models' via elicitation. The flip scored is an access flip (impossible to obtain from a frozen model before, obtainable after), which stands. Multiples test on Q3: no independent co-discoverer of the paradigm itself; Min et al. (2022) is coeval analysis, not a multiple. Mediation attack via GPT-3 (the paradigm arrived inside the GPT-3 paper/artifact) answered by the components discrimination recorded in the evaluation: this edge carries the paradigm, the GPT-3 edge carries the artifact; both channels are separately documented in the parent. Date and direction sound (2020 < 2022). Provisional, not verified, on the Q1 qualification.",
-    "at": "2026-11-25T07:38:57+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks against all three admitting edges (agent, ReAct, CoT); outcome unchanged from prior provisional, for the prior reason plus a strengthened Q1 precursor record. Prior notes held Q1 partially lands because the capability is latent/elicited, not created by the prompt format, while the access flip stands. Re-check confirms and strengthens that: GPT-2 (Radford et al. 2019) already demonstrated zero-shot task performance from natural-language task specification in the prompt, and classical few-shot/meta-learning is a much older lineage - Brown et al. 2020 systematized and named few-shot ICL at 175B scale rather than inventing conditioning-based adaptation ex nihilo. Multiples test: no independent group demonstrated the GPT-3-scale few-shot paradigm simultaneously in 2020, so necessity is not downgraded to 'ripe' on multiples alone (Min et al. 2022 remains coeval analysis, as prior held). Date/direction sound (2020 precedes CoT/ReAct Jan/Oct 2022 and the 2023 agent). Mediation attacks re-run per edge and fail to complete: to CoT, CoT is defined in Wei et al. as a modification of Brown et al.'s standard few-shot format (triples vs pairs) - direct application, no intermediate milestone; to ReAct, ReAct's 1-2 exemplars are ICL consumed in every prompt, with CoT supplying trace content but not mediating the exemplar channel; to the agent, system instructions, tool descriptions and few-shot patterns consume ICL directly alongside the ReAct-mediated channel, so at most a downgrade would be arguable and the direct channel documented in the brief defeats a landed mediation. Provisional on the Q1 elicitation/latency qualification, as before.",
+    "at": "2026-12-06T22:28:45+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-24T22:21:05+00:00"
@@ -52058,8 +52070,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Multiples test partially lands: MRKL (May 2022) is a near-simultaneous alternative tool-use architecture, so necessity is 'ripe' rather than unique - but ReAct's reasoning-acting synergy result has no simultaneous equal. Q1 attack: RL/imitation agents already solved ALFWorld; ReAct's flip is specific to prompted LLMs. Date (Oct 2022) and causal direction check out. Mediation attack via CoT fails: CoT is a component inside ReAct, not a channel between ReAct and the agent.",
-    "at": "2026-11-24T22:21:43+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks against the sole admitting edge (ReAct -> modern AI agent); outcome unchanged from prior provisional. Prior notes: multiples partially land (MRKL, May 2022) making necessity 'ripe', Q1 flip is specific to prompted LLMs since RL/imitation agents already solved ALFWorld, date/direction sound, mediation via CoT fails (component inside ReAct). Re-check confirms and widens the multiples field: SayCan (Apr 2022) and Inner Monologue (2022) had LLM planning grounded through affordance/environment feedback, MRKL (May 2022) routed to tools, and Toolformer (Feb 2023) is a parallel self-taught tool-use path - interleaved reasoning+acting in one prompted trajectory remains ReAct's distinctive result (ALFWorld/WebShop gains over imitation/RL baselines, no task training), but it was one of several near-simultaneous tool-use architectures. Q1 re-check confirms the bound: BUTLER-style imitation agents already acted in ALFWorld; ReAct flipped prompted-LLM acting, not acting itself. Date (arXiv 6 Oct 2022) and direction check out. New mediation attacks tried and failing: via LangChain (Oct/Nov 2022, shipped ReAct agents) and via AutoGPT (Mar 2023) - both are instantiations that adopt the Thought-Action-Observation pattern verbatim (LangChain's default agent, AutoGPT's main loop), i.e. carriers of the pattern into the 2023 agent, not an intermediate milestone that ReAct acts only through; via OpenAI function calling (Jun 2023) likewise productizes the loop but production and research agents also ran the raw ReAct prompt format directly. No mediation object recorded. Provisional on multiples/ripeness and the bounded Q1.",
+    "at": "2026-12-06T22:28:45+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-24T22:21:05+00:00"
@@ -52099,8 +52111,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Session 87 adversarial verification of the T5 (2019) LINK admission (score 5.0). Four attacks run. (1) VARIANT/COMPONENTS: the parent's model deviates from the original in three enumerated ways (no LayerNorm bias, pre-norm placement, simplified Shaw et al. relative positions shared across layers) - pressed: is the admitted object the 2017 architecture or the parent's variant? The paper itself defines the model BY the original ('closely follows its originally-proposed form', s.2.1; baseline 'a standard encoder-decoder Transformer as proposed by Vaswani et al. (2017)', s.3.1.1), and the deviations are simplifications of components, each judged separately in this pool - but the pre-norm deviation in particular became the field's later standard form, so the edge carries a live variant question. (2) MULTIPLES: the single-stack variants (LM, encoder-only) are compared in s.3.2 and lose - they are alternatives, not multiples of the encoder-decoder form. (3) MEDIATION: none available - the paper's model definition cites the original directly. (4) NECESSITY STRESS: s.3.2 shows other forms work reasonably, so the admission rests on the paper's own model definition plus its empirical vindication of the original form, not on exclusivity. Outcome: PROVISIONAL, capped by the variant question on the three deviations.",
-    "at": "2026-11-26T04:21:07+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks across the admitting edges (agent, GPT-1, BERT, T5, Sparse Transformer). Prior verification (session 87) examined only the T5 edge and capped the node provisional on the variant question (T5's three deviations from Vaswani et al., incl. pre-norm becoming the later standard); that cap is re-checked and stands. Outcome for the NODE remains provisional (not killed), but the mediation attack LANDS IN KILL FORM on the direct edge to the modern AI agent (see mediation object) - the strongest and most consequential mediation in this batch. Attacks 1-2: Q1 flip is real but bounded - attention predates 2017 (Bahdanau et al. 2014 additive attention on RNN seq2seq; Schmidhuber's 1992 fast weights are a recognized linearized self-attention precursor) and parallel non-recurrent alternatives were simultaneous competitors (ConvS2S and ByteNet, 2017, were the paper's own SOTA baselines), so the impossibility was specifically 'attention alone, no recurrence/convolution, at SOTA quality', not sequence modeling or parallelism per se. No exact simultaneous multiple of the full architecture, so necessity is not downgraded on multiples alone; Q3 was already partial at evaluation. Attack 3: date (Jun 2017) and direction sound on all edges. Attack 4: on the GPT-1/BERT/T5/Sparse edges mediation fails - those papers consume Vaswani et al. directly by citation and near-identical implementation (BERT s.3; T5 s.2.1, subject to the variant cap). On the AGENT edge mediation is COMPLETE via Large-scale pretraining (GPT-3) and the LLM lineage it anchors (GPT-1 -> GPT-3 -> RLHF-tuned models): the agent loop consumes no attention mechanism directly - it drives a pretrained, instruction-tuned LLM, and every capability the brief's directness record cites ('the agent's engine is a transformer') reaches the agent only inside those pretrained-model milestones, which are themselves separate nodes with their own edges into the agent. No direct channel from the 2017 architecture to the 2023 agent exists outside that chain, so the direct Transformer -> agent edge is killed; the node itself stands on its direct model edges and stays provisional under the T5 variant cap.",
+    "at": "2026-12-06T22:28:45+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-24T22:21:05+00:00"
@@ -52136,8 +52148,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Session 88 verification of the Cobbe et al. (2021) edge. Attack 1 (Q1): pressed - GPT-3 alone flipped nothing in math word problems; the paper opens with its failure record. The evaluation already scored Q1 partial on exactly this ground; the attack corroborates the partial, does not kill. Attack 2 (multiples on Q3): no second 175B-class finetunable model existed for the authors in 2021, but the method's form is base-agnostic, so necessity stays class-level (the Scratchpads cap) - recorded as the downgrade pressure on this edge. Attack 3 (date/direction): 2020 precedes 2021; direction is documented consumption - s.4 initializes both generator and verifier from the GPT-3 family and the baseline uses GPT-3's own LM objective. Attack 4 (mediation): via the Transformer - fails (composition inside the artifact, not a channel between the artifact and the parent; the Transformer LINK was separately refused here as framework presupposition, mediated via GPT-3); via GSM8K - fails (the dataset carries the data channels; this edge carries the base models - the components discrimination from the parent's own admission record). No mediator named. Provisional.",
-    "at": "2026-11-26T04:31:38+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks across the admitting edges, with the agent edge primary (prior verification, session 88, examined the Cobbe et al. verifier edge and held provisional on class-level necessity; re-checked and confirmed below). Outcome remains provisional, with a NEW mediation downgrade on the agent edge. Attack 1 (Q1): GPT-3's few-shot flip is real, but bounded - GPT-2 had shown zero-shot transfer at 1.5B, and GPT-3 few-shot still underperformed fine-tuned SOTA on many tasks in its own paper; scale elicited, not created ex nihilo. Attack 2 (multiples): re-check strengthens the prior class-level cap - within ~18 months Gopher (280B, Dec 2021), Megatron-Turing NLG (530B, Oct 2021), GLaM, LaMDA and PaLM (540B, Apr 2022) all demonstrated the same scale recipe, so by the agent era large-scale pretraining was 'ripe'/class-level, with GPT-3 first and API-served but not uniquely necessary in form; the prior Cobbe-edge reasoning (method base-agnostic, no second 175B finetunable model available to those authors in 2021) is confirmed for that edge specifically. Attack 3: date (May 2020) and direction sound on all edges. Attack 4 (mediation): on the Cobbe/GSM8K/Codex/CoT edges the prior components discriminations stand (substrate consumed directly by fine-tuning/experiment; ICL-via-GPT-3 and Transformer-inside-GPT-3 are not mediators). On the AGENT edge, however, mediation lands as downgrade via InstructGPT/ChatGPT: the agent's engine is not raw GPT-3 - the brief's own leap record states GPT-3-class models 'continued text rather than following instructions', and what agents actually drove in 2023 was the RLHF/instruction-tuned GPT-3.5/GPT-4 line (ChatGPT, 30 Nov 2022, 'fine-tuned from GPT-3.5' with RLHF). Downgrade not kill_edge because a direct channel exists: 2022-era agents and LangChain agents did call raw GPT-3/text-davinci models directly via the API, so GPT-3 contributed to the agent both directly and, dominantly, through its tuned descendants.",
+    "at": "2026-12-06T22:28:45+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-24T22:21:05+00:00"
@@ -52165,8 +52177,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Multiples test LANDS: Sparrow (DeepMind, 2022) and Anthropic's alignment work are independent near-simultaneous RLHF dialogue systems - necessity is downgraded to 'ripe', so the node cannot be verified on necessity grounds. Q1 attack partially lands (SFT-only models follow instructions partially). Mediation attack via SFT fails: SFT is a stage of the recipe, not a channel around it. Date (2022) verified.",
-    "at": "2026-11-24T22:21:43+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks against the sole admitting edge (RLHF -> modern AI agent); outcome unchanged from prior provisional. Prior notes: multiples test lands (Sparrow and Anthropic, 2022) downgrading necessity to 'ripe', Q1 partially lands (SFT-only partially steers), mediation via SFT fails (stage of the recipe), date verified. Re-check confirms all of it and adds prior art depth: RLHF as a method predates the node by years - Christiano et al. 2017 (preferences over trajectories), Ziegler et al. 2019 and Stiennon et al. 2020 applied it to language models/summarization - so the 2022 node is the general-instruction application and scaling of an existing recipe (InstructGPT, Jan/Mar 2022), not its invention; the node's own leap text is correctly scoped to that application. Multiples re-confirmed for the same year: Anthropic's helpful/harmless RLHF (Bai et al. 2022, up to 52B) and DeepMind's Sparrow (Sep 2022, Chinchilla-based RLHF dialogue agent) are independent near-simultaneous systems, plus GopherCite - necessity stays 'ripe', barring 'verified' on necessity grounds. Q1: SFT-only instruction tuning (and later constitutional/DPO paths) steers partially, so the flip is the demonstrated preference jump (1.3B InstructGPT preferred over 175B GPT-3), not steerability from zero. Date/direction sound (InstructGPT 2022 precedes ChatGPT Nov 2022 and the 2023 agent; ChatGPT is explicitly an RLHF product). Mediation attacks re-run and failing: via SFT (a stage inside the recipe, as prior held) and via ChatGPT (the product instantiation that carries RLHF into the agent - agents also ran on InstructGPT/text-davinci-003 APIs directly, and the recipe, not the chat product, is what the agent's steerability consumes). No mediation object. Provisional.",
+    "at": "2026-12-06T22:28:45+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-24T22:21:05+00:00"
@@ -52198,8 +52210,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "The expansion's closest call, and the mediation attack partially lands: most of the substance this edge carries is access to the GPT-3 node (and to Codex, rejected here as a substrate instance), so the mediated reading - API as GPT-3's wrapper - is recorded as a downgrade challenge on the edge. The edge survives because the counterfactual is at the access level and is documented in the parent's own text: GPT-3's weights were never released, the parent's GPT-3 family is specified by API product names (text-davinci-002), Codex is named 'code-davinci-002 in the OpenAI API', and the checklist's reproducibility claim attaches to the service, not to any checkpoint. The consumed-access-layer pattern is the CUDA precedent. Necessity was scored ripe (the Google-internal arms could have carried a minimal version of the paper). Date (June 2020) and direction sound. Provisional, with the challenge on the edge.",
-    "at": "2026-11-25T07:38:57+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks on both admitting edges (to the modern AI agent and to chain-of-thought prompting). Outcome UNCHANGED (provisional). (1) Q1: attack partially lands as before - hosted model access per se was not new in kind (e.g. TextSynth offered GPT-2 via API from 2020), but no prior service sold metered access to a frontier-scale general model; GPT-3's weights were never released, so the access flip for frontier models stands as partial, not impossible-before in the strong sense. (2) Multiples/Q3: confirmed ripe - AI21 Labs launched Jurassic-1 as an API in August 2021 and Cohere launched its commercial API in November 2021, showing the hosted-frontier-API pattern was independently replicated within ~18 months; necessity is 'ripe', not unique, so the node cannot be verified on necessity grounds. (3) Date/direction: OpenAI API announced 11 June 2020 confirmed; influence runs API -> CoT paper's GPT-3/Codex arms (text-davinci-002, code-davinci-002 named in Wei et al. Sec 3.1) and -> 2023 agent frameworks; no reversal. (4) Mediation: the prior downgrade challenge on the CoT edge is CONFIRMED and remains the strongest landed attack - much of what the API edge carries to CoT is access to the GPT-3 model itself, and CoT's headline result ran on Google-internal PaLM 540B, so a minimal CoT survives without the API; but the API also has a direct channel (the paper's GPT-3/Codex arms and its reproducibility claim exist only through the service, and agent frameworks called hosted APIs directly with no intermediate milestone), so downgrade, not kill_edge. On the agent edge the same GPT-3-wrapper reading applies more weakly; the CoT-edge mediation is recorded as the consequential one.",
+    "at": "2026-12-06T22:27:52+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-24T22:21:05+00:00"
@@ -52227,8 +52239,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Multiples test partially lands: scratchpad (Nye et al., 2021) independently demonstrated intermediate computation tokens - necessity shared, though CoT's few-shot elicitation form is the one the lineage used. Q1 attack: fine-tuned reasoning existed; the flip is elicitation from frozen models. Mediation attack via the host models (PaLM/GPT-3) fails: the technique is model-agnostic and its channel to agent planning is direct. Date (Jan 2022) verified.",
-    "at": "2026-11-24T22:21:43+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks against the sole admitting edge (CoT -> modern AI agent); outcome remains provisional as in the prior record, and the mediation attack now lands in downgrade form via ReAct (prior record tried mediation via the host models PaLM/GPT-3 and correctly rejected it; the ReAct channel was not the prior's target). Prior notes: multiples partially land (Scratchpads, Nye et al. Nov 2021, independently demonstrated intermediate computation tokens), Q1 flip is elicitation from frozen models (fine-tuned reasoning already existed), date Jan 2022 verified. Re-check confirms and adds a same-year multiple: Kojima et al. (May 2022) showed zero-shot CoT ('Let's think step by step', MultiArith 17.7%->78.7% on text-davinci-002) with no exemplars, and Self-Consistency (Wang et al., Mar 2022) immediately extended the method - by late 2022 elicited step-by-step reasoning was ripe and multiply carried, though Wei et al.'s few-shot form (PaLM 540B, 58.1% GSM8K, surpassing finetuned GPT-3+verifier) is the demonstrated headline result. Q1 bound confirmed: Ling et al./Cobbe et al. fine-tuned rationale generation pre-existed; CoT flipped frozen-model elicitation. Date/direction sound. Attack 4 (mediation via ReAct) LANDS AS DOWNGRADE: the agent's 'thought' step as instantiated in 2023 frameworks is ReAct's interleaved thought-action-observation trace (ReAct, Oct 2022, explicitly builds its thought channel on CoT and is the template LangChain/AutoGPT adopted), so CoT's dominant channel into the agent runs CoT -> ReAct -> agent. Downgrade not kill_edge because a direct channel also exists: agent planners (e.g. AutoGPT-style self-prompting, Tree of Thoughts 2023) elicit standalone CoT reasoning traces not in ReAct format. Node capped provisional on multiples, the bounded Q1, and this mediation.",
+    "at": "2026-12-06T22:28:45+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-24T22:21:05+00:00"
@@ -52256,8 +52268,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Q1 attack partially lands: the capability flip belongs to the InstructGPT recipe; ChatGPT's own discontinuity is adoption and interface (100M users in two months). Multiples: no comparable product existed in Nov 2022. Mediation attack via RLHF considered and rejected as a kill: agent frameworks wrapped ChatGPT-class chat models directly, a documented direct channel, though the recipe ancestry is shared with InstructGPT. Date (Nov 2022) verified.",
-    "at": "2026-11-24T22:21:43+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks on the edge to the modern AI agent. Outcome UNCHANGED (provisional). (1) Q1: attack partially lands, confirming the prior record - the capability flip belongs to the InstructGPT/RLHF recipe; OpenAI itself described ChatGPT as a sibling model to InstructGPT 'trained using the same methods as InstructGPT', and retrospective coverage confirms the impact came largely from packaging (free chat interface) rather than a new frontier model. ChatGPT's own discontinuity is adoption/interface, which is real but is not the Q1 capability impossibility claimed. (2) Multiples/Q3: no comparable mass chat product existed in Nov 2022, so no multiples downgrade; competitors (Claude, Gemini/Bard) followed only in 2023. (3) Date/direction: 30 Nov 2022 launch and ~100M users in two months (UBS via Reuters) re-confirmed; direction product -> 2023 frameworks that wrapped ChatGPT/GPT-3.5-class chat models is sound. (4) Mediation: attack via InstructGPT/RLHF re-run and again rejected as a mediation kill/downgrade - InstructGPT is upstream ancestry shared with ChatGPT, not an intermediate between ChatGPT and the agent; frameworks wrapped the ChatGPT-class chat surface directly. Provisional on the Q1 capability-attribution weakness, not on mediation.",
+    "at": "2026-12-06T22:27:52+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-24T22:21:05+00:00"
@@ -52285,8 +52297,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Root-expansion record (preserved verbatim): Multiples test partially lands: AlphaCode and CodeGen are near-simultaneous (2022) - necessity 'ripe' in retrospect, but Codex was first at scale and first productized (Copilot). Q1 attack: program synthesis existed; the flip is reliability/generality. Mediation attack via GPT-3 fails: GPT-3 is upstream of Codex, not between Codex and the agent; 2022 agents called Codex directly. Date (2021) verified. || SESSION 44 EXPANSION VERIFICATION (the node's own expansion; sole survivor GPT-3 LINK 6.5): (1) Multiples attack on the GPT-3 edge - GPT-J (EleutherAI, June 2021; 11.4% on HumanEval from a Pile-trained 6B base) proves a code model was buildable from a substitute base in the same season. The attack caps the ERA's necessity, not this edge's: the parent is defined by its paper as a GPT fine-tune, so GPT-3's necessity is constructional. Edge stands; the cap is already priced into the evaluation (Q1 partial - GPT-3 alone scores 0%). (2) Mediation attack - the only candidate intermediate between GPT-3 and Codex is the fine-tuning corpus; a dataset is an ingredient of the fine-tune, not a link in the model chain, and it is in any case date-dropped at this expansion (filed under its describing paper's year, 2021; its May 2020 snapshot date considered and NOT used, per the session-40 ICS-8506 precedent - see run log). No mediation kill available or warranted: base-to-fine-tune is the most direct relation in the graph. (3) Attribution attack - could the leap belong to the corpus alone, GPT-3 contributing only generic LM-ness? The paper's own controls refuse it: GPT-3 zero-shot scores 0% and GPT-J (different base, code-bearing corpus) reaches only 11.4% against Codex's 28.8%; both ingredients register, and the edge claims the base only. (4) The corpus's absence from the graph at this parent is the expansion's structural cost, recorded in the run log: Codex's two-ingredient leap shows one ingredient as an edge at year granularity (the REYES-fourth-constituent shape). Most contestable record of this expansion: the corpus drop itself - a future design decision on dating unpublished snapshot artifacts by content date rather than describing-paper date would reopen exactly one hearing (the corpus at Codex), and no other record in this expansion.",
-    "at": "2026-11-25T12:15:22+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks on the edge to the modern AI agent, engaging both the root-expansion record and the session-44 expansion record in the prior notes. Outcome UNCHANGED (provisional). (1) Q1: program synthesis and code completion existed before; the flip is reliability/generality at GPT scale - Chen et al. (2021) 28.8% pass@1 on HumanEval vs 0% for GPT-3 re-confirmed from the paper abstract, so Q1 is a genuine but bounded flip, not a from-nothing impossibility. (2) Multiples/Q3: attack partially lands as before - GPT-J (June 2021) already scored 11.4% on HumanEval from a substitute base in the same season, and AlphaCode (2022, top ~54% in simulated Codeforces contests) and CodeGen (2022) followed near-simultaneously; necessity is 'ripe' in retrospect, though Codex was first at scale and first productized via Copilot. This caps the node below verified on necessity grounds. (3) Date/direction: July 2021 paper date confirmed; direction Codex -> agents confirmed by direct use, e.g. Code as Policies (Sept 2022) few-shot prompted Codex (code-davinci-002) to write robot policy code. (4) Mediation: attack via GPT-3 re-run and fails as in the prior record - GPT-3 is upstream of Codex, not between Codex and the agent, and 2022 agents called Codex directly; the fine-tuning corpus candidate also fails (ingredient of the fine-tune, not a causal link). No mediation recorded; provisional on the multiples/ripe finding.",
+    "at": "2026-12-06T22:27:52+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-24T22:21:05+00:00"
@@ -52314,8 +52326,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Multiples test LANDS: T0 and Natural Instructions are independent simultaneous (2021) instruction-tuning efforts - necessity downgraded to 'ripe'. Mediation attack LANDS as a downgrade: the technique's dominant channel to the 2023 agent ran through OpenAI's instruction pipeline (InstructGPT's SFT stage), though FLAN also shaped open models agents later used; edge stands, challenge recorded, node capped at provisional.",
-    "at": "2026-11-24T22:21:43+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks on the edge to the modern AI agent. Outcome UNCHANGED (provisional), with both prior landed attacks re-confirmed and strengthened. (1) Q1: the zero-shot unseen-task flip itself holds - FLAN (arXiv:2109.01652, Sept 2021) beat zero-shot GPT-3 175B on 20 of 25 datasets after tuning on 60+ instruction-phrased tasks. (2) Multiples/Q3: attack LANDS, stronger than the prior record - not two but three independent near-simultaneous efforts: Natural Instructions (Mishra et al., April 2021, actually predating FLAN, showing instruction fine-tuning generalized 19% better), FLAN (Sept 2021), and T0 (Sanh et al., Oct 2021, same conclusion on an 11B T5 from a different team/architecture). Necessity is firmly downgraded to 'ripe'; the node can never be verified on necessity grounds. (3) Date/direction: 2021 date sound (FLAN Sept 2021); direction technique -> agent control surface is sound. (4) Mediation: prior downgrade via InstructGPT CONFIRMED - the dominant production channel to the 2023 agent ran through OpenAI's instruction pipeline, whose SFT stage is instruction tuning industrialized inside InstructGPT/ChatGPT, the models frameworks actually wrapped; a direct channel also exists (FLAN/Flan-T5 shaped open instruction-tuned models agents later ran), so downgrade, not kill_edge, exactly as previously recorded.",
+    "at": "2026-12-06T22:27:52+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-24T22:21:05+00:00"
@@ -52343,8 +52355,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Multiples test partially lands: REALM and FiD (2020) are near-simultaneous retrieval-augmented LMs. Q1 attack partially lands (retrieval pipelines existed; the flip is the trained coupling). Mediation attack via DPR fails: DPR is RAG's component, already filed one level down in this run's rejections. Date (2020) verified.",
-    "at": "2026-11-24T22:21:43+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks on the edge to the modern AI agent. Outcome UNCHANGED (provisional). (1) Q1: attack partially lands and is slightly strengthened - retrieve-and-read pipelines long predated RAG (DrQA 2017, R3, ORQA 2019 are documented precursors), so answering with external documents was not impossible before; RAG's flip is the trained retriever-generator coupling with the document as a latent variable, as Lewis et al. (posted 22 May 2020, NeurIPS 2020) described it. (2) Multiples/Q3: attack partially lands as before - REALM (Guu et al., 2020) independently pre-trained a latent retriever with the LM in the same year, and Fusion-in-Decoder (2021) is a near-simultaneous sibling formulation that outperformed RAG on NQ/TriviaQA; the retrieval-augmented idea was ripe in 2020, though RAG coined the term and the canonical architecture. (3) Date/direction: 2020 date confirmed; direction RAG -> 2023 agent memory/grounding patterns in frameworks is sound. (4) Mediation: attack via DPR re-run and fails, as in the prior record - DPR (April 2020) is RAG's own retriever component, not an intermediate milestone between RAG and the agent; agent frameworks implement the RAG coupling itself as their knowledge component. No mediation recorded; provisional on the Q1 prior-art and multiples findings.",
+    "at": "2026-12-06T22:27:52+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-24T22:21:05+00:00"
@@ -52372,8 +52384,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Mediation attack LANDS as a downgrade: InstructGPT's production channel to the 2023 agent ran through ChatGPT (its recipe's productization, the model class frameworks actually wrapped); a direct channel also exists (the paper's recipe was replicated by open RLHF stacks whose models agents ran), so the edge stands with the challenge recorded and the node capped at provisional. Also flagged for the section 4.5(c) split check: this node and RLHF are the same milestone viewed as system vs method - the resolver kept them separate (MiniLM similarity below the gray band); a future merge decision should be taken with fresh eyes. Multiples: none for the specific demonstrated result (1.3B preferred over 175B).",
-    "at": "2026-11-24T22:21:43+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks on the edge to the modern AI agent. Outcome UNCHANGED (provisional). (1) Q1: the demonstrated flip re-confirmed from primary sources - Ouyang et al. (arXiv:2203.02155, March 2022; blog Jan 2022) labelers preferred the 1.3B InstructGPT over the 175B GPT-3, and the 175B InstructGPT over GPT-3 85% of the time; no prior system had shown preference-trained instruction following beating a 100x larger base. Note the recipe's components (SFT, reward modelling, PPO) all pre-existed - the contribution was the assembled demonstration at scale, which tempers but does not kill Q1. (2) Multiples/Q3: no independent simultaneous discoverer of the specific demonstrated result found; FLAN-style instruction tuning is a parallel steerability path (already scored Q3 partial) but did not produce this preference result. (3) Date/direction: 2022 date sound; direction InstructGPT -> ChatGPT -> agent frameworks is documented by OpenAI's own 'sibling model to InstructGPT, trained using the same methods' statement. (4) Mediation: prior downgrade via ChatGPT CONFIRMED and remains landed - InstructGPT's production channel to the 2023 agent ran overwhelmingly through ChatGPT, its recipe's productization and the model class frameworks actually wrapped; a direct channel also exists (the published recipe was replicated by open RLHF stacks - LLaMA-2-Chat, Tulu etc. - whose models agents ran), so downgrade, not kill_edge. The prior flag about the InstructGPT/RLHF system-vs-method split is noted again but is a graph-design question, not a verification kill.",
+    "at": "2026-12-06T22:27:52+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-24T22:21:05+00:00"
@@ -53267,8 +53279,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Session 80 adversarial verification (RUNBOOK 6.4) of the LINK edge JSON Schema (2010) -> Swagger specification 2.0 (2014), score 8.0. Outcome PROVISIONAL: the Draft-4 mediation attack partially lands and a downgrade challenge is recorded on the edge. Attack 1 (Q1 - was the problem truly impossible before?): machine-validatable schema description existed for XML (XSD, 2001); the flip is bounded to a JSON-native vocabulary, which is exactly how Q1 was scored at evaluation (partial). The attack confirms the bound; it does not kill. Attack 2 (multiples on Q3): no rival JSON schema vocabulary held adoption in 2014 - the IETF draft line (Zyp et al.) was the only carrier; RelaxNG and XSD are XML-side. Necessity is not downgraded to 'ripe' by any coeval multiple. Attack fails. Attack 3 (date/direction): the node (IETF drafts from 2009-10, node year 2010) precedes the parent (2014-09-08), and the direction is documented inside the child's own normative text - the Schema Object 'is based on the JSON Schema Specification Draft 4 and uses a predefined subset of it'. Attack fails. Attack 4 (mediation via JSON Schema Draft 4): PARTIALLY LANDS. The parent's operative pin is the 2013 edition specifically (draft-zyp-json-schema-04 Core; draft-fge-json-schema-validation-00), not the 2010-era drafts - so part of the channel runs through the named edition. The kill form of the attack fails on the graph's own granularity: a specification's draft is its version line, not an intervening milestone (identity judgments this expansion: Draft 4 vs the node SUBTYPE x6; the Wright-00 mediation shape, answered the same way at OpenAPI in session 79). The downgrade form lands: the edge is capped provisional with the challenge recorded. RE-HEARING CONDITION: a Swagger-line document showing the Schema Object's vocabulary was pinned to a text outside the JSON Schema draft series the node denotes, or that the subset was drafted independently and only later aligned to the drafts.",
-    "at": "2026-11-26T01:26:13+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks, this time primarily against the agent edge (the prior verification, session 80, examined the Swagger 2.0 edge and landed a Draft-4 downgrade there; that finding is re-checked below). Outcome remains provisional, and a NEW mediation downgrade lands on the agent edge (see mediation object). Attack 1 (Q1): confirmed as prior held - machine-validatable schema existed for XML (XSD, 2001); the flip is bounded to a JSON-native vocabulary, already scored partial at evaluation. Attack 2 (multiples): no rival JSON schema vocabulary held adoption; necessity not downgraded by a coeval multiple. Attack 3 (date/direction): 2010 IETF drafts (Zyp et al.) precede all successors; direction documented in consumers' normative texts. Attack 4 (mediation): (a) Re-checked prior Draft-4 attack on the Swagger/OpenAPI edges - still a downgrade-grade version-line point, not a kill, for the reasons prior gave (a draft edition is the node's own version line, and OpenAPI 3.0.3's pin to Wright Draft 00 extends rather than breaks that line). (b) NEW, on the agent edge: JSON Schema reaches the modern agent overwhelmingly THROUGH OpenAI function calling (announced 13 Jun 2023: developers 'describe functions to the model via JSON Schema', models fine-tuned to emit schema-adhering JSON arguments) and through the ChatGPT-plugins/OpenAPI path - function calling is the named intermediate milestone that turned a 2010 validation vocabulary into the agent's tool-invocation mechanism. Downgrade, not kill_edge, because a direct channel also exists: the function-calling and OpenAPI specifications embed JSON Schema verbatim as their parameter language, so agent builders write and validate literal JSON Schema documents inside that mechanism; the mediated path dominates but is not exclusive. Strongest mediation recorded is for successor the-modern-ai-agent-2023; the pre-existing Swagger-2.0-mediated downgrade on the OpenAPI edge described in the brief/prior record is retained in substance and noted here.",
+    "at": "2026-12-06T22:28:45+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-25T01:08:17+00:00"
@@ -53507,8 +53519,8 @@
    ],
    "verification": {
     "outcome": "provisional",
-    "notes": "Re-hearing verification (v4 s6.4, all four attacks run). (1) Q1 attack: Q1 was only ever partial (wrappers existed); the admission rests on Q2 generativity of the standard contract, which the attack does not reach. (2) Multiples test on Q3: native function calling with JSON Schema tool definitions is the parallel path that ultimately dominated, and rival description formats existed in the wider field (gRPC/protobuf, GraphQL schemas) - necessity stays 'ripe' (Q3 partial as evaluated); the node cannot be verified on necessity grounds. (3) Date/direction: Swagger 2.0 was donated to the OpenAPI Initiative in 2015 and OAS 3.0 followed in July 2017; the node is dated 2016 (standardization), and the influence runs spec -> 2023 agent consumption, as documented in the plugins record. (4) Mediation attacks answered: via JSON Schema (direction - OpenAPI documents contain JSON Schema as their payload language; the spec's own contribution of paths, operations and auth is not carried by it; this is the mirror of the JSON Schema admission surviving its via-OpenAPI attack in the retro-sweep); via ChatGPT (the product is the consuming channel and a sibling node, not an intermediate milestone - the spec was independently consumed by third-party agent frameworks the same year). Node stays provisional.",
-    "at": "2026-11-25T01:58:12+00:00"
+    "notes": "Run-3 breadth verification sweep: re-ran all four attacks on the edge to the modern AI agent, engaging the prior re-hearing record in full. Outcome UNCHANGED (provisional). (1) Q1: attack does not go beyond the prior record - Q1 was only ever partial (hand-written wrappers always existed); admission rests on Q2 generativity of the standard contract, which the attack does not reach. (2) Multiples/Q3: re-confirmed ripe - rival machine-readable description ecosystems existed (gRPC/protobuf, GraphQL schemas, WSDL before them), and crucially native function calling with JSON Schema tool definitions (June 2023) is the parallel path that ultimately dominated agent tool definition, so OpenAPI was the only path for the plugin channel specifically, not for the leap; the node cannot be verified on necessity grounds. (3) Date/direction: re-checked - Swagger 2.0 donated Nov/Dec 2015, specification renamed OpenAPI on 1 Jan 2016, first new-governance release OAS 3.0 in July 2017; the node's 2016 'standardization' dating is defensible as the renaming/initiative year (not the 3.0 release), so not a wrong-date kill; direction spec -> March 2023 ChatGPT plugins consumption (ai-plugin.json + OpenAPI spec per plugin) and GPT Actions is documented and sound. (4) Mediation: both prior attacks re-run and fail again - via JSON Schema fails on direction (OpenAPI documents contain JSON Schema as payload language; JSON Schema does not carry paths/operations/auth), and via ChatGPT fails because the product is the consuming channel/sibling node, while third-party frameworks consumed specs independently the same year. No mediation recorded; provisional on ripe necessity and the branch-not-trunk (Q11 partial, plugins wound down April 2024) findings.",
+    "at": "2026-12-06T22:27:52+00:00"
    },
    "merged_into": null,
    "created_at": "2026-11-25T01:58:04+00:00"
@@ -71684,103 +71696,6 @@
    }
   },
   {
-   "predecessor_id": "transformer-architecture-2017",
-   "successor_id": "the-modern-ai-agent-2023",
-   "verdicts": {
-    "Q1": {
-     "verdict": "pass",
-     "evidence": "Long-context parallel sequence modeling at scale was not possible with recurrent architectures; the Transformer made it routine.",
-     "source": "Vaswani et al. (2017)",
-     "falsification": "This pass dies if the cited result does not hold up or does not concern this candidate."
-    },
-    "Q2": {
-     "verdict": "pass",
-     "evidence": "It unblocked the entire LLM era - language, vision, audio, protein models all rebuilt on it.",
-     "source": "Vaswani et al. (2017)",
-     "falsification": "This pass dies if the cited result does not hold up or does not concern this candidate."
-    },
-    "Q3": {
-     "verdict": "partial",
-     "evidence": "In principle another architecture could have carried scale, but in the history that happened none did.",
-     "source": "Vaswani et al. (2017)",
-     "falsification": "This partial dies if the claimed contribution proves thinner than stated."
-    },
-    "Q4": {
-     "verdict": "partial",
-     "evidence": "Parallel training cut sequence-model training time by orders of magnitude versus sequential recurrence at equal quality.",
-     "source": "Vaswani et al. (2017)",
-     "falsification": "This partial dies if the claimed contribution proves thinner than stated."
-    },
-    "Q5": {
-     "verdict": "fail",
-     "evidence": "",
-     "source": "",
-     "falsification": ""
-    },
-    "Q6": {
-     "verdict": "partial",
-     "evidence": "Attention weights gave a partial, inspectable model of token relations.",
-     "source": "Vaswani et al. (2017)",
-     "falsification": "This partial dies if the claimed contribution proves thinner than stated."
-    },
-    "Q7": {
-     "verdict": "pass",
-     "evidence": "It became the standard modular block (attention + MLP + residual + norm) others compose without rethinking internals.",
-     "source": "Vaswani et al. (2017)",
-     "falsification": "This pass dies if the cited result does not hold up or does not concern this candidate."
-    },
-    "Q8": {
-     "verdict": "pass",
-     "evidence": "Transformers displaced incumbents in translation, vision, speech, biology, and RL within five years.",
-     "source": "Vaswani et al. (2017)",
-     "falsification": "This pass dies if the cited result does not hold up or does not concern this candidate."
-    },
-    "Q9": {
-     "verdict": "partial",
-     "evidence": "Parallel training collapsed experiment turnaround for sequence modeling.",
-     "source": "Vaswani et al. (2017)",
-     "falsification": "This partial dies if the claimed contribution proves thinner than stated."
-    },
-    "Q10": {
-     "verdict": "pass",
-     "evidence": "By 2019 the Transformer was the default architecture; RNNs stopped being the standard path.",
-     "source": "Vaswani et al. (2017)",
-     "falsification": "This pass dies if the cited result does not hold up or does not concern this candidate."
-    },
-    "Q11": {
-     "verdict": "pass",
-     "evidence": "The trunk node of modern AI; every branch of the agent's lineage passes through it.",
-     "source": "Vaswani et al. (2017)",
-     "falsification": "This pass dies if the cited result does not hold up or does not concern this candidate."
-    },
-    "Q12": {
-     "verdict": "pass",
-     "evidence": "No frontier lab has returned to recurrent architectures for flagship models; the baseline reset permanently.",
-     "source": "Vaswani et al. (2017)",
-     "falsification": "This pass dies if the cited result does not hold up or does not concern this candidate."
-    }
-   },
-   "score": 6.5,
-   "gate": {
-    "q1_or_q2": true,
-    "q3_ok": true,
-    "directness_ok": true,
-    "passed": true
-   },
-   "created_at": "2026-11-24T22:21:05+00:00",
-   "leap": {
-    "prior_state": "Capable but unsteerable systems: GPT-3-class models continued text rather than following instructions, task chatbots were narrow slot-fillers, and no system could chain reasoning, tool calls, and observations toward an open-ended goal.",
-    "jump": "Instruction-following LLMs in a reason-act loop with tool use (InstructGPT/ChatGPT 2022, ReAct 2022, function calling 2023) turned a text completer into a general task executor: a 1.3B RLHF model was preferred over the 175B GPT-3, and few-shot ReAct beat imitation/RL baselines by 34 points on ALFWorld.",
-    "date": 2023
-   },
-   "directness": {
-    "verdict": "pass",
-    "counterfactual": "Remove the Transformer and there are no GPT-class models at all: the agent's engine is a transformer, and no milestone sits between the architecture and the models the agent runs - scale and tuning are processes applied to it.",
-    "mediator": null,
-    "evidence": "Every model in the agent's lineage (GPT-3, ChatGPT, GPT-4, PaLM, LLaMA) is a transformer; the dependence is architectural identity, not influence."
-   }
-  },
-  {
    "predecessor_id": "large-scale-pretraining-gpt-3-2020",
    "successor_id": "the-modern-ai-agent-2023",
    "verdicts": {
@@ -71875,7 +71790,14 @@
     "counterfactual": "Remove GPT-3-scale pretraining and there is no general task engine for the agent to drive: instruction tuning and RLHF are refinements of exactly this artifact class.",
     "mediator": null,
     "evidence": "ChatGPT is a fine-tune of a GPT-3-series pretrained model; the agent's engine descends from this node by direct continuation."
-   }
+   },
+   "mediation_challenges": [
+    {
+     "mediator": "InstructGPT / ChatGPT (RLHF-tuned GPT-3.5)",
+     "action": "downgrade",
+     "at": "2026-12-06T22:28:45+00:00"
+    }
+   ]
   },
   {
    "predecessor_id": "reinforcement-learning-from-human-feedback-rlhf-2022",
@@ -72166,7 +72088,14 @@
     "counterfactual": "Remove CoT and the agent's planning substrate vanishes: the loop's 'thought' step is CoT externalized, and every 2023 agent framework plans by eliciting reasoning traces.",
     "mediator": null,
     "evidence": "ReAct's thought step and all prompt-based planning descend directly from CoT; the channel is documented in the agent surveys."
-   }
+   },
+   "mediation_challenges": [
+    {
+     "mediator": "ReAct",
+     "action": "downgrade",
+     "at": "2026-12-06T22:28:45+00:00"
+    }
+   ]
   },
   {
    "predecessor_id": "chatgpt-2022",
@@ -72463,6 +72392,11 @@
      "mediator": "InstructGPT",
      "action": "downgrade",
      "at": "2026-11-24T22:21:43+00:00"
+    },
+    {
+     "mediator": "InstructGPT",
+     "action": "downgrade",
+     "at": "2026-12-06T22:27:52+00:00"
     }
    ]
   },
@@ -72664,6 +72598,11 @@
      "mediator": "ChatGPT",
      "action": "downgrade",
      "at": "2026-11-24T22:21:43+00:00"
+    },
+    {
+     "mediator": "ChatGPT",
+     "action": "downgrade",
+     "at": "2026-12-06T22:27:52+00:00"
     }
    ]
   },
@@ -76448,7 +76387,14 @@
     "counterfactual": "Remove JSON Schema and the function-calling half of the agent's leap loses the pre-existing, universally implemented vocabulary in which tool parameters are declared and model outputs validated: OpenAI's June 2023 function calling specifies tools as JSON Schema documents, and every agent tool call since is emitted and checked against one. A home-grown format would have fragmented the tool ecosystem the leap runs on.",
     "mediator": null,
     "evidence": "OpenAI's function-calling documentation defines tool parameters as JSON Schema; the agent's runtime loop parses and validates model output against the schema on every invocation - consumption inside the loop, not background."
-   }
+   },
+   "mediation_challenges": [
+    {
+     "mediator": "OpenAI function calling (2023)",
+     "action": "downgrade",
+     "at": "2026-12-06T22:28:45+00:00"
+    }
+   ]
   },
   {
    "predecessor_id": "nvidia-v100-gpu-2017",
@@ -90552,6 +90498,11 @@
      "mediator": "Large-scale pretraining (GPT-3)",
      "action": "downgrade",
      "at": "2026-11-25T07:38:57+00:00"
+    },
+    {
+     "mediator": "Large-scale pretraining (GPT-3)",
+     "action": "downgrade",
+     "at": "2026-12-06T22:27:52+00:00"
     }
    ]
   },
